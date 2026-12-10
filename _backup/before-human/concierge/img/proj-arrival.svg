@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" role="img" aria-label="Đồng hồ bấm giờ ba phút và khay đón khách có thẻ phòng, nước chào mừng, khăn lạnh">
+  <defs>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E1A1"/><stop offset="1" stop-color="#E8A58C"/></linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B5272"/><stop offset="1" stop-color="#2E4057"/></linearGradient>
+  </defs>
+  <rect width="440" height="240" rx="22" fill="#FCEDE4"/>
+  <circle cx="404" cy="26" r="62" fill="#F8DFD2"/>
+  <circle cx="20" cy="226" r="50" fill="#FBF0D2"/>
+
+  <!-- stopwatch -->
+  <g transform="translate(94 124)">
+    <rect x="-10" y="-86" width="20" height="14" rx="4" fill="#2E4057"/>
+    <rect x="-16" y="-94" width="32" height="10" rx="5" fill="#2E4057"/>
+    <rect x="44" y="-66" width="16" height="10" rx="4" fill="#2E4057" transform="rotate(42 52 -61)"/>
+    <circle r="72" fill="#2E4057"/>
+    <circle r="62" fill="#FFFCF8"/>
+    <path d="M0-62A62 62 0 0 1 59.0-19.2L0 0z" fill="#E8B4A0" opacity=".55"/>
+    <g stroke="#2E4057" stroke-linecap="round">
+      <path d="M0-54v10M54 0h-10M0 54v-10M-54 0h10" stroke-width="3.5"/>
+      <path d="M27-46.8l-3 5.2M46.8-27l-5.2 3M46.8 27l-5.2-3M27 46.8l-3-5.2M-27 46.8l3-5.2M-46.8 27l5.2-3M-46.8-27l5.2 3M-27-46.8l3 5.2" stroke-width="2" opacity=".5"/>
+    </g>
+    <path d="M0 0L44-14" stroke="#C0664A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0V-40" stroke="#2E4057" stroke-width="5" stroke-linecap="round"/>
+    <circle r="7" fill="#2E4057"/><circle r="3" fill="#F7E1A1"/>
+  </g>
+  <!-- motion dashes -->
+  <g stroke="#E8B4A0" stroke-width="4" stroke-linecap="round"><path d="M182 92h22M176 112h30M184 132h18"/></g>
+
+  <!-- tray -->
+  <ellipse cx="318" cy="196" rx="104" ry="20" fill="#2E4057" opacity=".14"/>
+  <rect x="216" y="168" width="204" height="22" rx="11" fill="url(#tray)"/>
+  <rect x="226" y="172" width="184" height="5" rx="2.5" fill="#FFFFFF" opacity=".18"/>
+
+  <!-- rolled towel -->
+  <g transform="translate(232 138)">
+    <rect width="66" height="30" rx="15" fill="#FFFFFF" stroke="#E9DACB" stroke-width="2"/>
+    <circle cx="51" cy="15" r="13" fill="#FBF6F0" stroke="#E9DACB" stroke-width="2"/>
+    <path d="M51 15m-7 0a7 7 0 1 1 7 7" fill="none" stroke="#DCC8B6" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 2v26" stroke="#F7E1A1" stroke-width="5"/>
+  </g>
+
+  <!-- key card standing in sleeve -->
+  <g transform="translate(306 92) rotate(-8)">
+    <rect width="54" height="80" rx="8" fill="#2E4057"/>
+    <rect x="8" y="10" width="16" height="12" rx="3" fill="#F7E1A1"/>
+    <path d="M12 16h8M16 12v8" stroke="#C9A860" stroke-width="1.2"/>
+    <circle cx="38" cy="56" r="9" fill="none" stroke="#E8B4A0" stroke-width="2.5"/>
+    <path d="M38 52v8" stroke="#E8B4A0" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-4" y="44" width="62" height="40" rx="5" fill="#FFFCF8" stroke="#EBDCCC" stroke-width="2"/>
+    <rect x="6" y="54" width="28" height="4" rx="2" fill="#2E4057" opacity=".6"/>
+    <rect x="6" y="63" width="20" height="4" rx="2" fill="#E8B4A0"/>
+  </g>
+
+  <!-- welcome drink -->
+  <g transform="translate(372 88)">
+    <path d="M-2 0l16 78h16L46 0z" fill="#FFFFFF" opacity=".55" stroke="#D8CBC0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M4 20l11 54h14l11-54z" fill="url(#drink)"/>
+    <path d="M30 -18l-8 72" stroke="#2E4057" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="42" cy="4" r="13" fill="#F7E1A1" stroke="#E2C66F" stroke-width="2"/>
+    <path d="M42 -9v26M29 4h26M33 -5l18 18M51 -5l-18 18" stroke="#E2C66F" stroke-width="1.5"/>
+    <path d="M10 28c6 2 10 2 16 0" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#F7E1A1"><path d="M250 64l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M406 150l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Poster gala: ánh đèn toả tia trên nền đen">
+  <defs>
+    <radialGradient id="g" cx=".5" cy=".36" r=".6"><stop offset="0" stop-color="#3D5AFE"/><stop offset="1" stop-color="#0A0A0A"/></radialGradient>
+  </defs>
+  <rect width="400" height="500" fill="#0A0A0A"/>
+  <circle cx="200" cy="180" r="170" fill="url(#g)"/>
+  <g stroke="#FFFFFF" stroke-width="1.2" opacity=".55">
+    <path d="M200 180L200 0M200 180L262 4M200 180L320 26M200 180L366 72M200 180L392 136M200 180L398 210M200 180L138 4M200 180L80 26M200 180L34 72M200 180L8 136M200 180L2 210"/>
+  </g>
+  <circle cx="200" cy="180" r="56" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="200" cy="180" r="38" fill="#FFFFFF"/>
+  <path d="M200 156l6 18h19l-15 11 6 18-16-11-16 11 6-18-15-11h19z" fill="#3D5AFE"/>
+  <g fill="#FFFFFF">
+    <circle cx="70" cy="300" r="2"/><circle cx="330" cy="290" r="2.5"/><circle cx="300" cy="80" r="1.6"/><circle cx="96" cy="70" r="1.6"/><circle cx="356" cy="250" r="1.4"/>
+  </g>
+  <text x="32" y="420" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="96" letter-spacing="-3">GALA</text>
+  <rect x="32" y="440" width="336" height="2" fill="#3D5AFE"/>
+  <text x="32" y="474" fill="#8C9EFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" letter-spacing="4">11 · 2026</text>
+  <text x="368" y="474" fill="#FFFFFF" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="4">1200</text>
+</svg>

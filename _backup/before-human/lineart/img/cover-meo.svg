@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bìa sách Mèo Mít đi chợ Tết: chú mèo xách giỏ, cầm cành hoa đi dưới dãy đèn lồng">
+  <rect width="300" height="400" fill="#fff"/>
+  <g class="tint" fill="#00B8F0" stroke="none"><ellipse cx="60" cy="166" rx="12" ry="15"/><ellipse cx="150" cy="180" rx="12" ry="15"/><ellipse cx="240" cy="166" rx="12" ry="15"/>
+        <path d="M118,326 H186 L180,360 H124 Z" opacity=".9"/>
+        <circle cx="128" cy="240" r="6"/><circle cx="172" cy="240" r="6"/><circle cx="226" cy="230" r="3.4"/><circle cx="240" cy="258" r="3.4"/><circle cx="202" cy="232" r="3.4"/></g>
+  <g class="ink" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14,140 C90,176 210,176 290,140"/>
+        <path d="M60,150 V152 M150,164 V166 M240,150 V152"/>
+        <ellipse cx="60" cy="168" rx="12" ry="15"/><ellipse cx="150" cy="182" rx="12" ry="15"/><ellipse cx="240" cy="168" rx="12" ry="15"/>
+        <path d="M56,153 h8 M56,183 h8 M146,167 h8 M146,197 h8 M236,153 h8 M236,183 h8 M60,183 v10 M150,197 v10 M240,183 v10"/>
+        <path d="M22,380 H286"/>
+        <path d="M118,268 C96,290 98,350 112,370 H190 C204,350 206,290 182,268" fill="#fff"/>
+        <path d="M120,370 V380 M180,370 V380 M112,380 H132 M168,380 H190"/>
+        <path d="M190,350 C222,352 230,320 216,300"/>
+        <path d="M150,226 m-44,0 a44,40 0 1 0 88,0 a44,40 0 1 0 -88,0" fill="#fff"/>
+        <path d="M114,204 L110,170 L136,190 M166,190 L190,170 L186,204"/>
+        <path d="M130,222 q6,5 12,0 M158,222 q6,5 12,0 M146,236 l4,4 l4,-4 M150,240 v4 M138,246 q6,4 12,0 q6,4 12,0"/>
+        <path d="M100,230 H82 M100,240 L84,246 M200,230 H218 M200,240 L216,246"/>
+        <path d="M136,190 l4,10 M150,186 v12 M164,190 l-4,10"/>
+        <path d="M118,300 C104,310 104,326 118,326"/>
+        <path d="M114,326 H190 L182,362 H122 Z" fill="#fff"/>
+        <path d="M126,326 C130,300 174,300 178,326"/>
+        <path d="M126,344 H180 M140,326 L136,362 M164,326 L168,362"/>
+        <path d="M186,300 C200,290 212,270 222,240 M208,268 L234,260 M216,252 L206,236"/>
+        <circle cx="226.0" cy="224.5" r="4.2" fill="#fff"/><circle cx="231.2" cy="228.3" r="4.2" fill="#fff"/><circle cx="229.2" cy="234.4" r="4.2" fill="#fff"/><circle cx="222.8" cy="234.4" r="4.2" fill="#fff"/><circle cx="220.8" cy="228.3" r="4.2" fill="#fff"/><circle cx="240.0" cy="252.5" r="4.2" fill="#fff"/><circle cx="245.2" cy="256.3" r="4.2" fill="#fff"/><circle cx="243.2" cy="262.4" r="4.2" fill="#fff"/><circle cx="236.8" cy="262.4" r="4.2" fill="#fff"/><circle cx="234.8" cy="256.3" r="4.2" fill="#fff"/><circle cx="202.0" cy="226.5" r="4.2" fill="#fff"/><circle cx="207.2" cy="230.3" r="4.2" fill="#fff"/><circle cx="205.2" cy="236.4" r="4.2" fill="#fff"/><circle cx="198.8" cy="236.4" r="4.2" fill="#fff"/><circle cx="196.8" cy="230.3" r="4.2" fill="#fff"/><circle cx="250" cy="240" r="3" fill="#fff"/>
+        <path d="M182,300 c6,-4 10,0 8,6"/></g>
+  <g class="type" fill="#111" font-family="'Shantell Sans','Comic Sans MS','Segoe Print',cursive" font-weight="600"><text x="34" y="58" font-size="32">Mèo Mít</text><text x="34" y="92" font-size="26">đi chợ Tết</text><text x="35" y="116" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="11" letter-spacing=".06em" fill="#555">NHÀ SÁCH HẠT ĐẬU · TẬP 1</text></g>
+  <path d="M14,0 V400" stroke="#111" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>

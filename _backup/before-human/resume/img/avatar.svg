@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 66 210 280" role="img" aria-label="Chân dung minh hoạ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6ECF1"/><stop offset="1" stop-color="#C5D1DB"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#F6F9FB"/><stop offset="1" stop-color="#F6F9FB" stop-opacity="0"/></radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B3A55"/><stop offset="1" stop-color="#18212F"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1CBAC"/><stop offset="1" stop-color="#E3B391"/></linearGradient>
+    <linearGradient id="tie" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#238099"/><stop offset="1" stop-color="#175D77"/></linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <ellipse cx="150" cy="170" rx="160" ry="170" fill="url(#halo)"/>
+  <!-- body -->
+  <path d="M14 400 C18 334 58 302 112 288 L150 300 L188 288 C242 302 282 334 286 400 Z" fill="url(#suit)"/>
+  <path d="M118 286 L150 400 L182 286 Z" fill="#F4F6F8"/>
+  <path d="M150 400 L136 340" stroke="#DCE2E8" stroke-width="1.5"/>
+  <!-- tie -->
+  <path d="M141 297 L159 297 L156 313 L144 313 Z" fill="#1A6A84"/>
+  <path d="M144 313 L156 313 L163 378 L150 396 L137 378 Z" fill="url(#tie)"/>
+  <path d="M146 330 L158 344 M144 352 L160 366" stroke="#2C93AE" stroke-width="2" opacity=".55"/>
+  <!-- lapels -->
+  <path d="M104 291 L121 284 L150 400 L136 400 L96 326 L111 314 Z" fill="#33466A"/>
+  <path d="M196 291 L179 284 L150 400 L164 400 L204 326 L189 314 Z" fill="#2E3F60"/>
+  <path d="M96 326 L111 314" stroke="#1A2333" stroke-width="2"/>
+  <path d="M204 326 L189 314" stroke="#1A2333" stroke-width="2"/>
+  <circle cx="226" cy="352" r="3" fill="#C9D2DC" opacity=".7"/>
+  <!-- neck -->
+  <path d="M129 222 L129 276 Q150 296 171 276 L171 222 Z" fill="#D9A584"/>
+  <ellipse cx="150" cy="238" rx="24" ry="9" fill="#C48D6C" opacity=".55"/>
+  <!-- collar -->
+  <path d="M127 268 L150 298 L140 312 L118 284 Z" fill="#FFFFFF" stroke="#D3DAE2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M173 268 L150 298 L160 312 L182 284 Z" fill="#FFFFFF" stroke="#D3DAE2" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- ears -->
+  <ellipse cx="101" cy="174" rx="9" ry="15" fill="#E2AF8D"/>
+  <ellipse cx="199" cy="174" rx="9" ry="15" fill="#DCA886"/>
+  <path d="M100 168 Q96 174 101 181" stroke="#C48D6C" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M200 168 Q204 174 199 181" stroke="#C48D6C" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- face -->
+  <path d="M102 158 C102 112 198 112 198 158 C198 204 181 232 150 234 C119 232 102 204 102 158 Z" fill="url(#face)"/>
+  <ellipse cx="122" cy="196" rx="10" ry="6" fill="#E89C86" opacity=".22"/>
+  <ellipse cx="178" cy="196" rx="10" ry="6" fill="#E89C86" opacity=".22"/>
+  <!-- hair -->
+  <path d="M99 162 C90 110 126 86 158 90 C192 92 212 116 203 164 C199 146 195 134 186 127 C166 136 132 132 114 122 C107 133 102 146 99 162 Z" fill="#1E1A17"/>
+  <path d="M114 122 C126 104 150 96 176 102" stroke="#3B332D" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M132 112 C150 104 170 106 186 116" stroke="#2E2823" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/>
+  <!-- brows -->
+  <path d="M117 155 Q129 148 141 154" stroke="#2A221D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M159 154 Q171 148 183 155" stroke="#2A221D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M123 172 Q129 168 135 172" stroke="#2A221D" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M165 172 Q171 168 177 172" stroke="#2A221D" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <circle cx="129" cy="173" r="3" fill="#241C18"/>
+  <circle cx="171" cy="173" r="3" fill="#241C18"/>
+  <!-- glasses -->
+  <rect x="112" y="161" width="34" height="23" rx="8" fill="#FFFFFF" fill-opacity=".14" stroke="#273141" stroke-width="2.6"/>
+  <rect x="154" y="161" width="34" height="23" rx="8" fill="#FFFFFF" fill-opacity=".14" stroke="#273141" stroke-width="2.6"/>
+  <path d="M146 170 Q150 166 154 170" stroke="#273141" stroke-width="2.4" fill="none"/>
+  <path d="M112 168 L102 165 M188 168 L198 165" stroke="#273141" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M117 165 L123 165" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <!-- nose and mouth -->
+  <path d="M150 180 Q145 196 149 199 Q154 201 158 197" stroke="#C48D6C" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M137 211 Q150 220 163 211" stroke="#A65E4A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M142 222 Q150 225 158 222" stroke="#D29E80" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+</svg>

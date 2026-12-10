@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sơ đồ bố trí kho với ba vùng hàng và 12 cửa xuất">
+<rect width="1200" height="800" fill="#E8F1F2"/>
+<text x="80" y="92" font-family="Helvetica Neue,Arial,sans-serif" letter-spacing="1" font-size="22" fill="#0F7173">SƠ ĐỒ KHO · 12 CỬA · ABC</text>
+<text x="80" y="138" font-family="Helvetica Neue,Arial,sans-serif" font-size="34" font-weight="700" fill="#0B1F2A">Kho Long Hậu, bố trí mới</text>
+<rect x="80" y="180" width="1040" height="440" fill="#F6FAFA" stroke="#0B1F2A" stroke-width="6"/>
+<rect x="83" y="480" width="1034" height="137" fill="#F2C14E" opacity=".35"/>
+<rect x="83" y="330" width="1034" height="150" fill="#0F7173" opacity=".14"/>
+<text x="104" y="260" font-family="Helvetica Neue,Arial,sans-serif" font-size="44" font-weight="800" fill="#0B1F2A" opacity=".85">C</text>
+<text x="104" y="410" font-family="Helvetica Neue,Arial,sans-serif" font-size="44" font-weight="800" fill="#0B1F2A" opacity=".85">B</text>
+<text x="104" y="560" font-family="Helvetica Neue,Arial,sans-serif" font-size="44" font-weight="800" fill="#0B1F2A" opacity=".85">A</text>
+<rect x="176" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="246" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="316" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="386" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="456" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="526" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="596" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="666" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="736" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="806" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="876" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="946" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="1016" y="206" width="34" height="90" rx="3" fill="#0B1F2A" opacity="0.7"/>
+<rect x="176" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="246" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="316" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="386" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="456" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="526" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="596" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="666" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="736" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="806" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="876" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="946" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="1016" y="356" width="34" height="90" rx="3" fill="#0F7173" opacity="0.85"/>
+<rect x="176" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="246" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="316" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="386" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="456" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="526" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="596" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="666" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="736" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="806" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="876" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="946" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="1016" y="506" width="34" height="70" rx="3" fill="#C99A2E" opacity="0.85"/>
+<rect x="130" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(132 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="153" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">01</text>
+<rect x="212" y="616" width="46" height="10" fill="#0F7173"/>
+<text x="235" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">02</text>
+<rect x="294" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(296 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="317" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">03</text>
+<rect x="376" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(378 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="399" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">04</text>
+<rect x="458" y="616" width="46" height="10" fill="#0F7173"/>
+<text x="481" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">05</text>
+<rect x="540" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(542 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="563" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">06</text>
+<rect x="622" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(624 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="645" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">07</text>
+<rect x="704" y="616" width="46" height="10" fill="#0F7173"/>
+<text x="727" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">08</text>
+<rect x="786" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(788 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="809" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">09</text>
+<rect x="868" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(870 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="891" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">10</text>
+<rect x="950" y="616" width="46" height="10" fill="#0F7173"/>
+<text x="973" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">11</text>
+<rect x="1032" y="616" width="46" height="10" fill="#0F7173"/>
+<g transform="translate(1034 634)"><rect width="42" height="80" rx="4" fill="#0B1F2A"/><rect y="62" width="42" height="18" rx="3" fill="#F2C14E"/></g>
+<text x="1055" y="740" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#0B1F2A" text-anchor="middle">12</text>
+<path d="M140 310 C380 430 680 410 840 580" fill="none" stroke="#0F7173" stroke-width="5" stroke-dasharray="14 10"/>
+<path d="M840 580 l-4 -26 l24 12Z" fill="#0F7173"/>
+<g transform="translate(860 40)"><rect width="260" height="96" rx="14" fill="#0B1F2A"/><text x="20" y="38" font-family="Helvetica Neue,Arial,sans-serif" letter-spacing="1" font-size="16" fill="#C9DCDF">CHỜ XE TB</text><text x="20" y="80" font-family="Helvetica Neue,Arial,sans-serif" font-size="38" font-weight="800" fill="#F2C14E">38 phút</text></g>
+</svg>

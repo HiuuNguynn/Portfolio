@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="800" height="500" fill="#EDEFE6"/>
+  <!-- browser -->
+  <rect x="60" y="40" width="680" height="440" rx="18" fill="#FFFFFF"/>
+  <rect x="60" y="40" width="680" height="44" rx="18" fill="#E3E7DE"/>
+  <rect x="60" y="66" width="680" height="18" fill="#E3E7DE"/>
+  <circle cx="86" cy="62" r="6" fill="#FF8A3D"/><circle cx="104" cy="62" r="6" fill="#121A12" opacity=".2"/><circle cx="122" cy="62" r="6" fill="#121A12" opacity=".2"/>
+  <rect x="250" y="52" width="300" height="20" rx="10" fill="#FFFFFF"/>
+  <!-- nav -->
+  <rect x="84" y="104" width="30" height="30" rx="8" fill="#2BB673"/>
+  <path d="M92 112h14v14H92z" fill="none" stroke="#121A12" stroke-width="2.5"/>
+  <text x="124" y="125" fill="#121A12" font-size="16" font-weight="800">Chợ Sách Cũ</text>
+  <rect x="300" y="104" width="300" height="32" rx="16" fill="#F2F4EF"/>
+  <circle cx="320" cy="120" r="6" fill="none" stroke="#5E685E" stroke-width="2.5"/>
+  <text x="336" y="125" fill="#5E685E" font-size="13">Giải tích 1, Cấu trúc dữ liệu…</text>
+  <rect x="620" y="104" width="96" height="32" rx="16" fill="#121A12"/>
+  <text x="668" y="125" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Đăng bán</text>
+  <!-- filter chips -->
+  <g font-size="12" font-weight="600">
+    <rect x="84" y="152" width="70" height="26" rx="13" fill="#121A12"/><text x="119" y="169" text-anchor="middle" fill="#fff">Tất cả</text>
+    <rect x="162" y="152" width="80" height="26" rx="13" fill="none" stroke="#121A12" stroke-opacity=".2"/><text x="202" y="169" text-anchor="middle" fill="#121A12">Đại cương</text>
+    <rect x="250" y="152" width="74" height="26" rx="13" fill="none" stroke="#121A12" stroke-opacity=".2"/><text x="287" y="169" text-anchor="middle" fill="#121A12">CNTT</text>
+    <rect x="332" y="152" width="84" height="26" rx="13" fill="none" stroke="#121A12" stroke-opacity=".2"/><text x="374" y="169" text-anchor="middle" fill="#121A12">Ngoại ngữ</text>
+  </g>
+  <!-- book cards -->
+  <g transform="translate(84 196)">
+    <rect width="140" height="260" rx="12" fill="#F5F7F2"/>
+    <rect x="14" y="14" width="112" height="150" rx="6" fill="#2BB673"/>
+    <rect x="26" y="34" width="70" height="8" rx="4" fill="#121A12"/><rect x="26" y="48" width="50" height="6" rx="3" fill="#121A12" opacity=".5"/>
+    <path d="M14 140h112" stroke="#121A12" stroke-opacity=".2" stroke-width="2"/>
+    <rect x="14" y="178" width="100" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="14" y="194" width="70" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="14" y="236" fill="#A84B14" font-size="17" font-weight="800">45.000đ</text>
+  </g>
+  <g transform="translate(240 196)">
+    <rect width="140" height="260" rx="12" fill="#F5F7F2"/>
+    <rect x="14" y="14" width="112" height="150" rx="6" fill="#121A12"/>
+    <rect x="26" y="34" width="80" height="8" rx="4" fill="#F5F7F2"/><rect x="26" y="48" width="40" height="6" rx="3" fill="#2BB673"/>
+    <g fill="#2BB673" opacity=".9"><rect x="26" y="110" width="10" height="10" rx="2"/><rect x="40" y="110" width="10" height="10" rx="2" opacity=".5"/><rect x="54" y="110" width="10" height="10" rx="2"/></g>
+    <rect x="14" y="178" width="110" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="14" y="194" width="60" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="14" y="236" fill="#A84B14" font-size="17" font-weight="800">60.000đ</text>
+  </g>
+  <g transform="translate(396 196)">
+    <rect width="140" height="260" rx="12" fill="#F5F7F2"/>
+    <rect x="14" y="14" width="112" height="150" rx="6" fill="#FF8A3D"/>
+    <circle cx="70" cy="92" r="30" fill="none" stroke="#121A12" stroke-width="4"/>
+    <path d="M40 92h60M70 62v60" stroke="#121A12" stroke-width="2"/>
+    <rect x="14" y="178" width="90" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="14" y="194" width="76" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="14" y="236" fill="#A84B14" font-size="17" font-weight="800">30.000đ</text>
+  </g>
+  <g transform="translate(552 196)">
+    <rect width="164" height="260" rx="12" fill="#121A12"/>
+    <text x="18" y="38" fill="#9FB3A6" font-size="13">Sách đã trao tay</text>
+    <text x="18" y="80" fill="#FFFFFF" font-size="38" font-weight="800">2 310</text>
+    <g transform="translate(18 110)">
+      <rect y="0" width="128" height="10" rx="5" fill="#FFFFFF" opacity=".12"/><rect y="0" width="104" height="10" rx="5" fill="#2BB673"/>
+      <rect y="26" width="128" height="10" rx="5" fill="#FFFFFF" opacity=".12"/><rect y="26" width="70" height="10" rx="5" fill="#FF8A3D"/>
+      <rect y="52" width="128" height="10" rx="5" fill="#FFFFFF" opacity=".12"/><rect y="52" width="40" height="10" rx="5" fill="#F5F7F2"/>
+    </g>
+    <text x="18" y="226" fill="#9FB3A6" font-size="12">7 trường · 4 thành phố</text>
+  </g>
+</svg>

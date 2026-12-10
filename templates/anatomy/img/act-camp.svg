@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Minh hoạ buổi khám sàng lọc miễn phí ở vùng cao">
+  <rect width="320" height="220" fill="#F1F4FB"/>
+  <g stroke="#1F2430" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 120l52-46 34 28 50-58 62 64 38-30 84 62v80H0z" fill="#DCE3F4" stroke="#2445A8"/>
+    <path d="M0 150c60-14 130-18 200-8s90 6 120 0v78H0z" fill="#E6EBF7" stroke="none"/>
+    <circle cx="262" cy="44" r="16" fill="#FBFAF5" stroke="#C8312F"/>
+    <!-- tent -->
+    <path d="M60 170l60-72 60 72z" fill="#FFFFFF"/>
+    <path d="M120 98v72M104 170l16-34 16 34" fill="none"/>
+    <path d="M113 120c-4-4-4-8 0-10 3-1 5 1 6 3 1-2 4-4 6-2 4 2 2 7-6 13z" fill="#C8312F" stroke="#C8312F" stroke-width="1.4"/>
+    <!-- table + blood pressure cuff -->
+    <path d="M190 150h80M200 150v28M260 150v28" fill="none"/>
+    <rect x="206" y="132" width="26" height="18" rx="3" fill="#FFFFFF"/>
+    <circle cx="219" cy="141" r="5" fill="none" stroke="#2445A8" stroke-width="1.8"/>
+    <path d="M232 140c12-4 20 0 24 10" fill="none" stroke="#2445A8" stroke-width="2"/>
+    <!-- people in a queue -->
+    <circle cx="292" cy="128" r="8" fill="#F0CBB1"/>
+    <path d="M280 178v-28c0-8 6-12 12-12s12 4 12 12v28" fill="#2445A8"/>
+    <circle cx="36" cy="140" r="7" fill="#F0CBB1"/>
+    <path d="M26 182v-22c0-6 4-10 10-10s10 4 10 10v22" fill="#C8312F"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8EEF0"/>
+      <stop offset="1" stop-color="#B9DCE0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#sky)"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#0B1B1E" stroke-width="2"/>
+  <rect x="28" y="28" width="344" height="504" fill="none" stroke="#0B1B1E" stroke-width=".8" opacity=".6"/>
+  <!-- deco sunburst -->
+  <g stroke="#0B1B1E" stroke-width="1" opacity=".22">
+    <path d="M200 300 L40 60 M200 300 L90 40 M200 300 L145 34 M200 300 L200 32 M200 300 L255 34 M200 300 L310 40 M200 300 L360 60 M200 300 L366 120 M200 300 L34 120"/>
+  </g>
+  <!-- moon -->
+  <circle cx="200" cy="200" r="66" fill="#F4B942"/>
+  <circle cx="200" cy="200" r="78" fill="none" stroke="#F4B942" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="90" fill="none" stroke="#F4B942" stroke-width=".8" opacity=".7"/>
+  <!-- skyline -->
+  <path d="M34 530 V360 H70 V330 H96 V372 H122 V300 L140 284 L158 300 V380 H184 V250 H200 V236 H216 V250 H232 V390 H254 V320 H290 V350 H312 V290 H336 V340 H366 V530 Z" fill="#0F2A2E"/>
+  <g fill="#F4B942">
+    <rect x="190" y="270" width="6" height="8"/><rect x="204" y="270" width="6" height="8"/><rect x="190" y="292" width="6" height="8"/><rect x="218" y="314" width="6" height="8"/><rect x="204" y="336" width="6" height="8"/>
+    <rect x="132" y="320" width="6" height="8"/><rect x="146" y="342" width="6" height="8"/><rect x="318" y="310" width="6" height="8"/><rect x="262" y="340" width="6" height="8"/><rect x="78" y="350" width="6" height="8"/>
+  </g>
+  <!-- rooftop rail -->
+  <path d="M34 450 H366" stroke="#D8EEF0" stroke-width="2"/>
+  <g stroke="#D8EEF0" stroke-width="2"><path d="M60 450 V500 M110 450 V500 M160 450 V500 M240 450 V500 M290 450 V500 M340 450 V500"/></g>
+  <path d="M34 500 H366" stroke="#D8EEF0" stroke-width="2"/>
+  <!-- tall glass on the rail -->
+  <g transform="translate(200 450)">
+    <path d="M-20 -78 L20 -78 L17 0 L-17 0 Z" fill="#D8EEF0" opacity=".35"/>
+    <path d="M-18 -50 L18 -50 L16 -2 L-16 -2 Z" fill="#9ED3C4"/>
+    <path d="M-18 -50 L18 -50 L17.4 -36 L-17.4 -36 Z" fill="#F3EBDD"/>
+    <path d="M-20 -78 L20 -78 L17 0 L-17 0 Z" fill="none" stroke="#D8EEF0" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M10 -78 L26 -110" stroke="#B23A48" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-14" cy="-82" r="9" fill="#F4B942"/><circle cx="-14" cy="-82" r="5" fill="none" stroke="#C9862E" stroke-width="1.5"/>
+  </g>
+  <g fill="#0B1B1E" opacity=".55">
+    <circle cx="80" cy="90" r="2"/><circle cx="320" cy="110" r="2"/><circle cx="340" cy="210" r="1.5"/><circle cx="60" cy="200" r="1.5"/>
+  </g>
+</svg>

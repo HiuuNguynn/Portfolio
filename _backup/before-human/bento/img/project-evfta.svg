@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Biểu đồ lộ trình giảm thuế và cuộn vải">
+  <rect width="640" height="400" fill="#FF5A36"/>
+  <!-- slide -->
+  <g transform="translate(48 48)">
+    <rect x="6" y="10" width="360" height="304" rx="14" fill="#1D1B22" opacity=".2"/>
+    <rect width="360" height="304" rx="14" fill="#F7F5F0"/>
+    <rect x="24" y="24" width="150" height="10" rx="5" fill="#1D1B22"/>
+    <rect x="24" y="42" width="96" height="7" rx="3.5" fill="#1D1B22" opacity=".3"/>
+    <!-- staircase tariff -->
+    <g fill="#1D1B22">
+      <rect x="34" y="94" width="38" height="176" rx="5"/>
+      <rect x="84" y="130" width="38" height="140" rx="5" opacity=".85"/>
+      <rect x="134" y="166" width="38" height="104" rx="5" opacity=".7"/>
+      <rect x="184" y="202" width="38" height="68" rx="5" opacity=".55"/>
+      <rect x="234" y="236" width="38" height="34" rx="5" opacity=".4"/>
+    </g>
+    <rect x="284" y="262" width="38" height="8" rx="4" fill="#FF5A36"/>
+    <path d="M24 270 H336" stroke="#1D1B22" stroke-opacity=".25" stroke-width="2"/>
+    <path d="M53 84 L103 120 L153 156 L203 192 L253 226 L303 252" fill="none" stroke="#FF5A36" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <circle cx="303" cy="252" r="7" fill="#FF5A36"/>
+  </g>
+
+  <!-- fabric roll -->
+  <g transform="translate(430 120)">
+    <path d="M10 40 H150 V210 A70 24 0 0 1 10 210 Z" fill="#CBB8FF"/>
+    <g stroke="#1D1B22" stroke-opacity=".14" stroke-width="3">
+      <path d="M10 70 H150 M10 100 H150 M10 130 H150 M10 160 H150 M10 190 H150"/>
+      <path d="M40 40 V210 M70 40 V210 M100 40 V210 M130 40 V210"/>
+    </g>
+    <ellipse cx="80" cy="40" rx="76" ry="28" fill="#F7F5F0"/>
+    <ellipse cx="80" cy="40" rx="52" ry="18" fill="#CBB8FF"/>
+    <ellipse cx="80" cy="40" rx="16" ry="6" fill="#1D1B22"/>
+    <path d="M150 120 C182 140 196 190 190 262 L150 236 Z" fill="#B8A2F5"/>
+    <!-- origin tag -->
+    <g transform="translate(-20 140) rotate(-12)">
+      <rect width="86" height="46" rx="8" fill="#1D1B22"/>
+      <circle cx="16" cy="23" r="5" fill="#F7F5F0"/>
+      <rect x="30" y="15" width="42" height="6" rx="3" fill="#F7F5F0"/>
+      <rect x="30" y="27" width="28" height="5" rx="2.5" fill="#FF5A36"/>
+    </g>
+  </g>
+</svg>

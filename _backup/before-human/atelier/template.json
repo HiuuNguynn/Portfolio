@@ -1,0 +1,26 @@
+{
+  "name": "atelier",
+  "title": "Xưởng kiến trúc",
+  "persona": "Kiến trúc sư nhà ở",
+  "tags": [
+    "design"
+  ],
+  "collection": "web",
+  "description": "Nền giấy, than chì, đất nung: câu mở đầu serif có chip chân dung, công trình xếp thành danh mục đánh số, ảnh xem trước bay theo chuột.",
+  "palette": [
+    "#F4F1EA",
+    "#1E1E1C",
+    "#C8553D",
+    "#D9D3C7"
+  ],
+  "fonts": [
+    "Newsreader",
+    "Inter Tight"
+  ],
+  "features": [
+    "Chip chân dung giữa câu",
+    "Danh mục công trình đánh số",
+    "Ảnh xem trước bay theo chuột",
+    "Bảng dự án kèm mặt bằng"
+  ]
+}

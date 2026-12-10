@@ -1,0 +1,25 @@
+{
+  "name": "deck-pop",
+  "title": "Slide đạo cụ vàng",
+  "persona": "Marketer, brand, trade marketing",
+  "tags": ["marketing"],
+  "collection": "deck",
+  "scroll": "slides",
+  "description": "Bộ slide 9 trang xanh cỏ, xám sương, than chì: chữ khổng lồ, hình người dán sticker tay xách giỏ, túi vàng chanh và hiệu ứng đẩy slide.",
+  "palette": ["#E9ECE8", "#2DB34A", "#FFE14D", "#1E2220"],
+  "fonts": ["Anton", "Be Vietnam Pro", "Baloo 2"],
+  "features": [
+    "Slide đẩy lên, chữ mọc",
+    "Người sticker năm tư thế",
+    "Đạo cụ vàng nảy vào",
+    "Con số dự án khổng lồ"
+  ],
+  "persona_long": "Marketer FMCG, brand executive, trade marketing hay người làm bán lẻ muốn hồ sơ trông như một bộ slide pitch thật, vui mắt mà vẫn có số liệu",
+  "features_long": [
+    "Bìa chữ PORTFOLIO khổng lồ, hình người đứng lọt giữa các chữ cái với một chữ đè lên phía trước",
+    "Chuyển slide kiểu push: slide sau đẩy slide trước lên, chữ khổng lồ mọc từng ký tự, giỏ mây và túi vàng nảy vào",
+    "Năm tư thế người cắt dán viền trắng: chống hông, vẫy tay, đội túi giữ thăng bằng, sải bước, chỉ tay",
+    "Slide dự án tâm đắc với con số kết quả cỡ lớn, ba bước làm và ảnh bìa dán sticker",
+    "Phím mũi tên, cuộn chuột, chấm điều hướng, hash từng slide; điện thoại cuộn thường, tắt chuyển động thì không hiệu ứng"
+  ]
+}

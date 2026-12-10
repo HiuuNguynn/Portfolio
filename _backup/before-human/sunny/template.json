@@ -1,0 +1,24 @@
+{
+  "name": "sunny",
+  "collection": "web",
+  "title": "Bình minh hướng dương",
+  "persona": "Sales B2B, Account Executive",
+  "tags": ["business"],
+  "description": "Chân dung đứng trên vầng hướng dương mọc lên khi mở trang, huy hiệu thành tích nổi quanh, thương vụ đã chốt xếp thành đường ray kéo ngang.",
+  "palette": ["#FFFDF6", "#1B2559", "#FFC93C", "#FFF1C9"],
+  "fonts": ["Bricolage Grotesque", "Plus Jakarta Sans"],
+  "features": [
+    "Mặt trời hướng dương mọc",
+    "Đường ray thương vụ kéo ngang",
+    "Số liệu tự đếm lên",
+    "Biểu đồ vượt chỉ tiêu"
+  ],
+  "persona_long": "Nhân viên kinh doanh B2B, Account Executive, quản lý khách hàng doanh nghiệp hay trưởng nhóm sales muốn hồ sơ nói bằng con số, thương vụ và lời khách hàng",
+  "features_long": [
+    "Đầu trang chia đôi: chân dung minh hoạ đứng trên vầng hướng dương mọc lên như bình minh, ba huy hiệu thành tích nổi quanh",
+    "Dải số liệu tự đếm lên giữ đúng định dạng số Việt, kèm băng chữ khách hàng chạy ngang, dừng khi rê chuột",
+    "Biểu đồ cột doanh số so với chỉ tiêu từng năm, có vạch 100% và cột năm gần nhất tô vàng",
+    "Thương vụ đã chốt trên đường ray kéo ngang: kéo bằng chuột, vuốt, nút hoặc phím mũi tên, mỗi thẻ có giá trị hợp đồng và các bước từ tiếp cận tới chốt",
+    "Hành trình nghề có mốc hiện tại nổi bật, giải thưởng và học vấn ghim bên cạnh, lời khách hàng và khối liên hệ có mặt trời lặn"
+  ]
+}

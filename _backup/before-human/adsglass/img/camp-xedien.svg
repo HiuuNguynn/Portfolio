@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Livestream ra mắt xe điện">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#F5F5F7" opacity=".09"/></pattern><radialGradient id="glow" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#2A2C38"/><stop offset="1" stop-color="#16171D"/></radialGradient></defs><rect width="640" height="400" fill="url(#glow)"/><rect width="640" height="400" fill="url(#dots)"/>
+<defs><linearGradient id="ev" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25324F"/><stop offset=".6" stop-color="#2F5D63"/><stop offset="1" stop-color="#3C7A6B"/></linearGradient><clipPath id="sc"><rect x="232" y="28" width="176" height="346" rx="17"/></clipPath></defs>
+<!-- floating comments -->
+<g font-family="sans-serif">
+ <g transform="translate(40 86)"><rect width="168" height="44" rx="22" fill="#262833"/><circle cx="22" cy="22" r="12" fill="#F2A65A"/><rect x="42" y="14" width="60" height="6" rx="3" fill="#F5F5F7" opacity=".6"/><rect x="42" y="25" width="100" height="6" rx="3" fill="#F5F5F7" opacity=".9"/></g>
+ <g transform="translate(70 150)"><rect width="150" height="44" rx="22" fill="#262833"/><circle cx="22" cy="22" r="12" fill="#7FB3FF"/><rect x="42" y="14" width="50" height="6" rx="3" fill="#F5F5F7" opacity=".6"/><rect x="42" y="25" width="84" height="6" rx="3" fill="#F5F5F7" opacity=".9"/></g>
+ <g transform="translate(30 214)"><rect width="180" height="44" rx="22" fill="#262833"/><circle cx="22" cy="22" r="12" fill="#E87FA8"/><rect x="42" y="14" width="66" height="6" rx="3" fill="#F5F5F7" opacity=".6"/><rect x="42" y="25" width="112" height="6" rx="3" fill="#F5F5F7" opacity=".9"/></g>
+</g>
+<g fill="#FF4F6D"><path d="M470 300 a8 8 0 0 1 11 -1 a8 8 0 0 1 11 1 q0 10 -11 17 q-11 -7 -11 -17 Z" opacity=".9"/><path d="M500 236 a6 6 0 0 1 8 -1 a6 6 0 0 1 8 1 q0 7 -8 12 q-8 -5 -8 -12 Z" opacity=".6"/><path d="M462 180 a5 5 0 0 1 7 -1 a5 5 0 0 1 7 1 q0 6 -7 10 q-7 -4 -7 -10 Z" opacity=".35"/></g>
+<g fill="#F5F5F7" opacity=".5"><rect x="446" y="96" width="150" height="8" rx="4"/><rect x="446" y="112" width="110" height="8" rx="4" opacity=".6"/></g>
+<!-- phone -->
+<rect x="224" y="20" width="192" height="362" rx="24" fill="#0B0B0E" stroke="#3A3C46" stroke-width="2"/>
+<g clip-path="url(#sc)">
+ <rect x="232" y="28" width="176" height="346" fill="url(#ev)"/>
+ <g fill="#F5F5F7" opacity=".14"><rect x="246" y="120" width="34" height="80"/><rect x="286" y="96" width="44" height="104"/><rect x="336" y="130" width="30" height="70"/><rect x="370" y="110" width="30" height="90"/></g>
+ <rect x="232" y="232" width="176" height="142" fill="#2B4A45"/>
+ <!-- scooter -->
+ <g transform="translate(250 166)">
+  <circle cx="22" cy="74" r="20" fill="#14151B"/><circle cx="22" cy="74" r="8" fill="#8A8D99"/>
+  <circle cx="122" cy="74" r="20" fill="#14151B"/><circle cx="122" cy="74" r="8" fill="#8A8D99"/>
+  <path d="M12 60 Q20 38 52 40 L92 40 Q110 40 116 54 L126 72 L90 74 Q70 54 40 66 Z" fill="#9BE8CF"/>
+  <path d="M44 36 L90 36 Q96 36 96 42 L44 42 Z" fill="#14151B"/>
+  <path d="M110 52 L126 6" stroke="#9BE8CF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M116 6 L138 4" stroke="#14151B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="128" cy="22" r="5" fill="#FFF4C2"/>
+ </g>
+ <rect x="244" y="40" width="44" height="20" rx="5" fill="#FF3B5C"/>
+ <text x="266" y="54.5" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="800" fill="#fff">LIVE</text>
+ <rect x="294" y="40" width="54" height="20" rx="5" fill="#000" opacity=".4"/>
+ <text x="321" y="54.5" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#fff">1,2K</text>
+ <g opacity=".95"><rect x="244" y="268" width="104" height="18" rx="9" fill="#000" opacity=".35"/><rect x="244" y="292" width="84" height="18" rx="9" fill="#000" opacity=".35"/></g>
+ <rect x="242" y="320" width="156" height="44" rx="10" fill="#fff"/>
+ <rect x="250" y="328" width="28" height="28" rx="6" fill="#9BE8CF"/>
+ <rect x="286" y="332" width="54" height="6" rx="3" fill="#1E1F26"/><rect x="286" y="344" width="40" height="5" rx="2.5" fill="#8A8D99"/>
+ <rect x="350" y="330" width="40" height="24" rx="6" fill="#FF3B5C"/>
+ <text x="370" y="346" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#fff">Cọc</text>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Trang sách đôi: cậu bé chạy trên đồi thả cá voi như thả diều, chú chó chạy theo">
+  <rect x="20" y="20" width="600" height="360" fill="#fff"/>
+  <g class="tint" fill="#00B8F0" stroke="none">
+    <path d="M20,304 C140,254 260,264 340,294 C430,324 520,294 620,264 V380 H20 Z" opacity=".14"/>
+    <g transform="translate(250,40) scale(.55)"><path d="M372,196 C410,214 470,216 520,204 C540,196 552,186 558,178 C540,200 506,218 452,216 C410,214 380,208 372,196 Z"/></g>
+    <path d="M154,234 L172,232 L172,266 L154,268 Z"/>
+    <path d="M262,182 l8,-6 v12 z M272,176 l8,6 l-8,6 z M346,152 l8,-6 v12 z M356,146 l8,6 l-8,6 z M420,140 l8,-6 v12 z M430,134 l8,6 l-8,6 z" transform="translate(2,2)"/>
+    <path d="M78,276 C84,270 94,270 98,276 C94,282 84,282 78,276 Z"/>
+    <path d="M546,256 h12 v12 h-12 z"/>
+  </g>
+  <g class="ink" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20,300 C140,250 260,260 340,290 C430,320 520,290 620,260"/>
+    <path d="M60,330 c6,-6 12,-6 18,0 M220,320 c6,-6 12,-6 18,0 M420,344 c6,-6 12,-6 18,0 M560,316 c6,-6 12,-6 18,0"/>
+    <circle cx="160" cy="212" r="14" fill="#fff"/>
+    <path d="M147,208 C148,196 166,192 173,204 M156,199 l-2,-6 M162,198 l2,-6"/>
+    <path d="M154,214 q3,3 6,0 M164,218 q3,2 5,0"/>
+    <path d="M151,230 C148,240 148,254 150,264 H168 C170,254 170,240 168,230 Z" fill="#fff"/>
+    <path d="M151,234 L136,252 M168,233 L182,224"/>
+    <path d="M154,264 L142,290 M164,264 L172,280 L184,288"/>
+    <path d="M182,224 C240,214 300,190 360,160 C400,140 440,150 478,150" stroke-width="1.6"/>
+    <path d="M270,182 l-8,-6 v12 z M270,182 l8,-6 v12 z M354,152 l-8,-6 v12 z M354,152 l8,-6 v12 z M428,140 l-8,-6 v12 z M428,140 l8,-6 v12 z" stroke-width="1.8"/>
+    <path d="M66,276 C66,262 100,262 104,276 C104,288 70,290 66,276 Z" fill="#fff"/>
+    <circle cx="108" cy="264" r="10" fill="#fff"/>
+    <path d="M102,258 L98,272 M106,262 h0.1 M116,266 l4,1"/>
+    <path d="M74,284 L70,298 M84,286 L88,298 M96,284 L100,296 M66,272 C58,264 58,256 62,252"/>
+    <g transform="translate(250,40) scale(.55)" stroke-width="4.3"><path d="M356,168 C356,120 418,96 488,102 C530,106 556,112 572,104 C582,98 586,90 588,82 C574,80 560,70 558,58 C574,58 586,66 592,76 C596,64 610,56 624,58 C622,72 610,82 596,86 C600,120 588,152 560,174 C532,198 500,212 452,212 C396,210 356,198 356,168 Z" fill="#fff"/><path d="M374,192 C402,204 440,208 480,204"/><path d="M364,178 q11,7 24,2"/><circle cx="390" cy="158" r="5" fill="#111"/><path d="M454,208 C460,228 478,236 492,228 C486,220 476,214 470,210"/></g>
+    <path d="M540,272 V250 L558,236 L576,250 V266 M552,268 V256 h10 v12"/>
+    <path d="M380,232 q7,-7 14,0 q7,-7 14,0 M430,214 q6,-6 12,0 q6,-6 12,0"/>
+    <path d="M230,104 c-10,0 -10,-14 0,-14 c2,-10 18,-12 22,-2 c6,-6 20,-2 20,6 c8,0 8,10 0,10 z"/>
+  </g>
+  <g class="type" fill="#111" font-family="'Shantell Sans','Comic Sans MS','Segoe Print',cursive" font-weight="500" font-size="17">
+    <text x="52" y="66">Hôm ấy, cá voi muốn</text><text x="52" y="90">đi thả diều cùng Tí.</text>
+    <text x="586" y="362" font-size="11" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" fill="#555" text-anchor="end">15</text><text x="52" y="362" font-size="11" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" fill="#555">14</text>
+  </g>
+  <g class="gutter"><path d="M320,20 V380" stroke="#111" stroke-opacity=".18" stroke-width="1.5"/><rect x="20" y="20" width="600" height="360" fill="none" stroke="#111" stroke-opacity=".2" stroke-width="1.5"/></g>
+  <g class="marks" fill="none" stroke="#111" stroke-width="1.2">
+    <path d="M20,4 V14 M4,20 H14 M620,4 V14 M626,20 H636 M20,386 V396 M4,380 H14 M620,386 V396 M626,380 H636"/>
+    <circle cx="320" cy="10" r="5"/><path d="M312,10 H328 M320,2 V18"/>
+    <rect x="560" y="388" width="10" height="8" fill="#00B8F0" stroke="none"/><rect x="572" y="388" width="10" height="8" fill="#111" stroke="none"/>
+  </g>
+</svg>

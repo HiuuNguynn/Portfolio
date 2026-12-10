@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550">
+  <!-- Góc câu lạc bộ đọc sách, minh hoạ hư cấu -->
+  <rect width="800" height="550" fill="#FFE3E8"/>
+  <circle cx="700" cy="110" r="80" fill="#FFD3DC"/>
+  <!-- shelf -->
+  <rect x="60" y="60" width="430" height="360" rx="14" fill="#B07A47"/>
+  <rect x="76" y="76" width="398" height="160" fill="#8A5A32"/>
+  <rect x="76" y="250" width="398" height="156" fill="#8A5A32"/>
+  <g>
+    <rect x="90" y="110" width="28" height="126" fill="#D9473A"/><rect x="120" y="96" width="22" height="140" fill="#F2C230"/>
+    <rect x="144" y="118" width="34" height="118" fill="#2F5B49"/><rect x="180" y="104" width="24" height="132" fill="#9FCDF2"/>
+    <rect x="206" y="126" width="30" height="110" fill="#F5A9BA"/><rect x="238" y="100" width="20" height="136" fill="#7FC29B"/>
+    <rect x="262" y="120" width="26" height="116" fill="#FFFFFF"/>
+    <rect x="300" y="106" width="30" height="130" fill="#6FA3D8" transform="rotate(12 315 236)"/>
+    <rect x="352" y="112" width="26" height="124" fill="#F2C230"/><rect x="380" y="98" width="32" height="138" fill="#D9473A"/>
+    <rect x="414" y="122" width="24" height="114" fill="#2F5B49"/><rect x="440" y="108" width="22" height="128" fill="#F5A9BA"/>
+    <path d="M96 130h16M126 120h10M150 140h22M186 124h12M212 146h18M244 120h8M268 140h14M358 132h14M388 120h16M420 142h12M446 128h10" stroke="#fff" stroke-width="4" opacity=".55"/>
+  </g>
+  <g>
+    <rect x="90" y="272" width="26" height="134" fill="#7FC29B"/><rect x="118" y="290" width="32" height="116" fill="#F5A9BA"/>
+    <rect x="152" y="280" width="22" height="126" fill="#D9473A"/><rect x="176" y="296" width="30" height="110" fill="#FFFFFF"/>
+    <rect x="208" y="276" width="26" height="130" fill="#F2C230"/>
+    <rect x="248" y="370" width="150" height="18" fill="#6FA3D8"/><rect x="254" y="352" width="140" height="18" fill="#2F5B49"/><rect x="244" y="388" width="160" height="18" fill="#F2C230"/>
+    <rect x="414" y="284" width="26" height="122" fill="#9FCDF2"/><rect x="442" y="296" width="22" height="110" fill="#D9473A"/>
+  </g>
+  <!-- bookworm on the stack -->
+  <g>
+    <circle cx="276" cy="334" r="16" fill="#7FC29B"/><circle cx="300" cy="328" r="17" fill="#8ACC9F"/><circle cx="326" cy="330" r="17" fill="#7FC29B"/>
+    <circle cx="356" cy="316" r="22" fill="#8ACC9F"/>
+    <g fill="none" stroke="#24372F" stroke-width="2.4"><circle cx="350" cy="312" r="7"/><circle cx="366" cy="312" r="7"/><path d="M357 311h2"/></g>
+    <circle cx="350" cy="312" r="2.4" fill="#24372F"/><circle cx="366" cy="312" r="2.4" fill="#24372F"/>
+    <path d="M352 326c4 4 10 4 14 0" stroke="#24372F" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M350 296l-6-12M364 294l4-12" stroke="#24372F" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="343" cy="282" r="4" fill="#D9473A"/><circle cx="369" cy="280" r="4" fill="#F2C230"/>
+  </g>
+  <!-- table -->
+  <rect y="440" width="800" height="110" fill="#F2D3A6"/>
+  <rect y="440" width="800" height="8" fill="#E2BE8A"/>
+  <!-- reading log -->
+  <g transform="rotate(-6 640 330)">
+    <rect x="520" y="200" width="250" height="260" rx="12" fill="#FFFFFF"/>
+    <rect x="520" y="200" width="250" height="44" rx="12" fill="#2F5B49"/>
+    <rect x="520" y="230" width="250" height="14" fill="#2F5B49"/>
+    <text x="545" y="230" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#F9D867">Reading log</text>
+    <g fill="none" stroke="#E3E8E5" stroke-width="2">
+      <rect x="544" y="262" width="44" height="44" rx="8"/><rect x="600" y="262" width="44" height="44" rx="8"/><rect x="656" y="262" width="44" height="44" rx="8"/><rect x="712" y="262" width="44" height="44" rx="8"/>
+      <rect x="544" y="318" width="44" height="44" rx="8"/><rect x="600" y="318" width="44" height="44" rx="8"/><rect x="656" y="318" width="44" height="44" rx="8"/><rect x="712" y="318" width="44" height="44" rx="8"/>
+    </g>
+    <g fill="#F9D867" stroke="#D9A621" stroke-width="2" stroke-linejoin="round">
+      <path d="M566 270l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z"/>
+      <path d="M622 270l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z"/>
+      <path d="M678 270l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z"/>
+      <path d="M734 270l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z"/>
+      <path d="M566 326l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z"/>
+      <path d="M622 326l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z"/>
+    </g>
+    <path d="M546 390h180M546 410h150M546 430h170" stroke="#DCE4DF" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- open book + mug -->
+  <path d="M110 500c50-18 100-18 150 0v-40c-50-18-100-18-150 0zM260 500c50-18 100-18 150 0v-40c-50-18-100-18-150 0z" fill="#FFFFFF" stroke="#E2D2B8" stroke-width="2"/>
+  <path d="M130 470c34-10 74-10 110 0M130 484c34-10 74-10 110 0M280 470c34-10 74-10 110 0M280 484c34-10 74-10 110 0" stroke="#DCE4DF" stroke-width="3" fill="none"/>
+  <path d="M440 460h56v48c0 10-8 16-16 16h-24c-8 0-16-6-16-16z" fill="#2F5B49"/>
+  <path d="M496 474c18 0 18 26 0 26" stroke="#2F5B49" stroke-width="6" fill="none"/>
+  <path d="M456 446c-6-8 6-12 0-20M476 446c-6-8 6-12 0-20" stroke="#B9A88E" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

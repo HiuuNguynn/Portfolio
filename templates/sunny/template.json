@@ -1,0 +1,24 @@
+{
+  "name": "sunny",
+  "collection": "web",
+  "title": "Bình minh hướng dương",
+  "persona": "Sales B2B, Account Executive",
+  "tags": ["business"],
+  "description": "Hồ sơ năng lực kiểu tạp chí: ảnh chân dung thật chiếm nửa trang, tên in lớn, thương vụ đã chốt kể lại như memo nội bộ có dấu mộc.",
+  "palette": ["#FFE89A", "#FFC93C", "#1B2559", "#FFF1C9"],
+  "fonts": ["Bricolage Grotesque", "Plus Jakarta Sans"],
+  "features": [
+    "Chân dung thật tràn nửa trang",
+    "Memo thương vụ có dấu mộc",
+    "Biểu đồ vượt chỉ tiêu",
+    "Ảnh in khung kèm chú thích"
+  ],
+  "persona_long": "Nhân viên kinh doanh B2B, Account Executive, quản lý khách hàng doanh nghiệp hay trưởng nhóm sales muốn hồ sơ nói bằng con số, thương vụ và lời khách hàng",
+  "features_long": [
+    "Đầu trang chia bất đối xứng: tên in rất lớn cùng tiêu đề chạy kiểu hồ sơ năng lực bên trái, ảnh chân dung thật tràn tới mép phải kèm chú thích địa điểm và thời gian",
+    "Mỗi phần mở bằng số thứ tự và đường kẻ mảnh như một ấn phẩm in, danh sách khách hàng đã ký được sắp chữ thay cho logo giả",
+    "Một con số lớn duy nhất viết thành câu, đặt cạnh biểu đồ cột doanh số so với vạch chỉ tiêu 100%, có chú thích hình",
+    "Thương vụ đã chốt là các memo giấy trên đường ray kéo ngang: ảnh, giá trị hợp đồng, dấu mộc ngày chốt, các bước và một dòng ghi chú vì sao khách ký; kéo chuột, vuốt, nút hoặc phím mũi tên",
+    "Hành trình nghề dạng bảng có giải thưởng và học vấn bên cạnh, trích dẫn khách hàng sắp chữ lớn và khối liên hệ nền xanh đậm với email in to"
+  ]
+}

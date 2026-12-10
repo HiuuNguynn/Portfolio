@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Phối cảnh gian hàng pop-up ở trung tâm thương mại">
+<title>Phối cảnh gian hàng pop-up ở trung tâm thương mại</title>
+<defs>
+<pattern id="tile" width="60" height="34.6" patternUnits="userSpaceOnUse" patternTransform="translate(400,330)"><path d="M0,17.3 L30,0 L60,17.3 L30,34.6Z" fill="none" stroke="#C9CFC9" stroke-width="1.2"/></pattern>
+<pattern id="stripe" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="skewY(-30)"><rect width="14" height="28" fill="#2DB34A"/><rect x="14" width="14" height="28" fill="#F7F8F5"/></pattern>
+<pattern id="stripe2" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="skewY(30)"><rect width="14" height="28" fill="#23963D"/><rect x="14" width="14" height="28" fill="#DCE0DB"/></pattern>
+</defs>
+<rect width="800" height="600" fill="#ECEEEA"/>
+<path d="M0,330 L400,99 L800,330 L800,600 L0,600Z" fill="#E1E5E0"/>
+<rect width="800" height="600" fill="url(#tile)" opacity=".7"/>
+<g transform="translate(64,70) scale(.84)">
+<!-- floor shadow -->
+<path d="M140,420 L400,270 L660,420 L400,570Z" fill="#1E2220" opacity=".1"/>
+<!-- left wall (counter front) -->
+<path d="M180,380 L400,507 L400,420 L180,293Z" fill="#FFE14D"/>
+<path d="M180,293 L400,420 L400,407 L180,280Z" fill="#1E2220"/>
+<!-- right wall -->
+<path d="M400,507 L620,380 L620,293 L400,420Z" fill="#F1C42A"/>
+<path d="M400,420 L620,293 L620,280 L400,407Z" fill="#141716"/>
+<!-- counter top -->
+<path d="M180,280 L400,153 L620,280 L400,407Z" fill="#F7F8F5"/>
+<!-- back panels -->
+<path d="M250,240 L250,90 L400,3 L400,153Z" fill="#1E2220"/>
+<path d="M400,153 L400,3 L550,90 L550,240Z" fill="#2A2F2C"/>
+<!-- shelves with products -->
+<g>
+<path d="M270,160 L390,90 L390,98 L270,168Z" fill="#3A403D"/>
+<path d="M270,210 L390,140 L390,148 L270,218Z" fill="#3A403D"/>
+<g fill="#2E86F0"><path d="M282,150 l12,-7 v-22 l-12,7Z"/><path d="M302,139 l12,-7 v-22 l-12,7Z"/><path d="M322,127 l12,-7 v-22 l-12,7Z"/><path d="M342,116 l12,-7 v-22 l-12,7Z"/><path d="M362,104 l12,-7 v-22 l-12,7Z"/></g>
+<g fill="#E5482B"><path d="M282,200 l12,-7 v-22 l-12,7Z"/><path d="M302,189 l12,-7 v-22 l-12,7Z"/><path d="M322,177 l12,-7 v-22 l-12,7Z"/><path d="M342,166 l12,-7 v-22 l-12,7Z"/><path d="M362,154 l12,-7 v-22 l-12,7Z"/></g>
+</g>
+<!-- sign on right back panel -->
+<g transform="matrix(1,0.58,0,1,420,60)"><text x="0" y="52" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="40" fill="#FFE14D">POP</text><text x="0" y="88" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="40" fill="#FFE14D">-UP</text><text x="2" y="108" font-family="Arial, sans-serif" font-size="13" fill="#fff" letter-spacing="3">BẮP MÂY</text></g>
+<!-- awning -->
+<path d="M222,104 L400,0 L400,44 L222,148Z" fill="url(#stripe)"/>
+<path d="M400,0 L578,104 L578,148 L400,44Z" fill="url(#stripe2)"/>
+<path d="M230,138 q14,14 28,-8 q14,14 28,-8 q14,14 28,-8 q14,14 28,-8 q14,14 28,-8 q14,14 30,-12 L400,40 L230,138Z" fill="#2DB34A" opacity="0"/>
+<!-- counter items: basket, tote, sample tray -->
+<g transform="translate(330,250)"><ellipse cx="0" cy="16" rx="30" ry="12" fill="#1E2220" opacity=".15"/><path d="M-26,0 L26,0 L20,18 L-20,18Z" fill="#FFE14D" stroke="#C99A12" stroke-width="2"/><path d="M-22,0 C-22,-26 22,-26 22,0" fill="none" stroke="#C99A12" stroke-width="4"/></g>
+<g transform="translate(470,250)"><ellipse cx="0" cy="10" rx="36" ry="14" fill="#fff" stroke="#C9CFC9"/><g fill="#FFF4D6" stroke="#F2C35B" stroke-width="1.5"><circle cx="-12" cy="4" r="7"/><circle cx="4" cy="2" r="7"/><circle cx="16" cy="8" r="7"/><circle cx="-2" cy="12" r="7"/></g></g>
+<!-- counter front logo -->
+<g transform="matrix(1,0.58,0,1,250,352)" fill="none" stroke="#1E2220" stroke-width="3"><circle cx="40" cy="20" r="22"/><ellipse cx="40" cy="20" rx="10" ry="22"/><path d="M18,20 h44 M22,8 h36 M22,32 h36"/></g>
+</g>
+<!-- standee -->
+<g transform="translate(680,330)"><path d="M-24,140 L24,140 L18,150 L-18,150Z" fill="#1E2220"/><rect x="-36" y="-10" width="72" height="150" rx="8" fill="#2DB34A"/><circle cy="40" r="24" fill="#FFE14D"/><text y="100" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="15" fill="#fff">DÙNG</text><text y="118" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="15" fill="#fff">THỬ</text></g>
+<!-- people -->
+<g transform="translate(110,400)"><ellipse cy="96" rx="26" ry="8" fill="#1E2220" opacity=".15"/><rect x="-14" y="30" width="28" height="66" rx="12" fill="#1E2220"/><rect x="-18" y="-10" width="36" height="52" rx="16" fill="#E5482B"/><circle cy="-26" r="15" fill="#C98B64"/><path d="M-15,-30 a15,15 0 0 1 30,0 q-15,-6 -30,0Z" fill="#151718"/></g>
+<g transform="translate(570,470)"><ellipse cy="96" rx="26" ry="8" fill="#1E2220" opacity=".15"/><rect x="-14" y="30" width="28" height="66" rx="12" fill="#2E86F0"/><rect x="-18" y="-10" width="36" height="52" rx="16" fill="#F7F8F5" stroke="#C9CFC9"/><circle cy="-26" r="15" fill="#E6B18C"/><path d="M-16,-26 a16,17 0 0 1 32,0 v18 h-8 v-16 h-16 v16 h-8Z" fill="#3A2A20"/><rect x="18" y="10" width="20" height="26" rx="3" fill="#FFE14D"/></g>
+</svg>

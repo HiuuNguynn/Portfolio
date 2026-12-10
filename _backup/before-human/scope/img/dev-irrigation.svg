@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Bo mạch điều khiển tưới bốn vùng với rơ-le và cầu đấu, nhìn từ trên xuống">
+<title>Bo mạch điều khiển tưới bốn vùng với rơ-le và cầu đấu, nhìn từ trên xuống</title>
+<defs>
+<pattern id="mat" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7A5200" stroke-width=".6" opacity=".22"/></pattern>
+<pattern id="mat5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#7A5200" stroke-width="1" opacity=".3"/></pattern>
+<pattern id="pour" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#7A5200" stroke-width="1.2" opacity=".32"/></pattern>
+<radialGradient id="g"><stop offset="0" stop-color="#FFB000" stop-opacity=".75"/><stop offset=".35" stop-color="#FFB000" stop-opacity=".25"/><stop offset="1" stop-color="#FFB000" stop-opacity="0"/></radialGradient>
+<radialGradient id="lamp" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#FFB000" stop-opacity=".10"/><stop offset="1" stop-color="#FFB000" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3A3" stop-opacity=".06"/><stop offset=".5" stop-color="#FFE3A3" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient>
+<filter id="drop" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".7"/></filter>
+<clipPath id="board"><rect x="150" y="60" width="420" height="380" rx="14"/></clipPath>
+</defs>
+<rect width="800" height="500" fill="#0B0D0B"/>
+<rect width="800" height="500" fill="url(#mat)"/>
+<rect width="800" height="500" fill="url(#mat5)"/>
+<rect width="800" height="500" fill="url(#lamp)"/>
+<g filter="url(#drop)"><rect x="150" y="60" width="420" height="380" rx="14" fill="#13160F" stroke="#7A5200" stroke-width="2"/></g>
+<g clip-path="url(#board)"><rect width="800" height="500" fill="url(#pour)"/></g>
+<rect x="180" y="50" width="130" height="150" rx="4" fill="#C9C2AE" opacity="0.9"/>
+<rect x="180" y="50" width="130" height="44" rx="4" fill="#1C1E18"/>
+<path d="M194 82 L194 64 L201.5 64 L201.5 82 L209 82 L209 64 L216.5 64 L216.5 82 L224 82 L224 64 L231.5 64 L231.5 82 L239 82 L239 64 L246.5 64 L246.5 82 L254 82 L254 64 L261.5 64 L261.5 82 L269 82 L269 64 L276.5 64 L276.5 82 L284 82 L284 64 L291.5 64 L291.5 82 L299 82" fill="none" stroke="#D9980F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="188" y="102" width="114" height="90" rx="3" fill="#B4AD99"/>
+<text x="245" y="144" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="13" font-weight="700" letter-spacing="0.5" fill="#2A2A22" text-anchor="middle" opacity="0.85">ESP32-C3</text>
+<text x="245" y="160" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="8" font-weight="500" letter-spacing="0.5" fill="#2A2A22" text-anchor="middle" opacity="0.7">MINI-1 · Wi-Fi</text>
+<rect x="380" y="82" width="96" height="70" rx="4" fill="#1E1F1A" stroke="#3A3B31" stroke-width="1.5"/>
+<rect x="386" y="88" width="84" height="58" rx="3" fill="#24251F"/>
+<text x="428" y="114" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.5">RELAY</text>
+<text x="428" y="128" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="7" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.4">5V 10A</text>
+<rect x="502" y="88" width="60" height="58" rx="3" fill="#3B3425" stroke="#5A4E35" stroke-width="1"/>
+<circle cx="520" cy="117" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M513 110l14 14" stroke="#4A4536" stroke-width="3"/>
+<circle cx="544" cy="117" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M537 110l14 14" stroke="#4A4536" stroke-width="3"/>
+<text x="532" y="158" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.75">Z1</text>
+<path d="M476 106 L502 106" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M476 130 L502 130" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M310 120 L340 120 L340 112 L380 112" fill="none" stroke="#6A4700" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="356" y="130.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="367" y="130.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="360" y="131" width="8" height="6" rx="0" fill="#0F100D"/>
+<rect x="380" y="168" width="96" height="70" rx="4" fill="#1E1F1A" stroke="#3A3B31" stroke-width="1.5"/>
+<rect x="386" y="174" width="84" height="58" rx="3" fill="#24251F"/>
+<text x="428" y="200" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.5">RELAY</text>
+<text x="428" y="214" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="7" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.4">5V 10A</text>
+<rect x="502" y="174" width="60" height="58" rx="3" fill="#3B3425" stroke="#5A4E35" stroke-width="1"/>
+<circle cx="520" cy="203" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M513 196l14 14" stroke="#4A4536" stroke-width="3"/>
+<circle cx="544" cy="203" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M537 196l14 14" stroke="#4A4536" stroke-width="3"/>
+<text x="532" y="244" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.75">Z2</text>
+<path d="M476 192 L502 192" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M476 216 L502 216" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M310 134 L346 134 L346 198 L380 198" fill="none" stroke="#6A4700" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="356" y="216.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="367" y="216.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="360" y="217" width="8" height="6" rx="0" fill="#0F100D"/>
+<rect x="380" y="254" width="96" height="70" rx="4" fill="#1E1F1A" stroke="#3A3B31" stroke-width="1.5"/>
+<rect x="386" y="260" width="84" height="58" rx="3" fill="#24251F"/>
+<text x="428" y="286" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.5">RELAY</text>
+<text x="428" y="300" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="7" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.4">5V 10A</text>
+<rect x="502" y="260" width="60" height="58" rx="3" fill="#3B3425" stroke="#5A4E35" stroke-width="1"/>
+<circle cx="520" cy="289" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M513 282l14 14" stroke="#4A4536" stroke-width="3"/>
+<circle cx="544" cy="289" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M537 282l14 14" stroke="#4A4536" stroke-width="3"/>
+<text x="532" y="330" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.75">Z3</text>
+<path d="M476 278 L502 278" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M476 302 L502 302" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M310 148 L352 148 L352 284 L380 284" fill="none" stroke="#6A4700" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="356" y="302.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="367" y="302.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="360" y="303" width="8" height="6" rx="0" fill="#0F100D"/>
+<rect x="380" y="340" width="96" height="70" rx="4" fill="#1E1F1A" stroke="#3A3B31" stroke-width="1.5"/>
+<rect x="386" y="346" width="84" height="58" rx="3" fill="#24251F"/>
+<text x="428" y="372" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.5">RELAY</text>
+<text x="428" y="386" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="7" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.4">5V 10A</text>
+<rect x="502" y="346" width="60" height="58" rx="3" fill="#3B3425" stroke="#5A4E35" stroke-width="1"/>
+<circle cx="520" cy="375" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M513 368l14 14" stroke="#4A4536" stroke-width="3"/>
+<circle cx="544" cy="375" r="10" fill="#C9C2AE" opacity="0.9"/>
+<path d="M537 368l14 14" stroke="#4A4536" stroke-width="3"/>
+<text x="532" y="416" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.75">Z4</text>
+<path d="M476 364 L502 364" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M476 388 L502 388" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M310 162 L358 162 L358 370 L380 370" fill="none" stroke="#6A4700" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="356" y="388.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="367" y="388.5" width="5" height="7" rx="0" fill="#D9980F"/>
+<rect x="360" y="389" width="8" height="6" rx="0" fill="#0F100D"/>
+<rect x="168" y="350" width="70" height="64" rx="4" fill="#1B1C17" stroke="#3A3B31" stroke-width="1.5"/>
+<circle cx="203" cy="382" r="15" fill="#2C2B24"/>
+<circle cx="203" cy="382" r="5" fill="#C9C2AE" opacity="0.8"/>
+<text x="203" y="428" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="8" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.65">12V DC</text>
+<rect x="251" y="347" width="6" height="26" rx="0" fill="#D9980F"/>
+<rect x="283" y="347" width="6" height="26" rx="0" fill="#D9980F"/>
+<rect x="253" y="343" width="34" height="34" rx="4" fill="#2C2B24"/>
+<circle cx="270" cy="360" r="10.9" fill="#3A382E"/>
+<text x="270" y="363" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="7" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.5">4R7</text>
+<rect x="250" y="294.6" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="281" y="294.6" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="250" y="302.1" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="281" y="302.1" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="250" y="309.6" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="281" y="309.6" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="250" y="317.1" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="281" y="317.1" width="9" height="4.4" rx="0" fill="#C9C2AE" opacity="0.9"/>
+<rect x="257" y="293" width="26" height="30" rx="2" fill="#1B1D18" stroke="#34362C" stroke-width="1"/>
+<circle cx="263" cy="299" r="2" fill="#3A3B31"/>
+<text x="270" y="311" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="7" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="middle" opacity="0.55">BUCK</text>
+<rect x="176.5" y="242" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="176.5" y="253" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="177" y="246" width="6" height="8" rx="0" fill="#7C6440"/>
+<rect x="194.5" y="242" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="194.5" y="253" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="195" y="246" width="6" height="8" rx="0" fill="#0F100D"/>
+<rect x="212.5" y="242" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="212.5" y="253" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="213" y="246" width="6" height="8" rx="0" fill="#7C6440"/>
+<rect x="230.5" y="242" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="230.5" y="253" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="231" y="246" width="6" height="8" rx="0" fill="#7C6440"/>
+<rect x="248.5" y="242" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="248.5" y="253" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="249" y="246" width="6" height="8" rx="0" fill="#0F100D"/>
+<rect x="176.5" y="272" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="176.5" y="283" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="177" y="276" width="6" height="8" rx="0" fill="#0F100D"/>
+<rect x="194.5" y="272" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="194.5" y="283" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="195" y="276" width="6" height="8" rx="0" fill="#7C6440"/>
+<rect x="212.5" y="272" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="212.5" y="283" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="213" y="276" width="6" height="8" rx="0" fill="#0F100D"/>
+<rect x="230.5" y="272" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="230.5" y="283" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="231" y="276" width="6" height="8" rx="0" fill="#7C6440"/>
+<rect x="248.5" y="272" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="248.5" y="283" width="7" height="5" rx="0" fill="#D9980F"/>
+<rect x="249" y="276" width="6" height="8" rx="0" fill="#0F100D"/>
+<path d="M238 382 L253 382" fill="none" stroke="#8A5E00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M287 360 L320 360 L340 340 L340 230" fill="none" stroke="#6A4700" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="320" cy="220" r="3.6" fill="#D9980F"/>
+<circle cx="320" cy="220" r="1.6" fill="#0B0D0B"/>
+<circle cx="355" cy="420" r="3.6" fill="#D9980F"/>
+<circle cx="355" cy="420" r="1.6" fill="#0B0D0B"/>
+<circle cx="300" cy="420" r="3.6" fill="#D9980F"/>
+<circle cx="300" cy="420" r="1.6" fill="#0B0D0B"/>
+<circle cx="192" cy="330" r="22" fill="url(#g)"/>
+<rect x="185" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="195" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="188" y="326.5" width="8" height="7" rx="1" fill="#FFE3A3"/>
+<rect x="211" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="221" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="214" y="326.5" width="8" height="7" rx="1" fill="#5C4A2A"/>
+<circle cx="244" cy="330" r="22" fill="url(#g)"/>
+<rect x="237" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="247" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="240" y="326.5" width="8" height="7" rx="1" fill="#FFE3A3"/>
+<rect x="263" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="273" y="326" width="4" height="8" rx="0" fill="#D9980F"/>
+<rect x="266" y="326.5" width="8" height="7" rx="1" fill="#5C4A2A"/>
+<rect x="298" y="400" width="60" height="18" rx="2" fill="none" stroke="#FFE3A3" stroke-width="1" opacity="0.55"/>
+<rect x="301.5" y="403.5" width="11" height="11" rx="0" fill="#D9980F"/>
+<circle cx="307" cy="409" r="2.4" fill="#0B0D0B"/>
+<circle cx="321" cy="409" r="5.5" fill="#D9980F"/>
+<circle cx="321" cy="409" r="2.4" fill="#0B0D0B"/>
+<circle cx="335" cy="409" r="5.5" fill="#D9980F"/>
+<circle cx="335" cy="409" r="2.4" fill="#0B0D0B"/>
+<circle cx="349" cy="409" r="5.5" fill="#D9980F"/>
+<circle cx="349" cy="409" r="2.4" fill="#0B0D0B"/>
+<text x="300" y="395" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="8" font-weight="500" letter-spacing="0.5" fill="#FFE3A3" text-anchor="start" opacity="0.6">UART</text>
+<circle cx="168" cy="78" r="11" fill="#D9980F" opacity="0.9"/>
+<circle cx="168" cy="78" r="6" fill="#0B0D0B"/>
+<circle cx="552" cy="422" r="11" fill="#D9980F" opacity="0.9"/>
+<circle cx="552" cy="422" r="6" fill="#0B0D0B"/>
+<circle cx="168" cy="422" r="11" fill="#D9980F" opacity="0.9"/>
+<circle cx="168" cy="422" r="6" fill="#0B0D0B"/>
+<text x="186" y="230" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="10" font-weight="700" letter-spacing="2" fill="#FFE3A3" text-anchor="start" opacity="0.72">IR-03 · REV A</text>
+<g clip-path="url(#board)"><rect width="800" height="500" fill="url(#sheen)"/></g>
+<g stroke="#FFB000" stroke-width="1" opacity=".55" fill="none"><path d="M612 60h12M612 440h12M618 60V440"/><path d="M614 68L618 60L622 68M614 432L618 440L622 432"/></g>
+<rect x="611" y="222.4" width="14" height="55.2" rx="0" fill="#0B0D0B"/>
+<text x="621.5" y="250" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="10" font-weight="500" letter-spacing="0.5" fill="#FFB000" text-anchor="middle" opacity="0.85" transform="rotate(-90 621.5 250)">100 mm</text>
+<g stroke="#FFB000" stroke-width="1" opacity=".55" fill="none"><path d="M150 472v12M570 472v12M150 478H570"/><path d="M158 474L150 478L158 482M562 474L570 478L562 482"/></g>
+<rect x="332.4" y="471" width="55.2" height="14" rx="0" fill="#0B0D0B"/>
+<text x="360" y="481.5" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,monospace" font-size="10" font-weight="500" letter-spacing="0.5" fill="#FFB000" text-anchor="middle" opacity="0.85">110 mm</text>
+</svg>

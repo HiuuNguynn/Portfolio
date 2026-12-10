@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520">
+  <!-- Ảnh minh hoạ hư cấu: cô giáo ôm chồng sách, nền trong suốt -->
+  <defs>
+    <linearGradient id="cardi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7D35E"/><stop offset="1" stop-color="#EDBE33"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2823"/><stop offset="1" stop-color="#241815"/>
+    </linearGradient>
+  </defs>
+  <!-- tóc phía sau -->
+  <path d="M112 170c-6-78 46-124 96-124 58 0 98 44 92 120-3 40 6 92 26 128 10 18-6 40-30 40H118c-26 0-40-22-28-42 20-34 25-82 22-122z" fill="url(#hair)"/>
+  <!-- thân áo -->
+  <path d="M52 520c0-112 30-178 96-200l52-10 52 10c66 22 96 88 96 200z" fill="url(#cardi)"/>
+  <path d="M200 312l-40 4 40 120 40-120z" fill="#FFFFFF"/>
+  <path d="M160 316l40 32 40-32-6 22-34 22-34-22z" fill="#EEF3EE"/>
+  <path d="M200 436l-46-118-8 4 46 132zM200 436l46-118 8 4-46 132z" fill="#DDAE2A"/>
+  <circle cx="190" cy="470" r="4" fill="#FFF7DA"/><circle cx="190" cy="500" r="4" fill="#FFF7DA"/>
+  <!-- cổ -->
+  <path d="M176 248h48v52c0 14-48 14-48 0z" fill="#EDB993"/>
+  <path d="M176 270c14 10 34 10 48 0v-14h-48z" fill="#DFA27C"/>
+  <!-- tai -->
+  <ellipse cx="130" cy="190" rx="13" ry="18" fill="#EDB993"/>
+  <ellipse cx="270" cy="190" rx="13" ry="18" fill="#EDB993"/>
+  <circle cx="130" cy="212" r="4" fill="#F9D867"/><circle cx="270" cy="212" r="4" fill="#F9D867"/>
+  <!-- mặt -->
+  <path d="M200 98c44 0 72 34 72 86 0 54-32 92-72 92s-72-38-72-92c0-52 28-86 72-86z" fill="#F6CBA6"/>
+  <!-- tóc mái -->
+  <path d="M126 176c-4-62 30-100 80-100 46 0 76 30 74 84-26-6-56-26-70-52-12 30-48 58-84 68z" fill="url(#hair)"/>
+  <path d="M206 92c-8 26-28 46-54 58" stroke="#4A342D" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>
+  <!-- lông mày, mắt, kính -->
+  <path d="M152 168c10-6 22-6 30-2M218 166c8-4 20-4 30 2" stroke="#2A1D1A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="168" cy="190" rx="6" ry="7" fill="#2A1D1A"/><ellipse cx="232" cy="190" rx="6" ry="7" fill="#2A1D1A"/>
+  <circle cx="170" cy="187" r="2" fill="#fff"/><circle cx="234" cy="187" r="2" fill="#fff"/>
+  <g fill="none" stroke="#2F5B49" stroke-width="3.2">
+    <circle cx="168" cy="190" r="21"/><circle cx="232" cy="190" r="21"/>
+    <path d="M189 188c7-5 15-5 22 0M147 186l-16-4M253 186l16-4"/>
+  </g>
+  <!-- má, mũi, miệng -->
+  <ellipse cx="150" cy="222" rx="13" ry="8" fill="#F29A9A" opacity=".45"/>
+  <ellipse cx="250" cy="222" rx="13" ry="8" fill="#F29A9A" opacity=".45"/>
+  <path d="M200 200c-2 10-4 16 2 18" stroke="#D9967A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M180 236c12 12 30 12 40 0" stroke="#B5533F" stroke-width="4" fill="#fff" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- tay áo -->
+  <path d="M100 350c-26 30-34 84-22 118 6 18 28 20 40 8l40-40-12-60z" fill="#EDBE33"/>
+  <path d="M300 350c26 30 34 84 22 118-6 18-28 20-40 8l-40-40 12-60z" fill="#EDBE33"/>
+  <!-- chồng sách -->
+  <g>
+    <rect x="112" y="396" width="182" height="30" rx="5" fill="#2F5B49" transform="rotate(-4 200 410)"/>
+    <rect x="120" y="398" width="166" height="6" rx="3" fill="#FFFFFF" opacity=".25" transform="rotate(-4 200 410)"/>
+    <rect x="104" y="424" width="196" height="30" rx="5" fill="#D9473A" transform="rotate(2 200 440)"/>
+    <rect x="128" y="434" width="70" height="8" rx="4" fill="#FFE7A0" transform="rotate(2 200 440)"/>
+    <rect x="116" y="452" width="176" height="28" rx="5" fill="#6FA3D8" transform="rotate(-2 200 466)"/>
+    <path d="M128 466h150" stroke="#FFFFFF" stroke-width="3" opacity=".5" transform="rotate(-2 200 466)"/>
+  </g>
+  <!-- bàn tay -->
+  <ellipse cx="114" cy="440" rx="20" ry="24" fill="#F6CBA6"/>
+  <ellipse cx="288" cy="440" rx="20" ry="24" fill="#F6CBA6"/>
+  <path d="M106 430h18M106 440h20M108 450h16M282 430h18M280 440h20M284 450h16" stroke="#E2AC86" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- bút đỏ cài túi -->
+  <rect x="258" y="356" width="6" height="34" rx="3" fill="#D9473A" transform="rotate(8 261 373)"/>
+</svg>

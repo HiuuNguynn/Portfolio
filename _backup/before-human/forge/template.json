@@ -1,0 +1,27 @@
+{
+  "name": "forge",
+  "collection": "night",
+  "title": "Xưởng cơ khí neon",
+  "persona": "Kỹ sư thiết kế cơ khí",
+  "tags": [
+    "business",
+    "design"
+  ],
+  "description": "Sản phẩm nổi trên nền than chì viền neon; cuộn trang để tách lớp từng chi tiết, mỗi dự án kèm bảng thông số và khung dung sai.",
+  "palette": [
+    "#0F1113",
+    "#E8ECEF",
+    "#FF4D2E",
+    "#9AA4AE"
+  ],
+  "fonts": [
+    "Chakra Petch",
+    "Saira"
+  ],
+  "features": [
+    "Bản vẽ tách lớp khi cuộn",
+    "Bảng chi tiết soi từng phần",
+    "Khung dung sai GD&T thật",
+    "Viền neon bám theo chuột"
+  ]
+}

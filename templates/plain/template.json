@@ -1,0 +1,26 @@
+{
+  "name": "plain",
+  "title": "Trang học giả",
+  "persona": "Giảng viên, nhà nghiên cứu",
+  "tags": [
+    "education"
+  ],
+  "collection": "web",
+  "description": "Gần như chỉ có chữ: một cột serif hẹp trên nền giấy, chân dung đen trắng nhỏ cạnh tên như trang học giả, ảnh thực địa đen trắng đánh số Hình, ghi chú bên lề, công bố có DOI lọc theo loại, xanh liên kết là màu nhấn duy nhất, có nền tối.",
+  "palette": [
+    "#FFFEFB",
+    "#111111",
+    "#2453FF",
+    "#66635C"
+  ],
+  "fonts": [
+    "Noto Serif"
+  ],
+  "features": [
+    "Chân dung đen trắng cạnh tên",
+    "Ảnh thực địa làm Hình có chú thích",
+    "Ghi chú bên lề kiểu sách",
+    "Công bố lọc theo loại, chép trích dẫn một chạm",
+    "Chuyển nền sáng, tối"
+  ]
+}

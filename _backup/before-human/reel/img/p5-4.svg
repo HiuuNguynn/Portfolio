@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+<radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.4"/></radialGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.4 -.55"/></filter>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="blur2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+
+</defs>
+<rect width="640" height="360" fill="#070b0a"/>
+<rect x="200" y="196" width="240" height="1" fill="#ff9a3d" opacity=".7"/>
+<text x="320" y="176" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8" fill="#efe9da">CHUYẾN XE CUỐI</text>
+<text x="320" y="224" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="4" fill="#8aa39c">MỘT PHIM CỦA NHÓM GA ĐÊM</text>
+<g fill="none" stroke="#c9b27a" stroke-width="1.6" opacity=".8" transform="translate(320 290)">
+<path d="M-62 18 C-80 6 -84 -12 -76 -28"/><path d="M62 18 C80 6 84 -12 76 -28"/>
+<g fill="#c9b27a" stroke="none"><ellipse cx="-80" cy="-18" rx="3" ry="7" transform="rotate(-20 -80 -18)"/><ellipse cx="-82" cy="-4" rx="3" ry="7" transform="rotate(-40 -82 -4)"/><ellipse cx="-76" cy="9" rx="3" ry="7" transform="rotate(-60 -76 9)"/><ellipse cx="80" cy="-18" rx="3" ry="7" transform="rotate(20 80 -18)"/><ellipse cx="82" cy="-4" rx="3" ry="7" transform="rotate(40 82 -4)"/><ellipse cx="76" cy="9" rx="3" ry="7" transform="rotate(60 76 9)"/></g>
+</g>
+<text x="320" y="286" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8" letter-spacing="2" fill="#c9b27a">TUYỂN CHỌN</text>
+<text x="320" y="300" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8" letter-spacing="2" fill="#c9b27a">LHP NGẮN SÔNG HỒNG</text>
+<rect width="640" height="360" fill="url(#vig)"/>
+<rect width="640" height="360" filter="url(#grain)" opacity="0.1"/>
+</svg>

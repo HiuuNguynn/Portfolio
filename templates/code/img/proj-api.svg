@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Sơ đồ kiến trúc Sen Gateway">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#c9d2dc"/></pattern>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33475b"/></marker>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#1d2b3a}
+      .m{font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;fill:#52677d}
+      .ln{stroke:#33475b;stroke-width:2.5;fill:none;marker-end:url(#ar)}
+      .dash{stroke-dasharray:8 7}
+    </style>
+  </defs>
+  <rect width="1200" height="750" fill="#eef2f6"/>
+  <rect width="1200" height="750" fill="url(#dots)"/>
+  <text x="56" y="76" class="t" font-size="30" font-weight="700">Sen Gateway</text>
+  <text x="56" y="108" class="m" font-size="17">kiến trúc v2 · một API, năm nhà cung cấp</text>
+
+  <!-- clients -->
+  <g>
+    <rect x="56" y="200" width="220" height="92" rx="14" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="80" y="240" class="t" font-size="20" font-weight="600">Máy POS</text>
+    <text x="80" y="268" class="m" font-size="15">300+ cửa hàng</text>
+    <rect x="56" y="330" width="220" height="92" rx="14" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="80" y="370" class="t" font-size="20" font-weight="600">Web &amp; app</text>
+    <text x="80" y="398" class="m" font-size="15">checkout SDK</text>
+    <rect x="56" y="460" width="220" height="92" rx="14" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="80" y="500" class="t" font-size="20" font-weight="600">Đối tác</text>
+    <text x="80" y="528" class="m" font-size="15">REST + webhook</text>
+  </g>
+  <path class="ln" d="M276 246 C330 246 330 360 392 360"/>
+  <path class="ln" d="M276 376 L392 376"/>
+  <path class="ln" d="M276 506 C330 506 330 392 392 392"/>
+
+  <!-- gateway -->
+  <rect x="396" y="250" width="300" height="250" rx="20" fill="#1d2b3a"/>
+  <text x="426" y="298" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">gateway</text>
+  <text x="426" y="326" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="15" fill="#9fb4c8">Go · gRPC · :8443</text>
+  <rect x="426" y="350" width="240" height="38" rx="8" fill="#2c3f53"/>
+  <text x="442" y="375" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="15" fill="#ffd27a">idempotency-key</text>
+  <rect x="426" y="398" width="240" height="38" rx="8" fill="#2c3f53"/>
+  <text x="442" y="423" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="15" fill="#8fe0c4">state machine</text>
+  <rect x="426" y="446" width="240" height="38" rx="8" fill="#2c3f53"/>
+  <text x="442" y="471" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="15" fill="#c7b8ff">outbox writer</text>
+
+  <!-- providers -->
+  <g>
+    <rect x="860" y="150" width="270" height="70" rx="12" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="884" y="192" class="t" font-size="19" font-weight="600">Ví điện tử A</text>
+    <rect x="860" y="240" width="270" height="70" rx="12" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="884" y="282" class="t" font-size="19" font-weight="600">Ví điện tử B</text>
+    <rect x="860" y="330" width="270" height="70" rx="12" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="884" y="372" class="t" font-size="19" font-weight="600">Thẻ quốc tế</text>
+    <rect x="860" y="420" width="270" height="70" rx="12" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="884" y="462" class="t" font-size="19" font-weight="600">QR ngân hàng</text>
+    <rect x="860" y="510" width="270" height="70" rx="12" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+    <text x="884" y="552" class="t" font-size="19" font-weight="600">Trả góp</text>
+  </g>
+  <path class="ln" d="M696 330 C780 330 780 185 856 185"/>
+  <path class="ln" d="M696 345 C790 345 790 275 856 275"/>
+  <path class="ln" d="M696 365 L856 365"/>
+  <path class="ln" d="M696 385 C790 385 790 455 856 455"/>
+  <path class="ln" d="M696 400 C780 400 780 545 856 545"/>
+
+  <!-- storage -->
+  <path d="M430 610 v62 c0 14 50 24 110 24 s110 -10 110 -24 v-62" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+  <ellipse cx="540" cy="610" rx="110" ry="24" fill="#fff" stroke="#1d2b3a" stroke-width="2.5"/>
+  <text x="482" y="666" class="t" font-size="18" font-weight="600">PostgreSQL</text>
+  <rect x="740" y="600" width="220" height="92" rx="14" fill="#fff6dc" stroke="#1d2b3a" stroke-width="2.5"/>
+  <text x="764" y="640" class="t" font-size="20" font-weight="600">Kafka</text>
+  <text x="764" y="668" class="m" font-size="15">payment.events</text>
+  <path class="ln" d="M520 500 L520 580"/>
+  <path class="ln dash" d="M650 640 L736 640"/>
+
+  <!-- latency note -->
+  <g transform="translate(56 610)">
+    <rect width="300" height="86" rx="10" fill="#ffe9a8" transform="rotate(-2 150 43)"/>
+    <text x="22" y="38" class="t" font-size="18" font-weight="700" transform="rotate(-2 150 43)">p99: 120ms → 38ms</text>
+    <text x="22" y="66" class="m" font-size="15" transform="rotate(-2 150 43)">0 lần trừ tiền hai lần</text>
+  </g>
+</svg>

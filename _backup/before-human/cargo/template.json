@@ -1,0 +1,16 @@
+{
+  "name": "cargo",
+  "collection": "web",
+  "title": "Hải trình logistics",
+  "persona": "Logistics, xuất nhập khẩu, forwarder",
+  "tags": ["business"],
+  "description": "Nền sương biển, xanh container và vàng tín hiệu: tàu chạy từ cảng này sang cảng khác khi cuộn, dự án xếp chồng như container có nhãn manifest.",
+  "palette": ["#E8F1F2", "#0B1F2A", "#0F7173", "#F2C14E"],
+  "fonts": ["Archivo", "IBM Plex Mono", "Big Shoulders Stencil Display"],
+  "features": [
+    "Tàu chạy cảng theo cuộn",
+    "Dự án xếp chồng container",
+    "Nhãn manifest kèm Incoterms",
+    "Huy hiệu TEU, đúng hẹn"
+  ]
+}

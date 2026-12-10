@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 930" width="420" height="930"><defs>
+  <filter id="st" x="-16%" y="-8%" width="132%" height="118%" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="6" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="7" result="b"/>
+    <feOffset in="b" dx="8" dy="12" result="o"/>
+    <feFlood flood-color="#3A2E2A" flood-opacity=".22"/>
+    <feComposite in2="o" operator="in" result="sh"/>
+    <feFlood flood-color="#FFFDF8"/>
+    <feComposite in2="d" operator="in" result="ol"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .23  0 0 0 0 .18  0 0 0 0 .16  0 0 0 -.6 .3" result="na"/>
+    <feComposite in="na" in2="SourceAlpha" operator="in" result="gr"/>
+    <feMerge><feMergeNode in="sh"/><feMergeNode in="ol"/><feMergeNode in="SourceGraphic"/><feMergeNode in="gr"/></feMerge>
+  </filter>
+  <linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#8E4A35"/><stop offset=".42" stop-color="#A85B42"/><stop offset="1" stop-color="#8E4A35"/></linearGradient>
+  <linearGradient id="bl" x1="0" x2="1"><stop offset="0" stop-color="#EADCC6"/><stop offset=".5" stop-color="#F6EEE1"/><stop offset="1" stop-color="#E6D6BE"/></linearGradient>
+</defs>
+<g filter="url(#st)" stroke="#3A2E2A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+  <!-- bun + sprig -->
+  <ellipse cx="252" cy="128" rx="30" ry="25" fill="#2A201D"/>
+  <path d="M232,118 C244,108 262,110 272,122" fill="none" stroke="#4A3C37" stroke-width="2"/>
+  <path d="M268,108 C286,92 300,90 312,94" fill="none" stroke="#6F8463" stroke-width="2"/>
+  <path d="M286,96 C288,86 298,84 300,90 C296,96 290,98 286,96Z" fill="#9AAE8C" stroke-width="1.6"/>
+  <path d="M298,92 C306,82 316,86 314,92 C308,96 302,96 298,92Z" fill="#9AAE8C" stroke-width="1.6"/>
+  <circle cx="276" cy="104" r="9" fill="#C97C5D" stroke-width="1.6"/>
+  <circle cx="276" cy="104" r="3" fill="#F6EEE1" stroke="none"/>
+  <!-- neck -->
+  <path d="M194,134 L191,198 C202,206 220,206 231,198 L228,134 Z" fill="#E0AE8F"/>
+  <path d="M194,140 C204,160 220,160 228,144 L229,164 C218,172 204,170 194,164Z" fill="#C88C6E" stroke="none"/>
+  <!-- trousers -->
+  <path d="M156,390 L264,390 C272,430 277,470 279,500 C296,620 322,770 348,898 L224,904 C220,780 215,670 210,560 C205,670 200,780 196,904 L72,898 C98,770 124,620 141,500 C143,470 148,430 156,390Z" fill="url(#tr)"/>
+  <path d="M186,414 C178,580 154,760 128,896" fill="none" stroke="#7A3E2C" stroke-width="2"/>
+  <path d="M236,414 C246,580 272,760 296,896" fill="none" stroke="#7A3E2C" stroke-width="2"/>
+  <path d="M210,560 L210,512" fill="none" stroke="#7A3E2C" stroke-width="2"/>
+  <!-- shoes -->
+  <path d="M76,895 L196,902 L198,918 C168,926 112,928 64,922 C60,912 66,900 76,895Z" fill="#3A2E2A"/>
+  <path d="M224,902 L344,895 C356,900 362,912 358,922 C310,928 254,926 224,918Z" fill="#3A2E2A"/>
+  <!-- blouse -->
+  <path d="M134,212 C150,198 180,192 196,194 L224,194 C240,192 270,198 286,212 C292,240 290,300 280,340 L266,404 L154,404 L140,340 C130,300 128,240 134,212Z" fill="url(#bl)"/>
+  <path d="M168,240 C172,300 178,350 186,400" fill="none" stroke="#D7C5AA" stroke-width="2"/>
+  <path d="M252,240 C250,300 246,350 238,400" fill="none" stroke="#D7C5AA" stroke-width="2"/>
+  <!-- waistband -->
+  <path d="M152,390 L268,390 L270,414 L150,414Z" fill="#A85B42"/>
+  <circle cx="226" cy="402" r="4" fill="#F6EEE1" stroke-width="1.6"/>
+  <!-- right arm, hand on hip -->
+  <path d="M280,206 C302,214 314,244 322,278 C330,304 344,328 348,348 C344,374 314,394 286,408 L272,388 C294,372 312,358 320,344 C306,318 294,292 286,266Z" fill="url(#bl)"/>
+  <path d="M290,384 C282,378 264,382 258,392 C256,406 272,412 288,404Z" fill="#E0AE8F"/>
+  <path d="M296,378 L308,400" fill="none" stroke="#D7C5AA" stroke-width="2"/>
+  <!-- bow at collar -->
+  <path d="M204,212 C196,252 190,292 178,334 L192,330 L196,342 C204,296 208,254 210,214Z" fill="#C97C5D"/>
+  <path d="M216,212 C224,248 232,282 240,320 L228,318 L226,330 C220,288 214,252 210,214Z" fill="#B66A4D"/>
+  <path d="M206,206 C186,186 162,194 168,214 C174,230 198,222 206,212Z" fill="#C97C5D"/>
+  <path d="M214,206 C234,186 258,194 252,214 C246,230 222,222 214,212Z" fill="#C97C5D"/>
+  <path d="M178,206 C186,204 196,206 202,210" fill="none" stroke="#9A5540" stroke-width="1.6"/>
+  <path d="M242,206 C234,204 224,206 218,210" fill="none" stroke="#9A5540" stroke-width="1.6"/>
+  <ellipse cx="210" cy="210" rx="10" ry="9" fill="#B66A4D"/>
+  <!-- clipboard -->
+  <g transform="rotate(-9 190 330)">
+    <rect x="126" y="246" width="128" height="164" rx="9" fill="#3A2E2A"/>
+    <rect x="136" y="262" width="108" height="138" rx="3" fill="#FFFDF8" stroke="none"/>
+    <rect x="168" y="236" width="44" height="22" rx="6" fill="#C97C5D"/>
+    <g stroke-width="2">
+      <rect x="146" y="278" width="10" height="10" rx="2" fill="none"/>
+      <rect x="146" y="302" width="10" height="10" rx="2" fill="none"/>
+      <rect x="146" y="326" width="10" height="10" rx="2" fill="none"/>
+      <rect x="146" y="350" width="10" height="10" rx="2" fill="none"/>
+      <path d="M147,282 L151,287 L160,274" fill="none" stroke="#6F8463" stroke-width="2.6"/>
+      <path d="M147,306 L151,311 L160,298" fill="none" stroke="#6F8463" stroke-width="2.6"/>
+    </g>
+    <g stroke="#CFC4B6" stroke-width="3.5">
+      <path d="M164,283 L228,283"/><path d="M164,307 L214,307"/><path d="M164,331 L230,331"/><path d="M164,355 L206,355"/><path d="M164,379 L222,379"/>
+    </g>
+  </g>
+  <!-- left arm hugging the clipboard -->
+  <path d="M138,210 C118,222 108,262 104,302 C102,332 104,352 110,368 L140,372 C138,340 140,300 146,262Z" fill="url(#bl)"/>
+  <path d="M106,346 C126,374 166,390 206,386 L210,362 C176,364 144,356 126,342Z" fill="url(#bl)"/>
+  <path d="M196,362 L192,388" fill="none" stroke="#D7C5AA" stroke-width="2"/>
+  <path d="M204,360 C216,350 236,354 240,366 C242,378 232,386 216,388 C208,388 202,382 202,372Z" fill="#E0AE8F"/>
+  <path d="M220,360 C228,358 236,362 238,368" fill="none" stroke="#B07A5E" stroke-width="1.6"/>
+  <!-- face -->
+  <path d="M166,92 C166,56 186,40 210,40 C234,40 254,56 254,92 C254,124 236,150 210,152 C184,150 166,124 166,92Z" fill="#E8BA9C"/>
+  <path d="M250,90 C264,86 266,112 252,116" fill="#E0AE8F"/>
+  <!-- earpiece + coil -->
+  <path d="M254,96 C262,96 264,106 258,110" fill="#3A2E2A"/>
+  <path d="M258,110 C262,124 254,132 260,142 C266,152 256,160 262,170 C268,180 258,188 262,198" fill="none" stroke="#3A2E2A" stroke-width="2"/>
+  <circle cx="171" cy="118" r="4" fill="#FFFDF8" stroke-width="1.6"/>
+  <!-- hair -->
+  <path d="M158,102 C150,50 180,22 212,22 C246,22 268,48 262,102 C258,80 250,62 234,54 C224,52 216,56 211,50 C206,56 196,52 186,56 C172,64 162,80 158,102Z" fill="#2A201D"/>
+  <path d="M211,50 L213,24" fill="none" stroke="#4A3C37" stroke-width="1.8"/>
+  <path d="M226,30 C242,34 254,46 258,64" fill="none" stroke="#4A3C37" stroke-width="1.8"/>
+  <!-- features -->
+  <g fill="none" stroke-width="2.2">
+    <path d="M180,84 Q190,78 200,82"/><path d="M220,82 Q230,78 240,84"/>
+    <path d="M182,98 Q191,105 200,98"/><path d="M220,98 Q229,105 238,98"/>
+    <path d="M183,99 L180,103 M188,102 L186,106 M232,102 L234,106 M237,99 L240,103" stroke-width="1.6"/>
+    <path d="M211,100 Q206,116 213,120" stroke="#B07A5E"/>
+  </g>
+  <ellipse cx="186" cy="118" rx="11" ry="6" fill="#DE927A" opacity=".45" stroke="none"/>
+  <ellipse cx="236" cy="118" rx="11" ry="6" fill="#DE927A" opacity=".45" stroke="none"/>
+  <path d="M198,132 Q210,126 222,132 Q210,142 198,132Z" fill="#B5574A" stroke-width="1.8"/>
+</g>
+</svg>

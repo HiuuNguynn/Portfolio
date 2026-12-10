@@ -1,0 +1,35 @@
+{
+  "name": "clinic",
+  "title": "Hồ sơ y khoa",
+  "persona": "Bác sĩ, dược sĩ, điều dưỡng",
+  "tags": [
+    "health"
+  ],
+  "description": "Tông bạc hà dịu mắt mở đầu bằng một tờ ảnh liên hoàn: chân dung, hành lang bệnh viện, buổi tư vấn và cận cảnh ghép quanh ô tên lớn, rồi các tờ hồ sơ trượt chồng lên nhau và phiếu hẹn tư vấn.",
+  "palette": [
+    "#E2F4EE",
+    "#CDEDE2",
+    "#137267",
+    "#FF7A63",
+    "#0E433F"
+  ],
+  "fonts": [
+    "Lora",
+    "Nunito",
+    "Mali"
+  ],
+  "features": [
+    "Tờ ảnh liên hoàn bằng ảnh thật",
+    "Tờ hồ sơ trượt chồng nhau",
+    "Đơn dặn dò kèm infographic",
+    "Phiếu hẹn chọn giờ, gửi email"
+  ],
+  "persona_long": "Bác sĩ, dược sĩ, điều dưỡng, chuyên gia dinh dưỡng hay nhà trị liệu muốn bệnh nhân và phụ huynh thấy ngay mình đáng tin và dễ gần",
+  "features_long": [
+    "Đầu trang là tờ ảnh liên hoàn: chân dung bác sĩ, hành lang khu khám, buổi tư vấn và cận cảnh phiếu theo dõi, mỗi khung có số và chú thích, ô tên chữ serif lớn nằm giữa lưới",
+    "Mép tờ ảnh in số chứng chỉ hành nghề, nơi công tác và ngày cập nhật; đường nhịp tim mảnh vẽ một lần dưới tên",
+    "Mỗi phần là một tờ hồ sơ có tab đánh số, trượt lên chồng tờ trước; phần Công tác mở bằng ảnh hành lang bệnh viện buổi sáng",
+    "Đơn dặn dò Rx cho bố mẹ với bốn infographic chuyển bằng tab, bài báo có chip DOI bấm để chép, dự án có ảnh bìa và chú thích",
+    "Phiếu hẹn tư vấn chọn hình thức, ngày, giờ rồi mở email soạn sẵn; thiếu ảnh thì lưới tự co lại và dùng chữ cái đầu; tắt chuyển động thì cuộn thường"
+  ]
+}

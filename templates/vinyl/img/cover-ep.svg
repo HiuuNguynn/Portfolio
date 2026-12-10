@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A0F14"/>
+      <stop offset=".7" stop-color="#5B3A47"/>
+      <stop offset="1" stop-color="#8C4F66"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2230"/>
+      <stop offset="1" stop-color="#1A0F14"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <!-- left building -->
+  <path d="M0 60 L210 140 L210 470 L0 600 Z" fill="#2A1820"/>
+  <path d="M600 60 L390 140 L390 470 L600 600 Z" fill="#24141B"/>
+  <!-- windows left (perspective) -->
+  <g fill="#FF7A9C">
+    <path d="M30 130 L70 144 L70 194 L30 184 Z" opacity=".9"/>
+    <path d="M100 156 L130 166 L130 206 L100 199 Z" opacity=".35"/>
+    <path d="M160 176 L184 184 L184 216 L160 211 Z" opacity=".8"/>
+    <path d="M30 250 L70 256 L70 306 L30 304 Z" opacity=".3"/>
+    <path d="M100 262 L130 266 L130 306 L100 305 Z" opacity=".85"/>
+    <path d="M160 270 L184 273 L184 305 L160 305 Z" opacity=".4"/>
+    <path d="M30 370 L70 366 L70 416 L30 424 Z" opacity=".7"/>
+    <path d="M160 360 L184 358 L184 390 L160 394 Z" opacity=".9"/>
+  </g>
+  <g fill="#F5EBDD">
+    <path d="M570 130 L530 144 L530 194 L570 184 Z" opacity=".5"/>
+    <path d="M500 156 L470 166 L470 206 L500 199 Z" opacity=".85"/>
+    <path d="M440 176 L416 184 L416 216 L440 211 Z" opacity=".25"/>
+    <path d="M570 250 L530 256 L530 306 L570 304 Z" opacity=".8"/>
+    <path d="M440 270 L416 273 L416 305 L440 305 Z" opacity=".7"/>
+    <path d="M570 370 L530 366 L530 416 L570 424 Z" opacity=".3"/>
+    <path d="M500 362 L470 360 L470 400 L500 404 Z" opacity=".65"/>
+  </g>
+  <!-- road -->
+  <path d="M210 470 L390 470 L600 600 L0 600 Z" fill="url(#road)"/>
+  <g fill="#FF7A9C" opacity=".6">
+    <path d="M296 480 L304 480 L306 500 L294 500 Z"/><path d="M292 520 L308 520 L312 552 L288 552 Z"/>
+  </g>
+  <!-- neon heart sign -->
+  <g transform="translate(300 300)">
+    <path d="M0 40 C-70 -6 -56 -66 -14 -60 C-6 -58 -2 -52 0 -46 C2 -52 6 -58 14 -60 C56 -66 70 -6 0 40 Z" fill="none" stroke="#FF7A9C" stroke-width="12" filter="url(#glow)" opacity=".9"/>
+    <path d="M0 40 C-70 -6 -56 -66 -14 -60 C-6 -58 -2 -52 0 -46 C2 -52 6 -58 14 -60 C56 -66 70 -6 0 40 Z" fill="none" stroke="#FFD3DD" stroke-width="4"/>
+  </g>
+  <rect x="294" y="345" width="12" height="125" fill="#1A0F14" opacity=".6"/>
+  <!-- reflection -->
+  <ellipse cx="300" cy="540" rx="60" ry="14" fill="#FF7A9C" opacity=".25" filter="url(#glow)"/>
+  <text x="300" y="100" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="10" fill="#F5EBDD" opacity=".85">PHỐ ĐÈN HỒNG</text>
+</svg>

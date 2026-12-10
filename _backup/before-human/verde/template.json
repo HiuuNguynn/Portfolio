@@ -1,0 +1,26 @@
+{
+  "name": "verde",
+  "title": "Cánh đồng nắng gió",
+  "persona": "Kỹ sư điện sạch",
+  "tags": [
+    "business"
+  ],
+  "collection": "web",
+  "description": "Đồi xanh, tấm pin, trụ gió quay dưới mặt trời: bộ đếm kWh và CO₂ chạy trực tiếp, thẻ nhà máy theo MWp, biểu đồ mặt trời kéo được.",
+  "palette": [
+    "#F1F6EE",
+    "#12261C",
+    "#2F855A",
+    "#F6C343"
+  ],
+  "fonts": [
+    "Prompt",
+    "Krub"
+  ],
+  "features": [
+    "Bộ đếm kWh, CO₂ trực tiếp",
+    "Hero phong cảnh pin và gió",
+    "Thẻ nhà máy kèm công suất",
+    "Biểu đồ đường mặt trời"
+  ]
+}

@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 560">
+  <defs>
+    <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0514A"/>
+      <stop offset="1" stop-color="#DA2F29"/>
+    </linearGradient>
+    <linearGradient id="leg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B31E1E"/>
+      <stop offset=".16" stop-color="#D62828"/>
+      <stop offset=".46" stop-color="#E4392F"/>
+      <stop offset=".84" stop-color="#D62828"/>
+      <stop offset="1" stop-color="#A41B1B"/>
+    </linearGradient>
+    <linearGradient id="legShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".12"/>
+      <stop offset=".25" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="broth" cx=".42" cy=".38" r=".75">
+      <stop offset="0" stop-color="#EE9442"/>
+      <stop offset=".55" stop-color="#D85A20"/>
+      <stop offset="1" stop-color="#B2401A"/>
+    </radialGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E6DAC2"/>
+      <stop offset=".32" stop-color="#FFFDF7"/>
+      <stop offset=".68" stop-color="#FBF4E6"/>
+      <stop offset="1" stop-color="#D7C8AC"/>
+    </linearGradient>
+    <clipPath id="brothClip"><ellipse cx="260" cy="226" rx="110" ry="24"/></clipPath>
+  </defs>
+
+  <!-- ground -->
+  <ellipse cx="300" cy="532" rx="270" ry="20" fill="#1E3A2F" opacity=".11"/>
+
+  <!-- chili dish -->
+  <ellipse cx="48" cy="524" rx="36" ry="11" fill="#1E3A2F" opacity=".12"/>
+  <ellipse cx="48" cy="516" rx="34" ry="11" fill="#FFFDF7" stroke="#D7C8AC" stroke-width="1.5"/>
+  <ellipse cx="48" cy="514" rx="24" ry="7" fill="#B8261C"/>
+  <ellipse cx="42" cy="512" rx="8" ry="2.4" fill="#E2552E" opacity=".8"/>
+  <circle cx="56" cy="515" r="1.6" fill="#F7C37A"/><circle cx="38" cy="516" r="1.4" fill="#F7C37A"/><circle cx="50" cy="511" r="1.3" fill="#F7C37A"/>
+
+  <!-- stool: seen-through back -->
+  <path d="M174 452 Q182 410 224 408 H296 Q338 410 346 452 L356 528 H164 Z" fill="#7A1313"/>
+  <path d="M198 416 L190 528 H214 L220 412 Z" fill="#9A1A1A"/>
+  <path d="M322 416 L330 528 H306 L300 412 Z" fill="#9A1A1A"/>
+  <ellipse cx="260" cy="528" rx="92" ry="7" fill="#000" opacity=".18"/>
+
+  <!-- stool: side slivers -->
+  <path d="M106 362 L90 526 L82 520 L97 360 Z" fill="#951818"/>
+  <path d="M414 362 L430 526 L438 520 L423 360 Z" fill="#951818"/>
+
+  <!-- stool: legs front face -->
+  <path d="M106 362 H414 L430 522 Q431 528 425 528 H360 Q356 528 355 523 L346 452 Q338 410 296 408 H224 Q182 410 174 452 L165 523 Q164 528 160 528 H95 Q89 528 90 522 Z" fill="url(#leg)"/>
+  <path d="M106 362 H414 L430 522 Q431 528 425 528 H360 Q356 528 355 523 L346 452 Q338 410 296 408 H224 Q182 410 174 452 L165 523 Q164 528 160 528 H95 Q89 528 90 522 Z" fill="url(#legShade)"/>
+  <!-- leg slots -->
+  <g fill="#8C1616">
+    <rect x="122" y="404" width="11" height="40" rx="5.5"/>
+    <rect x="142" y="404" width="11" height="40" rx="5.5"/>
+    <rect x="367" y="404" width="11" height="40" rx="5.5"/>
+    <rect x="387" y="404" width="11" height="40" rx="5.5"/>
+  </g>
+  <g fill="none" stroke="#F36A5E" stroke-width="2" stroke-linecap="round" opacity=".55">
+    <path d="M118 372 L104 516"/>
+    <path d="M402 372 L416 516"/>
+    <path d="M186 444 Q196 418 226 416"/>
+  </g>
+
+  <!-- stool: seat skirt + top -->
+  <path d="M100 338 H420 V352 Q420 363 409 363 H111 Q100 363 100 352 Z" fill="#C02222"/>
+  <path d="M104 352 H416" stroke="#A81C1C" stroke-width="2"/>
+  <path d="M136 296 H384 Q398 296 404 306 L420 330 Q426 340 414 340 H106 Q94 340 100 330 L116 306 Q122 296 136 296 Z" fill="url(#seat)"/>
+  <path d="M138 300 H382" stroke="#F98A7E" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- bowl shadow on seat -->
+  <ellipse cx="262" cy="324" rx="70" ry="9" fill="#7A1313" opacity=".35"/>
+
+  <!-- bowl foot + body -->
+  <path d="M222 304 H298 L303 322 Q303 325 300 325 H220 Q217 325 217 322 Z" fill="#DCCDB0"/>
+  <path d="M136 222 C140 270 186 306 232 308 H288 C334 306 380 270 384 222 Z" fill="url(#bowl)"/>
+  <path d="M146 246 C170 270 210 286 260 288 C310 286 350 270 374 246" fill="none" stroke="#1E3A2F" stroke-width="3"/>
+  <path d="M154 258 C178 279 214 293 260 295 C306 293 342 279 366 258" fill="none" stroke="#1E3A2F" stroke-width="1.4"/>
+  <g transform="translate(260 264)">
+    <ellipse cx="0" cy="-7" rx="3.5" ry="6" fill="#1E3A2F"/>
+    <ellipse cx="-7" cy="1" rx="6" ry="3.5" fill="#1E3A2F" transform="rotate(-20)"/>
+    <ellipse cx="7" cy="1" rx="6" ry="3.5" fill="#1E3A2F" transform="rotate(20)"/>
+    <circle cx="0" cy="0" r="3.4" fill="#D62828"/>
+  </g>
+  <g fill="#1E3A2F">
+    <path d="M196 258 l5 -6 l5 6 l-5 6 z"/>
+    <path d="M314 258 l5 -6 l5 6 l-5 6 z"/>
+  </g>
+
+  <!-- rim + broth -->
+  <ellipse cx="260" cy="222" rx="124" ry="30" fill="#FFFDF7" stroke="#D7C8AC" stroke-width="1.5"/>
+  <ellipse cx="260" cy="222" rx="117" ry="27" fill="none" stroke="#1E3A2F" stroke-width="2"/>
+  <ellipse cx="260" cy="226" rx="110" ry="24" fill="url(#broth)"/>
+  <g clip-path="url(#brothClip)">
+    <!-- noodles -->
+    <g fill="none" stroke="#FFF4E2" stroke-width="4" stroke-linecap="round">
+      <path d="M168 236 q12 -7 24 0 t24 0 t24 0"/>
+      <path d="M176 244 q12 -6 24 0 t24 0 t22 0"/>
+      <path d="M262 244 q12 -6 24 0 t24 0 t22 0"/>
+      <path d="M290 236 q10 -6 20 0 t20 0 t18 0"/>
+    </g>
+    <!-- oil sheen -->
+    <g fill="#F7AE58" opacity=".75">
+      <ellipse cx="190" cy="216" rx="7" ry="2.4"/><ellipse cx="320" cy="214" rx="6" ry="2"/>
+      <ellipse cx="244" cy="238" rx="5" ry="1.8"/><ellipse cx="350" cy="230" rx="5" ry="1.8"/>
+    </g>
+    <g fill="#A42E16">
+      <circle cx="210" cy="224" r="2"/><circle cx="296" cy="232" r="2.2"/><circle cx="338" cy="220" r="1.8"/><circle cx="176" cy="226" r="1.6"/><circle cx="262" cy="214" r="1.6"/>
+    </g>
+    <!-- beef slices -->
+    <ellipse cx="226" cy="219" rx="27" ry="8.5" fill="#A6584A" transform="rotate(-10 226 219)"/>
+    <path d="M206 220 q20 -6 40 -4" stroke="#D59A88" stroke-width="2" fill="none" opacity=".8"/>
+    <ellipse cx="262" cy="212" rx="24" ry="7.5" fill="#B4665A" transform="rotate(6 262 212)"/>
+    <path d="M246 212 q16 -3 32 2" stroke="#DCA796" stroke-width="2" fill="none" opacity=".8"/>
+    <!-- gio heo -->
+    <ellipse cx="310" cy="224" rx="24" ry="12" fill="#F1D3AE" stroke="#D9A877" stroke-width="4"/>
+    <ellipse cx="310" cy="224" rx="7" ry="3.6" fill="#FFF6E6"/>
+    <!-- cha cua -->
+    <ellipse cx="196" cy="234" rx="17" ry="7" fill="#E7A867" stroke="#C9844A" stroke-width="1.5"/>
+    <!-- huyet -->
+    <rect x="252" y="228" width="18" height="10" rx="3" fill="#5A1C1C"/>
+    <rect x="276" y="236" width="14" height="8" rx="2.5" fill="#651F1F"/>
+    <!-- green onion -->
+    <g fill="none" stroke="#6F9E4E" stroke-width="2.4">
+      <circle cx="238" cy="230" r="3"/><circle cx="284" cy="220" r="3"/><circle cx="214" cy="238" r="2.6"/><circle cx="332" cy="238" r="2.8"/><circle cx="296" cy="208" r="2.6"/><circle cx="182" cy="220" r="2.6"/><circle cx="352" cy="222" r="2.4"/>
+    </g>
+    <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".9">
+      <path d="M244 220 q5 -4 10 0"/><path d="M324 230 q5 -4 10 0"/><path d="M204 210 q5 -4 10 0"/>
+    </g>
+  </g>
+
+  <!-- spoon -->
+  <path d="M196 216 C178 206 152 186 132 170 Q124 164 130 158 Q136 154 144 162 C164 180 188 198 204 210 Z" fill="#FFFDF7" stroke="#D7C8AC" stroke-width="1.5"/>
+  <ellipse cx="204" cy="220" rx="24" ry="11" fill="#FFFDF7" stroke="#D7C8AC" stroke-width="1.5" transform="rotate(14 204 220)"/>
+  <ellipse cx="205" cy="221" rx="16" ry="6" fill="#D85A20" opacity=".85" transform="rotate(14 205 221)"/>
+  <path d="M138 162 l8 7" stroke="#1E3A2F" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- lime wedge on rim -->
+  <path d="M352 200 A26 26 0 0 1 392 222 Z" fill="#C3CF4E" stroke="#8FA03A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M358 203 L386 220" stroke="#EEF2B8" stroke-width="2"/>
+
+  <!-- herb plate -->
+  <ellipse cx="500" cy="526" rx="64" ry="13" fill="#1E3A2F" opacity=".12"/>
+  <ellipse cx="500" cy="516" rx="62" ry="17" fill="#FFFDF7" stroke="#D7C8AC" stroke-width="1.5"/>
+  <ellipse cx="500" cy="514" rx="48" ry="11" fill="none" stroke="#1E3A2F" stroke-width="1.4"/>
+  <g>
+    <ellipse cx="478" cy="500" rx="20" ry="8" fill="#5E8F3E" transform="rotate(-24 478 500)"/>
+    <ellipse cx="500" cy="494" rx="22" ry="8" fill="#76A84F" transform="rotate(10 500 494)"/>
+    <ellipse cx="522" cy="502" rx="19" ry="7" fill="#5E8F3E" transform="rotate(28 522 502)"/>
+    <ellipse cx="492" cy="486" rx="16" ry="6" fill="#88B85C" transform="rotate(-40 492 486)"/>
+    <ellipse cx="512" cy="484" rx="15" ry="6" fill="#6C9C48" transform="rotate(46 512 484)"/>
+    <path d="M478 500 l-14 6 M500 494 l0 -14 M522 502 l14 4" stroke="#3F6B2C" stroke-width="1.5"/>
+    <g stroke="#FFF7E4" stroke-width="3" stroke-linecap="round">
+      <path d="M470 512 l12 -4"/><path d="M486 514 l14 -2"/><path d="M506 513 l12 2"/><path d="M520 510 l10 4"/>
+    </g>
+    <path d="M530 508 A16 16 0 0 1 556 512 Z" fill="#C3CF4E" stroke="#8FA03A" stroke-width="2"/>
+    <circle cx="462" cy="508" r="5" fill="#D62828"/><path d="M462 503 l4 -5" stroke="#5E8F3E" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

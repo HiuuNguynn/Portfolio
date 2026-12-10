@@ -1,0 +1,24 @@
+{
+  "name": "cover",
+  "collection": "web",
+  "title": "Trang bìa tạp chí",
+  "persona": "PR, tổ chức sự kiện",
+  "tags": ["marketing", "media"],
+  "description": "Trang đầu là bìa tạp chí trắng hồng: tên bạn làm măng-sét, chân dung đè lên chữ, mỗi dòng tít dẫn tới một trang đôi mở bằng nhát cắt chéo.",
+  "palette": ["#FFFFFF", "#0A0A0A", "#FF2E93", "#FFE3F0"],
+  "fonts": ["Epilogue", "Space Mono"],
+  "features": [
+    "Bìa tạp chí mang tên bạn",
+    "Dòng tít dẫn tới từng phần",
+    "Trang đôi mở bằng nhát cắt",
+    "Phiếu hẹn cắt rời"
+  ],
+  "persona_long": "Người làm PR, tổ chức sự kiện, quan hệ báo chí hoặc truyền thông thương hiệu muốn hồ sơ trông như một số tạp chí ra mắt chính mình",
+  "features_long": [
+    "Trang bìa trắng với măng-sét tên hồng magenta, chân dung minh hoạ tự dời vào khe giữa hai chữ để tên luôn đọc được, tem tròn, số báo và mã vạch",
+    "Mỗi dòng tít trên bìa là một liên kết kèm số trang, bấm vào là lật tới đúng phần đó",
+    "Các phần là trang đôi có tiêu đề chạy, gáy giữa và số trang; mở ra bằng nhát cắt chéo hồng và đen",
+    "Mục lục, bài trang bìa với con số kết quả, lưới bài ngắn, trang báo chí có lời khen và bài báo cắt dán",
+    "Bìa 4 là trang liên hệ màu hồng với phiếu hẹn viền cắt; giảm chuyển động thì mọi trang hiện sẵn"
+  ]
+}

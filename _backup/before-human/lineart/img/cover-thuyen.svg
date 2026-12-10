@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bìa sách Thuyền giấy đi học: cô bé chèo thuyền giấy bằng cây bút chì">
+  <rect width="300" height="400" fill="#fff"/>
+  <g class="tint" fill="#00B8F0" stroke="none"><path d="M14,312 C40,302 60,322 86,312 C112,302 132,322 158,312 C184,302 204,322 230,312 C256,302 276,322 300,312 V400 H14 Z" opacity=".28"/>
+        <path d="M88,236 L176,236 L196,214 L224,236 H246 L222,276 H104 Z" transform="translate(4,4)" opacity=".9"/></g>
+  <g class="ink" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M84,236 H174 L194,212 L222,236 H246 L222,276 H104 Z" fill="#fff"/>
+        <path d="M174,236 L198,276 M222,236 L198,276 M84,236 L104,276"/>
+        <circle cx="134" cy="194" r="15" fill="#fff"/>
+        <path d="M120,190 C122,174 146,172 150,188 M150,188 c8,-2 12,4 10,10"/>
+        <path d="M128,198 q3,3 6,0 M140,198 q3,3 6,0"/>
+        <path d="M122,236 C118,222 124,210 134,209 C144,210 150,222 148,236"/>
+        <path d="M146,220 L176,206"/>
+        <path d="M191.5,171.9 L123.5,301.9 L116.5,298.1 L184.5,168.1 Z" fill="#fff"/><path d="M184.5,168.1 L193.6,159.4 L191.5,171.9 M126,296 L119,292"/>
+        <path d="M14,306 C40,296 60,316 86,306 C112,296 132,316 158,306 C184,296 204,316 230,306 C256,296 276,316 300,306"/>
+        <path d="M40,336 C56,330 70,342 86,336 M180,344 C196,338 210,350 226,344 M100,368 C116,362 130,374 146,368"/>
+        <path d="M206,368 c10,-10 26,-10 32,0 c-6,10 -22,10 -32,0 z M238,368 l10,-7 v14 z"/>
+        <circle cx="217" cy="366" r="1.5" fill="#111"/>
+        <path d="M60,140 c-10,0 -10,-14 0,-14 c2,-10 18,-12 22,-2 c6,-6 20,-2 20,6 c8,0 8,10 0,10 z"/>
+        <path d="M246,150 v10 M241,155 h10"/></g>
+  <g class="type" fill="#111" font-family="'Shantell Sans','Comic Sans MS','Segoe Print',cursive" font-weight="600"><text x="34" y="58" font-size="32">Thuyền giấy</text><text x="34" y="92" font-size="26">đi học</text><text x="35" y="116" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="11" letter-spacing=".06em" fill="#555">BÚT CHÌ XANH · LỚP 1</text></g>
+  <path d="M14,0 V400" stroke="#111" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><title>Nhân vật game mầm cây trên đảo nổi</title><defs><filter id="pS" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+<feDiffuseLighting in="b" surfaceScale="4" diffuseConstant="1.22" lighting-color="#fff" result="d0"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting>
+<feGaussianBlur in="d0" stdDeviation="1.4" result="d"/>
+<feComposite in="d" in2="SourceAlpha" operator="in" result="di"/>
+<feBlend in="SourceGraphic" in2="di" mode="multiply" result="sh"/>
+<feSpecularLighting in="b" surfaceScale="4" specularConstant="0.3" specularExponent="22" lighting-color="#fff" result="s0"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting>
+<feGaussianBlur in="s0" stdDeviation="2" result="s"/>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/>
+<feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 .22  0 0 0 0 .14  0 0 0 0 .3  0 0 0 0.07 0" result="g"/>
+<feComposite in="g" in2="SourceAlpha" operator="in" result="gi"/>
+<feComposite in="sh" in2="si" operator="arithmetic" k2="1" k3="1" result="l"/>
+<feMerge><feMergeNode in="l"/><feMergeNode in="gi"/></feMerge>
+</filter><filter id="pM" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b"/>
+<feDiffuseLighting in="b" surfaceScale="6" diffuseConstant="1.22" lighting-color="#fff" result="d0"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting>
+<feGaussianBlur in="d0" stdDeviation="1.4" result="d"/>
+<feComposite in="d" in2="SourceAlpha" operator="in" result="di"/>
+<feBlend in="SourceGraphic" in2="di" mode="multiply" result="sh"/>
+<feSpecularLighting in="b" surfaceScale="6" specularConstant="0.3" specularExponent="22" lighting-color="#fff" result="s0"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting>
+<feGaussianBlur in="s0" stdDeviation="2" result="s"/>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/>
+<feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 .22  0 0 0 0 .14  0 0 0 0 .3  0 0 0 0.07 0" result="g"/>
+<feComposite in="g" in2="SourceAlpha" operator="in" result="gi"/>
+<feComposite in="sh" in2="si" operator="arithmetic" k2="1" k3="1" result="l"/>
+<feMerge><feMergeNode in="l"/><feMergeNode in="gi"/></feMerge>
+</filter><filter id="pL" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="18" result="b"/>
+<feDiffuseLighting in="b" surfaceScale="8" diffuseConstant="1.22" lighting-color="#fff" result="d0"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting>
+<feGaussianBlur in="d0" stdDeviation="1.4" result="d"/>
+<feComposite in="d" in2="SourceAlpha" operator="in" result="di"/>
+<feBlend in="SourceGraphic" in2="di" mode="multiply" result="sh"/>
+<feSpecularLighting in="b" surfaceScale="8" specularConstant="0.3" specularExponent="22" lighting-color="#fff" result="s0"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting>
+<feGaussianBlur in="s0" stdDeviation="2" result="s"/>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/>
+<feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 .22  0 0 0 0 .14  0 0 0 0 .3  0 0 0 0.07 0" result="g"/>
+<feComposite in="g" in2="SourceAlpha" operator="in" result="gi"/>
+<feComposite in="sh" in2="si" operator="arithmetic" k2="1" k3="1" result="l"/>
+<feMerge><feMergeNode in="l"/><feMergeNode in="gi"/></feMerge>
+</filter><filter id="pX" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="30" result="b"/>
+<feDiffuseLighting in="b" surfaceScale="10" diffuseConstant="1.22" lighting-color="#fff" result="d0"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting>
+<feGaussianBlur in="d0" stdDeviation="1.4" result="d"/>
+<feComposite in="d" in2="SourceAlpha" operator="in" result="di"/>
+<feBlend in="SourceGraphic" in2="di" mode="multiply" result="sh"/>
+<feSpecularLighting in="b" surfaceScale="10" specularConstant="0.3" specularExponent="22" lighting-color="#fff" result="s0"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting>
+<feGaussianBlur in="s0" stdDeviation="2" result="s"/>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/>
+<feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 .22  0 0 0 0 .14  0 0 0 0 .3  0 0 0 0.07 0" result="g"/>
+<feComposite in="g" in2="SourceAlpha" operator="in" result="gi"/>
+<feComposite in="sh" in2="si" operator="arithmetic" k2="1" k3="1" result="l"/>
+<feMerge><feMergeNode in="l"/><feMergeNode in="gi"/></feMerge>
+</filter><filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur16" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter><filter id="blur4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter><radialGradient id="g_peach" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFD4C9"/><stop offset=".55" stop-color="#FFB4A2"/><stop offset="1" stop-color="#D19390"/></radialGradient><radialGradient id="g_mint" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#C7F0E3"/><stop offset=".55" stop-color="#9EE6CF"/><stop offset="1" stop-color="#8BB7B1"/></radialGradient><radialGradient id="g_violet" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#D6CCFF"/><stop offset=".55" stop-color="#B9A7FF"/><stop offset="1" stop-color="#9F8AD3"/></radialGradient><radialGradient id="g_ink" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#858090"/><stop offset=".55" stop-color="#2D2440"/><stop offset="1" stop-color="#3A2B4A"/></radialGradient><radialGradient id="g_base" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFFAF6"/><stop offset=".55" stop-color="#FFF7F0"/><stop offset="1" stop-color="#D1C3C9"/></radialGradient><radialGradient id="g_skin" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FADECB"/><stop offset=".55" stop-color="#F6C6A6"/><stop offset="1" stop-color="#CBA093"/></radialGradient><radialGradient id="g_hair" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#8D869C"/><stop offset=".55" stop-color="#3A2F55"/><stop offset="1" stop-color="#433359"/></radialGradient><radialGradient id="g_cream" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFF7EF"/><stop offset=".55" stop-color="#FFF1E4"/><stop offset="1" stop-color="#D1BFC0"/></radialGradient><radialGradient id="g_butter" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFE9BB"/><stop offset=".55" stop-color="#FFD98A"/><stop offset="1" stop-color="#D1AE7F"/></radialGradient><radialGradient id="g_red" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#F7B2A9"/><stop offset=".55" stop-color="#F27B6B"/><stop offset="1" stop-color="#C86A69"/></radialGradient><radialGradient id="g_tea" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#F0D4BE"/><stop offset=".55" stop-color="#E5B48F"/><stop offset="1" stop-color="#BE9383"/></radialGradient><radialGradient id="g_white" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFFEFD"/><stop offset=".55" stop-color="#FFFDFB"/><stop offset="1" stop-color="#D1C8D0"/></radialGradient><linearGradient id="bmw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4DCFF"/><stop offset="1" stop-color="#D3C8FF"/></linearGradient><linearGradient id="bmf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DBD2FF"/><stop offset="1" stop-color="#E4DDFF"/></linearGradient><radialGradient id="bmv" cx="50%" cy="45%" r="75%"><stop offset=".55" stop-color="#2D2440" stop-opacity="0"/><stop offset="1" stop-color="#2D2440" stop-opacity=".16"/></radialGradient></defs><rect width="800" height="600" fill="url(#bmw)"/><path d="M0 470 C 240.0 446 560.0 446 800 470 V600 H0Z" fill="url(#bmf)"/><ellipse cx="400" cy="520" rx="120" ry="14" fill="#5B3E63" opacity="0.22" filter="url(#blur16)"/><path d="M230 360 C260 352 540 352 570 360 C560 430 470 476 400 480 C330 476 240 430 230 360Z" fill="#D9997E" filter="url(#pL)"/><ellipse cx="400" cy="360" rx="176" ry="40" fill="url(#g_mint)" filter="url(#pM)"/><path d="M300 420 C310 440 330 450 350 452" stroke="#B97A62" stroke-width="6" stroke-linecap="round" fill="none" opacity=".6"/><ellipse cx="400" cy="366" rx="70" ry="12" fill="#5B3E63" opacity="0.3" filter="url(#blur4)"/><path d="M340 360 C328 290 350 220 400 220 C450 220 472 290 460 360 C440 372 360 372 340 360Z" fill="url(#g_mint)" filter="url(#pL)"/><path d="M400 222 C398 196 400 180 404 168" stroke="#6CC7AB" stroke-width="9" stroke-linecap="round" fill="none"/><path d="M404 170 C380 140 344 142 330 160 C352 180 384 182 404 170Z" fill="#7BD6B9" filter="url(#pS)"/><path d="M404 170 C424 132 466 128 482 146 C462 172 428 180 404 170Z" fill="#7BD6B9" filter="url(#pS)"/><ellipse cx="380" cy="290" rx="9" ry="12" fill="#2D2440"/><circle cx="377.3" cy="285.44" r="3.42" fill="#fff"/><ellipse cx="420" cy="290" rx="9" ry="12" fill="#2D2440"/><circle cx="417.3" cy="285.44" r="3.42" fill="#fff"/><ellipse cx="364" cy="312" rx="12" ry="7" fill="#FF8E80" opacity="0.55" filter="url(#blur4)"/><ellipse cx="436" cy="312" rx="12" ry="7" fill="#FF8E80" opacity="0.55" filter="url(#blur4)"/><path d="M392 312 C396 320 404 320 408 312" stroke="#2D2440" stroke-width="5" stroke-linecap="round" fill="none"/><rect x="512" y="330" width="14" height="24" rx="7" fill="#FFF1E4" filter="url(#pS)"/><path d="M500 336 C500 312 538 312 538 336Z" fill="url(#g_red)" filter="url(#pS)"/><circle cx="272" cy="346" r="14" fill="url(#g_peach)" filter="url(#pS)"/><circle cx="292" cy="352" r="9" fill="url(#g_violet)" filter="url(#pS)"/><rect width="800" height="600" fill="url(#bmv)"/></svg>

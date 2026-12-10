@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Tranh minh hoạ hồ bơi sân thượng khách sạn dưới mưa nhìn từ trên cao">
+  <defs>
+    <clipPath id="pool"><rect x="150" y="70" width="330" height="200" rx="4"/></clipPath>
+  </defs>
+  <rect width="600" height="400" fill="#E9E1CF"/>
+  <g fill="#DCD2BC"><rect x="0" y="0" width="600" height="400"/></g>
+  <g stroke="#E9E1CF" stroke-width="3">
+    <path d="M0 40h600M0 80h600M0 120h600M0 160h600M0 200h600M0 240h600M0 280h600M0 320h600M0 360h600"/>
+    <path d="M40 0v400M80 0v400M120 0v400M160 0v400M200 0v400M240 0v400M280 0v400M320 0v400M360 0v400M400 0v400M440 0v400M480 0v400M520 0v400M560 0v400"/>
+  </g>
+  <rect x="138" y="58" width="354" height="224" fill="#F4EFE3"/>
+  <rect x="150" y="70" width="330" height="200" fill="#1F6E6A"/>
+  <g clip-path="url(#pool)" fill="none" stroke="#3E9C93" stroke-width="3" stroke-linecap="round">
+    <path d="M150 110q30-14 60 0t60 0 60 0 60 0 60 0 60 0"/>
+    <path d="M150 160q30-14 60 0t60 0 60 0 60 0 60 0 60 0"/>
+    <path d="M150 210q30-14 60 0t60 0 60 0 60 0 60 0 60 0"/>
+    <path d="M150 255q30-14 60 0t60 0 60 0 60 0 60 0 60 0"/>
+  </g>
+  <g fill="none" stroke="#F4EFE3" stroke-width="2" opacity=".8">
+    <circle cx="230" cy="130" r="8"/><circle cx="230" cy="130" r="18" opacity=".5"/>
+    <circle cx="380" cy="200" r="7"/><circle cx="380" cy="200" r="16" opacity=".5"/>
+    <circle cx="320" cy="100" r="5"/><circle cx="420" cy="120" r="6"/><circle cx="200" cy="230" r="6"/>
+  </g>
+  <!-- loungers -->
+  <g fill="#13294B">
+    <rect x="40" y="90" width="70" height="26" rx="4"/><rect x="40" y="140" width="70" height="26" rx="4"/><rect x="40" y="190" width="70" height="26" rx="4"/>
+    <rect x="520" y="300" width="26" height="70" rx="4"/><rect x="560" y="300" width="26" height="70" rx="4"/>
+  </g>
+  <g fill="#FF5B1F"><rect x="40" y="90" width="20" height="26" rx="4"/><rect x="40" y="140" width="20" height="26" rx="4"/><rect x="40" y="190" width="20" height="26" rx="4"/><rect x="520" y="300" width="26" height="20" rx="4"/><rect x="560" y="300" width="26" height="20" rx="4"/></g>
+  <!-- umbrellas -->
+  <g>
+    <circle cx="90" cy="300" r="56" fill="#FF5B1F"/>
+    <path d="M90 244v112M34 300h112M50 260l80 80M130 260l-80 80" stroke="#E9E1CF" stroke-width="3"/>
+    <circle cx="90" cy="300" r="7" fill="#13294B"/>
+    <circle cx="300" cy="340" r="44" fill="#F2B544"/>
+    <path d="M300 296v88M256 340h88M269 309l62 62M331 309l-62 62" stroke="#E9E1CF" stroke-width="3"/>
+    <circle cx="300" cy="340" r="6" fill="#13294B"/>
+  </g>
+  <!-- palm shadow -->
+  <g fill="#13294B" opacity=".18">
+    <path d="M540 60c-30 10-50 30-60 60 20-20 40-30 60-30-10 20-12 40-6 60 8-24 20-40 34-50 4 20 16 36 30 44-6-24-8-44 2-60z"/>
+  </g>
+  <!-- rain -->
+  <g stroke="#13294B" stroke-width="2.4" stroke-linecap="round" opacity=".55">
+    <path d="M20 20l-10 26M120 30l-10 26M220 10l-10 26M330 34l-10 26M440 14l-10 26M560 30l-10 26M70 120l-10 26M190 300l-10 26M260 190l-10 26M360 260l-10 26M450 200l-10 26M510 120l-10 26M590 220l-10 26M150 370l-10 26M400 350l-10 26M30 240l-10 26M470 340l-10 26M300 120l-10 26"/>
+  </g>
+</svg>

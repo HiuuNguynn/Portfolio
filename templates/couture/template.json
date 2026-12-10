@@ -1,0 +1,27 @@
+{
+  "name": "couture",
+  "title": "Thời trang vị lai",
+  "persona": "Nhà thiết kế thời trang",
+  "tags": [
+    "fashion",
+    "creative"
+  ],
+  "collection": "night",
+  "description": "Nền đen biên tập với một khối tím lilac: ảnh áo dài thật tô duotone đen–lilac, tên mảnh như sợi chỉ luồn ra sau người mẫu, lookbook là cuộn phim dọc, mẫu vải chụp cận và đường băng show diễn.",
+  "palette": [
+    "#0A0A0A",
+    "#EDE6DA",
+    "#C7B6FF",
+    "#8E8E93"
+  ],
+  "fonts": [
+    "Arima",
+    "Athiti"
+  ],
+  "features": [
+    "Ảnh bìa duotone, tên luồn sau người mẫu",
+    "Lookbook cuộn phim dọc bằng ảnh thật",
+    "Mẫu vải chụp cận, rê chuột xem màu thật",
+    "Đường băng show diễn phát sáng"
+  ]
+}

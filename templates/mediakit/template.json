@@ -1,0 +1,28 @@
+{
+  "name": "mediakit",
+  "title": "Media kit creator",
+  "persona": "TikTok creator, KOL, influencer",
+  "tags": [
+    "media",
+    "marketing"
+  ],
+  "collection": "web",
+  "description": "Media kit hồng tím cho creator làm đẹp: số follower khổng lồ dựng bằng chữ cạnh khung điện thoại chiếu ảnh thật như một clip TikTok, bìa hợp tác là ảnh sản phẩm thật, biểu đồ khán giả và bảng giá ba gói.",
+  "palette": [
+    "#F9D8EE",
+    "#1A1033",
+    "#6D28D9",
+    "#A21CAF",
+    "#FF8FD8"
+  ],
+  "fonts": [
+    "Unbounded",
+    "Onest"
+  ],
+  "features": [
+    "Hero số follower cỡ lớn cạnh khung điện thoại chạy ảnh thật",
+    "Ảnh chân dung và ảnh sản phẩm thật, có chú thích",
+    "Biểu đồ khán giả tự vẽ",
+    "Bảng giá ba gói hợp tác"
+  ]
+}

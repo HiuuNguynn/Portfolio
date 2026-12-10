@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Poster menu mùa Gió"><title>Poster menu mùa Gió</title><defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4" cy="4" r="1.8" fill="#1A1714"/></pattern><pattern id="g" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)"><circle cx="4.5" cy="4.5" r="2.4" fill="#00A95C"/></pattern><pattern id="p" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.6" fill="#F7F3EA"/></pattern></defs>
+<rect width="800" height="600" fill="#D8C3A0"/>
+<rect x="0" y="0" width="800" height="600" fill="url(#d)" opacity=".08"/>
+<g transform="rotate(-3 400 300)"><rect x="150" y="40" width="500" height="540" fill="#F7F3EA"/>
+<circle cx="408" cy="236" r="150" fill="#00A95C"/><circle cx="408" cy="236" r="150" fill="url(#d)" opacity=".25"/>
+<g transform="translate(6 4)" fill="none" stroke="#1A1714" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M330,214 L486,214 C486,286 456,326 408,326 C360,326 330,286 330,214 Z"/><path d="M484,232 C522,228 524,284 478,280"/><path d="M300,334 C340,350 476,350 516,334"/><path d="M370,190 q-12,-22 0,-40 q12,-18 0,-38 M408,186 q-12,-22 0,-40 q12,-18 0,-38 M446,190 q-12,-22 0,-40 q12,-18 0,-38"/></g>
+<path d="M330,214 L486,214 C486,286 456,326 408,326 C360,326 330,286 330,214 Z" fill="#F7F3EA"/><path d="M338,258 C366,268 450,268 478,258 L470,276 C444,286 372,286 346,276 Z" fill="#00A95C"/><path d="M330,214 C330,202 486,202 486,214 C486,226 330,226 330,214 Z" fill="#8B5E34"/><path d="M408,206 C398,208 398,216 408,220 C418,216 418,208 408,206 Z" fill="#F7F3EA"/>
+<text x="400" y="440" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" fill="#1A1714" letter-spacing="4">MÙA GIÓ</text>
+<g fill="#1A1714"><rect x="210" y="470" width="150" height="10"/><rect x="440" y="470" width="150" height="10"/><rect x="210" y="494" width="110" height="8" opacity=".6"/><rect x="440" y="494" width="120" height="8" opacity=".6"/><rect x="210" y="528" width="140" height="10"/><rect x="440" y="528" width="96" height="10"/></g>
+<g fill="#00A95C"><circle cx="390" cy="476" r="9"/><circle cx="390" cy="533" r="9"/></g></g>
+<g transform="rotate(8 120 90)"><rect x="70" y="70" width="120" height="34" fill="#F7F3EA" opacity=".75"/></g>
+<g transform="rotate(-10 690 540)"><rect x="630" y="524" width="130" height="34" fill="#F7F3EA" opacity=".75"/></g>
+</svg>

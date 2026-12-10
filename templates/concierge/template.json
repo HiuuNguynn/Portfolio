@@ -1,0 +1,28 @@
+{
+  "name": "concierge",
+  "collection": "soft",
+  "scroll": "stack",
+  "title": "Quầy lễ tân",
+  "persona": "Lễ tân, guest relations",
+  "tags": [
+    "business"
+  ],
+  "description": "Nền xanh đá phiến, chữ bơ vàng và điểm đào, ảnh thật màu ấm: lời chào chữ thật lớn đổi ngôn ngữ mỗi lần bấm chuông quầy, chân dung đóng khung nhỏ, dải ảnh quầy lễ tân ngang trang, sổ đăng ký kinh nghiệm, thẻ phòng lật được và các tờ hồ sơ xếp chồng khi cuộn.",
+  "palette": [
+    "#2E4057",
+    "#F7E1A1",
+    "#E8B4A0",
+    "#FBF6F0"
+  ],
+  "fonts": [
+    "Fahkwang",
+    "Open Sans",
+    "Oooh Baby"
+  ],
+  "features": [
+    "Lời chào chữ lớn đổi 5 thứ tiếng khi bấm chuông",
+    "Ảnh thật: chân dung, quầy lễ tân, Sơn Trà",
+    "Thẻ phòng lật hai mặt",
+    "Lịch ca đánh dấu hôm nay"
+  ]
+}

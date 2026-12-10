@@ -1,0 +1,26 @@
+{
+  "name": "bloom",
+  "title": "Tiệm hoa theo mùa",
+  "persona": "Florist, cắm hoa nghệ thuật",
+  "tags": [
+    "creative"
+  ],
+  "collection": "web",
+  "description": "Nền kem, xanh lá và hồng mẫu đơn: khách tự bó một bó hoa ngay ở hero, xem lịch mùa hoa từng tháng và các tác phẩm cắm hoa.",
+  "palette": [
+    "#FFF8F0",
+    "#3E7B4F",
+    "#F4A6B8",
+    "#2A2420"
+  ],
+  "fonts": [
+    "Faustina",
+    "Lexend Deca"
+  ],
+  "features": [
+    "Tự bó hoa, cộng giá",
+    "Lịch mùa hoa theo tháng",
+    "Thẻ tác phẩm kèm bảng màu",
+    "Bảng giá dịch vụ"
+  ]
+}

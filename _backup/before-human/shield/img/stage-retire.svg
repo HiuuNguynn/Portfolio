@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4DE"/><stop offset=".7" stop-color="#FCDFA8"/><stop offset="1" stop-color="#F7CF8A"/></linearGradient>
+    <clipPath id="c"><rect width="320" height="220" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="320" height="220" fill="url(#sky)"/>
+    <circle cx="208" cy="128" r="46" fill="#E8A93B" opacity=".9"/>
+    <circle cx="208" cy="128" r="64" fill="#E8A93B" opacity=".18"/>
+    <path d="M0 140c60-24 120-28 180-10s100 14 140 0v80H0z" fill="#9CC2A8"/>
+    <path d="M0 168c70-20 150-22 220-6s80 8 100 2v56H0z" fill="#5F9A78"/>
+    <path d="M0 196c80-12 180-12 320-4v28H0z" fill="#2F6B4F"/>
+    <!-- tree -->
+    <rect x="58" y="96" width="10" height="72" rx="4" fill="#7A5A2E"/>
+    <circle cx="63" cy="84" r="34" fill="#3F8463"/>
+    <circle cx="44" cy="98" r="20" fill="#2F6B4F"/>
+    <circle cx="84" cy="96" r="22" fill="#4F9472"/>
+    <!-- bench -->
+    <g fill="#7A5A2E">
+      <rect x="112" y="150" width="84" height="7" rx="3"/>
+      <rect x="112" y="136" width="84" height="6" rx="3"/>
+      <rect x="118" y="157" width="6" height="18" rx="2"/>
+      <rect x="184" y="157" width="6" height="18" rx="2"/>
+    </g>
+    <!-- teapot + cups -->
+    <g transform="translate(140 130)">
+      <path d="M0 18c0-10 6-16 14-16s14 6 14 16z" fill="#FFFDF8"/>
+      <path d="M28 10q8-2 8 6" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="round"/>
+      <rect x="10" y="-2" width="8" height="5" rx="2" fill="#E8A93B"/>
+    </g>
+    <g fill="#FFFDF8"><rect x="174" y="140" width="10" height="9" rx="2"/></g>
+    <g fill="none" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M154 122q-4-6 0-12M179 134q-3-4 0-8"/></g>
+    <!-- birds -->
+    <g fill="none" stroke="#7A5A2E" stroke-width="2.2" stroke-linecap="round"><path d="M240 50q6-6 12 0q6-6 12 0M270 70q4-4 8 0q4-4 8 0"/></g>
+  </g>
+</svg>

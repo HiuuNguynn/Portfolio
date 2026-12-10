@@ -1,0 +1,34 @@
+{
+  "name": "adsglass",
+  "collection": "night",
+  "title": "Phễu quảng cáo",
+  "persona": "Performance marketer, chạy ads",
+  "tags": [
+    "marketing"
+  ],
+  "description": "Nền tối, chữ xanh chanh: con số ROAS khổng lồ nhảy trực tiếp, phễu kính tự rót đầy khi cuộn, chiến dịch là thẻ dashboard có sparkline.",
+  "palette": [
+    "#101014",
+    "#F5F5F7",
+    "#B6FF3B",
+    "#1E1F26"
+  ],
+  "fonts": [
+    "Chivo",
+    "Roboto Mono"
+  ],
+  "features": [
+    "Phễu kính tự đầy khi cuộn",
+    "Con số ROAS nhảy trực tiếp",
+    "Thẻ chiến dịch kèm sparkline",
+    "Lọc chiến dịch theo kênh"
+  ],
+  "persona_long": "Performance marketer, media buyer, chuyên viên chạy quảng cáo TikTok, Meta, Google hay sàn thương mại điện tử muốn khách thấy ngay họ mang về bao nhiêu tiền cho mỗi đồng ngân sách",
+  "features_long": [
+    "Đầu trang là con số ROAS khổng lồ cuộn như đồng hồ đếm, cạnh đó doanh thu, chi tiêu, đơn mới tự nhảy như bảng điều khiển đang chạy",
+    "Chân dung minh hoạ nằm trong thẻ \"quảng cáo được tài trợ\", kèm nhãn CTR, CPA nổi hai bên và dải tên thương hiệu đã chạy",
+    "Phễu Nhận biết, Quan tâm, Chuyển đổi được ghim khi cuộn: ba ngăn kính lần lượt rót đầy chất lỏng xanh chanh, số liệu từng tầng đếm lên theo",
+    "Sáu chiến dịch là thẻ dashboard có trạng thái đang chạy, mẫu quảng cáo minh hoạ, ba ô KPI, sparkline và kết quả nổi bật, lọc theo kênh",
+    "Kinh nghiệm dạng bảng tài khoản, lời khách hàng, khối liên hệ xanh chanh có nút chép email"
+  ]
+}

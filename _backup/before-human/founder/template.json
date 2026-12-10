@@ -1,0 +1,34 @@
+{
+  "name": "founder",
+  "collection": "night",
+  "title": "Bảng ô khởi nghiệp",
+  "persona": "Founder, CEO khởi nghiệp",
+  "tags": [
+    "business"
+  ],
+  "description": "Bảng ô tối toàn ô đang chạy: đồng hồ giờ địa phương, sản phẩm đang xây, số người học, đội ngũ và báo chí; viền ô sáng theo con trỏ.",
+  "palette": [
+    "#141414",
+    "#FFFFFF",
+    "#7CF5C8",
+    "#222222"
+  ],
+  "fonts": [
+    "Bai Jamjuree",
+    "Reddit Mono"
+  ],
+  "features": [
+    "Viền ô sáng theo con trỏ",
+    "Đồng hồ giờ làm việc sống",
+    "Log sản phẩm tự gõ",
+    "Dòng thời gian cột mốc"
+  ],
+  "persona_long": "Nhà sáng lập, CEO hay đồng sáng lập startup muốn nhà đầu tư, báo chí và ứng viên thấy ngay công ty đang sống: sản phẩm đang xây gì, đội bao nhiêu người, đã đi qua những cột mốc nào",
+  "features_long": [
+    "Đầu trang là một bảng ô tối kín màn hình: giới thiệu, chân dung minh hoạ, đồng hồ giờ địa phương chạy từng giây kèm thanh 24 giờ và trạng thái đang làm hay đang nghỉ",
+    "Ô sản phẩm có chip đang xây, thanh tiến độ và dòng log tự gõ lần lượt các tính năng đang làm; ô số liệu sống nhảy số kèm đường sparkline",
+    "Ô đội ngũ với chân dung chữ cái đầu và số vị trí đang tuyển, ô báo chí xoay vòng trích dẫn, dải nhà đầu tư chạy ngang",
+    "Viền mọi ô sáng màu bạc hà về phía con trỏ; trên điện thoại ánh sáng tự trôi chậm qua các ô",
+    "Dòng thời gian cột mốc vẽ dần, cột mốc hiện tại nhấp nháy; thẻ sản phẩm có ảnh giao diện, kết quả và chip đang xây; khối liên hệ có nút chép email"
+  ]
+}

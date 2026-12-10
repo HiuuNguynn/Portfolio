@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" role="img" aria-label="Chân dung luật sư">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C7D1D8"/>
+      <stop offset="1" stop-color="#A9B6BF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".55">
+      <stop offset="0" stop-color="#E4E9EC" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#E4E9EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#36404A"/>
+      <stop offset="1" stop-color="#242B32"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DDAE8E"/>
+      <stop offset=".55" stop-color="#E6BB9B"/>
+      <stop offset="1" stop-color="#D3A182"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <rect width="300" height="400" fill="url(#glow)"/>
+
+  <!-- shoulders / suit -->
+  <path d="M8 400 C14 352 40 326 92 312 L126 300 L174 300 L208 312 C260 326 286 352 292 400 Z" fill="url(#suit)"/>
+  <!-- shirt -->
+  <path d="M122 298 L150 372 L178 298 Z" fill="#F2F2EF"/>
+  <path d="M150 372 L136 330 L150 318 L164 330 Z" fill="#E1E2DF"/>
+  <!-- tie -->
+  <path d="M141 314 L159 314 L163 328 L150 338 L137 328 Z" fill="#6E1C27"/>
+  <path d="M138 336 L150 338 L162 336 L170 398 L150 400 L130 398 Z" fill="#7A1F2B"/>
+  <path d="M140 352 L160 344 M136 372 L164 360 M133 392 L166 378" stroke="#5E1720" stroke-width="2" opacity=".55"/>
+  <!-- lapels -->
+  <path d="M120 298 L96 310 L112 340 L104 352 L146 400 L150 384 Z" fill="#1E252C"/>
+  <path d="M180 298 L204 310 L188 340 L196 352 L154 400 L150 384 Z" fill="#1E252C"/>
+  <path d="M112 340 L104 352" stroke="#46505A" stroke-width="1.5"/>
+  <path d="M188 340 L196 352" stroke="#46505A" stroke-width="1.5"/>
+  <!-- pocket square -->
+  <path d="M206 356 L232 350 L234 358 L208 364 Z" fill="#E9E7E1"/>
+
+  <!-- neck -->
+  <path d="M126 236 L174 236 L178 300 L150 322 L122 300 Z" fill="#CF9C7D"/>
+  <path d="M126 262 C140 276 160 276 174 262 L176 284 C162 292 138 292 124 284 Z" fill="#BE8B6D" opacity=".7"/>
+
+  <!-- ears -->
+  <ellipse cx="98" cy="196" rx="9" ry="16" fill="#D7A585"/>
+  <ellipse cx="202" cy="196" rx="9" ry="16" fill="#CD9A7B"/>
+  <!-- head -->
+  <path d="M98 178 C98 128 124 112 150 112 C176 112 202 128 202 178 C202 222 186 254 150 262 C114 254 98 222 98 178 Z" fill="url(#skin)"/>
+  <path d="M112 226 C124 250 140 258 150 260 C160 258 176 250 188 226 C178 246 164 252 150 253 C136 252 122 246 112 226 Z" fill="#C9977A" opacity=".55"/>
+
+  <!-- hair -->
+  <path d="M95 192 C88 140 110 106 152 104 C194 102 214 136 205 192 C202 168 198 156 192 146 C176 154 150 152 132 144 C122 150 112 152 106 150 C100 162 98 176 95 192 Z" fill="#1D2125"/>
+  <path d="M132 144 C140 128 160 118 186 122" stroke="#3A4047" stroke-width="2" fill="none" opacity=".8"/>
+  <path d="M100 168 C100 154 104 146 110 142" stroke="#2C3137" stroke-width="3" fill="none"/>
+
+  <!-- brows -->
+  <path d="M116 168 C124 162 134 162 142 166" stroke="#22262A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M158 166 C166 162 176 162 184 168" stroke="#22262A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- eyes -->
+  <ellipse cx="129" cy="184" rx="5.2" ry="3.6" fill="#2A2420"/>
+  <ellipse cx="171" cy="184" rx="5.2" ry="3.6" fill="#2A2420"/>
+  <!-- glasses -->
+  <rect x="110" y="172" width="36" height="25" rx="8" fill="#FFFFFF" fill-opacity=".08" stroke="#2B2F33" stroke-width="2.6"/>
+  <rect x="154" y="172" width="36" height="25" rx="8" fill="#FFFFFF" fill-opacity=".08" stroke="#2B2F33" stroke-width="2.6"/>
+  <path d="M146 182 C148 179 152 179 154 182" stroke="#2B2F33" stroke-width="2.4" fill="none"/>
+  <path d="M110 180 L100 184 M190 180 L200 184" stroke="#2B2F33" stroke-width="2.4"/>
+  <!-- nose -->
+  <path d="M150 190 C148 202 144 210 142 214 C146 218 154 218 158 214" stroke="#B9846A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M134 232 C142 238 158 238 166 232" stroke="#9E5B4A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M138 240 C146 243 154 243 162 240" stroke="#C48F74" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+
+  <!-- lapel pin: bar association, brass -->
+  <circle cx="113" cy="334" r="4" fill="#B0904F" stroke="#7E6431" stroke-width="1"/>
+</svg>

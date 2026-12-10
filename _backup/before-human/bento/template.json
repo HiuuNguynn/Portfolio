@@ -1,0 +1,24 @@
+{
+  "name": "bento",
+  "collection": "web",
+  "title": "Bảng ô sinh viên",
+  "persona": "Sinh viên, ứng viên thực tập",
+  "tags": ["student", "business"],
+  "description": "Cả trang là một bảng ô: chân dung, GPA, ngoại ngữ, thực tập, dự án và lịch tuần. Bấm ô nào, ô đó mở rộng tại chỗ.",
+  "palette": ["#F7F5F0", "#1D1B22", "#FF5A36", "#CBB8FF"],
+  "fonts": ["Geologica"],
+  "features": [
+    "Ô mở rộng tại chỗ",
+    "Lịch tuần khoe buổi rảnh",
+    "GPA và ngoại ngữ nổi bật",
+    "Điện thoại xếp ô có chủ đích"
+  ],
+  "persona_long": "Sinh viên năm cuối hoặc mới ra trường đang tìm thực tập, muốn nhà tuyển dụng nhìn một màn hình là thấy GPA, ngoại ngữ, kinh nghiệm và thời gian đi làm được",
+  "features_long": [
+    "Toàn trang là một lưới bento: giới thiệu, chân dung minh hoạ, GPA, ngoại ngữ, về mình, dự án, kỹ năng, thực tập, lịch tuần, hoạt động và liên hệ",
+    "Bấm một ô để nó giãn ra cả hàng bằng hiệu ứng FLIP và hiện chi tiết; Esc hoặc nút đóng thu gọn lại, các ô khác trượt về chỗ",
+    "Lịch tuần tự tính số ngày rảnh mỗi tuần và tô màu buổi học, buổi CLB, buổi có thể đi làm",
+    "Menu trên cùng mở thẳng ô tương ứng và giữ link chia sẻ được (#lich-tuan, #du-an…)",
+    "Trên điện thoại các ô xếp lại theo thứ tự nhà tuyển dụng cần đọc: tên, GPA, ngoại ngữ, kinh nghiệm, dự án, lịch rảnh"
+  ]
+}

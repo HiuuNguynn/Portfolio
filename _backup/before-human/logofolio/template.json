@@ -1,0 +1,16 @@
+{
+  "name": "logofolio",
+  "title": "Lưới logo",
+  "persona": "Thiết kế logo, nhận diện",
+  "tags": ["design"],
+  "collection": "web",
+  "description": "Lưới đen trắng nghiêm ngặt, mỗi ô một logo kèm năm và khách hàng; rê chuột hiện lưới dựng hình đỏ tín hiệu và câu chuyện thương hiệu.",
+  "palette": ["#FAFAF7", "#0E0E0E", "#FF3B1F", "#F1F1EC"],
+  "fonts": ["Asap", "Noto Sans Mono"],
+  "features": [
+    "Lưới logo đen trắng",
+    "Rê chuột hiện lưới dựng hình",
+    "Công tắc bật lưới toàn bộ",
+    "Hồ sơ âm bản, dương bản"
+  ]
+}

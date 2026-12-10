@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Minh hoạ lớp tập huấn sơ cứu cho cô giáo mầm non">
+  <rect width="640" height="400" fill="#E4F5EF"/>
+  <rect y="292" width="640" height="108" fill="#CDE9DF"/>
+  <!-- bunting -->
+  <path d="M0 26 Q160 60 320 30 T640 30" fill="none" stroke="#9FD8C6" stroke-width="2"/>
+  <g fill="#FFB4A6"><path d="M40 36 l20 4 -12 18z"/><path d="M150 50 l20 0 -10 20z"/><path d="M262 42 l20 -4 -6 20z"/><path d="M380 30 l20 2 -8 20z"/><path d="M500 38 l20 -2 -10 20z"/><path d="M600 32 l20 0 -10 18z"/></g>
+  <g fill="#9FD8C6"><path d="M95 46 l20 2 -10 20z"/><path d="M206 50 l20 -2 -8 20z"/><path d="M322 34 l20 0 -10 20z"/><path d="M440 32 l20 2 -10 20z"/><path d="M552 36 l20 0 -10 20z"/></g>
+  <!-- board -->
+  <rect x="150" y="78" width="340" height="190" rx="14" fill="#FFFFFF" stroke="#2B8A80" stroke-width="6"/>
+  <rect x="170" y="98" width="300" height="150" rx="6" fill="#F7FBF9"/>
+  <!-- heart w/ hands on board -->
+  <g transform="translate(250 172)">
+    <path d="M0 26 C-40 0 -44 -26 -22 -34 C-10 -38 -2 -30 0 -22 C2 -30 10 -38 22 -34 C44 -26 40 0 0 26Z" fill="#FF7A63"/>
+    <path d="M-30 -2 h14 l6 -12 8 24 6 -12 h26" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- steps on board -->
+  <g>
+    <circle cx="336" cy="128" r="12" fill="#1A7F74"/><rect x="356" y="122" width="92" height="12" rx="6" fill="#BFE3D6"/>
+    <circle cx="336" cy="170" r="12" fill="#1A7F74"/><rect x="356" y="164" width="76" height="12" rx="6" fill="#BFE3D6"/>
+    <circle cx="336" cy="212" r="12" fill="#FF7A63"/><rect x="356" y="206" width="84" height="12" rx="6" fill="#FFD3CA"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M331 128 l4 4 6 -8"/><path d="M331 170 l4 4 6 -8"/>
+  </g>
+  <!-- instructor -->
+  <g transform="translate(540 200)">
+    <path d="M-44 200 C-44 130 -30 96 0 92 C30 96 44 130 44 200Z" fill="#FFFFFF" stroke="#D3E2DD" stroke-width="3"/>
+    <path d="M-12 94 L0 128 L12 94Z" fill="#2B8A80"/>
+    <rect x="-8" y="70" width="16" height="26" fill="#EDBE9B"/>
+    <ellipse cx="0" cy="52" rx="26" ry="30" fill="#F3CAA8"/>
+    <path d="M-28 52 C-32 18 -10 10 4 12 C24 14 32 32 28 52 C22 38 10 30 -6 28 C-14 40 -20 46 -28 52Z" fill="#2B2431"/>
+    <path d="M-28 48 C-30 70 -26 82 -18 92 L-12 90 C-18 78 -20 64 -20 52Z" fill="#2B2431"/>
+    <path d="M-10 58 q4 -3 8 0" fill="none" stroke="#2B2431" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M8 58 q4 -3 8 0" fill="none" stroke="#2B2431" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-2 70 q6 5 12 0" fill="none" stroke="#B85F4D" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- pointing arm -->
+    <path d="M-30 110 C-60 104 -76 92 -86 80" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-30 110 C-60 104 -76 92 -86 80" fill="none" stroke="#D3E2DD" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+    <circle cx="-90" cy="76" r="8" fill="#EDBE9B"/>
+  </g>
+  <!-- table with baby mannequin -->
+  <rect x="96" y="300" width="300" height="16" rx="6" fill="#2B8A80"/>
+  <rect x="116" y="316" width="10" height="60" fill="#1E6F67"/><rect x="366" y="316" width="10" height="60" fill="#1E6F67"/>
+  <g transform="translate(206 282) scale(1.1)">
+    <ellipse cx="0" cy="0" rx="62" ry="17" fill="#F7E3D3"/>
+    <circle cx="-62" cy="-6" r="20" fill="#F7E3D3"/>
+    <circle cx="-68" cy="-10" r="2.2" fill="#9A7B6A"/><circle cx="-58" cy="-10" r="2.2" fill="#9A7B6A"/>
+    <path d="M-20 -14 l10 8 m0 -8 l-10 8" stroke="#FF7A63" stroke-width="3" stroke-linecap="round"/>
+    <rect x="30" y="-8" width="40" height="16" rx="8" fill="#F7E3D3"/>
+  </g>
+  <!-- first-aid kit -->
+  <g transform="translate(340 262)">
+    <rect x="-34" y="-12" width="68" height="50" rx="8" fill="#FFFFFF" stroke="#D2513D" stroke-width="4"/>
+    <path d="M-12 -12 v-8 h24 v8" fill="none" stroke="#D2513D" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="-5" y="0" width="10" height="26" rx="2" fill="#FF7A63"/><rect x="-13" y="8" width="26" height="10" rx="2" fill="#FF7A63"/>
+  </g>
+  <!-- audience heads (backs) -->
+  <g>
+    <circle cx="60" cy="372" r="34" fill="#2B2431"/><path d="M20 400 C24 380 96 380 100 400Z" fill="#FF9C8A"/>
+    <circle cx="170" cy="384" r="32" fill="#4A3F52"/><path d="M130 400 C134 394 206 394 210 400Z" fill="#9FD8C6"/>
+    <circle cx="430" cy="380" r="34" fill="#2B2431"/><path d="M390 400 C394 392 466 392 470 400Z" fill="#FFD58A"/>
+    <rect x="404" y="350" width="22" height="8" rx="4" transform="rotate(-20 415 354)" fill="#FF9C8A"/>
+  </g>
+</svg>

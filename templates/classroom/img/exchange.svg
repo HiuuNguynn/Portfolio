@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Thư tay, bưu thiếp và buổi gọi video giao lưu, minh hoạ hư cấu -->
+  <rect width="800" height="500" fill="#DCEBFA"/>
+  <circle cx="80" cy="80" r="60" fill="#CBE0F6"/>
+  <!-- video call window -->
+  <g transform="rotate(-3 300 230)">
+    <rect x="70" y="70" width="400" height="290" rx="18" fill="#24372F"/>
+    <rect x="84" y="100" width="182" height="116" rx="10" fill="#FFF1B8"/>
+    <rect x="274" y="100" width="182" height="116" rx="10" fill="#DDEFE4"/>
+    <rect x="84" y="224" width="182" height="116" rx="10" fill="#FFDCE3"/>
+    <rect x="274" y="224" width="182" height="116" rx="10" fill="#FFFFFF"/>
+    <circle cx="96" cy="85" r="5" fill="#D9473A"/><circle cx="112" cy="85" r="5" fill="#F2C230"/><circle cx="128" cy="85" r="5" fill="#7FC29B"/>
+    <!-- faces -->
+    <g>
+      <path d="M140 216c0-26 14-38 35-38s35 12 35 38z" fill="#2F5B49"/>
+      <circle cx="175" cy="158" r="24" fill="#F6CBA6"/><path d="M151 156c0-20 10-30 24-30s24 10 24 26c-14 0-30-6-38-14-2 8-6 14-10 18z" fill="#2A1D1A"/>
+      <circle cx="167" cy="160" r="3" fill="#2A1D1A"/><circle cx="183" cy="160" r="3" fill="#2A1D1A"/><path d="M168 170c4 4 10 4 14 0" stroke="#B5533F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g>
+      <path d="M330 216c0-26 14-38 35-38s35 12 35 38z" fill="#D9473A"/>
+      <circle cx="365" cy="158" r="24" fill="#F2C9A4"/><path d="M341 160c-2-22 8-34 24-34s26 12 24 34c-4-10-8-16-12-18-10 6-24 8-36 18z" fill="#3A2823"/>
+      <circle cx="357" cy="161" r="3" fill="#2A1D1A"/><circle cx="373" cy="161" r="3" fill="#2A1D1A"/><path d="M358 171c4 4 10 4 14 0" stroke="#B5533F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g>
+      <path d="M140 340c0-26 14-38 35-38s35 12 35 38z" fill="#6FA3D8"/>
+      <circle cx="175" cy="282" r="24" fill="#E9B98F"/><path d="M151 280c0-18 10-28 24-28s24 10 24 28c-6-6-16-10-24-10s-18 4-24 10z" fill="#24181A"/>
+      <circle cx="167" cy="284" r="3" fill="#2A1D1A"/><circle cx="183" cy="284" r="3" fill="#2A1D1A"/><path d="M166 293c5 6 13 6 18 0z" fill="#fff" stroke="#B5533F" stroke-width="2"/>
+    </g>
+    <g>
+      <path d="M330 340c0-26 14-38 35-38s35 12 35 38z" fill="#F2C230"/>
+      <circle cx="365" cy="282" r="24" fill="#F6CBA6"/><path d="M341 284c-4-20 6-32 24-32 16 0 26 10 24 30-6-8-14-12-24-14-8 6-16 10-24 16z" fill="#2A1D1A"/>
+      <path d="M389 270c10-4 14 6 8 12" stroke="#2A1D1A" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <circle cx="357" cy="285" r="3" fill="#2A1D1A"/><circle cx="373" cy="285" r="3" fill="#2A1D1A"/><path d="M358 295c4 4 10 4 14 0" stroke="#B5533F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <rect x="94" y="196" width="60" height="14" rx="7" fill="#24372F" opacity=".6"/>
+    <rect x="284" y="196" width="60" height="14" rx="7" fill="#24372F" opacity=".6"/>
+  </g>
+  <!-- envelope -->
+  <g transform="rotate(6 610 160)">
+    <rect x="500" y="80" width="230" height="150" rx="8" fill="#FFFFFF"/>
+    <path d="M500 80l115 80 115-80" fill="none" stroke="#DCE4DF" stroke-width="3"/>
+    <g>
+      <path d="M500 222h230" stroke="#D9473A" stroke-width="8" stroke-dasharray="18 14"/>
+    </g>
+    <rect x="664" y="96" width="50" height="58" fill="#FFF1B8" stroke="#E9CF7A" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="689" cy="125" r="14" fill="#D9473A"/>
+    <path d="M524 176h90M524 194h70" stroke="#C9D3CC" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- postcard: bridge -->
+  <g transform="rotate(-5 600 360)">
+    <rect x="490" y="270" width="230" height="150" rx="8" fill="#FFFFFF"/>
+    <rect x="502" y="282" width="120" height="126" rx="4" fill="#FFE68F"/>
+    <rect x="502" y="352" width="120" height="56" fill="#9FCDF2"/>
+    <path d="M504 344c14-28 26-28 38-8s24 20 36-6 26-22 42 6" fill="none" stroke="#F2C230" stroke-width="7" stroke-linecap="round"/>
+    <path d="M504 352h118" stroke="#2F5B49" stroke-width="5"/>
+    <path d="M516 352v20M546 352v20M576 352v20M606 352v20" stroke="#2F5B49" stroke-width="4"/>
+    <path d="M632 300v108" stroke="#E3E8E5" stroke-width="2"/>
+    <path d="M644 332h64M644 352h64M644 372h50" stroke="#DCE4DF" stroke-width="4" stroke-linecap="round"/>
+    <rect x="676" y="284" width="32" height="36" fill="#DDEFE4" stroke="#7FC29B" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+  <!-- postcard: mountain -->
+  <g transform="rotate(8 320 420)">
+    <rect x="240" y="370" width="170" height="110" rx="8" fill="#FFFFFF"/>
+    <rect x="250" y="380" width="150" height="90" rx="4" fill="#FFDCE3"/>
+    <circle cx="370" cy="404" r="14" fill="#D9473A"/>
+    <path d="M256 470l52-62 52 62z" fill="#6FA3D8"/>
+    <path d="M294 424l14-16 14 16-7 6-7-6-7 6z" fill="#FFFFFF"/>
+  </g>
+  <!-- paper plane -->
+  <g transform="translate(36 380) rotate(-12)">
+    <path d="M0 40c30-24 60-26 90-14" fill="none" stroke="#24372F" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round" opacity=".5"/>
+    <path d="M96 22L160 0 132 40l-10-12z" fill="#fff" stroke="#24372F" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M122 28L160 0" stroke="#24372F" stroke-width="2.4"/>
+  </g>
+</svg>

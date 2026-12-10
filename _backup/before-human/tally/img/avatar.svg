@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="Chân dung minh hoạ">
+  <defs>
+    <clipPath id="body"><path d="M52 440c0-62 34-100 98-110l50 14 50-14c64 10 98 48 98 110z"/></clipPath>
+  </defs>
+  <!-- back hair -->
+  <path d="M200 74c-64 0-100 44-100 114v96c0 20 6 34 22 40 10 4 20 0 26-6l52-2 52 2c6 6 16 10 26 6 16-6 22-20 22-40v-96c0-70-36-114-100-114z" fill="#1E1A19"/>
+  <!-- neck -->
+  <path d="M170 262v66c0 18 60 18 60 0v-66z" fill="#E6AC86"/>
+  <path d="M170 276c14 24 46 24 60 0v28c-16 14-44 14-60 0z" fill="#D39570"/>
+  <!-- body -->
+  <path d="M52 440c0-62 34-100 98-110l50 14 50-14c64 10 98 48 98 110z" fill="#2A2A2D"/>
+  <g clip-path="url(#body)">
+    <path d="M300 340c30 14 46 46 48 100h-40c0-40-4-74-8-100z" fill="#232326"/>
+    <path d="M100 340c-30 14-46 46-48 100h40c0-40 4-74 8-100z" fill="#323236"/>
+  </g>
+  <!-- shirt -->
+  <path d="M166 324l34 76 34-76-6-6c-8 14-48 14-56 0z" fill="#FBFAF6"/>
+  <path d="M168 318l-16 18 30 34 18-30z" fill="#FFFFFF"/>
+  <path d="M232 318l16 18-30 34-18-30z" fill="#F1EFE8"/>
+  <!-- lapels -->
+  <path d="M150 331l22-6 28 92-20-26 8-12z" fill="#1F1F22"/>
+  <path d="M250 331l-22-6-28 92 20-26-8-12z" fill="#1F1F22"/>
+  <path d="M200 417l-20-26" stroke="#3B3B40" stroke-width="2" fill="none"/>
+  <path d="M200 417l20-26" stroke="#3B3B40" stroke-width="2" fill="none"/>
+  <!-- pocket + red pen -->
+  <rect x="262" y="384" width="7" height="30" rx="3" fill="#D7263D"/>
+  <rect x="261" y="384" width="9" height="9" rx="2" fill="#B21E31"/>
+  <rect x="265" y="388" width="2" height="18" rx="1" fill="#F4F1EA" opacity=".85"/>
+  <path d="M246 404h44" stroke="#3B3B40" stroke-width="3" stroke-linecap="round"/>
+  <!-- ears -->
+  <ellipse cx="129" cy="210" rx="12" ry="18" fill="#E6AC86"/>
+  <ellipse cx="271" cy="210" rx="12" ry="18" fill="#E6AC86"/>
+  <circle cx="128" cy="234" r="4.5" fill="#1F8A4C"/>
+  <circle cx="272" cy="234" r="4.5" fill="#1F8A4C"/>
+  <!-- face -->
+  <path d="M200 110c-48 0-72 38-72 88 0 52 32 96 72 100 40-4 72-48 72-100 0-50-24-88-72-88z" fill="#F2C5A2"/>
+  <path d="M200 298c-22-2-42-16-55-38 16 14 34 20 55 20s39-6 55-20c-13 22-33 36-55 38z" fill="#E8B48F"/>
+  <!-- blush -->
+  <ellipse cx="161" cy="238" rx="13" ry="7" fill="#EE9C88" opacity=".42"/>
+  <ellipse cx="239" cy="238" rx="13" ry="7" fill="#EE9C88" opacity=".42"/>
+  <!-- brows -->
+  <path d="M157 181q16-10 32-2" stroke="#1E1A19" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M211 179q16-8 32 2" stroke="#1E1A19" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- eyes -->
+  <path d="M163 206q11-11 22 0q-11 6-22 0z" fill="#2A2220"/>
+  <path d="M215 206q11-11 22 0q-11 6-22 0z" fill="#2A2220"/>
+  <circle cx="177" cy="203" r="1.8" fill="#fff"/>
+  <circle cx="229" cy="203" r="1.8" fill="#fff"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#1C1C1C" stroke-width="3.2">
+    <rect x="152" y="187" width="44" height="34" rx="14" fill="#FFFFFF" fill-opacity=".14"/>
+    <rect x="204" y="187" width="44" height="34" rx="14" fill="#FFFFFF" fill-opacity=".14"/>
+    <path d="M196 200q4-5 8 0"/>
+    <path d="M152 198l-22-4M248 198l22-4"/>
+  </g>
+  <path d="M160 194l10-4M212 194l10-4" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+  <!-- nose + mouth -->
+  <path d="M201 214q5 16-3 21" stroke="#D39570" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M184 254q16 13 32 0q-16 5-32 0z" fill="#C24C58"/>
+  <path d="M187 255q13 4 26 0" stroke="#A63B47" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- front hair: side part + fringe -->
+  <path d="M127 204c-5-62 26-101 83-102 52-1 72 34 68 96-10-30-26-50-48-62-20 22-48 31-82 36-10 4-16 14-21 32z" fill="#1E1A19"/>
+  <path d="M230 138c18 12 34 30 44 56" stroke="#3A302C" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9"/>
+  <path d="M204 112c-26 4-46 16-58 36" stroke="#4A3D37" stroke-width="5" stroke-linecap="round" fill="none" opacity=".8"/>
+  <path d="M128 196c-8 46-6 86-20 112l30 6c-2-40-2-78 6-110z" fill="#1E1A19"/>
+  <path d="M272 192c8 48 6 88 20 116l-30 6c2-42 2-80-4-114z" fill="#1E1A19"/>
+</svg>

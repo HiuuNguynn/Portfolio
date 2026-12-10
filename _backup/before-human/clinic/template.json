@@ -1,0 +1,23 @@
+{
+  "name": "clinic",
+  "title": "Hồ sơ y khoa",
+  "persona": "Bác sĩ, dược sĩ, điều dưỡng",
+  "tags": ["health"],
+  "description": "Tông bạc hà dịu mắt: thẻ hồ sơ có dấu xác minh, nhịp tim vẽ ngang trang, các tờ bệnh án trượt chồng lên nhau và phiếu hẹn tư vấn.",
+  "palette": ["#E4F4ED", "#137267", "#FF7A63", "#0E433F"],
+  "fonts": ["Lora", "Nunito", "Mali"],
+  "features": [
+    "Thẻ hồ sơ có dấu xác minh",
+    "Tờ bệnh án trượt chồng nhau",
+    "Đơn dặn dò kèm infographic",
+    "Phiếu hẹn chọn giờ, gửi email"
+  ],
+  "persona_long": "Bác sĩ, dược sĩ, điều dưỡng, chuyên gia dinh dưỡng hay nhà trị liệu muốn bệnh nhân và phụ huynh thấy ngay mình đáng tin và dễ gần",
+  "features_long": [
+    "Thẻ hồ sơ hành nghề kẹp trên bảng: ảnh trên quầng bạc hà, số chứng chỉ, con dấu xác minh và bong bóng huy hiệu bay nhẹ",
+    "Đường nhịp tim vẽ một lần ngang đầu trang, trái tim nhỏ đập nhẹ ở logo và mốc công tác hiện tại",
+    "Mỗi phần là một tờ bệnh án có tab đánh số, trượt lên chồng tờ trước, tờ cũ thu nhỏ và mờ đi",
+    "Đơn dặn dò Rx cho bố mẹ với bốn infographic chuyển bằng tab, bài báo có chip DOI bấm để chép",
+    "Phiếu hẹn tư vấn chọn hình thức, ngày, giờ rồi mở email soạn sẵn; tắt chuyển động thì cuộn thường"
+  ]
+}

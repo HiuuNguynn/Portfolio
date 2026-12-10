@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" width="520" height="620">
+  <title>Chân dung minh hoạ Đoàn Khánh Vy</title>
+  <defs>
+    <linearGradient id="hairG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2547"/>
+      <stop offset="1" stop-color="#17142B"/>
+    </linearGradient>
+    <linearGradient id="blz" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A7B"/>
+      <stop offset="1" stop-color="#F26A5B"/>
+    </linearGradient>
+    <clipPath id="tee"><path d="M190 380 C214 364 236 392 260 394 C284 392 306 364 330 380 L338 620 L182 620 Z"/></clipPath>
+  </defs>
+
+  <!-- hair, back layer -->
+  <path d="M166 214 C156 122 206 72 264 72 C324 72 368 120 358 214 C354 262 362 300 378 342 C350 358 310 352 292 336 L230 336 C212 352 172 358 144 342 C160 300 170 262 166 214 Z" fill="url(#hairG)"/>
+
+  <!-- neck -->
+  <path d="M230 256 L290 256 L292 392 Q260 404 228 392 Z" fill="#EDB993"/>
+  <path d="M230 268 Q260 312 290 268 L290 300 Q260 322 230 300 Z" fill="#D99D78" opacity=".7"/>
+
+  <!-- striped tee -->
+  <g clip-path="url(#tee)">
+    <rect x="170" y="360" width="180" height="260" fill="#FFFBF2"/>
+    <g fill="#14142B">
+      <rect x="170" y="416" width="180" height="9"/>
+      <rect x="170" y="446" width="180" height="9"/>
+      <rect x="170" y="476" width="180" height="9"/>
+      <rect x="170" y="506" width="180" height="9"/>
+      <rect x="170" y="536" width="180" height="9"/>
+      <rect x="170" y="566" width="180" height="9"/>
+      <rect x="170" y="596" width="180" height="9"/>
+    </g>
+  </g>
+  <path d="M190 380 C214 364 236 392 260 394 C284 392 306 364 330 380" fill="none" stroke="#14142B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- blazer -->
+  <path d="M54 620 C54 520 78 424 146 396 C170 386 188 380 204 372 L238 520 L218 620 Z" fill="url(#blz)"/>
+  <path d="M466 620 C466 520 442 424 374 396 C350 386 332 380 316 372 L282 520 L302 620 Z" fill="url(#blz)"/>
+  <!-- lapels -->
+  <path d="M204 372 L238 520 L188 448 L214 424 Z" fill="#E65A4C"/>
+  <path d="M316 372 L282 520 L332 448 L306 424 Z" fill="#E65A4C"/>
+  <path d="M204 372 L214 424 L188 448" fill="none" stroke="#FFB2A6" stroke-width="2" stroke-linejoin="round" opacity=".8"/>
+  <path d="M316 372 L306 424 L332 448" fill="none" stroke="#FFB2A6" stroke-width="2" stroke-linejoin="round" opacity=".8"/>
+  <!-- arm creases -->
+  <path d="M112 470 C104 520 100 570 100 620" fill="none" stroke="#E65A4C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M408 470 C416 520 420 570 420 620" fill="none" stroke="#E65A4C" stroke-width="4" stroke-linecap="round"/>
+  <!-- breast pocket + pencil -->
+  <g transform="rotate(-8 372 520)">
+    <rect x="356" y="456" width="13" height="74" rx="3" fill="#2B44FF"/>
+    <path d="M356 456 L362.5 436 L369 456 Z" fill="#FFE1C2"/>
+    <path d="M360 446 L362.5 436 L365 446 Z" fill="#14142B"/>
+    <rect x="356" y="520" width="13" height="10" fill="#FFFBF2"/>
+  </g>
+  <path d="M334 514 L406 508 L410 556 L338 562 Z" fill="#F56E5F"/><path d="M334 514 L406 508" stroke="#E65A4C" stroke-width="4" stroke-linecap="round"/>
+  <!-- pin -->
+  <circle cx="160" cy="476" r="17" fill="#FFFBF2"/>
+  <circle cx="160" cy="476" r="17" fill="none" stroke="#14142B" stroke-width="3"/>
+  <path d="M152 470 L160 484 L168 470" fill="none" stroke="#2B44FF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ears + earrings -->
+  <ellipse cx="186" cy="214" rx="13" ry="18" fill="#EDB993"/>
+  <ellipse cx="334" cy="214" rx="13" ry="18" fill="#EDB993"/>
+  <circle cx="186" cy="238" r="5.5" fill="#FFFBF2"/>
+  <circle cx="334" cy="238" r="5.5" fill="#FFFBF2"/>
+
+  <!-- face -->
+  <path d="M188 192 C188 262 222 294 260 294 C298 294 332 262 332 192 C332 140 300 112 260 112 C220 112 188 140 188 192 Z" fill="#F6C9A6"/>
+  <ellipse cx="212" cy="242" rx="14" ry="9" fill="#FF7B6B" opacity=".32"/>
+  <ellipse cx="308" cy="242" rx="14" ry="9" fill="#FF7B6B" opacity=".32"/>
+
+  <!-- hair, front fringe -->
+  <path d="M176 214 C168 128 214 84 268 86 C322 88 356 130 346 204 C338 170 318 148 296 136 C268 156 226 166 194 182 C186 192 180 204 176 214 Z" fill="url(#hairG)"/>
+    <path d="M232 100 C252 92 276 92 296 100" fill="none" stroke="#5A5490" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+
+  <!-- brows -->
+  <path d="M212 176 Q228 167 244 174" fill="none" stroke="#17142B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M278 174 Q294 167 309 176" fill="none" stroke="#17142B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <ellipse cx="229" cy="206" rx="5.5" ry="6.5" fill="#14142B"/>
+  <ellipse cx="293" cy="206" rx="5.5" ry="6.5" fill="#14142B"/>
+  <circle cx="231" cy="203.5" r="1.7" fill="#FFFFFF"/>
+  <circle cx="295" cy="203.5" r="1.7" fill="#FFFFFF"/>
+
+  <!-- glasses -->
+  <rect x="202" y="186" width="54" height="42" rx="19" fill="#FFFFFF" fill-opacity=".14" stroke="#14142B" stroke-width="4.5"/>
+  <rect x="266" y="186" width="54" height="42" rx="19" fill="#FFFFFF" fill-opacity=".14" stroke="#14142B" stroke-width="4.5"/>
+  <path d="M256 200 Q261 195 266 200" fill="none" stroke="#14142B" stroke-width="4.5"/>
+  <path d="M202 198 L190 194" stroke="#14142B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M320 198 L332 194" stroke="#14142B" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- nose + smile -->
+  <path d="M261 216 Q255 234 263 238" fill="none" stroke="#D99D78" stroke-width="4" stroke-linecap="round"/>
+  <path d="M238 254 Q260 278 282 254 Q260 262 238 254 Z" fill="#8E2F3A"/>
+  <path d="M244 256 Q260 262 276 256 L274 260 Q260 265 246 260 Z" fill="#FFFFFF"/>
+</svg>

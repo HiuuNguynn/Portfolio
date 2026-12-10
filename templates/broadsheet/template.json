@@ -1,0 +1,27 @@
+{
+  "name": "broadsheet",
+  "title": "Trang nhất",
+  "persona": "Phóng viên, biên tập viên",
+  "tags": [
+    "media"
+  ],
+  "collection": "web",
+  "description": "Trang nhất một tờ báo giấy: măng-sét mang tên bạn, băng tin chạy ngang, cột chữ kẻ chỉ, ảnh thời sự thật in đen trắng chấm lưới kèm chú thích nơi chốn, ngày tháng và tên người chụp. Mỗi bài đã đăng mở thành trang đọc có chữ hoa đầu đoạn.",
+  "palette": [
+    "#F2EEE3",
+    "#141414",
+    "#1F3FBF",
+    "#E9E3D4"
+  ],
+  "fonts": [
+    "Old Standard TT",
+    "Literata",
+    "IBM Plex Mono"
+  ],
+  "features": [
+    "Măng-sét ghi ngày và số báo theo người xem",
+    "Ảnh thật in kiểu giấy báo: đen trắng, chấm lưới, có chú thích và tên người chụp",
+    "Chân dung nhỏ cạnh dòng tên tác giả",
+    "Trang đọc bài có chữ hoa đầu đoạn"
+  ]
+}

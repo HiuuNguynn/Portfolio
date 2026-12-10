@@ -1,0 +1,25 @@
+{
+  "name": "shield",
+  "title": "Chiếc ô gia đình",
+  "persona": "Tư vấn tài chính gia đình",
+  "tags": ["finance", "business"],
+  "collection": "soft",
+  "scroll": "horizontal-chapter",
+  "description": "Tông kem, xanh rừng và mật ong: chiếc ô mở dần che dòng thời gian gia đình trượt ngang, thẻ hợp đồng minh bạch và kẹp hồ sơ kinh nghiệm.",
+  "palette": ["#FFF8EC", "#2F6B4F", "#E8A93B", "#1F2A24"],
+  "fonts": ["Alegreya", "Livvic", "Pangolin"],
+  "features": [
+    "Ô mở che dòng thời gian",
+    "Chặng đời trượt ngang khi cuộn",
+    "Thẻ hợp đồng có con dấu",
+    "Kẹp hồ sơ chia tab"
+  ],
+  "persona_long": "Tư vấn tài chính cá nhân, đại lý bảo hiểm, chuyên viên ngân hàng hay người hoạch định hưu trí muốn khách thấy mình tận tâm, minh bạch và không hứa hẹn quá đà",
+  "features_long": [
+    "Chân dung minh hoạ đứng dưới chiếc ô xanh rừng và mật ong, bong bóng lời hứa bay nhẹ và thẻ người đồng hành kẹp phía dưới",
+    "Chương Hành trình ghim lại và trượt ngang: chiếc ô mở ra khi tới nơi, các chặng cưới, sinh con, mua nhà, nghỉ hưu lần lượt trôi vào dưới tán ô",
+    "Giấy chứng nhận đồng hành ghi số hợp đồng, hai quyền lợi và con dấu minh bạch, nghiêng nhẹ rồi thẳng lại khi rê chuột",
+    "Kinh nghiệm đặt trong kẹp hồ sơ có tab theo năm, điều khiển được bằng phím mũi tên",
+    "Mọi khối hiện ra bằng kiểu rủ xuống như tán ô; tắt chuyển động thì thành dòng thời gian dọc"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "casebook",
+  "collection": "web",
+  "title": "Sổ case study",
+  "persona": "UX/UI designer, product designer",
+  "tags": ["design"],
+  "description": "Nền kem, mực đậm, xanh ultramarine và san hô: chân dung trên nửa vòng tròn, mỗi dự án có trang case study riêng với mục lục bám cuộn và thanh trượt trước/sau.",
+  "palette": ["#FFFBF2", "#14142B", "#2B44FF", "#FF7B6B"],
+  "fonts": ["Plus Jakarta Sans", "Geist Mono"],
+  "features": [
+    "Trang case study riêng cho từng dự án",
+    "Mục lục dính kèm tiến độ đọc",
+    "Bản đồ hành trình có đường cảm xúc",
+    "Thanh trượt so sánh trước/sau"
+  ],
+  "persona_long": "Designer UX/UI hoặc product designer cần kể quá trình làm việc chứ không chỉ khoe ảnh đẹp: vấn đề, nghiên cứu, persona, wireframe và con số sau khi ra mắt",
+  "features_long": [
+    "Trang chủ chia đôi: câu mở đầu có cụm chữ tô màu, chân dung đứng trên nửa vòng tròn ultramarine với thẻ kết quả kiểu khung chọn Figma và con trỏ mang tên",
+    "Dải số liệu đếm lên và hàng tên khách hàng, thẻ dự án so le dẫn tới trang case",
+    "case.html?p=<slug> đọc cùng data.js: vấn đề, nghiên cứu, persona, hành trình, wireframe, giao diện cuối, kết quả và bài học; mục nào thiếu dữ liệu tự ẩn khỏi trang và mục lục",
+    "Mục lục bên trái tô tiến độ từng chương và vòng phần trăm đã đọc, trên điện thoại thành thanh chip trượt ngang",
+    "Thanh trượt trước/sau kéo bằng chuột, chạm hoặc phím mũi tên, tự lướt nhẹ một lần để gợi ý",
+    "Cuối mỗi case có thẻ dẫn sang case tiếp theo và lời mời gửi email"
+  ]
+}

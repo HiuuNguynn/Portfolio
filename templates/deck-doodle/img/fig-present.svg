@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 460 1000" role="img" aria-label="Hình minh hoạ tách nền: người phụ nữ áo sơ mi trắng xắn tay, đưa tay chỉ sang bên như đang thuyết trình">
+  <defs>
+    <pattern id="ht" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="3.5" cy="3.5" r="1.5" fill="#15110f"/>
+    </pattern>
+    <linearGradient id="shirt" x1="0" x2="1">
+      <stop offset="0" stop-color="#f7f3ec"/><stop offset=".6" stop-color="#ece6dc"/><stop offset="1" stop-color="#d6cfc4"/>
+    </linearGradient>
+    <linearGradient id="pant" x1="0" x2="1">
+      <stop offset="0" stop-color="#2b2521"/><stop offset=".5" stop-color="#181311"/><stop offset="1" stop-color="#0e0b0a"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="226" cy="978" rx="150" ry="10" fill="#15110f" opacity=".13"/>
+
+  <!-- trousers (high waist, wide) -->
+  <path d="M152 430 L226 434 L222 560 C214 690 200 830 192 950 L118 952 C124 820 136 640 152 430Z" fill="url(#pant)"/>
+  <path d="M226 434 L298 430 C310 620 316 800 322 952 L242 954 C238 840 232 700 228 560Z" fill="url(#pant)"/>
+    <g fill="none" stroke="#4a433e" stroke-width="2" stroke-linecap="round">
+    <path d="M186 470 C178 620 166 800 158 948"/>
+    <path d="M266 470 C272 620 278 800 282 950"/>
+  </g>
+  <!-- shoes -->
+  <path d="M114 946 L194 946 C198 958 194 970 186 974 L96 972 C94 962 102 950 114 946Z" fill="#15110f"/>
+  <path d="M242 950 L322 950 C334 958 338 970 330 978 L246 978 C240 968 240 958 242 950Z" fill="#15110f"/>
+  <path d="M106 962 L186 964 M252 966 L320 968" stroke="#4a433e" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- shirt torso -->
+  <path d="M158 202 C178 190 198 188 206 190 L220 204 L234 190 C242 188 262 190 282 202 C296 210 300 230 298 258 L292 440 L150 440 L144 258 C142 230 146 210 158 202Z" fill="url(#shirt)"/>
+  <path d="M220 206 L218 430" stroke="#c9c1b6" stroke-width="2"/>
+  <g fill="#bdb4aa"><circle cx="223" cy="250" r="3"/><circle cx="222" cy="300" r="3"/><circle cx="221" cy="350" r="3"/><circle cx="221" cy="398" r="3"/></g>
+  <path d="M168 300 C190 320 200 360 196 420 M262 300 C250 330 248 380 254 420" fill="none" stroke="#d6cfc4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M270 230 L292 240 L288 430 L270 432 C276 360 278 300 270 230Z" fill="url(#ht)" opacity=".12"/>
+  <!-- collar -->
+  <path d="M204 190 L220 206 L210 222 L196 196Z" fill="#fffdf8" stroke="#c9c1b6" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M236 190 L220 206 L230 222 L244 196Z" fill="#fffdf8" stroke="#c9c1b6" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- belt -->
+  <path d="M148 424 L294 424 L294 444 L148 444Z" fill="#15110f"/>
+  <rect x="210" y="422" width="22" height="24" rx="3" fill="none" stroke="#bdb4aa" stroke-width="3"/>
+
+  <!-- raised arm: pointing out to the left -->
+  <path d="M170 204 C150 198 126 190 104 180 L92 176 L84 204 C104 214 128 226 156 240Z" fill="url(#shirt)" stroke="#d6cfc4" stroke-width="1.5"/>
+  <path d="M82 170 C94 166 104 172 104 184 L96 210 C86 210 78 202 78 192Z" fill="#ece6dc" stroke="#c9c1b6" stroke-width="1.5"/>
+  <path d="M84 180 C66 170 48 160 30 150 L22 166 C40 178 60 192 80 202Z" fill="#d9d0c5"/>
+  <path d="M28 166 C44 176 62 188 80 200 L82 194 C64 184 46 172 30 160Z" fill="#b3a89c"/>
+  <path d="M34 148 C26 140 16 140 10 146 L-14 132 C-20 128 -24 136 -18 140 L4 154 C2 164 8 174 18 176 C28 176 36 166 34 148Z" fill="#d9d0c5" transform="translate(14 0)"/>
+  <path d="M22 160 q6 4 12 2 M20 168 q6 4 12 2" fill="none" stroke="#9c9083" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- other arm down, holding notebook -->
+  <path d="M278 200 C296 208 304 232 304 262 L306 332 L282 338 L278 262Z" fill="url(#shirt)"/>
+  <path d="M280 330 L308 326 L310 344 L282 348Z" fill="#ece6dc" stroke="#c9c1b6" stroke-width="1.5"/>
+  <path d="M284 346 C288 380 292 404 294 430 L310 428 C308 400 306 372 306 344Z" fill="#c9bfb3"/>
+  <path d="M270 418 L326 408 L338 480 L282 492Z" fill="#15110f"/>
+  <path d="M318 410 L330 482" stroke="#f7f3ec" stroke-width="3"/>
+  <path d="M282 428 C290 422 302 424 304 434 C306 444 298 450 290 448 C282 446 278 436 282 428Z" fill="#d9d0c5"/>
+  <path d="M286 436 q6 1 12 -1" fill="none" stroke="#9c9083" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- hair back -->
+  <path d="M178 124 C172 76 206 52 238 58 C270 64 284 96 278 136 C276 160 282 178 270 188 L196 188 C186 178 182 152 178 124Z" fill="#15110f"/>
+  <!-- neck -->
+  <path d="M208 158 L206 196 L234 196 L232 154Z" fill="#d9d0c5"/>
+  <path d="M207 166 C216 176 228 176 233 166 L233 182 C224 188 214 186 206 178Z" fill="#b3a89c"/>
+  <!-- face, 3/4 left -->
+  <path d="M190 108 C192 84 210 76 226 78 C246 82 254 98 252 122 C250 146 240 164 222 170 C204 168 190 144 190 108Z" fill="#d9d0c5"/>
+  <path d="M236 82 C250 90 254 106 252 124 C250 146 242 162 224 170 C238 154 246 128 236 82Z" fill="#c4baae"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M198 112 q8 -4 14 -1" stroke="#15110f" stroke-width="2.6"/>
+    <path d="M226 110 q7 -3 13 1" stroke="#15110f" stroke-width="2.6"/>
+    <path d="M200 124 q6 -3 11 0" stroke="#15110f" stroke-width="2.2"/>
+    <path d="M227 122 q6 -3 11 0" stroke="#15110f" stroke-width="2.2"/>
+    <path d="M214 124 C210 134 208 140 215 142" stroke="#9c9083" stroke-width="2.2"/>
+  </g>
+  <path d="M204 150 Q214 160 226 150 Q216 156 204 150Z" fill="#4a433e" stroke="#4a433e" stroke-width="2" stroke-linejoin="round"/>
+  <!-- hair front -->
+  <path d="M184 126 C178 82 206 60 236 62 C260 66 272 86 268 118 C254 96 236 88 214 90 C204 100 192 114 184 126Z" fill="#15110f"/>
+  <path d="M186 118 C180 140 182 166 176 186 C188 188 196 176 198 162 C196 146 192 132 186 118Z" fill="#15110f"/>
+  <path d="M264 110 C270 136 268 164 274 184 C262 188 252 180 250 166 C252 148 258 128 264 110Z" fill="#15110f"/>
+  <path d="M212 76 C230 70 250 76 260 90" fill="none" stroke="#4a433e" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="252" cy="168" r="3.4" fill="#f7f3ec"/>
+</svg>

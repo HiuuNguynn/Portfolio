@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Tranh minh hoạ mạng lưới đại lý đối tác nối với nhau">
+  <rect width="600" height="400" fill="#13294B"/>
+  <g stroke="#2A4572" stroke-width="1">
+    <path d="M0 50h600M0 100h600M0 150h600M0 200h600M0 250h600M0 300h600M0 350h600"/>
+    <path d="M50 0v400M100 0v400M150 0v400M200 0v400M250 0v400M300 0v400M350 0v400M400 0v400M450 0v400M500 0v400M550 0v400"/>
+  </g>
+  <!-- abstract land -->
+  <path d="M250 30c40 10 60 40 52 70-6 24 18 40 30 66 14 30-10 60 6 92 12 24 40 40 30 72-8 26-40 40-60 30 10-30-20-50-30-80-10-30 6-60-6-90-10-26-40-40-36-76 2-30-4-58 14-84z" fill="#1C3762"/>
+  <g stroke="#FF5B1F" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M280 200C200 160 150 120 110 90"/>
+    <path d="M280 200C220 230 160 260 120 300"/>
+    <path d="M280 200C350 140 420 110 500 90"/>
+    <path d="M280 200C360 230 440 270 490 320"/>
+    <path d="M280 200C300 120 290 80 270 50"/>
+    <path d="M280 200C300 280 320 330 330 370"/>
+  </g>
+  <g stroke="#F2B544" stroke-width="2" fill="none" stroke-dasharray="3 7" stroke-linecap="round">
+    <path d="M110 90Q90 200 120 300"/><path d="M500 90Q540 200 490 320"/><path d="M270 50Q400 40 500 90"/><path d="M120 300Q220 380 330 370"/>
+  </g>
+  <circle cx="280" cy="200" r="34" fill="#FF5B1F"/>
+  <circle cx="280" cy="200" r="48" fill="none" stroke="#FF5B1F" stroke-width="2" opacity=".5"/>
+  <circle cx="280" cy="200" r="64" fill="none" stroke="#FF5B1F" stroke-width="1.5" opacity=".25"/>
+  <path d="M266 200l10 10 18-20" stroke="#13294B" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F4EFE3">
+    <circle cx="110" cy="90" r="12"/><circle cx="120" cy="300" r="12"/><circle cx="500" cy="90" r="12"/><circle cx="490" cy="320" r="12"/><circle cx="270" cy="50" r="10"/><circle cx="330" cy="370" r="10"/>
+  </g>
+  <g fill="#F2B544"><circle cx="60" cy="200" r="6"/><circle cx="560" cy="210" r="6"/><circle cx="420" cy="380" r="5"/><circle cx="170" cy="30" r="5"/><circle cx="40" cy="350" r="5"/><circle cx="570" cy="40" r="5"/></g>
+  <!-- ticket stub shapes -->
+  <g transform="translate(420 170) rotate(12)">
+    <path d="M0 0h90v18a8 8 0 0 0 0 16v18H0V34a8 8 0 0 0 0-16z" fill="#F4EFE3"/>
+    <rect x="14" y="14" width="40" height="6" fill="#13294B"/><rect x="14" y="28" width="56" height="4" fill="#13294B" opacity=".5"/><rect x="14" y="38" width="30" height="4" fill="#13294B" opacity=".5"/>
+  </g>
+  <g transform="translate(70 170) rotate(-10)">
+    <path d="M0 0h90v18a8 8 0 0 0 0 16v18H0V34a8 8 0 0 0 0-16z" fill="#F2B544"/>
+    <rect x="14" y="14" width="40" height="6" fill="#13294B"/><rect x="14" y="28" width="56" height="4" fill="#13294B" opacity=".5"/><rect x="14" y="38" width="30" height="4" fill="#13294B" opacity=".5"/>
+  </g>
+</svg>

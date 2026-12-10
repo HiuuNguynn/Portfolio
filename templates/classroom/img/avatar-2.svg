@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Ảnh minh hoạ hư cấu: cô giáo vẫy tay chào -->
+  <defs>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2823"/><stop offset="1" stop-color="#241815"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#FFF1B8"/>
+  <circle cx="320" cy="80" r="46" fill="#FFE27A"/>
+  <path d="M104 150c-6-74 44-118 92-118 56 0 94 42 88 114-3 38 6 84 24 116H90c18-32 16-74 14-112z" fill="url(#h2)"/>
+  <path d="M40 400c0-90 34-136 96-152l60-8 60 8c62 16 96 62 96 152z" fill="#2F5B49"/>
+  <path d="M196 244l-34 6 34 74 34-74z" fill="#FFFFFF"/>
+  <path d="M172 214h48v34c0 14-48 14-48 0z" fill="#EDB993"/>
+  <ellipse cx="124" cy="164" rx="12" ry="17" fill="#EDB993"/><ellipse cx="268" cy="164" rx="12" ry="17" fill="#EDB993"/>
+  <path d="M196 74c42 0 70 32 70 82 0 52-30 88-70 88s-70-36-70-88c0-50 28-82 70-82z" fill="#F6CBA6"/>
+  <path d="M120 152c-4-60 30-96 78-96 44 0 74 28 72 80-26-6-54-24-68-50-12 28-46 56-82 66z" fill="url(#h2)"/>
+  <path d="M148 146c10-6 22-6 30-2M214 144c8-4 20-4 30 2" stroke="#2A1D1A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M154 168c6-6 14-6 20 0M218 168c6-6 14-6 20 0" stroke="#2A1D1A" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <g fill="none" stroke="#2F5B49" stroke-width="3.2"><circle cx="164" cy="166" r="20"/><circle cx="228" cy="166" r="20"/><path d="M184 164c7-5 15-5 22 0"/></g>
+  <ellipse cx="146" cy="196" rx="13" ry="8" fill="#F29A9A" opacity=".5"/><ellipse cx="246" cy="196" rx="13" ry="8" fill="#F29A9A" opacity=".5"/>
+  <path d="M174 206c12 16 32 16 44 0z" fill="#fff" stroke="#B5533F" stroke-width="4" stroke-linejoin="round"/>
+  <!-- tay vẫy -->
+  <path d="M310 300c10-40 14-80 26-108l26 6c-4 34-12 76-24 112z" fill="#2F5B49"/>
+  <path d="M332 196c-6-20-4-40 2-56 3-8 12-6 12 2l-2 30 6-38c2-8 12-8 12 0l-2 38 8-34c2-8 12-6 11 2l-6 36 9-24c3-6 11-4 10 3l-8 34c-4 14-16 22-30 22z" fill="#F6CBA6"/>
+  <path d="M372 124c8 6 12 14 12 24M384 108c10 10 14 22 12 36" stroke="#D9473A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="160" cy="300" r="5" fill="#F9D867"/>
+</svg>

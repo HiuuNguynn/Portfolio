@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2C7A5"/>
+      <stop offset="1" stop-color="#E2A985"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2036"/>
+      <stop offset="1" stop-color="#15111F"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CDBFF7"/>
+      <stop offset="1" stop-color="#9F8BDD"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset=".5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="rimL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="rimR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#C4A6FF"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity=".25"/>
+    </linearGradient>
+    <clipPath id="faceClip">
+      <path d="M200 120c44 0 68 33 68 78 0 45-24 86-68 96-44-10-68-51-68-96 0-45 24-78 68-78z"/>
+    </clipPath>
+  </defs>
+
+  <!-- hair, back layer -->
+  <path d="M118 214c-8-76 32-124 86-124 56 0 92 46 84 124-3 34 2 66 12 86-22 14-46 8-58-6H162c-12 14-38 20-58 6 10-20 16-52 14-86z" fill="url(#hair)"/>
+
+  <!-- torso: oversized lavender knit -->
+  <path d="M52 480c0-64 26-104 76-120 24-8 42-12 52-22h40c10 10 28 14 52 22 50 16 76 56 76 120z" fill="url(#shirt)"/>
+  <path d="M120 400c-8 26-10 54-8 80M280 400c8 26 10 54 8 80" stroke="#A797D6" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M132 470h136" stroke="#A797D6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" opacity=".8"/>
+  <!-- aurora pin -->
+  <circle cx="252" cy="412" r="13" fill="#0B0B12"/>
+  <circle cx="252" cy="412" r="9" fill="url(#pin)"/>
+  <!-- neck -->
+  <path d="M178 268h44v62c0 12-10 18-22 18s-22-6-22-18z" fill="#DDA27E"/>
+  <path d="M178 290c12 10 32 10 44 0v-22h-44z" fill="#C98B68" opacity=".7"/>
+  <!-- ribbed crew neck -->
+  <path d="M164 336c10 18 22 26 36 26s26-8 36-26l-10-6c-8 12-16 18-26 18s-18-6-26-18z" fill="#A391DA"/>
+
+  <!-- ears -->
+  <ellipse cx="133" cy="214" rx="12" ry="18" fill="#E7AE8A"/>
+  <ellipse cx="267" cy="214" rx="12" ry="18" fill="#E2A985"/>
+  <circle cx="134" cy="234" r="4" fill="#22D3EE"/>
+  <circle cx="266" cy="234" r="4" fill="#F472B6"/>
+
+  <!-- face -->
+  <path d="M200 120c44 0 68 33 68 78 0 45-24 86-68 96-44-10-68-51-68-96 0-45 24-78 68-78z" fill="url(#skin)"/>
+  <g clip-path="url(#faceClip)">
+    <path d="M232 120c30 16 40 52 36 90-4 40-26 72-58 84 30-28 40-90 22-174z" fill="#D7997A" opacity=".45"/>
+  </g>
+
+  <!-- cheeks -->
+  <ellipse cx="160" cy="246" rx="15" ry="9" fill="#F28FA0" opacity=".35"/>
+  <ellipse cx="240" cy="246" rx="15" ry="9" fill="#F28FA0" opacity=".35"/>
+
+  <!-- brows -->
+  <path d="M154 184c8-6 20-8 32-4" stroke="#2A2036" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M214 180c12-4 24-2 32 4" stroke="#2A2036" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <!-- eyes -->
+  <path d="M162 210c5-6 15-6 20 0" stroke="#1B1526" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <path d="M218 210c5-6 15-6 20 0" stroke="#1B1526" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+  <!-- glasses -->
+  <g fill="none" stroke="#2B2338" stroke-width="4.5">
+    <circle cx="172" cy="210" r="24"/>
+    <circle cx="228" cy="210" r="24"/>
+    <path d="M196 207c3-3 5-3 8 0"/>
+    <path d="M148 206l-14-4M252 206l14-4" stroke-linecap="round"/>
+  </g>
+  <path d="M158 196c4-5 10-8 16-8" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55"/>
+  <path d="M214 196c4-5 10-8 16-8" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55"/>
+
+  <!-- nose + mouth -->
+  <path d="M201 222c-3 10-6 18-8 22 4 3 10 3 14 0" stroke="#C07F5E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M184 262c10 9 22 9 32 0" stroke="#8E3B4D" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M188 264c8 6 16 6 24 0" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".6"/>
+
+  <!-- fringe -->
+  <path d="M132 196c-6-58 26-92 70-92 46 0 76 34 68 90-10-14-22-34-28-50-14 22-44 36-80 38-10 4-22 8-30 14z" fill="url(#hair)"/>
+  <path d="M160 132c10-14 28-22 48-22" stroke="#5A4A74" stroke-width="6" stroke-linecap="round" fill="none" opacity=".7"/>
+  <path d="M238 146c8 14 18 28 28 36" stroke="#3A2E4C" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- side locks over cheeks -->
+  <path d="M132 196c-6 34-2 70 10 100-10 2-22 0-30-4 10-30 10-64 20-96z" fill="#1A1424"/>
+  <path d="M268 196c6 34 2 70-10 100 10 2 22 0 30-4-10-30-10-64-20-96z" fill="#1A1424"/>
+
+  <!-- aurora rim light -->
+  <path d="M120 290c-10-30-12-62-6-96 6-48 34-84 74-90" stroke="url(#rimL)" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M282 296c10-28 12-62 6-100-6-46-34-80-72-92" stroke="url(#rimR)" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M68 470c2-46 22-80 58-96" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55"/>
+  <path d="M332 470c-2-46-22-80-58-96" stroke="#C4A6FF" stroke-width="3" stroke-linecap="round" fill="none" opacity=".6"/>
+</svg>

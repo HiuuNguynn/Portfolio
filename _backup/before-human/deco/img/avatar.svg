@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img"><title>Chân dung minh hoạ Kim Phượng Trinh</title>
+<defs>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDC4A6"/><stop offset="1" stop-color="#E2AE8E"/></linearGradient>
+<linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EEE6"/><stop offset="1" stop-color="#E2D7CA"/></linearGradient>
+<linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A211E"/><stop offset="1" stop-color="#140F0E"/></linearGradient>
+</defs>
+<!-- jacket -->
+<path d="M28 480 C34 410 58 368 108 346 C140 332 160 322 172 304 L228 304 C240 322 260 332 292 346 C342 368 366 410 372 480 Z" fill="url(#jacket)"/>
+<!-- blouse -->
+<path d="M168 306 L200 388 L232 306 Z" fill="#F4C2C2"/>
+<path d="M186 340 L200 388 L214 340" fill="none" stroke="#D99A9A" stroke-width="2"/>
+<!-- neck -->
+<path d="M172 250 L172 300 C184 318 216 318 228 300 L228 250 Z" fill="url(#skin)"/>
+<path d="M176 268 C188 286 212 286 224 268 L224 252 L176 252 Z" fill="#C98F72" opacity=".55"/>
+<!-- lapels -->
+<path d="M168 306 C150 326 134 340 112 348 L150 404 L132 420 L196 474 L200 392 Z" fill="#E4D9CC"/>
+<path d="M232 306 C250 326 266 340 288 348 L250 404 L268 420 L204 474 L200 392 Z" fill="#E4D9CC"/>
+<path d="M168 306 C150 326 134 340 112 348 L150 404 L132 420 L196 474" fill="none" stroke="#C9BCAD" stroke-width="2"/>
+<path d="M232 306 C250 326 266 340 288 348 L250 404 L268 420 L204 474" fill="none" stroke="#C9BCAD" stroke-width="2"/>
+<path d="M84 400 C92 380 100 368 108 362" fill="none" stroke="#D3C7B9" stroke-width="2"/>
+<path d="M316 400 C308 380 300 368 292 362" fill="none" stroke="#D3C7B9" stroke-width="2"/>
+<!-- fan brooch -->
+<g transform="translate(262 384)"><path d="M-16 0 A16 16 0 0 1 16 0 Z" fill="#F4C2C2" stroke="#B87878" stroke-width="1.2"/><g stroke="#B87878" stroke-width="1"><line x1="0" y1="0" x2="-14" y2="-6"/><line x1="0" y1="0" x2="-8" y2="-13"/><line x1="0" y1="0" x2="0" y2="-15"/><line x1="0" y1="0" x2="8" y2="-13"/><line x1="0" y1="0" x2="14" y2="-6"/></g><circle r="3" fill="#EFE8DF" stroke="#B87878"/></g>
+<!-- pearl necklace -->
+<g fill="#FBF7F1" stroke="#CFC3B4" stroke-width=".8">
+<circle cx="177" cy="294" r="4.2"/><circle cx="181" cy="302" r="4.2"/><circle cx="186" cy="309" r="4.2"/><circle cx="193" cy="314" r="4.2"/><circle cx="200" cy="316" r="4.6"/><circle cx="207" cy="314" r="4.2"/><circle cx="214" cy="309" r="4.2"/><circle cx="219" cy="302" r="4.2"/><circle cx="223" cy="294" r="4.2"/>
+</g>
+<!-- back hair (bob) -->
+<path d="M124 200 C112 128 150 84 202 84 C256 84 292 126 278 202 C277 236 272 256 258 264 C247 270 236 266 233 254 L167 254 C164 266 153 270 142 264 C128 256 125 236 124 200 Z" fill="url(#hair)"/>
+<!-- ears + earrings -->
+<ellipse cx="143" cy="200" rx="10" ry="15" fill="#E0A988"/>
+<ellipse cx="257" cy="200" rx="10" ry="15" fill="#E0A988"/>
+<circle cx="143" cy="222" r="6" fill="#FBF7F1" stroke="#CFC3B4"/><circle cx="141" cy="220" r="1.8" fill="#fff"/>
+<circle cx="257" cy="222" r="6" fill="#FBF7F1" stroke="#CFC3B4"/><circle cx="255" cy="220" r="1.8" fill="#fff"/>
+<!-- face -->
+<path d="M146 176 C146 128 254 128 254 176 C254 232 230 264 200 264 C170 264 146 232 146 176 Z" fill="url(#skin)"/>
+<!-- fringe / finger waves -->
+<path d="M140 196 C132 140 158 104 204 102 C246 100 270 130 262 184 C256 160 244 146 226 140 C212 152 186 156 160 150 C150 164 146 180 140 196 Z" fill="url(#hair)"/>
+<path d="M160 150 C178 132 200 136 214 124 C226 114 246 118 256 132" fill="none" stroke="#4A3A34" stroke-width="3" stroke-linecap="round"/>
+<path d="M150 136 C164 118 186 118 200 110 C214 102 236 104 248 114" fill="none" stroke="#4A3A34" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+<path d="M226 140 C238 150 248 162 254 178" fill="none" stroke="#3A2D29" stroke-width="2" stroke-linecap="round"/>
+<path d="M134 214 C130 236 138 254 150 262" fill="none" stroke="#3A2D29" stroke-width="2" stroke-linecap="round"/>
+<path d="M266 214 C270 236 262 254 250 262" fill="none" stroke="#3A2D29" stroke-width="2" stroke-linecap="round"/>
+<path d="M172 112 C190 100 222 100 240 112" fill="none" stroke="#5A4740" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+<!-- brows -->
+<path d="M168 181 C175 175 186 174 193 178" fill="none" stroke="#2A201D" stroke-width="3" stroke-linecap="round"/>
+<path d="M207 178 C214 174 225 175 232 181" fill="none" stroke="#2A201D" stroke-width="3" stroke-linecap="round"/>
+<!-- eyes (soft, smiling) -->
+<path d="M171 197 C176 190 188 190 193 196 C187 200 177 201 171 197 Z" fill="#FBF7F1"/>
+<path d="M207 196 C212 190 224 190 229 197 C223 201 213 200 207 196 Z" fill="#FBF7F1"/>
+<circle cx="182.5" cy="195.6" r="4.3" fill="#2A201D"/><circle cx="217.5" cy="195.6" r="4.3" fill="#2A201D"/>
+<circle cx="184" cy="194.2" r="1.3" fill="#fff"/><circle cx="219" cy="194.2" r="1.3" fill="#fff"/>
+<path d="M169 196 C175 188 188 187 195 195" fill="none" stroke="#2A201D" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M205 195 C212 187 225 188 231 196" fill="none" stroke="#2A201D" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M174 203 C179 205 186 205 190 203" fill="none" stroke="#C98F72" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>
+<path d="M210 203 C214 205 221 205 226 203" fill="none" stroke="#C98F72" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>
+<!-- nose -->
+<path d="M200 204 C201 211 203 216 204 219 C202 221 198 221 196 220" fill="none" stroke="#C48A6C" stroke-width="2" stroke-linecap="round"/>
+<!-- cheeks -->
+<ellipse cx="171" cy="219" rx="12" ry="7" fill="#F4A9A9" opacity=".42"/>
+<ellipse cx="229" cy="219" rx="12" ry="7" fill="#F4A9A9" opacity=".42"/>
+<!-- lips (gentle smile) -->
+<path d="M184 234 C191 231 196 232 200 234 C204 232 209 231 216 234 C212 244 188 244 184 234 Z" fill="#B85A61"/>
+<path d="M184 234 C192 238 208 238 216 234" fill="none" stroke="#8E3E46" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M181 232 C182 234 183 235 185 235 M219 232 C218 234 217 235 215 235" fill="none" stroke="#C48A6C" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M194 240.5 C198 241.5 202 241.5 206 240.5" fill="none" stroke="#D98A8F" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

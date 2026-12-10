@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Giao diện dashboard phân tích xuất khẩu">
+  <rect width="640" height="400" fill="#1D1B22"/>
+  <g transform="translate(40 36)">
+    <rect width="560" height="340" rx="16" fill="#F7F5F0"/>
+    <!-- sidebar -->
+    <rect width="64" height="340" rx="16" fill="#2A2733"/>
+    <rect x="48" width="16" height="340" fill="#2A2733"/>
+    <rect x="20" y="22" width="24" height="24" rx="7" fill="#FF5A36"/>
+    <g fill="#F7F5F0" opacity=".35">
+      <rect x="22" y="76" width="20" height="6" rx="3"/>
+      <rect x="22" y="100" width="20" height="6" rx="3"/>
+      <rect x="22" y="124" width="20" height="6" rx="3"/>
+    </g>
+    <rect x="22" y="76" width="20" height="6" rx="3" fill="#CBB8FF"/>
+
+    <!-- KPI row -->
+    <g transform="translate(84 22)">
+      <rect width="140" height="66" rx="10" fill="#FFFFFF"/>
+      <rect x="14" y="14" width="56" height="6" rx="3" fill="#1D1B22" opacity=".3"/>
+      <rect x="14" y="32" width="80" height="16" rx="5" fill="#1D1B22"/>
+      <rect x="156" width="140" height="66" rx="10" fill="#FFFFFF"/>
+      <rect x="170" y="14" width="44" height="6" rx="3" fill="#1D1B22" opacity=".3"/>
+      <rect x="170" y="32" width="64" height="16" rx="5" fill="#1D1B22"/>
+      <rect x="244" y="36" width="34" height="12" rx="6" fill="#FF5A36"/>
+      <rect x="312" width="140" height="66" rx="10" fill="#CBB8FF"/>
+      <rect x="326" y="14" width="60" height="6" rx="3" fill="#1D1B22" opacity=".45"/>
+      <rect x="326" y="32" width="72" height="16" rx="5" fill="#1D1B22"/>
+    </g>
+
+    <!-- line chart -->
+    <g transform="translate(84 106)">
+      <rect width="296" height="212" rx="10" fill="#FFFFFF"/>
+      <rect x="16" y="16" width="96" height="8" rx="4" fill="#1D1B22"/>
+      <g stroke="#1D1B22" stroke-opacity=".08" stroke-width="2">
+        <path d="M16 70 H280 M16 110 H280 M16 150 H280 M16 190 H280"/>
+      </g>
+      <path d="M16 170 C50 160 70 150 100 156 C130 162 150 120 180 112 C210 104 230 90 280 58 L280 190 L16 190 Z" fill="#CBB8FF" opacity=".55"/>
+      <path d="M16 170 C50 160 70 150 100 156 C130 162 150 120 180 112 C210 104 230 90 280 58" fill="none" stroke="#1D1B22" stroke-width="3" stroke-linecap="round"/>
+      <path d="M16 182 C60 178 90 176 120 168 C160 158 200 150 280 132" fill="none" stroke="#FF5A36" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8"/>
+      <circle cx="180" cy="112" r="6" fill="#FF5A36" stroke="#FFFFFF" stroke-width="3"/>
+    </g>
+
+    <!-- donut + bars -->
+    <g transform="translate(396 106)">
+      <rect width="140" height="100" rx="10" fill="#FFFFFF"/>
+      <circle cx="46" cy="50" r="26" fill="none" stroke="#CBB8FF" stroke-width="12"/>
+      <circle cx="46" cy="50" r="26" fill="none" stroke="#FF5A36" stroke-width="12" stroke-dasharray="70 164" transform="rotate(-90 46 50)"/>
+      <circle cx="46" cy="50" r="26" fill="none" stroke="#1D1B22" stroke-width="12" stroke-dasharray="36 164" stroke-dashoffset="-70" transform="rotate(-90 46 50)"/>
+      <rect x="86" y="34" width="38" height="6" rx="3" fill="#1D1B22" opacity=".3"/>
+      <rect x="86" y="48" width="28" height="6" rx="3" fill="#1D1B22" opacity=".3"/>
+      <rect x="86" y="62" width="34" height="6" rx="3" fill="#1D1B22" opacity=".3"/>
+
+      <rect y="112" width="140" height="100" rx="10" fill="#FFFFFF"/>
+      <g fill="#1D1B22">
+        <rect x="16" y="130" width="96" height="9" rx="4.5"/>
+        <rect x="16" y="150" width="74" height="9" rx="4.5" opacity=".7"/>
+        <rect x="16" y="170" width="52" height="9" rx="4.5" opacity=".45"/>
+        <rect x="16" y="190" width="34" height="9" rx="4.5" opacity=".25"/>
+      </g>
+    </g>
+  </g>
+</svg>

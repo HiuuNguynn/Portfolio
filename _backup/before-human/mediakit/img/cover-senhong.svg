@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" role="img" aria-label="Bìa: thử 6 màu son tint"><title>Bìa: thử 6 màu son tint</title>
+<rect width="360" height="640" fill="#FFD6EA"/>
+<circle cx="300" cy="90" r="120" fill="#FFC0DF"/>
+<path d="M-20 250 C80 236 280 236 380 256 L380 430 C280 410 80 410 -20 426Z" fill="#F7D3BF"/>
+<path d="M-20 410 C80 398 280 398 380 414 L380 430 C280 412 80 412 -20 426Z" fill="#EDB79E"/>
+<path d="M78 300 C86 284 104 284 104 300 L102 380 C96 392 84 392 80 380Z" fill="#F7A1B8" opacity=".95"/><path d="M116 300 C124 284 142 284 142 300 L140 380 C134 392 122 392 118 380Z" fill="#EE6F93" opacity=".95"/><path d="M154 300 C162 284 180 284 180 300 L178 380 C172 392 160 392 156 380Z" fill="#D9466F" opacity=".95"/><path d="M192 300 C200 284 218 284 218 300 L216 380 C210 392 198 392 194 380Z" fill="#C2305A" opacity=".95"/><path d="M230 300 C238 284 256 284 256 300 L254 380 C248 392 236 392 232 380Z" fill="#E8577A" opacity=".95"/><path d="M268 300 C276 284 294 284 294 300 L292 380 C286 392 274 392 270 380Z" fill="#B5426B" opacity=".95"/>
+<g transform="translate(250 520) rotate(-38)">
+  <rect x="-20" y="-120" width="40" height="80" rx="13" fill="#FF8FD8"/>
+  <rect x="-20" y="-46" width="40" height="130" rx="11" fill="#1A1033"/>
+  <rect x="-20" y="-48" width="40" height="10" fill="#C9A9F5"/>
+  <rect x="-11" y="-30" width="7" height="100" rx="3.5" fill="#fff" opacity=".22"/>
+</g>
+<path transform="translate(64 120) scale(1.6)" d="M0 -10 C1.4 -2.2 2.2 -1.4 10 0 C2.2 1.4 1.4 2.2 0 10 C-1.4 2.2 -2.2 1.4 -10 0 C-2.2 -1.4 -1.4 -2.2 0 -10Z" fill="#fff" opacity="1"/><path transform="translate(110 520) scale(1)" d="M0 -10 C1.4 -2.2 2.2 -1.4 10 0 C2.2 1.4 1.4 2.2 0 10 C-1.4 2.2 -2.2 1.4 -10 0 C-2.2 -1.4 -1.4 -2.2 0 -10Z" fill="#fff" opacity="1"/></svg>

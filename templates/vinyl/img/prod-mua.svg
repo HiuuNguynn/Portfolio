@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22414A"/>
+      <stop offset="1" stop-color="#132830"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="600" height="600"/></clipPath>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <!-- rain -->
+  <g clip-path="url(#c)" stroke="#F5EBDD" stroke-linecap="round" stroke-width="3">
+    <g opacity=".35">
+      <path d="M40 0 L10 90 M120 40 L90 130 M200 -10 L170 80 M280 30 L250 120 M360 0 L330 90 M440 50 L410 140 M520 10 L490 100 M590 60 L560 150"/>
+      <path d="M60 180 L30 270 M150 220 L120 310 M240 170 L210 260 M470 200 L440 290 M560 240 L530 330"/>
+      <path d="M30 380 L0 470 M110 420 L80 510 M500 400 L470 490 M580 440 L550 530 M200 480 L170 570 M420 500 L390 590"/>
+    </g>
+  </g>
+  <!-- umbrella -->
+  <g transform="translate(300 300)">
+    <path d="M-150 10 C-150 -100 150 -100 150 10 C125 -12 100 -12 75 10 C50 -12 25 -12 0 10 C-25 -12 -50 -12 -75 10 C-100 -12 -125 -12 -150 10 Z" fill="#FF7A9C"/>
+    <path d="M0 -82 C-40 -60 -70 -30 -75 10 M0 -82 C40 -60 70 -30 75 10" fill="none" stroke="#C9476C" stroke-width="4"/>
+    <path d="M0 -82 V-100" stroke="#F5EBDD" stroke-width="6" stroke-linecap="round"/>
+    <path d="M0 10 V150 C0 176 -34 176 -34 150" fill="none" stroke="#F5EBDD" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- puddle -->
+  <ellipse cx="300" cy="510" rx="170" ry="16" fill="none" stroke="#F5EBDD" stroke-opacity=".3" stroke-width="2"/>
+  <ellipse cx="300" cy="510" rx="100" ry="9" fill="none" stroke="#F5EBDD" stroke-opacity=".45" stroke-width="2"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="8" fill="#F5EBDD">MÂY LỬNG</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" role="img" aria-label="Dược sĩ cầm cốc trà, mỉm cười">
+  <defs>
+    <linearGradient id="hair2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2B52"/>
+      <stop offset="1" stop-color="#241A36"/>
+    </linearGradient>
+    <linearGradient id="coat2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ECE5F8"/>
+      <stop offset=".22" stop-color="#FFFFFF"/>
+      <stop offset=".78" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6DDF6"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6D5BC"/>
+      <stop offset="1" stop-color="#EFC4A5"/>
+    </linearGradient>
+    <linearGradient id="mug" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A9DDC6"/>
+      <stop offset=".45" stop-color="#CFF0E1"/>
+      <stop offset="1" stop-color="#9ED6BE"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M116 196C108 112 158 66 212 66c58 0 104 44 96 132-3 42 3 84 18 118-30 16-70 14-92 0h-48c-22 14-62 16-92 0 14-34 22-74 22-120z" fill="url(#hair2)"/>
+  <path d="M184 262v74c10 16 42 16 52 0v-74z" fill="#EBBC9C"/>
+  <path d="M184 284c14 20 38 20 52 0v20c-14 16-38 16-52 0z" fill="#DDA585" opacity=".8"/>
+
+  <path d="M56 500c2-82 34-128 96-148l34-16c10 16 38 16 48 0l34 16c62 20 94 66 96 148z" fill="url(#coat2)"/>
+  <path d="M182 338l28 92 28-92c-10 12-46 12-56 0z" fill="#B9A0EE"/>
+  <path d="M184 337l-30 17 20 44-10 10 46 62z" fill="#F4F0FB" stroke="#DCD0F2" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M236 337l30 17-20 44 10 10-46 62z" fill="#F4F0FB" stroke="#DCD0F2" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- sleeves rising to the mug -->
+  <path d="M70 500c6-50 30-84 70-92 18-3 28 10 24 26l-12 66z" fill="#F7F3FD" stroke="#DCD0F2" stroke-width="2"/>
+  <path d="M350 500c-6-50-30-84-70-92-18-3-28 10-24 26l12 66z" fill="#F7F3FD" stroke="#DCD0F2" stroke-width="2"/>
+
+  <!-- steam -->
+  <g fill="none" stroke="#A98BE6" stroke-width="4" stroke-linecap="round" opacity=".7">
+    <path d="M196 382c-8-10 8-16 0-28"/>
+    <path d="M216 378c-8-10 8-16 0-28"/>
+    <path d="M236 382c-8-10 8-16 0-28"/>
+  </g>
+  <!-- mug -->
+  <path d="M250 410h14c16 0 16 34 0 34h-14" fill="none" stroke="#8FD3B6" stroke-width="9"/>
+  <path d="M168 396h88v72c0 14-10 24-24 24h-40c-14 0-24-10-24-24z" fill="url(#mug)"/>
+  <ellipse cx="212" cy="396" rx="44" ry="8" fill="#B98A62"/>
+  <ellipse cx="212" cy="396" rx="44" ry="8" fill="none" stroke="#9ED6BE" stroke-width="4"/>
+  <path d="M199 432c0-8 13-10 13-2 0-8 13-6 13 2 0 9-13 15-13 15s-13-6-13-15z" fill="#FFFFFF" opacity=".9"/>
+  <!-- hands -->
+  <ellipse cx="166" cy="440" rx="17" ry="22" fill="#F1C9AB"/>
+  <ellipse cx="258" cy="440" rx="17" ry="22" fill="#F1C9AB"/>
+  <path d="M160 428q8-4 14 2M160 440q8-4 14 2" stroke="#DDA585" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M264 428q-8-4-14 2M264 440q-8-4-14 2" stroke="#DDA585" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <ellipse cx="134" cy="212" rx="11" ry="17" fill="#EFC4A5"/>
+  <ellipse cx="286" cy="212" rx="11" ry="17" fill="#EFC4A5"/>
+  <circle cx="134" cy="234" r="4.5" fill="#8FD3B6"/>
+  <circle cx="286" cy="234" r="4.5" fill="#8FD3B6"/>
+  <path d="M134 190c0-70 40-92 76-92s76 22 76 92c0 60-32 102-76 102s-76-42-76-102z" fill="url(#skin2)"/>
+  <path d="M130 186c-8-66 34-102 84-102 50 0 84 34 78 98-8-26-26-46-52-54-4 26-26 44-52 46-24 2-44 4-58 12z" fill="url(#hair2)"/>
+  <path d="M226 124c22 8 44 26 58 48" fill="none" stroke="#6A5592" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <g transform="rotate(-28 262 132)">
+    <rect x="244" y="125" width="36" height="14" rx="7" fill="#BFE8D6"/>
+    <rect x="244" y="125" width="18" height="14" rx="7" fill="#A98BE6"/>
+  </g>
+
+  <path d="M162 174q17-11 34-4" fill="none" stroke="#2E2241" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M224 170q17-7 34 4" fill="none" stroke="#2E2241" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- happy closed eyes -->
+  <path d="M169 210q11-11 22 0" fill="none" stroke="#2A1F33" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M230 210q11-11 22 0" fill="none" stroke="#2A1F33" stroke-width="4.5" stroke-linecap="round"/>
+  <g fill="none" stroke="#7A4FD1" stroke-width="4">
+    <circle cx="180" cy="207" r="25" fill="#FFFFFF" fill-opacity=".14"/>
+    <circle cx="241" cy="207" r="25" fill="#FFFFFF" fill-opacity=".14"/>
+    <path d="M205 204q5.5-6 11 0" stroke-linecap="round"/>
+    <path d="M155 202l-20-4M266 202l20-4" stroke-linecap="round"/>
+  </g>
+  <path d="M211 216q-5 16 4 18" fill="none" stroke="#D69A7B" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="162" cy="240" rx="15" ry="9" fill="#F4A1A8" opacity=".6"/>
+  <ellipse cx="259" cy="240" rx="15" ry="9" fill="#F4A1A8" opacity=".6"/>
+  <path d="M190 249c8 19 34 19 42 0-10 6-32 6-42 0z" fill="#B94A63"/>
+  <path d="M198 256c7 5 19 5 26 0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+</svg>

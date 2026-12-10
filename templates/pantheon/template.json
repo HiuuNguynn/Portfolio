@@ -1,0 +1,35 @@
+{
+  "name": "pantheon",
+  "collection": "night",
+  "title": "Đền vàng về đêm",
+  "persona": "Creative Director, Brand Strategist",
+  "tags": [
+    "marketing",
+    "design"
+  ],
+  "description": "Chân dung thật treo trong khung mạ vàng trên vách đỏ huyết dụ, đèn tranh rọi xuống; mỗi chiến dịch là một bức ảnh trong khung vàng, màn nhung đỏ thẫm kéo lên khi cuộn tới.",
+  "palette": [
+    "#0C0B09",
+    "#5C121A",
+    "#C9A45C",
+    "#F3EBDD"
+  ],
+  "fonts": [
+    "Prata",
+    "Josefin Sans"
+  ],
+  "features": [
+    "Chân dung thật trong khung mạ vàng",
+    "Màn nhung đỏ kéo lên từng hiện vật",
+    "Ảnh tương phản sáng tối",
+    "Ba trụ cột kỹ năng, biên niên nguyệt quế"
+  ],
+  "persona_long": "Giám đốc sáng tạo, chiến lược gia thương hiệu hay trưởng nhóm agency muốn trình bày chiến dịch như hiện vật bảo tàng, sang trọng và ít chữ",
+  "features_long": [
+    "Đầu trang là một vách tranh đỏ huyết dụ: ảnh chân dung thật treo trong khung mạ vàng, đèn tranh bằng đồng rọi xuống, biển đồng khắc tên dưới khung và nhãn bảo tàng ghi nơi chụp",
+    "Ảnh xử lý tương phản sáng tối kiểu chiaroscuro, có viền tối quanh mép; ảnh của khách thả vào cùng chỗ vẫn giữ tông",
+    "Mỗi chiến dịch là một bức ảnh thật trong khung vàng; màn nhung đỏ thẫm kéo lên khi cuộn tới, quầng sáng trong tranh dịch theo chuột, kèm thẻ chú thích chất liệu, vai trò và kết quả",
+    "Phần giới thiệu có câu tâm niệm, ảnh phim trường đen trắng kèm chú thích, hai số liệu viết thành dòng; kỹ năng dựng thành ba cây cột đầu cột xoắn ốc",
+    "Biên niên công việc, giải thưởng trong vòng nguyệt quế, sổ lưu bút dưới mái tam giác; phần liên hệ là căn phòng đỏ kế tiếp với ảnh thật trong khung"
+  ]
+}

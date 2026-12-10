@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A1E19"/>
+      <stop offset=".7" stop-color="#4E2720"/>
+      <stop offset="1" stop-color="#2E1814"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".55">
+      <stop offset="0" stop-color="#F1C99A" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#C8743E" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#C8743E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A5A4A"/>
+      <stop offset=".5" stop-color="#5A3D32"/>
+      <stop offset="1" stop-color="#3E2821"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy="0" r="1">
+      <stop offset="0" stop-color="#FFE3B8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#FFE3B8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="paper" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M14 4l3 10-3 10-3-10z" fill="#F1E7D6" opacity=".06"/>
+    </pattern>
+    <pattern id="stripe" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <rect width="16" height="16" fill="#F1E7D6"/>
+      <rect width="5" height="16" fill="#C8102E"/>
+      <rect x="8" width="5" height="16" fill="#2B4C8C"/>
+    </pattern>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity=".45"/>
+      <stop offset=".3" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#wall)"/>
+  <rect width="400" height="350" fill="url(#paper)"/>
+
+  <!-- wainscot -->
+  <rect y="350" width="400" height="150" fill="#24130F"/>
+  <rect y="346" width="400" height="8" fill="#5C3326"/>
+  <g fill="none" stroke="#3A211A" stroke-width="2">
+    <rect x="12" y="370" width="84" height="110" rx="4"/>
+    <rect x="112" y="370" width="84" height="110" rx="4"/>
+    <rect x="212" y="370" width="84" height="110" rx="4"/>
+    <rect x="312" y="370" width="84" height="110" rx="4"/>
+  </g>
+
+  <!-- warm light -->
+  <rect width="400" height="500" fill="url(#glow)"/>
+
+  <!-- mirror -->
+  <path d="M96 330V150C96 92 150 64 200 64S304 92 304 150V330Z" fill="#C9B79A"/>
+  <path d="M106 322V152C106 100 154 74 200 74S294 100 294 152V322Z" fill="url(#mirror)"/>
+  <path d="M136 120L176 84M132 150L200 84M258 300L290 268" stroke="#F1E7D6" stroke-opacity=".16" stroke-width="7" stroke-linecap="round"/>
+  <rect x="88" y="326" width="224" height="12" rx="3" fill="#6B4030"/>
+
+  <!-- shelf with bottles, left -->
+  <rect x="8" y="262" width="74" height="6" rx="2" fill="#6B4030"/>
+  <rect x="16" y="226" width="12" height="36" rx="3" fill="#C8102E"/>
+  <rect x="19" y="218" width="6" height="9" rx="1" fill="#1B1210"/>
+  <rect x="34" y="236" width="16" height="26" rx="4" fill="#2B4C8C"/>
+  <rect x="38" y="229" width="8" height="8" rx="1.5" fill="#D8CDB8"/>
+  <rect x="56" y="242" width="18" height="20" rx="8" fill="#F1E7D6" opacity=".82"/>
+  <rect x="60" y="238" width="10" height="5" rx="1" fill="#1B1210"/>
+
+  <!-- small framed licence, right -->
+  <rect x="318" y="210" width="62" height="48" rx="2" fill="#6B4030"/>
+  <rect x="323" y="215" width="52" height="38" fill="#E6D8BE"/>
+  <path d="M331 226H367M331 233H360M331 240H364" stroke="#8A7A62" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="365" cy="246" r="4" fill="#C8102E"/>
+
+  <!-- wall clock, right -->
+  <g>
+    <circle cx="352" cy="132" r="30" fill="#6B4030"/>
+    <circle cx="352" cy="132" r="24" fill="#EFE3CD"/>
+    <g stroke="#3A2A20" stroke-width="2" stroke-linecap="round">
+      <path d="M352 112v4M352 148v4M332 132h4M368 132h4"/>
+    </g>
+    <path d="M352 132V118M352 132l9 6" stroke="#1B1210" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="352" cy="132" r="2.4" fill="#C8102E"/>
+  </g>
+
+</svg>

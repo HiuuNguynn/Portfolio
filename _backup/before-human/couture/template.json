@@ -1,0 +1,16 @@
+{
+  "name": "couture",
+  "title": "Thời trang vị lai",
+  "persona": "Nhà thiết kế thời trang",
+  "tags": ["fashion", "creative"],
+  "collection": "night",
+  "description": "Nền đen biên tập, chữ tên mảnh như sợi chỉ luồn sau người mẫu cao, lookbook là cuộn phim dọc, thư viện mẫu vải và đường băng show diễn.",
+  "palette": ["#0A0A0A", "#EDE6DA", "#C7B6FF", "#8E8E93"],
+  "fonts": ["Arima", "Athiti"],
+  "features": [
+    "Tên khổng lồ sau người mẫu",
+    "Lookbook cuộn phim dọc",
+    "Thư viện mẫu vải đung đưa",
+    "Đường băng show diễn phát sáng"
+  ]
+}

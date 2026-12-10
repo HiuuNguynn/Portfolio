@@ -1,0 +1,26 @@
+{
+  "name": "neon",
+  "title": "Bảng lệnh neon",
+  "persona": "Lập trình viên frontend",
+  "tags": [
+    "dev"
+  ],
+  "collection": "night",
+  "description": "Nền đen lưới mảnh, xanh điện neon: đoạn code nối dây sáng sang thẻ giao diện nó tạo ra, thẻ có ảnh chân dung thật và nhãn kiểu devtools. Dự án dùng ảnh bối cảnh thật (một vỉa hè Hà Nội, buổi thử nghiệm người dùng) kèm chú thích, bảng lệnh ⌘K để nhảy mục và chép email.",
+  "palette": [
+    "#06080C",
+    "#D7F7FF",
+    "#22E1FF",
+    "#12202A"
+  ],
+  "fonts": [
+    "Inter Tight",
+    "JetBrains Mono"
+  ],
+  "features": [
+    "Code nối dây sang thẻ có ảnh thật",
+    "Bảng lệnh ⌘K thật sự",
+    "Ảnh dự án kèm chú thích, chỉ số hiệu năng",
+    "Bật tắt hiệu ứng, lưới nền"
+  ]
+}

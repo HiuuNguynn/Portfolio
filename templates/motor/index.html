@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tư vấn bán ô tô</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1220'/%3E%3Cpath d='M7 21l6-10h12l-6 10z' fill='%23E10600'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B1220;
+  --bg-2:#0F1829;
+  --bg-3:#16213A;
+  --ink:#F5F7FA;
+  --ink-2:#C9CED6;        /* body text on midnight (12:1) */
+  --muted:#93A0B4;        /* meta text on midnight (≥6.5:1) */
+  --red:#E10600;          /* buttons, shapes, large type */
+  --red-ink:#FF5A4F;      /* small red text on midnight (≥5.5:1) */
+  --paper:#F5F7FA;
+  --paper-ink:#0B1220;
+  --paper-muted:#4E5A6C;  /* on paper (6.6:1) */
+  --paper-red:#C20500;    /* small red text on paper (5.7:1) */
+  --silver:#C9CED6;
+  --line:rgba(201,206,214,.14);
+  --line-2:rgba(201,206,214,.30);
+  --display:"Exo 2","Roboto Condensed",system-ui,sans-serif;
+  --sans:"Roboto Condensed","Exo 2",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.75,.15,1);
+  --wrap:1280px;
+  --gut:clamp(16px,4vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink-2);font-family:var(--sans);font-size:17.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button,input,select,textarea,code,pre,kbd,output{font-family:var(--sans);font-size:inherit;color:inherit}
+button{cursor:pointer}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--display);color:var(--ink);line-height:1.08;letter-spacing:-.01em}
+p{margin:0}
+ul,ol,dl,dd{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--red-ink);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:16px;top:-60px;z-index:300;background:var(--red);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+.skip:focus{top:12px}
+.wrap{width:100%;max-width:calc(var(--wrap) + var(--gut)*2);margin-inline:auto;padding-inline:var(--gut)}
+.kick{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.kick::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--red);transform:skewX(-24deg);flex:none}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:12px;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.02em;line-height:1.15;text-decoration:none;border:1.5px solid transparent;background:none;transition:background-color .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#FF1A0D}
+.btn-line{border-color:var(--line-2);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink);background:rgba(245,247,250,.06)}
+.btn:active{transform:translateY(1px)}
+
+/* ---------- header ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:100;transition:background-color .3s,box-shadow .3s}
+.top.solid{background:rgba(11,18,32,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.top-in{display:flex;align-items:center;gap:20px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;color:var(--ink);min-height:44px;white-space:nowrap;min-width:0}
+.logo svg{width:34px;height:22px;flex:none}
+.logo b{font-family:var(--display);font-weight:800;font-style:italic;font-size:19px;letter-spacing:.02em;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis}
+.nav{display:flex;gap:2px}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-size:15.5px;font-weight:500;letter-spacing:.04em;color:var(--ink-2);position:relative;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:9px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--ink)}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.top .btn{min-height:44px;padding:10px 18px;font-size:15px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line-2);background:none;color:var(--ink);align-items:center;justify-content:center;flex:none}
+.menu-btn svg{width:20px;height:20px}
+.drawer{position:fixed;inset:72px 0 auto;z-index:99;background:rgba(11,18,32,.98);border-bottom:1px solid var(--line);padding:8px var(--gut) 20px;display:none}
+.drawer.on{display:block}
+.drawer a:not(.btn){display:flex;justify-content:space-between;align-items:center;min-height:54px;border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--display);font-weight:600;font-size:19px;color:var(--ink)}
+.drawer .btn{width:100%;margin-top:16px}
+
+/* ---------- hero: editorial cover ---------- */
+.hero{position:relative;min-height:min(100svh,940px);padding-top:72px;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 70% 60% at 72% 38%,#1B2742,var(--bg) 70%)}
+.cover{position:absolute;inset:0;z-index:-1;margin:0}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:var(--cover-pos,68% 50%);filter:saturate(.82) contrast(1.06) brightness(.9)}
+/* legibility: midnight wash on the left (the calm side) and under the spec strip */
+.cover::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(11,18,32,.82) 0,rgba(11,18,32,0) 22%),
+  linear-gradient(90deg,rgba(11,18,32,.94) 0,rgba(11,18,32,.82) 30%,rgba(11,18,32,.28) 58%,rgba(11,18,32,.08) 78%,rgba(11,18,32,.3) 100%),
+  linear-gradient(0deg,var(--bg) 0,rgba(11,18,32,.75) 16%,rgba(11,18,32,0) 42%)}
+.cover-cap{position:absolute;right:var(--gut);bottom:calc(var(--spec-h,150px) + 14px);z-index:1;max-width:30ch;font-size:12.5px;letter-spacing:.06em;color:rgba(245,247,250,.78);text-align:right;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.cover-cap:empty{display:none}
+.hero-in{flex:1;display:flex;flex-direction:column}
+.runhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:18px 0 12px;border-bottom:1px solid var(--line-2);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.runhead span:last-child{color:var(--muted);letter-spacing:.08em}
+.runhead:empty{display:none}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-block:clamp(36px,7vh,80px) clamp(28px,4.5vh,48px);max-width:820px}
+.hero h1{font-size:clamp(3rem,1.2rem + 5.6vw,7rem);font-weight:800;font-style:italic;line-height:.94;letter-spacing:-.025em;text-transform:uppercase;color:var(--ink);text-wrap:balance;max-width:9.5ch}
+.byline{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"pic copy" "pic cta";align-items:start;gap:0 clamp(18px,2.4vw,30px);margin-top:clamp(22px,3.4vh,34px)}
+.byline .hero-copy{grid-area:copy}
+.byline .hero-cta{grid-area:cta}
+.byline.solo{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "cta"}
+.inset{grid-area:pic;width:clamp(104px,9vw,136px);margin:4px 0 0;transform:rotate(-1.6deg);transform-origin:50% 0}
+.inset .pic{display:block;aspect-ratio:4/5;background:var(--bg-3);border:4px solid var(--paper);box-shadow:0 18px 30px -16px rgba(0,0,0,.8);overflow:hidden}
+.inset img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.inset .ini{display:grid;place-items:center;width:100%;height:100%;font-family:var(--display);font-weight:800;font-style:italic;font-size:34px;color:var(--ink);background:linear-gradient(160deg,#22406F,var(--bg-3))}
+.inset figcaption{margin-top:8px;font-size:12px;line-height:1.35;letter-spacing:.04em;color:var(--muted)}
+.inset:empty{display:none}
+.hero-copy{min-width:0;padding-top:2px}
+.role{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:600;font-size:clamp(1rem,.9rem + .4vw,1.25rem);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.role::before{content:"";width:26px;height:3px;background:var(--red);transform:skewX(-24deg);flex:none}
+.tagline{margin-top:12px;max-width:31em;text-wrap:pretty;font-size:clamp(1.05rem,.98rem + .3vw,1.22rem);line-height:1.5;color:var(--ink-2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero .btn-line{background:rgba(11,18,32,.35)}
+
+.specbar{position:relative;z-index:2;border-top:1px solid var(--line-2);background:rgba(11,18,32,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.specbar ul{display:grid;grid-template-columns:minmax(0,1.25fr) repeat(var(--n,3),minmax(0,1fr))}
+.specbar li{padding:20px 24px 6px;border-left:1px solid var(--line)}
+.specbar li:first-child{border-left:0;padding-left:0}
+.specbar .v{display:flex;align-items:baseline;gap:8px;font-family:var(--display);font-weight:700;font-style:italic;font-size:clamp(1.9rem,1.3rem + 1.7vw,2.9rem);line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.specbar .v small{font-size:.42em;font-weight:600;font-style:normal;color:var(--silver);letter-spacing:.04em}
+.specbar .k{display:block;margin-top:8px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.specbar .mdl .k{margin:0 0 6px;color:var(--red-ink)}
+.specbar .mdl b{display:block;font-family:var(--display);font-weight:800;font-style:italic;font-size:clamp(1.5rem,1.1rem + 1.2vw,2.2rem);line-height:1.05;color:var(--ink)}
+.specbar .mdl a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:600;letter-spacing:.04em;color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent}
+.specbar .mdl a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.specbar .mdl a svg{width:14px;height:14px}
+.spec-note{padding:6px 0 18px;font-size:13px;color:var(--muted)}
+
+/* ---------- sections ---------- */
+.sec{padding-block:clamp(72px,9vw,128px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin-bottom:40px}
+.sec-head h2{margin-top:14px;font-size:clamp(2.2rem,1.4rem + 2.6vw,3.8rem);font-weight:800;font-style:italic}
+.sec-head .hint{max-width:34ch;font-size:16px;color:var(--muted);line-height:1.45}
+
+/* ---------- cars ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:none;color:var(--ink-2);font-weight:600;font-size:15px;letter-spacing:.04em;transition:background-color .2s,color .2s,border-color .2s}
+.filters button span{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.filters button:hover{border-color:var(--ink);color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.filters button[aria-pressed="true"] span{color:#4E5A6C}
+.cars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.car-card{grid-column:span 2}
+.car-card.lead{grid-column:span 3}
+.car-card{display:flex;flex-direction:column;border-radius:4px;background:var(--bg-2);border:1px solid var(--line);overflow:hidden;transition:border-color .3s,transform .4s var(--ease),opacity .3s}
+.car-card[hidden]{display:none}
+.car-card:hover{border-color:rgba(225,6,0,.55);transform:translateY(-4px)}
+.cfig{position:relative;margin:0;aspect-ratio:16/10;overflow:hidden;background:#0E1626}
+.cfig img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.04);transition:transform .8s var(--ease)}
+.car-card:hover .cfig img{transform:scale(1.035)}
+.cfig .ph{display:grid;place-items:center;width:100%;height:100%;font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(2rem,4vw,3rem);text-transform:uppercase;color:rgba(201,206,214,.22);background:repeating-linear-gradient(135deg,#0E1626 0 14px,#111B2E 14px 28px)}
+.cfig .idx{position:absolute;right:12px;bottom:10px;font-family:var(--display);font-weight:700;font-style:italic;font-size:13px;letter-spacing:.08em;color:rgba(245,247,250,.9);text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.cfig .meta{position:absolute;left:14px;top:14px;display:flex;gap:6px}
+.cfig .meta span{padding:5px 10px;border-radius:2px;background:rgba(11,18,32,.8);border:1px solid var(--line-2);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.cfig .meta .bd{background:var(--red);border-color:var(--red);color:#fff}
+.cbody{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.cbody h3{font-size:clamp(1.6rem,1.3rem + .7vw,2rem);font-weight:800;font-style:italic}
+.cbody p{margin-top:6px;font-size:16px;color:var(--ink-2);line-height:1.45}
+.cspecs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px;border-block:1px solid var(--line)}
+.cspecs div{padding:12px 10px 12px 0}
+.cspecs div + div{padding-left:12px;border-left:1px solid var(--line)}
+.cspecs dt{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cspecs dd{margin-top:2px;font-family:var(--display);font-weight:700;font-size:16.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cfoot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-top:auto;padding-top:18px}
+.price small{display:block;font-size:13px;color:var(--muted);letter-spacing:.04em}
+.price b{font-family:var(--display);font-weight:800;font-style:italic;font-size:1.5rem;color:var(--ink)}
+.acts{display:flex;gap:8px}
+.acts .btn{min-height:44px;padding:8px 14px;font-size:14.5px;border-radius:10px}
+
+/* ---------- loan calculator ---------- */
+.loan{background:linear-gradient(180deg,var(--bg) 0,var(--bg) 30%,var(--bg-2) 100%)}
+.calc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border-radius:28px;background:var(--paper);color:var(--paper-ink);overflow:hidden;box-shadow:0 40px 80px -50px rgba(0,0,0,.8)}
+.calc-in{padding:clamp(22px,3.6vw,48px)}
+.calc-h{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.calc-h h2{color:var(--paper-ink);font-size:clamp(2rem,1.4rem + 2vw,3.1rem);font-weight:800;font-style:italic}
+.est{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;background:rgba(225,6,0,.1);color:var(--paper-red);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.est svg{width:15px;height:15px}
+.calc-lead{margin-top:10px;font-size:16px;color:var(--paper-muted);max-width:44ch}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px;margin-top:30px}
+.f{display:flex;flex-direction:column;gap:8px;min-width:0}
+.f.full{grid-column:1/-1}
+.f > label,.f legend{font-size:13.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--paper-muted)}
+fieldset.f{border:0;margin:0;padding:0}
+.f legend{padding:0;margin-bottom:8px}
+.box{position:relative;display:flex;align-items:center;min-height:54px;border-radius:12px;border:1.5px solid #C9CED6;background:#fff;transition:border-color .2s,box-shadow .2s}
+.box:focus-within{border-color:var(--paper-ink);box-shadow:0 0 0 3px rgba(225,6,0,.22)}
+.box input,.box select{flex:1;min-width:0;height:52px;border:0;background:none;padding:0 14px;font-size:19px;font-weight:600;color:var(--paper-ink);outline:none;font-variant-numeric:tabular-nums}
+.box select{appearance:none;-webkit-appearance:none;padding-right:40px;cursor:pointer;font-size:17px}
+.box .chev{position:absolute;right:14px;width:16px;height:16px;pointer-events:none;color:var(--paper-muted)}
+.box .unit{padding-right:14px;font-size:15px;font-weight:600;color:var(--paper-muted);white-space:nowrap}
+.box input::-webkit-outer-spin-button,.box input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.box input[type=number]{-moz-appearance:textfield}
+.dp{display:grid;grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:16px}
+.dp .box input{text-align:right;padding-right:4px}
+.help{font-size:14.5px;color:var(--paper-muted)}
+.help b{color:var(--paper-ink);font-weight:600}
+input[type=range]{width:100%;height:30px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--red) var(--fill,20%),#D5DAE1 var(--fill,20%))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:#D5DAE1}
+input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--red)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:#fff;border:2px solid var(--paper-ink);box-shadow:0 2px 6px rgba(11,18,32,.25)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--paper-ink)}
+input[type=range]:focus-visible{outline:2px solid var(--paper-red);outline-offset:4px}
+.seg{display:grid;grid-template-columns:repeat(var(--n,8),minmax(0,1fr));gap:6px}
+.seg label{position:relative;display:block}
+.seg input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.seg span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:54px;border-radius:10px;border:1.5px solid #C9CED6;background:#fff;font-family:var(--display);font-weight:700;font-size:17px;line-height:1;color:var(--paper-ink);transition:background-color .2s,border-color .2s,color .2s}
+.seg span small{margin-top:4px;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.06em;color:var(--paper-muted)}
+.seg input:checked + span{background:var(--paper-ink);border-color:var(--paper-ink);color:#fff}
+.seg input:checked + span small{color:var(--silver)}
+.seg input:focus-visible + span{outline:2px solid var(--paper-red);outline-offset:2px}
+.seg label:hover span{border-color:var(--paper-ink)}
+
+.res{position:relative;display:flex;flex-direction:column;padding:clamp(22px,3.6vw,44px);background:var(--bg);color:var(--ink-2);overflow:hidden}
+.res::before{content:"";position:absolute;right:-120px;bottom:-120px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(225,6,0,.35);box-shadow:0 0 0 22px rgba(225,6,0,.05),0 0 0 23px rgba(225,6,0,.18)}
+.res .lab{position:relative;font-size:13.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.monthly{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:10px;font-family:var(--display);font-weight:800;font-style:italic;font-size:clamp(2.3rem,1.6rem + 2.2vw,3.6rem);line-height:1.05;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.monthly small{font-size:.36em;font-style:normal;font-weight:600;color:var(--silver)}
+.approx{position:relative;margin-top:4px;font-size:15px;color:var(--muted)}
+.split{display:flex;height:10px;margin-top:26px;border-radius:5px;overflow:hidden;background:var(--bg-3)}
+.split i{display:block;height:100%;transition:width .5s var(--ease)}
+.split .a{background:var(--silver)}
+.split .b{background:var(--red)}
+.split .c{background:#5E6B80}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13.5px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:2px}
+.rows{margin-top:18px}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+.rows dt{color:var(--muted)}
+.rows dd{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;text-align:right}
+.rows .tot dd{font-family:var(--display);font-weight:700;font-size:17.5px}
+.formula{margin-top:18px;padding:12px 14px;border-radius:10px;background:var(--bg-3);font-size:14px;line-height:1.5;color:var(--ink-2)}
+.formula sup{font-size:12px;line-height:0}
+.formula code{font-family:var(--display);font-weight:600;color:var(--ink);white-space:nowrap}
+.disc{margin-top:14px;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.res .btn{margin-top:22px;align-self:flex-start}
+
+/* ---------- about ---------- */
+.about-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,100px);align-items:start}
+.work{margin:0;position:relative}
+.work .pic{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:2px;background:var(--bg-3)}
+.work img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;filter:saturate(.85) contrast(1.05)}
+.work figcaption{display:flex;gap:10px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:14px;line-height:1.45;color:var(--muted)}
+.work figcaption b{flex:none;font-family:var(--display);font-style:italic;color:var(--red-ink)}
+.fact{margin-top:34px}
+.fact .num{display:block;font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(4.5rem,3rem + 5vw,8rem);line-height:.85;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
+.fact p{margin-top:12px;max-width:34ch;font-size:16px;line-height:1.5;color:var(--ink-2)}
+.fact p + p{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted)}
+.fact p b{color:var(--ink);font-weight:700}
+.bio h2{margin-top:14px;font-size:clamp(2.2rem,1.4rem + 2.6vw,3.6rem);font-weight:800;font-style:italic}
+.bio p{margin-top:18px;font-size:clamp(1.08rem,1rem + .3vw,1.25rem);line-height:1.6;color:var(--ink-2);max-width:40em}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:34px;border-top:1px solid var(--line)}
+.svc li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 10px;padding:18px 0;border-bottom:1px solid var(--line)}
+.svc .n{font-family:var(--display);font-weight:800;font-style:italic;color:var(--red-ink);font-size:15px;padding-top:3px}
+.svc h3{font-size:19px;font-weight:700}
+.svc p{grid-column:2;margin:0;font-size:15.5px;color:var(--muted);line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips li{padding:7px 14px;border-radius:999px;border:1px solid var(--line-2);font-size:14.5px;color:var(--ink-2)}
+
+/* ---------- experience ---------- */
+.exp{background:var(--bg-2);border-block:1px solid var(--line)}
+.exp-g{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(32px,6vw,80px)}
+.road li{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:26px 0 26px 28px;border-bottom:1px solid var(--line)}
+.road li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:repeating-linear-gradient(180deg,var(--line-2) 0 10px,transparent 10px 20px)}
+.road li::after{content:"";position:absolute;left:-5px;top:33px;width:12px;height:12px;border-radius:50%;background:var(--bg-2);border:2px solid var(--silver)}
+.road li:first-child::after{background:var(--red);border-color:var(--red);box-shadow:0 0 0 5px rgba(225,6,0,.18)}
+.road .per{font-family:var(--display);font-weight:700;font-style:italic;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;padding-top:2px}
+.road h3{font-size:21px;font-weight:700}
+.road .co{margin-top:2px;font-size:15px;color:var(--red-ink);font-weight:600;letter-spacing:.04em}
+.road p{margin-top:8px;font-size:16px;color:var(--ink-2)}
+.road ul.hl{margin-top:8px}
+.road ul.hl li{display:block;padding:2px 0 2px 16px;border:0;font-size:15px;color:var(--muted)}
+.road ul.hl li::before{left:0;top:12px;bottom:auto;width:8px;height:2px;background:var(--red)}
+.road ul.hl li::after{display:none}
+.side h3{font-size:13.5px;font-family:var(--sans);font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.side > div + div{margin-top:36px}
+.side li{padding:14px 0;border-bottom:1px solid var(--line)}
+.side li b{display:block;font-family:var(--display);font-weight:700;font-size:17.5px;color:var(--ink);line-height:1.3}
+.side li span{display:block;margin-top:4px;font-size:14.5px;color:var(--muted)}
+
+/* ---------- testimonials ---------- */
+.quotes{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:22px}
+.quotes figure{margin:0;display:flex;flex-direction:column;padding:24px 0 0;border-top:2px solid var(--line-2);position:relative}
+.quotes figure:first-child{border-top-color:var(--red)}
+.quotes .st{color:#FFC24A;letter-spacing:3px;font-size:17px}
+.quotes blockquote{margin:16px 0 0;font-family:var(--display);font-weight:500;font-size:clamp(1.12rem,1rem + .35vw,1.3rem);line-height:1.45;color:var(--ink)}
+.quotes figcaption{margin-top:auto;padding-top:22px;display:flex;align-items:center;gap:12px}
+.quotes figcaption::before{content:"";width:28px;height:3px;background:var(--red);transform:skewX(-24deg);flex:none}
+.quotes figcaption b{display:block;color:var(--ink);font-weight:700}
+.quotes figcaption span{display:block;font-size:14.5px;color:var(--muted)}
+
+/* ---------- test drive ---------- */
+.drive{position:relative;overflow:hidden}
+.drive-g{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,80px);align-items:start}
+.drive h2{margin-top:14px;font-size:clamp(2.6rem,1.4rem + 4vw,5rem);font-weight:900;font-style:italic;line-height:1}
+.drive .msg{margin-top:20px;font-size:clamp(1.08rem,1rem + .3vw,1.25rem);line-height:1.55;color:var(--ink-2);max-width:32em}
+.avail{margin-top:18px;font-size:15.5px;color:var(--muted)}
+.direct{display:grid;gap:10px;margin-top:26px;max-width:460px}
+.direct a{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 16px;border-radius:14px;border:1px solid var(--line-2);text-decoration:none;transition:border-color .2s,background-color .2s}
+.direct a:hover{border-color:var(--ink);background:rgba(245,247,250,.04)}
+.direct .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--bg-3);color:var(--ink);flex:none}
+.direct .ic svg{width:18px;height:18px}
+.direct small{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.direct b{display:block;font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink);overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line-2);text-decoration:none;font-size:15px;color:var(--ink-2)}
+.links a:hover{border-color:var(--ink);color:var(--ink)}
+.links a span{color:var(--muted)}
+.form{padding:clamp(22px,3vw,36px);border-radius:24px;background:var(--paper);color:var(--paper-ink)}
+.form h3{color:var(--paper-ink);font-size:24px;font-weight:800;font-style:italic}
+.form .sub{margin-top:6px;font-size:15px;color:var(--paper-muted)}
+.form .fields{margin-top:22px;gap:18px}
+.box input[type=date]{font-size:17px}
+.form .btn{width:100%;margin-top:22px;min-height:56px;font-size:17px}
+.err{font-size:14px;font-weight:600;color:var(--paper-red)}
+.box:has([aria-invalid="true"]){border-color:var(--paper-red)}
+.form .note{margin-top:12px;font-size:13.5px;color:var(--paper-muted);text-align:center;min-height:1.4em}
+
+/* ---------- footer ---------- */
+.foot{border-top:1px solid var(--line);padding-block:30px 34px;font-size:14.5px;color:var(--muted)}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink-2);text-decoration:none}
+.foot-in > span{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px}
+.foot a:hover{color:var(--ink);text-decoration:underline}
+
+/* ---------- mobile bar ---------- */
+.mbar{display:none}
+
+/* ---------- reveal ---------- */
+.rv{transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.pre{opacity:0;transform:translateY(22px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .cars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .car-card,.car-card.lead{grid-column:auto}
+  .calc{grid-template-columns:1fr}
+  .seg{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:1060px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .about-g,.exp-g,.drive-g{grid-template-columns:1fr}
+  .work{max-width:640px}
+  .quotes{grid-template-columns:1fr;max-width:720px}
+}
+@media (max-width:900px){
+  .specbar ul{grid-template-columns:repeat(var(--n,3),minmax(0,1fr))}
+  .specbar li.mdl{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:14px 0 10px;border-left:0;border-bottom:1px solid var(--line)}
+  .specbar li.mdl + li{border-left:0;padding-left:0}
+  .specbar .mdl .k{margin:0}
+  .specbar .mdl a{margin-left:auto;min-height:44px}
+}
+@media (max-width:720px){
+  body{font-size:17px;padding-bottom:76px}
+  .top .btn-cta{display:none}
+  .logo b{font-size:17px}
+  .hero{min-height:max(calc(100svh - 76px),640px)}
+  .cover img{object-position:var(--cover-pos-m,72% 50%);height:54%}
+  .cover::after{background:linear-gradient(180deg,rgba(11,18,32,.9) 0,rgba(11,18,32,.55) 17%,rgba(11,18,32,.2) 24%,rgba(11,18,32,.45) 32%,rgba(11,18,32,.85) 44%,var(--bg) 54%)}
+  .hero h1{text-shadow:0 2px 18px rgba(11,18,32,.55)}
+  .cover-cap{display:none}
+  .runhead{font-size:12px;letter-spacing:.1em}
+  .runhead span:last-child{display:none}
+  .hero-main{padding-block:28px 22px}
+  .hero h1{font-size:clamp(2.6rem,1.4rem + 6vw,3.6rem)}
+  .byline{grid-template-areas:"pic copy" "cta cta";column-gap:16px}
+  .inset{width:88px}
+  .inset .pic{border-width:3px}
+  .tagline{font-size:1rem}
+  .hero-cta{gap:8px;margin-top:20px}
+  .hero-cta .btn{flex:1 1 0;min-width:0;padding:10px 12px;min-height:48px;font-size:15px;white-space:nowrap}
+  .hero-cta .btn svg{display:none}
+  .specbar li{padding:14px 10px 4px}
+  .specbar .v{font-size:1.55rem;flex-wrap:wrap;gap:2px 4px}
+  .specbar .v small{font-size:.5em}
+  .specbar .k{font-size:12px;letter-spacing:.05em;line-height:1.3}
+  .cars{grid-template-columns:1fr}
+  .fields{grid-template-columns:1fr}
+  .dp{grid-template-columns:minmax(0,1fr) 100px}
+  .svc{grid-template-columns:1fr}
+  .road li{grid-template-columns:1fr;gap:4px;padding-left:24px}
+  .sec-head{margin-bottom:28px}
+  .res .btn{align-self:stretch}
+  .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,18,32,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .mbar .btn{min-height:48px;padding:8px 12px;font-size:15.5px}
+}
+@media (max-width:400px){
+  .acts{width:100%}
+  .acts .btn{flex:1}
+  .seg span{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv.pre{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua tới nội dung</a>
+
+<header class="top" id="top-bar">
+  <div class="wrap top-in">
+    <a class="logo" href="#hero" id="logo"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 20L12 2h20L22 20z" fill="#E10600"/><path d="M14 20L22 6h6l-8 14z" fill="#0B1220"/></svg><b id="logo-t"></b></a>
+    <nav class="nav" aria-label="Điều hướng chính" id="nav"></nav>
+    <a class="btn btn-red btn-cta" href="#test-drive">Đăng ký lái thử</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Mở menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<main id="main">
+  <section class="hero" id="hero" aria-labelledby="h-name">
+    <figure class="cover" id="cover">
+      <img id="cover-img" alt="" width="1600" height="1067" fetchpriority="high" decoding="async" hidden>
+      <figcaption class="cover-cap" id="cover-cap"></figcaption>
+    </figure>
+    <div class="wrap hero-in">
+      <div class="runhead" id="runhead"></div>
+      <div class="hero-main">
+        <h1 id="h-name"></h1>
+        <div class="byline">
+          <figure class="inset" id="inset"></figure>
+          <div class="hero-copy">
+            <p class="role" id="h-role"></p>
+            <p class="tagline" id="h-tag"></p>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-red" href="#test-drive">Đăng ký lái thử<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-line" href="#loan" id="hero-loan">Tính trả góp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="specbar" id="specbar"><div class="wrap"><ul id="specs"></ul><p class="spec-note" id="spec-note"></p></div></div>
+  </section>
+  <div id="sections"></div>
+</main>
+
+<footer class="foot"><div class="wrap foot-in" id="foot"></div></footer>
+<div class="mbar" id="mbar"></div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var D = window.PORTFOLIO || {};
+  var P = D.profile || {};
+  var C = D.contact || {};
+  var S = D.showroom || {};
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function arr(a){ return Array.isArray(a) ? a.filter(function(x){ return x != null && x !== ""; }) : []; }
+  function has(s){ return s != null && String(s).trim() !== ""; }
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function $(s, r){ return (r || document).querySelector(s); }
+  function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function hide(el){ if (el) el.hidden = true; }
+
+  var NF = new Intl.NumberFormat("vi-VN");
+  function vnd(n){ return NF.format(Math.round(n)); }
+  function shortVnd(n){
+    if (n >= 1e9) return (n / 1e9).toLocaleString("vi-VN", { maximumFractionDigits: 3 }) + " tỷ";
+    if (n >= 1e6) return (n / 1e6).toLocaleString("vi-VN", { maximumFractionDigits: 1 }) + " triệu";
+    return NF.format(Math.round(n));
+  }
+
+  var I = {
+    arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    chev:'<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
+    phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+    info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
+    ne:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>'
+  };
+
+  /* ---------- data ---------- */
+  var cars = arr(D.projects).filter(function(p){ return p && has(p.title); });
+  cars.forEach(function(c, i){ c._id = has(c.slug) ? String(c.slug) : "xe-" + (i + 1); c._price = Number(c.price) > 0 ? Number(c.price) : 0; });
+  var priced = cars.filter(function(c){ return c._price > 0; });
+  var stats = arr(D.stats).filter(function(s){ return s && has(s.value); }).slice(0, 2);
+  var services = arr(D.services).filter(function(s){ return s && has(s.title); }).slice(0, 4);
+  var chips = [];
+  arr(D.skills).forEach(function(g){ arr(g && g.items).forEach(function(t){ chips.push(t); }); });
+  chips = chips.slice(0, 8);
+  var roles = arr(D.experience).filter(function(e){ return e && (has(e.role) || has(e.company)); }).slice(0, 4);
+  var awards = arr(D.awards).filter(function(a){ return a && has(a.title); });
+  var edu = arr(D.education).filter(function(e){ return e && has(e.school); });
+  var quotes = arr(D.testimonials).filter(function(t){ return t && has(t.quote); }).slice(0, 3);
+  var bio = arr(P.bio).slice(0, 3);
+  var CALC = D.calculator === false ? null : (D.calculator || {});
+  var slots = arr(D.testDrive && D.testDrive.slots);
+
+  /* ---------- meta ---------- */
+  var M = D.meta || {};
+  if (has(M.lang)) document.documentElement.lang = M.lang;
+  document.title = M.title || [P.name, P.role].filter(has).join(" · ") || "Portfolio";
+  if (has(M.description)) $('meta[name="description"]').setAttribute("content", M.description);
+
+  /* ---------- header ---------- */
+  var nav = [];
+  if (cars.length) nav.push(["cars", "Mẫu xe"]);
+  if (CALC) nav.push(["loan", "Trả góp"]);
+  if (quotes.length) nav.push(["reviews", "Khách hàng"]);
+  if (bio.length || services.length) nav.push(["about", "Giới thiệu"]);
+  $("#logo-t").textContent = P.name || "Portfolio";
+  $("#nav").innerHTML = nav.map(function(n){ return '<a href="#' + n[0] + '">' + n[1] + "</a>"; }).join("");
+  $("#drawer").innerHTML = nav.map(function(n){ return '<a href="#' + n[0] + '">' + n[1] + I.arrow.replace("<svg", '<svg width="20" height="20"') + "</a>"; }).join("") +
+    '<a class="btn btn-red" href="#test-drive">Đăng ký lái thử</a>';
+
+  /* ---------- hero ---------- */
+  // full-bleed cover photo (showroom.cover); without one the hero keeps a plain midnight backdrop
+  var coverImg = $("#cover-img");
+  if (has(S.cover)) {
+    coverImg.src = S.cover;
+    coverImg.alt = has(S.coverAlt) ? S.coverAlt : "Ảnh showroom";
+    coverImg.hidden = false;
+    coverImg.addEventListener("error", function(){ coverImg.hidden = true; hide($("#cover-cap")); });
+    if (has(S.coverPosition)) $("#cover").style.setProperty("--cover-pos", S.coverPosition);
+    if (has(S.coverCaption)) $("#cover-cap").textContent = S.coverCaption;
+  } else { coverImg.remove(); hide($("#cover-cap")); }
+
+  // running head: workplace on the left, rating as a plain line on the right
+  var r = P.rating || {};
+  var rh = [];
+  if (has(P.showroom || P.location)) rh.push("<span>" + esc(P.showroom || P.location) + "</span>");
+  if (has(r.value)) rh.push("<span>" + esc(r.value) + "/5" + (has(r.count) ? " · " + esc(r.count) : "") + "</span>");
+  $("#runhead").innerHTML = rh.join("");
+
+  var nm = String(P.name || "").trim();
+  $("#h-name").textContent = nm || "Tư vấn bán ô tô";
+  if (has(P.role)) $("#h-role").textContent = P.role; else hide($("#h-role"));
+  if (has(P.tagline)) $("#h-tag").textContent = P.tagline; else hide($("#h-tag"));
+  if (!CALC) hide($("#hero-loan"));
+
+  // small real portrait: photo, then avatar, then initials
+  function initials(n){ var w = String(n || "").trim().split(/\s+/).filter(Boolean); return w.length ? (w.length > 1 ? w[0][0] + w[w.length - 1][0] : w[0][0]).toUpperCase() : ""; }
+  var portrait = has(P.photo) ? P.photo : (has(P.avatar) ? P.avatar : "");
+  var ini = initials(nm);
+  var inset = $("#inset");
+  if (portrait || ini) {
+    inset.innerHTML = '<span class="pic">' + (portrait ? '<img src="' + esc(portrait) + '" alt="' + esc(has(P.photoAlt) ? P.photoAlt : "Chân dung " + nm) + '" width="800" height="1000" decoding="async">' : '<span class="ini" aria-hidden="true">' + esc(ini) + "</span>") + "</span>" +
+      (has(P.photoCaption) ? "<figcaption>" + esc(P.photoCaption) + "</figcaption>" : "");
+    var pimg = $("img", inset);
+    if (pimg) pimg.addEventListener("error", function(){ pimg.parentNode.innerHTML = '<span class="ini" aria-hidden="true">' + esc(ini) + "</span>"; });
+  } else { hide(inset); $(".byline").classList.add("solo"); }
+
+  // spec strip: model of the month + up to 3 numbers
+  var specs = arr(S.specs).filter(function(s){ return s && has(s.value); }).slice(0, 3);
+  var mdl = "";
+  if (has(S.model)) {
+    var mCar = cars.filter(function(c){ return c.title === S.model; })[0];
+    mdl = '<li class="mdl">' + (has(S.kicker) ? '<span class="k">' + esc(S.kicker) + "</span>" : "") + "<b>" + esc(S.model) + "</b>" +
+      (mCar ? '<a href="#cars">Xem xe' + I.arrow + "</a>" : "") + "</li>";
+  }
+  if (specs.length || mdl) {
+    $("#specs").style.setProperty("--n", Math.max(1, specs.length));
+    if (!mdl) $("#specs").style.gridTemplateColumns = "repeat(" + specs.length + ",minmax(0,1fr))";
+    $("#specs").innerHTML = mdl + specs.map(function(s){
+      return '<li><span class="v">' + esc(s.value) + (has(s.unit) ? " <small>" + esc(s.unit) + "</small>" : "") + '</span><span class="k">' + esc(s.label || "") + "</span></li>";
+    }).join("");
+    if (has(S.note)) $("#spec-note").textContent = S.note; else hide($("#spec-note"));
+  } else hide($("#specbar"));
+  function specH(){ var sb = $("#specbar"); $("#hero").style.setProperty("--spec-h", (sb.hidden ? 0 : sb.offsetHeight) + "px"); }
+  specH(); window.addEventListener("resize", specH);
+
+  /* ---------- sections ---------- */
+  var html = "";
+
+  // cars
+  if (cars.length) {
+    var cats = [];
+    cars.forEach(function(c){ if (has(c.category) && cats.indexOf(c.category) < 0) cats.push(c.category); });
+    var filt = cats.length > 1 ? '<div class="filters" role="group" aria-label="Lọc theo dòng xe"><button type="button" aria-pressed="true" data-f="">Tất cả <span>' + cars.length + "</span></button>" +
+      cats.map(function(c){ return '<button type="button" aria-pressed="false" data-f="' + esc(c) + '">' + esc(c) + " <span>" + cars.filter(function(x){ return x.category === c; }).length + "</span></button>"; }).join("") + "</div>" : "";
+    html += '<section class="sec" id="cars" aria-labelledby="h-cars"><div class="wrap">' +
+      '<div class="sec-head rv"><div><p class="kick">Showroom</p><h2 id="h-cars">Mẫu xe đang tư vấn</h2></div>' + filt + "</div>" +
+      '<div class="cars" id="car-grid">' + cars.map(function(c, ci){
+        var meta = [];
+        if (has(c.badge)) meta.push('<span class="bd">' + esc(c.badge) + "</span>");
+        if (has(c.category)) meta.push("<span>" + esc(c.category) + (has(c.year) ? " · " + esc(c.year) : "") + "</span>");
+        var sp = arr(c.specs).filter(function(s){ return s && has(s.v); }).slice(0, 3);
+        var price = has(c.priceLabel) ? c.priceLabel : (c._price ? shortVnd(c._price) : "");
+        var acts = "";
+        if (c._price && CALC) acts += '<button type="button" class="btn btn-line" data-loan="' + esc(c._id) + '">Tính trả góp</button>';
+        acts += '<a class="btn btn-red" href="#test-drive" data-drive="' + esc(c._id) + '" aria-label="Lái thử ' + esc(c.title) + '">Lái thử</a>';
+        // 5 cars: the first two get the wider slots (3 + 3, then 2 + 2 + 2); other counts use an even 3-up grid
+        var lead = cars.length % 3 === 2 && ci < 2;
+        return '<article class="car-card rv' + (lead ? " lead" : "") + '" data-cat="' + esc(c.category || "") + '">' +
+          '<figure class="cfig">' + (has(c.cover) ? '<img src="' + esc(c.cover) + '" alt="' + esc(has(c.alt) ? c.alt : "Xe " + c.title + " trưng bày tại showroom") + '" width="1200" height="750" loading="lazy" decoding="async">' : '<span class="ph" aria-hidden="true">' + esc(c.title) + "</span>") +
+          (meta.length ? '<div class="meta">' + meta.join("") + "</div>" : "") + '<span class="idx" aria-hidden="true">' + pad(ci + 1) + " / " + pad(cars.length) + "</span></figure>" +
+          '<div class="cbody"><h3>' + esc(c.title) + "</h3>" + (has(c.summary) ? "<p>" + esc(c.summary) + "</p>" : "") +
+          (sp.length ? '<dl class="cspecs">' + sp.map(function(s){ return "<div><dt>" + esc(s.k || "") + "</dt><dd>" + esc(s.v) + "</dd></div>"; }).join("") + "</dl>" : "") +
+          '<div class="cfoot">' + (price ? '<p class="price"><small>Giá niêm yết từ</small><b>' + esc(price) + "</b></p>" : "<span></span>") +
+          '<div class="acts">' + acts + "</div></div></div></article>";
+      }).join("") + "</div></div></section>";
+  }
+
+  // loan calculator
+  if (CALC) {
+    var terms = arr(CALC.terms).map(Number).filter(function(n){ return n > 0 && n <= 120; });
+    if (!terms.length) terms = [12, 24, 36, 48, 60, 72, 84, 96];
+    var t0 = Number(CALC.term) > 0 ? Number(CALC.term) : 60;
+    if (terms.indexOf(t0) < 0) t0 = terms[Math.min(terms.length - 1, Math.floor(terms.length / 2))];
+    var rate0 = isFinite(Number(CALC.rate)) && Number(CALC.rate) >= 0 ? Number(CALC.rate) : 8.5;
+    var down0 = isFinite(Number(CALC.down)) ? Math.min(90, Math.max(0, Number(CALC.down))) : 20;
+    var opts = priced.map(function(c){ return '<option value="' + esc(c._id) + '">' + esc(c.title) + " · " + esc(has(c.priceLabel) ? c.priceLabel : shortVnd(c._price)) + "</option>"; }).join("") +
+      '<option value="">Giá tự nhập</option>';
+    html += '<section class="sec loan" id="loan" aria-labelledby="h-loan"><div class="wrap"><div class="calc rv">' +
+      '<form class="calc-in" id="calc" novalidate onsubmit="return false">' +
+        '<div class="calc-h"><h2 id="h-loan">Ước tính trả góp</h2><span class="est">' + I.info + "Chỉ là ước tính</span></div>" +
+        '<p class="calc-lead">Chọn mẫu xe hoặc gõ giá bất kỳ. Kết quả đổi ngay khi anh chị nhập.</p>' +
+        '<div class="fields">' +
+          '<div class="f"><label for="c-car">Mẫu xe</label><div class="box"><select id="c-car">' + opts + "</select>" + I.chev + "</div></div>" +
+          '<div class="f"><label for="c-price">Giá xe</label><div class="box"><input id="c-price" type="text" inputmode="numeric" autocomplete="off" aria-describedby="c-price-h"><span class="unit">₫</span></div><p class="help" id="c-price-h">Gõ số, dấu chấm tự thêm.</p></div>' +
+          '<div class="f full"><label for="c-down">Trả trước</label><div class="dp"><input type="range" id="c-down-r" min="0" max="90" step="1" aria-label="Trả trước, kéo hoặc dùng phím mũi tên" aria-controls="c-down"><div class="box"><input id="c-down" type="number" inputmode="decimal" min="0" max="90" step="1"><span class="unit">%</span></div></div><p class="help">Tương đương <b id="c-down-v">0</b> ₫</p></div>' +
+          '<fieldset class="f full"><legend>Thời hạn vay</legend><div class="seg" style="--n:' + terms.length + '">' + terms.map(function(t){
+            var y = t % 12 === 0 ? (t / 12) + " năm" : "";
+            return '<label><input type="radio" name="c-term" value="' + t + '"' + (t === t0 ? " checked" : "") + '><span>' + t + "<small>" + (y ? y : "tháng") + "</small></span></label>";
+          }).join("") + "</div></fieldset>" +
+          '<div class="f"><label for="c-rate">Lãi suất</label><div class="box"><input id="c-rate" type="number" inputmode="decimal" min="0" max="30" step="0.1"><span class="unit">%/năm</span></div></div>' +
+        "</div>" +
+      "</form>" +
+      '<div class="res" aria-labelledby="r-lab">' +
+        '<p class="lab" id="r-lab">Trả mỗi tháng · ước tính</p>' +
+        '<output class="monthly" id="r-m" for="c-price c-down c-rate" aria-live="polite">–</output>' +
+        '<p class="approx" id="r-ap"></p>' +
+        '<div class="split" aria-hidden="true"><i class="c" id="b-d"></i><i class="a" id="b-p"></i><i class="b" id="b-i"></i></div>' +
+        '<div class="legend" aria-hidden="true"><span><i style="background:#5E6B80"></i>Trả trước</span><span><i style="background:#C9CED6"></i>Gốc vay</span><span><i style="background:#E10600"></i>Tiền lãi</span></div>' +
+        '<dl class="rows"><div><dt>Số tiền vay</dt><dd id="r-loan">–</dd></div><div><dt>Tổng tiền lãi</dt><dd id="r-int">–</dd></div><div class="tot"><dt>Tổng chi phí xe</dt><dd id="r-tot">–</dd></div></dl>' +
+        '<p class="formula">Trả đều mỗi tháng theo công thức annuity: <code>M = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</code>, với P là tiền vay, r là lãi tháng (lãi năm ÷ 12), n là số tháng.</p>' +
+        '<p class="disc">' + esc(has(CALC.note) ? CALC.note : "Con số chỉ để tham khảo. Lãi suất, phí và hạn mức thực tế do ngân hàng duyệt.") + " Chưa gồm phí bảo hiểm khoản vay và chi phí lăn bánh.</p>" +
+        (has(C.email) ? '<a class="btn btn-red" id="r-mail" href="#">Nhận bảng tính chi tiết' + I.arrow + "</a>" : "") +
+      "</div></div></div></section>";
+  }
+
+  // about: a real photo of the workplace, at most two numbers told as sentences
+  if (bio.length || services.length || chips.length) {
+    var work = has(P.workPhoto) ? '<figure class="work"><span class="pic"><img src="' + esc(P.workPhoto) + '" alt="' + esc(has(P.workPhotoAlt) ? P.workPhotoAlt : "Nơi làm việc của " + (P.name || "tư vấn viên")) + '" width="1400" height="1027" loading="lazy" decoding="async"></span>' +
+      (has(P.workPhotoCaption) ? "<figcaption><b>01</b><span>" + esc(P.workPhotoCaption) + "</span></figcaption>" : "") + "</figure>" : "";
+    var fact = stats.length ? '<div class="fact"><span class="num">' + esc(stats[0].value) + "</span><p>" + esc(stats[0].label || "") + "</p>" +
+      (stats[1] ? "<p><b>" + esc(stats[1].value) + "</b> " + esc(stats[1].label || "") + "</p>" : "") + "</div>" : "";
+    html += '<section class="sec" id="about" aria-labelledby="h-about"><div class="wrap about-g">' +
+      (work || fact ? '<div class="rv">' + work + fact + "</div>" : "") +
+      '<div class="bio rv"><p class="kick">Giới thiệu</p><h2 id="h-about">' + esc(has(P.aboutTitle) ? P.aboutTitle : (P.name || "Giới thiệu")) + "</h2>" +
+      bio.map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("") +
+      (services.length ? '<ul class="svc">' + services.map(function(s, i){ return '<li><span class="n">' + pad(i + 1) + "</span><h3>" + esc(s.title) + "</h3>" + (has(s.text) ? "<p>" + esc(s.text) + "</p>" : "") + "</li>"; }).join("") + "</ul>" : "") +
+      (chips.length ? '<ul class="chips" aria-label="Chuyên môn">' + chips.map(function(c){ return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "") +
+      "</div></div></section>";
+  }
+
+  // experience
+  if (roles.length || awards.length || edu.length) {
+    html += '<section class="sec exp" id="experience" aria-labelledby="h-exp"><div class="wrap">' +
+      '<div class="sec-head rv"><div><p class="kick">Hành trình</p><h2 id="h-exp">Kinh nghiệm</h2></div></div><div class="exp-g">' +
+      (roles.length ? '<ol class="road rv">' + roles.map(function(e){
+        return '<li><span class="per">' + esc(e.period || "") + "</span><div><h3>" + esc(e.role || e.company) + "</h3>" +
+          (has(e.company) && has(e.role) ? '<p class="co">' + esc(e.company) + (has(e.location) ? " · " + esc(e.location) : "") + "</p>" : "") +
+          (has(e.summary) ? "<p>" + esc(e.summary) + "</p>" : "") +
+          (arr(e.highlights).length ? '<ul class="hl">' + arr(e.highlights).slice(0, 3).map(function(h){ return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" : "") +
+          "</div></li>";
+      }).join("") + "</ol>" : "<div></div>") +
+      '<div class="side rv">' +
+        (awards.length ? '<div><h3>Giải thưởng & chứng chỉ</h3><ul>' + awards.map(function(a){ return "<li><b>" + esc(a.title) + "</b><span>" + [a.issuer, a.year].filter(has).map(esc).join(" · ") + "</span></li>"; }).join("") + "</ul></div>" : "") +
+        (edu.length ? '<div><h3>Học vấn</h3><ul>' + edu.map(function(e){ return "<li><b>" + esc(e.degree || e.school) + "</b><span>" + [e.degree ? e.school : "", e.period, e.note].filter(has).map(esc).join(" · ") + "</span></li>"; }).join("") + "</ul></div>" : "") +
+      "</div></div></div></section>";
+  }
+
+  // testimonials
+  if (quotes.length) {
+    html += '<section class="sec" id="reviews" aria-labelledby="h-rev"><div class="wrap">' +
+      '<div class="sec-head rv"><div><p class="kick">Khách hàng nói</p><h2 id="h-rev">Sau ngày nhận xe</h2></div>' +
+      (has(r.value) ? '<p class="hint">' + esc(r.value) + " ★" + (has(r.count) ? " trên " + esc(r.count) : "") + "</p>" : "") + "</div>" +
+      '<div class="quotes" style="--n:' + quotes.length + '">' + quotes.map(function(q){
+        var n = Math.max(1, Math.min(5, Math.round(Number(q.rating) || 5)));
+        return '<figure class="rv"><p class="st" aria-label="' + n + ' trên 5 sao">' + "★★★★★".slice(0, n) + '</p><blockquote>“' + esc(q.quote) + '”</blockquote>' +
+          "<figcaption><div><b>" + esc(q.name || "") + "</b>" + (has(q.role) ? "<span>" + esc(q.role) + "</span>" : "") + "</div></figcaption></figure>";
+      }).join("") + "</div></div></section>";
+  }
+
+  // test drive + contact
+  var tel = has(C.phone) ? "tel:" + String(C.phone).replace(/[^\d+]/g, "") : "";
+  var direct = "";
+  if (tel) direct += '<a href="' + esc(tel) + '"><span class="ic">' + I.phone + "</span><span><small>Gọi trực tiếp</small><b>" + esc(C.phone) + "</b></span></a>";
+  if (has(C.email)) direct += '<a href="mailto:' + esc(C.email) + '"><span class="ic">' + I.mail + "</span><span><small>Email</small><b>" + esc(C.email) + "</b></span></a>";
+  var links = arr(C.links).filter(function(l){ return l && has(l.label); });
+  var today = new Date(); today.setDate(today.getDate() + 1);
+  var minDate = today.getFullYear() + "-" + pad(today.getMonth() + 1) + "-" + pad(today.getDate());
+  html += '<section class="sec drive" id="test-drive" aria-labelledby="h-drive"><div class="wrap drive-g">' +
+    '<div class="rv"><p class="kick">Lái thử miễn phí</p><h2 id="h-drive">Đăng ký lái thử</h2>' +
+    (has(C.message) ? '<p class="msg">' + esc(C.message) + "</p>" : "") +
+    (has(P.availability) ? '<p class="avail">' + esc(P.availability) + "</p>" : "") +
+    (direct ? '<div class="direct">' + direct + "</div>" : "") +
+    (links.length ? '<div class="links">' + links.map(function(l){ return '<a href="' + esc(l.url || "#") + '" target="_blank" rel="noopener">' + esc(l.label) + (has(l.handle) ? " <span>" + esc(l.handle) + "</span>" : "") + I.ne + "</a>"; }).join("") + "</div>" : "") +
+    "</div>" +
+    (has(C.email) ? '<form class="form rv" id="drive-form" novalidate><h3>Chọn xe và giờ hẹn</h3><p class="sub">Tôi gọi lại xác nhận trong vòng 2 giờ làm việc.</p><div class="fields">' +
+      '<div class="f"><label for="d-name">Họ và tên</label><div class="box"><input id="d-name" name="name" type="text" autocomplete="name" required aria-describedby="d-name-e"></div><p class="err" id="d-name-e" hidden>Nhập họ tên để tôi biết cách xưng hô.</p></div>' +
+      '<div class="f"><label for="d-phone">Số điện thoại</label><div class="box"><input id="d-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="d-phone-e"></div><p class="err" id="d-phone-e" hidden>Số điện thoại cần ít nhất 8 chữ số.</p></div>' +
+      (cars.length ? '<div class="f full"><label for="d-car">Mẫu xe muốn lái</label><div class="box"><select id="d-car" name="car">' + cars.map(function(c){ return '<option value="' + esc(c._id) + '">' + esc(c.title) + "</option>"; }).join("") + '<option value="">Chưa chọn, cần tư vấn</option></select>' + I.chev + "</div></div>" : "") +
+      '<div class="f"><label for="d-date">Ngày hẹn</label><div class="box"><input id="d-date" name="date" type="date" min="' + minDate + '"></div></div>' +
+      (slots.length ? '<div class="f"><label for="d-slot">Khung giờ</label><div class="box"><select id="d-slot" name="slot">' + slots.map(function(s){ return "<option>" + esc(s) + "</option>"; }).join("") + "</select>" + I.chev + "</div></div>" : "") +
+      '</div><button class="btn btn-red" type="submit">Gửi đăng ký lái thử' + I.arrow + '</button><p class="note" id="d-note" aria-live="polite">Gửi qua ứng dụng email của anh chị.</p></form>' : "") +
+    "</div></section>";
+
+  $("#sections").innerHTML = html;
+
+  // missing photos: car cards fall back to a striped plate with the model name, the workplace photo is dropped
+  function onFail(img, fn){ if (img.complete && !img.naturalWidth && img.getAttribute("src")) fn(); else img.addEventListener("error", fn); }
+  $$(".cfig img").forEach(function(img){
+    onFail(img, function(){ var t = img.closest(".car-card"); var s = document.createElement("span"); s.className = "ph"; s.setAttribute("aria-hidden", "true"); s.textContent = t ? $("h3", t).textContent : ""; img.replaceWith(s); });
+  });
+  $$(".work img").forEach(function(img){ onFail(img, function(){ var f = img.closest(".work"); if (f) f.remove(); }); });
+
+  /* ---------- footer + mobile bar ---------- */
+  $("#foot").innerHTML = "<span>© " + new Date().getFullYear() + " " + esc(P.name || "") + (has(P.role) ? " · " + esc(P.role) : "") + "</span>" +
+    "<span>Ảnh minh hoạ, giá chỉ để tham khảo · <a href=\"#hero\">Lên đầu trang ↑</a></span>";
+  $("#mbar").innerHTML = (tel ? '<a class="btn btn-line" href="' + esc(tel) + '">Gọi ngay</a>' : (has(C.email) ? '<a class="btn btn-line" href="mailto:' + esc(C.email) + '">Email</a>' : "")) +
+    '<a class="btn btn-red" href="#test-drive">Đăng ký lái thử</a>';
+  if (!tel && !has(C.email)) $("#mbar").style.gridTemplateColumns = "1fr";
+
+  /* ---------- header behaviour ---------- */
+  var bar = $("#top-bar");
+  function onScroll(){ bar.classList.toggle("solid", window.scrollY > 24); }
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  var mb = $("#menu-btn"), dr = $("#drawer");
+  function setMenu(on){ dr.classList.toggle("on", on); mb.setAttribute("aria-expanded", String(on)); mb.setAttribute("aria-label", on ? "Đóng menu" : "Mở menu"); if (on) bar.classList.add("solid"); else onScroll(); }
+  mb.addEventListener("click", function(){ setMenu(!dr.classList.contains("on")); });
+  dr.addEventListener("click", function(e){ if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && dr.classList.contains("on")) { setMenu(false); mb.focus(); } });
+
+  /* ---------- car filters ---------- */
+  $$(".filters button").forEach(function(b){
+    b.addEventListener("click", function(){
+      var f = b.getAttribute("data-f");
+      $$(".filters button").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); });
+      $$(".car-card").forEach(function(c){ c.hidden = !!f && c.getAttribute("data-cat") !== f; c.classList.remove("pre"); });
+    });
+  });
+
+  /* ---------- loan calculator ---------- */
+  if (CALC) {
+    var selCar = $("#c-car"), inPrice = $("#c-price"), inDown = $("#c-down"), rgDown = $("#c-down-r"), inRate = $("#c-rate");
+    var first = priced[0];
+    var price = first ? first._price : 800000000;
+    selCar.value = first ? first._id : "";
+    inPrice.value = vnd(price);
+    inDown.value = down0; rgDown.value = down0;
+    inRate.value = String(rate0);
+
+    function num(v){ var n = parseFloat(String(v).replace(",", ".")); return isFinite(n) ? n : NaN; }
+    function digits(v){ return String(v).replace(/\D/g, ""); }
+    function term(){ var c = $('input[name="c-term"]:checked'); return c ? +c.value : t0; }
+    var last = null;
+    function calc(){
+      var P0 = +digits(inPrice.value) || 0;
+      var d = Math.min(90, Math.max(0, num(inDown.value)));
+      if (isNaN(d)) d = 0;
+      var rt = num(inRate.value); if (isNaN(rt) || rt < 0) rt = 0; rt = Math.min(rt, 30);
+      var n = term();
+      rgDown.style.setProperty("--fill", (d / 90 * 100) + "%");
+      var down = P0 * d / 100, loan = P0 - down;
+      $("#c-down-v").textContent = vnd(down);
+      if (P0 <= 0 || n <= 0) {
+        $("#r-m").textContent = "–"; $("#r-ap").textContent = "Nhập giá xe để xem kết quả.";
+        ["#r-loan", "#r-int", "#r-tot"].forEach(function(s){ $(s).textContent = "–"; });
+        ["#b-d", "#b-p", "#b-i"].forEach(function(s){ $(s).style.width = "0"; });
+        last = null; return;
+      }
+      var i = rt / 100 / 12;
+      // standard annuity: M = P·r / (1 − (1 + r)^−n); zero rate → straight division
+      var m = loan <= 0 ? 0 : (i === 0 ? loan / n : loan * i / (1 - Math.pow(1 + i, -n)));
+      var interest = m * n - loan;
+      var total = down + loan + interest;
+      $("#r-m").innerHTML = esc(vnd(m)) + " <small>₫/tháng</small>";
+      $("#r-ap").textContent = "≈ " + shortVnd(m) + " mỗi tháng trong " + n + " tháng";
+      $("#r-loan").textContent = vnd(loan) + " ₫";
+      $("#r-int").textContent = vnd(interest) + " ₫";
+      $("#r-tot").textContent = vnd(total) + " ₫";
+      $("#b-d").style.width = (down / total * 100) + "%";
+      $("#b-p").style.width = (loan / total * 100) + "%";
+      $("#b-i").style.width = (interest / total * 100) + "%";
+      last = { price: P0, d: d, n: n, rt: rt, m: m, loan: loan, interest: interest, total: total };
+      var ml = $("#r-mail");
+      if (ml) {
+        var car = selCar.options[selCar.selectedIndex] ? selCar.options[selCar.selectedIndex].text : "";
+        var body = ["Chào " + (P.shortName || P.name || "anh") + ",", "", "Tôi muốn nhận bảng tính trả góp chi tiết:",
+          "- Xe: " + (selCar.value ? car : "giá tự nhập"), "- Giá xe: " + vnd(P0) + " ₫", "- Trả trước: " + d + "% (" + vnd(down) + " ₫)",
+          "- Thời hạn: " + n + " tháng", "- Lãi suất tham khảo: " + String(rt).replace(".", ",") + "%/năm", "- Ước tính trả mỗi tháng: " + vnd(m) + " ₫", "", "Họ tên:", "Số điện thoại:"].join("\n");
+        ml.href = "mailto:" + C.email + "?subject=" + encodeURIComponent("Bảng tính trả góp" + (selCar.value ? " – " + car.split(" · ")[0] : "")) + "&body=" + encodeURIComponent(body);
+      }
+    }
+    // keep caret position while auto-inserting thousand separators
+    inPrice.addEventListener("input", function(){
+      var pos = inPrice.selectionStart || 0;
+      var before = digits(inPrice.value.slice(0, pos)).length;
+      var dg = digits(inPrice.value).replace(/^0+(?=\d)/, "").slice(0, 13);
+      inPrice.value = dg ? vnd(+dg) : "";
+      var p = 0, seen = 0;
+      while (p < inPrice.value.length && seen < before) { if (/\d/.test(inPrice.value[p])) seen++; p++; }
+      try { inPrice.setSelectionRange(p, p); } catch (e) {}
+      if (selCar.value) {
+        var cur = priced.filter(function(c){ return c._id === selCar.value; })[0];
+        if (!cur || cur._price !== +dg) selCar.value = "";
+      }
+      calc();
+    });
+    selCar.addEventListener("change", function(){
+      var cur = priced.filter(function(c){ return c._id === selCar.value; })[0];
+      if (cur) inPrice.value = vnd(cur._price);
+      else { inPrice.focus(); inPrice.select(); }
+      calc();
+    });
+    rgDown.addEventListener("input", function(){ inDown.value = rgDown.value; calc(); });
+    inDown.addEventListener("input", function(){ var d = num(inDown.value); if (!isNaN(d)) rgDown.value = Math.min(90, Math.max(0, d)); calc(); });
+    inDown.addEventListener("blur", function(){ var d = num(inDown.value); inDown.value = isNaN(d) ? 0 : Math.min(90, Math.max(0, d)); calc(); });
+    inRate.addEventListener("input", calc);
+    inRate.addEventListener("blur", function(){ var v = num(inRate.value); inRate.value = isNaN(v) || v < 0 ? 0 : Math.min(30, v); calc(); });
+    $$('input[name="c-term"]').forEach(function(x){ x.addEventListener("change", calc); });
+    calc();
+
+    $$("[data-loan]").forEach(function(b){
+      b.addEventListener("click", function(){
+        var cur = priced.filter(function(c){ return c._id === b.getAttribute("data-loan"); })[0];
+        if (!cur) return;
+        selCar.value = cur._id; inPrice.value = vnd(cur._price); calc();
+        var sec = $("#loan");
+        sec.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        setTimeout(function(){ selCar.focus({ preventScroll: true }); }, reduce ? 0 : 500);
+      });
+    });
+  }
+
+  /* ---------- test drive ---------- */
+  $$("[data-drive]").forEach(function(a){
+    a.addEventListener("click", function(){ var s = $("#d-car"); if (s) s.value = a.getAttribute("data-drive"); });
+  });
+  var form = $("#drive-form");
+  if (form) {
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var nmI = $("#d-name"), phI = $("#d-phone"), note = $("#d-note");
+      var bad = [nmI, phI].filter(function(x){ return !has(x.value) || (x === phI && digits2(x.value).length < 8); });
+      [nmI, phI].forEach(function(x){ var b = bad.indexOf(x) > -1; x.setAttribute("aria-invalid", String(b)); $("#" + x.id + "-e").hidden = !b; });
+      if (bad.length) { note.textContent = "Vui lòng nhập họ tên và số điện thoại hợp lệ."; bad[0].focus(); return; }
+      var sc = $("#d-car"), sl = $("#d-slot"), dt = $("#d-date");
+      var carName = sc && sc.value ? sc.options[sc.selectedIndex].text : "Cần tư vấn chọn xe";
+      var body = ["Đăng ký lái thử", "", "Họ tên: " + nmI.value.trim(), "Điện thoại: " + phI.value.trim(), "Mẫu xe: " + carName,
+        "Ngày hẹn: " + (dt && dt.value ? dt.value.split("-").reverse().join("/") : "linh hoạt") + (sl ? " · " + sl.value : "")].join("\n");
+      location.href = "mailto:" + C.email + "?subject=" + encodeURIComponent("Đăng ký lái thử – " + carName) + "&body=" + encodeURIComponent(body);
+      note.textContent = "Đang mở ứng dụng email để gửi đăng ký…";
+    });
+  }
+  function digits2(v){ return String(v).replace(/\D/g, ""); }
+
+  /* ---------- scroll spy ---------- */
+  if ("IntersectionObserver" in window && nav.length) {
+    var links2 = $$("#nav a");
+    var spy = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        links2.forEach(function(l){ l.setAttribute("aria-current", String(l.getAttribute("href") === "#" + e.target.id)); });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    nav.forEach(function(n){ var s = document.getElementById(n[0]); if (s) spy.observe(s); });
+  }
+
+  /* ---------- reveal (only below the fold; never stays hidden) ---------- */
+  var rv = $$(".rv");
+  if (!reduce && "IntersectionObserver" in window) {
+    var vh = window.innerHeight || 800;
+    rv.forEach(function(el){ if (el.getBoundingClientRect().top > vh * 0.95) el.classList.add("pre"); });
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.remove("pre"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.01 });
+    rv.forEach(function(el){ if (el.classList.contains("pre")) io.observe(el); });
+    setTimeout(function(){ $$(".rv.pre").forEach(function(el){ el.classList.remove("pre"); }); }, 4000);
+  }
+
+})();
+</script>
+</body>
+</html>

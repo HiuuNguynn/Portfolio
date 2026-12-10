@@ -1,0 +1,24 @@
+{
+  "name": "ielts",
+  "collection": "web",
+  "title": "Luyện thi IELTS",
+  "persona": "Giáo viên IELTS, luyện thi",
+  "tags": ["education"],
+  "description": "Chân dung trên vòng thang band, máy tính điểm IELTS làm tròn đúng luật, thang khoá học theo band, tường điểm học viên và thẻ từ vựng lật.",
+  "palette": ["#FFFDF8", "#14142B", "#6C7BFF", "#C8F169"],
+  "fonts": ["Wix Madefor Display", "Wix Madefor Text", "Reddit Mono"],
+  "features": [
+    "Máy tính band làm tròn chuẩn",
+    "Thang khoá học theo band",
+    "Tường điểm trước và sau",
+    "Thẻ từ vựng lật hai mặt"
+  ],
+  "persona_long": "Giáo viên IELTS, người mở lớp luyện thi riêng hay trung tâm nhỏ muốn học viên và phụ huynh tự tính band, chọn đúng lớp và thấy kết quả thật của học trò",
+  "features_long": [
+    "Đầu trang chia đôi: chân dung minh hoạ trên đĩa giấy kẻ dòng, vòng thang band 4–9 đánh dấu điểm của giáo viên, thẻ bảng điểm L/R/W/S tự tính Overall",
+    "Máy tính band với bốn thanh trượt dùng được bằng phím mũi tên: điểm Overall làm tròn đúng luật IELTS (.25 lên .5, .75 lên band kế), biểu đồ cột có vạch trung bình và ô quy tắc đang áp dụng",
+    "Kết quả tính được nối thẳng vào thang khoá học: vạch 'Bạn' chạy trên trục band, khoá phù hợp sáng màu lime, nút gửi điểm cho giáo viên soạn sẵn email",
+    "Tường kết quả học viên: điểm trước → sau với mũi tên trên trục band, thẻ nổi bật kèm lời học viên, nhận xét của phụ huynh",
+    "Thẻ từ vựng band 7+ lật hai mặt (phiên âm, nghĩa, câu ví dụ, collocation), nút lật tất cả; trên điện thoại thành dải vuốt ngang"
+  ]
+}

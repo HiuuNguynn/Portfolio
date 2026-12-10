@@ -1,0 +1,34 @@
+{
+  "name": "adsglass",
+  "collection": "night",
+  "title": "Phễu quảng cáo",
+  "persona": "Performance marketer, chạy ads",
+  "tags": [
+    "marketing"
+  ],
+  "description": "Nền tối, chữ xanh chanh: con số ROAS ×4,2 khổng lồ dẫn đầu trang cạnh một ảnh chân dung thật đóng khung, phễu kính tự rót đầy khi cuộn, chiến dịch là thẻ dashboard có ảnh creative thật và sparkline.",
+  "palette": [
+    "#101014",
+    "#F5F5F7",
+    "#B6FF3B",
+    "#1E1F26"
+  ],
+  "fonts": [
+    "Chivo",
+    "Roboto Mono"
+  ],
+  "features": [
+    "Con số ROAS khổng lồ làm tiêu đề",
+    "Chân dung thật đóng khung kèm chú thích",
+    "Phễu kính tự đầy khi cuộn",
+    "Thẻ chiến dịch có ảnh creative thật, lọc theo kênh"
+  ],
+  "persona_long": "Performance marketer, media buyer, chuyên viên chạy quảng cáo TikTok, Meta, Google hay sàn thương mại điện tử muốn khách thấy ngay họ mang về bao nhiêu tiền cho mỗi đồng ngân sách",
+  "features_long": [
+    "Đầu trang dẫn bằng chữ: dòng tên chạy như running head, con số ROAS ×4,2 khổng lồ cuộn như đồng hồ đếm, đường xu hướng 12 tháng và một dòng chi tiêu, doanh thu hôm nay tự nhảy",
+    "Chân dung là ảnh thật đóng khung như bản in, có chú thích nơi chụp và năm; thiếu ảnh thì tự dùng chữ viết tắt",
+    "Phễu Nhận biết, Quan tâm, Chuyển đổi được ghim khi cuộn: ba ngăn kính lần lượt rót đầy chất lỏng xanh chanh, số liệu từng tầng đếm lên theo",
+    "Sáu chiến dịch là thẻ dashboard có ảnh creative thật (sản phẩm, món ăn, livestream), trạng thái đang chạy, ba ô KPI, sparkline và kết quả nổi bật, lọc theo kênh",
+    "Phần giới thiệu có ảnh phố Sài Gòn kèm chú thích, hai số liệu viết thành câu; kinh nghiệm dạng bảng, lời khách hàng, khối liên hệ xanh chanh có nút chép email"
+  ]
+}

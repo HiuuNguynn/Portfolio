@@ -1,0 +1,37 @@
+{
+  "name": "scholar",
+  "collection": "soft",
+  "scroll": "stack",
+  "title": "Hồ sơ du học",
+  "persona": "Học sinh, du học sinh",
+  "tags": [
+    "student",
+    "education"
+  ],
+  "description": "Đào nhạt và cam tem thư: nền trang màu đào, bìa hồ sơ ứng tuyển đặt trên ô màu mơ cạnh ảnh phòng đọc thư viện màu thật, ảnh thẻ kẹp ghim, các tờ hồ sơ xếp chồng có tab phân mục, bảng điểm có thang và phong bì sáp.",
+  "palette": [
+    "#FDECDF",
+    "#F9D8C0",
+    "#12343B",
+    "#F08A4B"
+  ],
+  "fonts": [
+    "Crimson Pro",
+    "Signika",
+    "Square Peg"
+  ],
+  "features": [
+    "Bìa hồ sơ trên ô màu mơ và ảnh thư viện",
+    "Ảnh thẻ kẹp ghim lên phiếu",
+    "Bảng điểm có thang IELTS, SAT",
+    "Trang hồ sơ xếp chồng"
+  ],
+  "persona_long": "Học sinh cấp ba, sinh viên năm nhất hay người đang săn học bổng muốn hội đồng tuyển sinh thấy ngay điểm số, câu chuyện và những việc mình đã làm",
+  "features_long": [
+    "Đầu trang là một phiếu hồ sơ ứng tuyển đặt trên ảnh thật phòng đọc thư viện: tên in lớn như ô Họ và tên, các ô ngành dự định, trường, quê quán, kỳ nhập học, và ảnh thẻ 3×4 kẹp ghim ở góc",
+    "Mỗi phần là một tờ giấy trong tập hồ sơ: cuộn xuống thì tờ sau trượt lên phủ tờ trước, tờ cũ thu nhỏ và các tab đánh số xếp thành mục lục",
+    "Bảng điểm là phiếu điểm thật với thanh thang điểm và con dấu xác nhận; bìa kẹp hồ sơ có danh sách tự đánh dấu từng mục rồi đóng dấu Đã nộp",
+    "Kinh nghiệm đi cùng trích bài luận trên giấy kẻ dòng có lời phê ở lề; ngoại khoá là huy hiệu và một tấm ảnh in dán băng keo trên bảng nỉ; dự án có ảnh thật",
+    "Thư cảm ơn có các dòng liên hệ và nút chép email, phong bì niêm sáp tự mở ra tấm thiệp có ảnh; thiếu ảnh thì dùng chữ cái đầu tên; tắt chuyển động thì cuộn thường"
+  ]
+}

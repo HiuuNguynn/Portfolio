@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Minh hoạ xe">
+<defs><linearGradient id="h3-shade" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".28" stop-color="#fff" stop-opacity=".06"/>
+<stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<linearGradient id="h3-sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="h3-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3650"/><stop offset="1" stop-color="#0C111C"/></linearGradient>
+<radialGradient id="h3-rim" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#F5F7FA"/><stop offset="1" stop-color="#8C95A5"/></radialGradient>
+<filter id="h3-glow" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="h3-blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="h3-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="h3-rmask" maskUnits="userSpaceOnUse" x="0" y="400" width="800" height="200"><rect x="0" y="400" width="800" height="200" fill="url(#h3-fade)"/></mask>
+<radialGradient id="h3-bg" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#1B2740"/><stop offset=".6" stop-color="#0F1829"/><stop offset="1" stop-color="#0B1220"/></radialGradient>
+<linearGradient id="h3-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141E33"/><stop offset="1" stop-color="#0A101C"/></linearGradient>
+<radialGradient id="h3-pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#C9CED6" stop-opacity=".22"/><stop offset="1" stop-color="#C9CED6" stop-opacity="0"/></radialGradient>
+<linearGradient id="h3-cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#h3-bg)"/>
+<path d="M 336.0 0 L 456.0 0 L 726.0 400 L 66.0 400 Z" fill="url(#h3-cone)"/>
+<g stroke="#C9CED6" stroke-opacity=".06"><path d="M 40 0 V 360"/><path d="M 120 0 V 360"/><path d="M 200 0 V 360"/><path d="M 280 0 V 360"/><path d="M 360 0 V 360"/><path d="M 440 0 V 360"/><path d="M 520 0 V 360"/><path d="M 600 0 V 360"/><path d="M 680 0 V 360"/><path d="M 760 0 V 360"/></g>
+<rect x="0" y="360" width="800" height="1" fill="#C9CED6" opacity=".10"/>
+<path d="M 0 360 L 800 360 L 800 500 L 0 500 Z" fill="url(#h3-floor)"/>
+<ellipse cx="396.0" cy="406" rx="380" ry="46" fill="url(#h3-pool)"/>
+<g opacity=".16" mask="url(#h3-rmask)"><use href="#h3-car" transform="translate(0 800) scale(1 -1)"/></g>
+<ellipse cx="396.0" cy="398" rx="276.0" ry="12" fill="#000" opacity=".75" filter="url(#h3-blur)"/>
+<g id="h3-car">
+<circle cx="240" cy="354" r="51" fill="#04060A"/>
+<circle cx="552" cy="354" r="51" fill="#04060A"/>
+<path class="paint" d="M 126 354 L 122 300 C 122 280 128 266 140 260 L 152 256 C 160 234 172 214 190 204 C 210 193 240 190 280 190 L 420 190 C 452 192 474 202 494 220 C 514 238 534 256 556 262 L 640 276 C 664 280 676 294 678 312 L 678 344 C 678 350 672 354 664 354 L 605 354 A 53 53 0 0 0 499 354 L 293 354 A 53 53 0 0 0 187 354 L 130 354 Z" fill="#8A1A1A"/>
+<path d="M 126 354 L 122 300 C 122 280 128 266 140 260 L 152 256 C 160 234 172 214 190 204 C 210 193 240 190 280 190 L 420 190 C 452 192 474 202 494 220 C 514 238 534 256 556 262 L 640 276 C 664 280 676 294 678 312 L 678 344 C 678 350 672 354 664 354 L 605 354 A 53 53 0 0 0 499 354 L 293 354 A 53 53 0 0 0 187 354 L 130 354 Z" fill="url(#h3-shade)"/>
+<clipPath id="h3-clip"><path d="M 126 354 L 122 300 C 122 280 128 266 140 260 L 152 256 C 160 234 172 214 190 204 C 210 193 240 190 280 190 L 420 190 C 452 192 474 202 494 220 C 514 238 534 256 556 262 L 640 276 C 664 280 676 294 678 312 L 678 344 C 678 350 672 354 664 354 L 605 354 A 53 53 0 0 0 499 354 L 293 354 A 53 53 0 0 0 187 354 L 130 354 Z"/></clipPath>
+<g clip-path="url(#h3-clip)">
+<rect x="60" y="262" width="700" height="22" fill="url(#h3-sheen)"/>
+<rect x="60" y="303" width="700" height="2" fill="#fff" opacity=".14"/>
+<rect x="60" y="340" width="700" height="20" fill="#000" opacity=".35"/>
+<path d="M 352 264 L 352 340" stroke="#000" stroke-opacity=".38" stroke-width="1.6"/>
+<path d="M 528 264 L 524 340" stroke="#000" stroke-opacity=".38" stroke-width="1.6"/>
+</g>
+<path d="M 291 354 A 51 51 0 0 0 189 354 Z" fill="#04060A"/>
+<path d="M 603 354 A 51 51 0 0 0 501 354 Z" fill="#04060A"/>
+<path d="M 160 258 C 168 238 180 218 196 209 C 214 201 244 199 282 199 L 418 199 C 446 200 466 210 482 224 C 496 238 508 249 520 258 C 400 258 270 258 160 258 Z" fill="url(#h3-glass)"/>
+<rect x="347.5" y="199" width="9" height="61" fill="#0A0E16"/>
+<path d="M 160 258 C 168 238 180 218 196 209 C 214 201 244 199 282 199 L 418 199 C 446 200 466 210 482 224 C 496 238 508 249 520 258 C 400 258 270 258 160 258 Z" fill="none" stroke="#0A0E16" stroke-width="3"/>
+<clipPath id="h3-gclip"><path d="M 160 258 C 168 238 180 218 196 209 C 214 201 244 199 282 199 L 418 199 C 446 200 466 210 482 224 C 496 238 508 249 520 258 C 400 258 270 258 160 258 Z"/></clipPath>
+<g clip-path="url(#h3-gclip)"><path d="M 300 150 L 360 150 L 290 290 L 230 290 Z" fill="#fff" opacity=".10"/><path d="M 380 150 L 396 150 L 326 290 L 310 290 Z" fill="#fff" opacity=".08"/></g>
+<path d="M 512 254 C 516 244 530 242 538 248 L 534 258 Z" class="paint" fill="#8A1A1A"/><path d="M 512 254 C 516 244 530 242 538 248 L 534 258 Z" fill="#000" opacity=".25"/>
+<rect x="426" y="277.5" width="28" height="5" rx="2.5" fill="#fff" opacity=".35"/>
+<path d="M 626 280 C 646 282 664 288 674 298" stroke="#9FD8FF" stroke-opacity=".45" stroke-width="12" stroke-linecap="round" fill="none" filter="url(#h3-glow)"/>
+<path d="M 626 280 C 646 282 664 288 674 298" stroke="#F2F8FF" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M 124 272 L 124 300" stroke="#FF2A1F" stroke-opacity=".6" stroke-width="14" stroke-linecap="round" fill="none" filter="url(#h3-glow)"/>
+<path d="M 124 272 L 124 300" stroke="#FF3B2F" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M 126 354 L 122 300 C 122 280 128 266 140 260 L 152 256 C 160 234 172 214 190 204 C 210 193 240 190 280 190 L 420 190 C 452 192 474 202 494 220 C 514 238 534 256 556 262 L 640 276 C 664 280 676 294 678 312 L 678 344 C 678 350 672 354 664 354 L 605 354 A 53 53 0 0 0 499 354 L 293 354 A 53 53 0 0 0 187 354 L 130 354 Z" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.4"/>
+<g class="wheel"><circle cx="240" cy="358" r="42" fill="#06080C"/><circle cx="240" cy="358" r="38" fill="none" stroke="#1C2230" stroke-width="2"/><circle cx="240" cy="358" r="27.720000000000002" fill="#121722"/><polygon points="237.8,353.0 235.1,333.8 244.9,333.8 242.2,353.0" fill="url(#h3-rim)"/><polygon points="244.1,354.3 261.5,345.8 264.6,355.2 245.4,358.6" fill="url(#h3-rim)"/><polygon points="244.7,360.7 258.2,374.7 250.3,380.5 241.1,363.3" fill="url(#h3-rim)"/><polygon points="238.9,363.3 229.7,380.5 221.8,374.7 235.3,360.7" fill="url(#h3-rim)"/><polygon points="234.6,358.6 215.4,355.2 218.5,345.8 235.9,354.3" fill="url(#h3-rim)"/><circle cx="240" cy="358" r="27.720000000000002" fill="none" stroke="url(#h3-rim)" stroke-width="3.5"/><circle cx="240" cy="358" r="6.7" fill="#C9CED6"/><circle cx="240" cy="358" r="2.5" fill="#0B1220"/></g>
+<g class="wheel"><circle cx="552" cy="358" r="42" fill="#06080C"/><circle cx="552" cy="358" r="38" fill="none" stroke="#1C2230" stroke-width="2"/><circle cx="552" cy="358" r="27.720000000000002" fill="#121722"/><polygon points="549.8,353.0 547.1,333.8 556.9,333.8 554.2,353.0" fill="url(#h3-rim)"/><polygon points="556.1,354.3 573.5,345.8 576.6,355.2 557.4,358.6" fill="url(#h3-rim)"/><polygon points="556.7,360.7 570.2,374.7 562.3,380.5 553.1,363.3" fill="url(#h3-rim)"/><polygon points="550.9,363.3 541.7,380.5 533.8,374.7 547.3,360.7" fill="url(#h3-rim)"/><polygon points="546.6,358.6 527.4,355.2 530.5,345.8 547.9,354.3" fill="url(#h3-rim)"/><circle cx="552" cy="358" r="27.720000000000002" fill="none" stroke="url(#h3-rim)" stroke-width="3.5"/><circle cx="552" cy="358" r="6.7" fill="#C9CED6"/><circle cx="552" cy="358" r="2.5" fill="#0B1220"/></g>
+</g>
+</svg>

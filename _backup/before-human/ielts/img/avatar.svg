@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-label="Chân dung minh hoạ cô giáo IELTS">
+  <!-- hair, back layer -->
+  <path d="M260 60C180 60 128 116 122 206C116 292 116 346 124 384C130 414 156 426 196 420L324 420C364 426 390 414 396 384C404 346 404 292 398 206C392 116 340 60 260 60Z" fill="#17162B"/>
+  <path d="M148 290C144 330 146 366 156 398" stroke="#2C2B4A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- body -->
+  <path d="M48 620C52 506 98 424 176 404L344 404C422 424 468 506 472 620Z" fill="#2B2C55"/>
+  <path d="M204 404L260 526L316 404Z" fill="#FFF6E4"/>
+  <path d="M204 404L236 456L260 426ZM316 404L284 456L260 426Z" fill="#F2E6CF"/>
+  <path d="M176 404C196 456 226 512 252 620M344 404C324 456 294 512 268 620" stroke="#1E1F42" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M120 520C130 560 134 590 134 620M400 520C390 560 386 590 386 620" stroke="#1E1F42" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+  <!-- pen in pocket -->
+  <rect x="344" y="478" width="44" height="34" rx="6" fill="#23244B"/>
+  <rect x="358" y="452" width="12" height="44" rx="5" fill="#C8F169"/>
+  <rect x="358" y="452" width="12" height="12" rx="5" fill="#9FC93E"/>
+  <!-- neck -->
+  <path d="M228 318V404C240 430 280 430 292 404V318Z" fill="#E9B893"/>
+  <path d="M228 334C246 354 274 354 292 334V318H228Z" fill="#D69E79"/>
+  <!-- ears -->
+  <ellipse cx="186" cy="246" rx="13" ry="21" fill="#EDBE9B"/>
+  <circle cx="186" cy="276" r="6" fill="#C8F169"/>
+  <!-- face -->
+  <path d="M186 222C186 156 220 120 260 120C300 120 334 156 334 222C334 286 304 340 260 340C216 340 186 286 186 222Z" fill="#F3C9A6"/>
+  <ellipse cx="216" cy="282" rx="17" ry="10" fill="#F29C86" opacity=".45"/>
+  <ellipse cx="304" cy="282" rx="17" ry="10" fill="#F29C86" opacity=".45"/>
+  <!-- hair, front -->
+  <path d="M178 250C166 160 206 96 268 94C334 92 362 150 346 252C340 210 330 182 312 164C286 196 236 196 196 186C186 206 182 228 178 250Z" fill="#17162B"/>
+  <path d="M196 150C214 124 244 110 276 110" stroke="#34335A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M300 120C316 130 330 146 338 168" stroke="#34335A" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8"/>
+  <path d="M326 166C338 190 340 220 337 252C334 290 327 322 330 358C333 384 348 398 368 396C357 372 355 340 355 300C355 250 351 198 326 166Z" fill="#17162B"/>
+  <!-- brows -->
+  <path d="M210 210Q226 202 242 208M278 208Q294 202 310 210" stroke="#17162B" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- eyes (smiling) -->
+  <path d="M216 246Q227 236 238 246M282 246Q293 236 304 246" stroke="#17162B" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#14142B" stroke-width="4">
+    <rect x="200" y="222" width="54" height="44" rx="18"/>
+    <rect x="266" y="222" width="54" height="44" rx="18"/>
+    <path d="M254 238Q260 232 266 238M200 236L188 232M320 236L332 232"/>
+  </g>
+  <path d="M206 230L214 226" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M272 230L280 226" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <!-- nose -->
+  <path d="M261 262Q255 282 264 286" stroke="#C98B6A" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- mouth -->
+  <path d="M238 300Q260 324 282 300Q260 308 238 300Z" fill="#9A3A4B"/>
+  <path d="M244 302Q260 308 276 302L274 307Q260 311 246 307Z" fill="#FFFFFF"/>
+</svg>

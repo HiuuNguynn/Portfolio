@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <clipPath id="scr"><rect x="290" y="44" width="220" height="440" rx="26"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#121A12" opacity=".08"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="#E6F2EA"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <!-- background route sketch -->
+  <path d="M40 420C140 380 160 260 260 240S420 300 520 220 700 120 780 90" fill="none" stroke="#2BB673" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".55"/>
+  <!-- side info cards -->
+  <g transform="translate(70 120)">
+    <rect width="180" height="92" rx="16" fill="#FFFFFF"/>
+    <circle cx="30" cy="30" r="12" fill="#FF8A3D"/>
+    <path d="M24 30h12M30 24v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="52" y="22" width="96" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="52" y="38" width="64" height="7" rx="3.5" fill="#121A12" opacity=".25"/>
+    <rect x="20" y="60" width="140" height="14" rx="7" fill="#E6F2EA"/>
+    <rect x="20" y="60" width="92" height="14" rx="7" fill="#2BB673"/>
+  </g>
+  <g transform="translate(560 300)">
+    <rect width="170" height="104" rx="16" fill="#121A12"/>
+    <text x="20" y="34" fill="#9FB3A6" font-size="13">độ trễ trung bình</text>
+    <text x="20" y="76" fill="#FFFFFF" font-size="36" font-weight="700">1.8s</text>
+    <path d="M110 76l12-14 10 8 16-22" fill="none" stroke="#2BB673" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- phone -->
+  <rect x="278" y="32" width="244" height="464" rx="36" fill="#121A12"/>
+  <g clip-path="url(#scr)">
+    <rect x="290" y="44" width="220" height="440" fill="#F3F1EA"/>
+    <!-- map blocks -->
+    <g fill="#E2E0D6">
+      <rect x="300" y="90" width="70" height="50" rx="6"/><rect x="380" y="80" width="54" height="70" rx="6"/><rect x="444" y="96" width="70" height="40" rx="6"/>
+      <rect x="296" y="160" width="50" height="80" rx="6"/><rect x="420" y="170" width="90" height="56" rx="6"/>
+      <rect x="300" y="262" width="90" height="46" rx="6"/><rect x="460" y="246" width="60" height="70" rx="6"/>
+    </g>
+    <path d="M290 330C330 300 360 320 400 290S470 260 520 230" stroke="#BFE3F2" stroke-width="26" fill="none"/>
+    <g stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round">
+      <path d="M290 152h230"/><path d="M356 44v300"/><path d="M290 246h230"/><path d="M412 44v300"/>
+    </g>
+    <!-- route -->
+    <path d="M330 340V246h82v-94h70" fill="none" stroke="#2BB673" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="330" cy="340" r="8" fill="#fff" stroke="#2BB673" stroke-width="4"/>
+    <circle cx="482" cy="152" r="8" fill="#fff" stroke="#121A12" stroke-width="4"/>
+    <!-- bus marker -->
+    <g transform="translate(412 206)">
+      <circle r="20" fill="#FF8A3D" opacity=".25"/>
+      <rect x="-12" y="-12" width="24" height="24" rx="7" fill="#FF8A3D"/>
+      <rect x="-7" y="-7" width="14" height="7" rx="2" fill="#fff"/>
+      <circle cx="-5" cy="5" r="2" fill="#fff"/><circle cx="5" cy="5" r="2" fill="#fff"/>
+    </g>
+    <!-- top search -->
+    <rect x="304" y="58" width="192" height="34" rx="17" fill="#FFFFFF"/>
+    <circle cx="324" cy="75" r="6" fill="none" stroke="#121A12" stroke-width="2.5"/>
+    <rect x="338" y="71" width="90" height="8" rx="4" fill="#121A12" opacity=".35"/>
+    <!-- bottom sheet -->
+    <rect x="290" y="356" width="220" height="140" rx="22" fill="#FFFFFF"/>
+    <rect x="380" y="366" width="40" height="5" rx="2.5" fill="#121A12" opacity=".15"/>
+    <rect x="306" y="386" width="44" height="26" rx="8" fill="#2BB673"/>
+    <text x="328" y="404" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">05</text>
+    <rect x="360" y="388" width="80" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="360" y="403" width="56" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="494" y="406" text-anchor="end" fill="#FF8A3D" font-size="20" font-weight="700">4'</text>
+    <rect x="306" y="428" width="188" height="1" fill="#121A12" opacity=".1"/>
+    <rect x="306" y="440" width="44" height="26" rx="8" fill="#121A12"/>
+    <text x="328" y="458" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">12</text>
+    <rect x="360" y="442" width="70" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="360" y="457" width="48" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="494" y="460" text-anchor="end" fill="#121A12" font-size="20" font-weight="700" opacity=".6">11'</text>
+  </g>
+  <rect x="370" y="44" width="60" height="16" rx="8" fill="#121A12"/>
+</svg>

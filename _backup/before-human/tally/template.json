@@ -1,0 +1,25 @@
+{
+  "name": "tally",
+  "collection": "web",
+  "title": "Cuộn hoá đơn",
+  "persona": "Kế toán, kiểm toán viên",
+  "tags": ["finance"],
+  "description": "Trang kẻ cột sổ kế toán, lề đỏ: cuộn hoá đơn nhiệt bên phải in từng dòng khi bạn cuộn, cộng dồn số liệu rồi đóng dấu ĐÃ ĐỐI SOÁT.",
+  "palette": ["#FBFAF6", "#1C1C1C", "#1F8A4C", "#D7263D"],
+  "fonts": ["Encode Sans", "Inconsolata"],
+  "features": [
+    "Hoá đơn in theo cuộn trang",
+    "Máy in đếm dòng đối chiếu",
+    "Bảng dịch vụ có dấu tích",
+    "Sổ cái kinh nghiệm cộng dồn"
+  ],
+  "persona_long": "Kế toán tổng hợp, kế toán trưởng, kiểm toán viên độc lập hay kiểm toán nội bộ muốn hồ sơ gọn, rõ, có số liệu như một chứng từ sạch",
+  "features_long": [
+    "Cả trang là tờ sổ kẻ cột: lề đỏ kép bên trái mang mã giấy làm việc A100, C100, D100 cho từng phần",
+    "Cột phải là máy in hoá đơn nhiệt: cuộn tới đâu, giấy in tới đó, màn hình máy đếm số dòng đã đối chiếu",
+    "Cuối trang hoá đơn ra dòng KẾT QUẢ KHỚP, mã vạch và con dấu đỏ ĐÃ ĐỐI SOÁT",
+    "Dịch vụ là bảng có ký hiệu kiểm toán: dấu tích, Σ cộng, khoanh bút đỏ",
+    "Dự án là thẻ có ảnh bảng tính hợp nhất, đối soát công nợ, kiểm kê, sơ đồ kiểm soát, kết quả gạch chân kép",
+    "Kinh nghiệm thành sổ cái tự cộng dồn số năm, chứng chỉ có số hiệu, thư xác nhận của khách hàng"
+  ]
+}

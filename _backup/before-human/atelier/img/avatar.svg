@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440">
+  <!-- Fictional portrait: KTS Trương Hoài An (illustration, not a real person) -->
+  <!-- back hair -->
+  <path d="M120 176 C112 92 160 54 206 54 C258 54 296 94 288 176 L294 256 C276 268 246 268 228 258 L176 258 C158 268 128 268 110 256 Z" fill="#1E1E1C"/>
+  <!-- neck -->
+  <path d="M176 222 L224 222 L228 296 L172 296 Z" fill="#D9A98C"/>
+  <path d="M176 240 C190 258 212 258 224 240 L226 262 C212 274 188 274 174 262 Z" fill="#C8957A"/>
+  <!-- linen jacket -->
+  <path d="M52 440 C56 356 104 316 166 302 L234 302 C296 316 344 356 348 440 Z" fill="#D9D3C7"/>
+  <path d="M52 440 C56 356 104 316 166 302 L176 306 C130 330 104 380 100 440 Z" fill="#C9C1B2"/>
+  <!-- turtleneck -->
+  <path d="M162 300 L200 440 L238 300 Z" fill="#2B2926"/>
+  <path d="M166 268 C170 300 230 300 234 268 L240 304 C226 326 174 326 160 304 Z" fill="#1E1E1C"/>
+  <path d="M172 282 C188 296 212 296 228 282" fill="none" stroke="#3A3734" stroke-width="2"/>
+  <!-- lapels -->
+  <path d="M162 300 L186 374 L170 382 L198 440" fill="none" stroke="#1E1E1C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M238 300 L214 374 L230 382 L202 440" fill="none" stroke="#1E1E1C" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M238 300 L214 374 L230 382 L246 330 Z" fill="#E6E0D5"/>
+  <path d="M162 300 L186 374 L170 382 L154 330 Z" fill="#C9C1B2"/>
+  <!-- pocket pencil -->
+  <rect x="276" y="336" width="7" height="30" rx="1.5" fill="#C8553D"/>
+  <path d="M262 364 C276 360 292 360 306 364 L306 372 L262 372 Z" fill="#D9D3C7"/>
+  <path d="M262 364 C276 360 292 360 306 364" fill="none" stroke="#1E1E1C" stroke-width="1.6"/>
+  <path d="M276 336 L279.5 326 L283 336 Z" fill="#E9C2A6"/>
+  <!-- face -->
+  <path d="M142 160 C142 110 170 86 202 86 C234 86 262 110 262 160 C262 212 236 248 202 248 C168 248 142 212 142 160 Z" fill="#E9C2A6"/>
+  <!-- right ear + earring -->
+  <ellipse cx="262" cy="172" rx="11" ry="17" fill="#E2B497"/>
+  <path d="M258 166 C264 166 266 176 260 180" fill="none" stroke="#C8957A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="262" cy="196" r="5" fill="#C8553D"/>
+  <!-- blush -->
+  <ellipse cx="162" cy="200" rx="15" ry="8" fill="#C8553D" opacity=".18"/>
+  <ellipse cx="242" cy="200" rx="15" ry="8" fill="#C8553D" opacity=".18"/>
+  <!-- front hair: fringe + left fall, right side tucked behind ear -->
+  <path d="M136 182 C126 100 170 68 208 70 C252 72 280 108 270 168 C264 140 252 122 232 114 C214 128 178 132 150 124 C144 142 140 160 136 182 Z" fill="#1E1E1C"/>
+  <path d="M136 176 L126 256 C140 264 158 262 164 254 C152 226 146 200 148 168 Z" fill="#1E1E1C"/>
+  <path d="M270 160 C274 140 270 120 262 108 L274 150 Z" fill="#1E1E1C"/>
+  <path d="M168 96 C190 84 222 84 246 98" fill="none" stroke="#3A3734" stroke-width="4" stroke-linecap="round"/>
+  <!-- brows -->
+  <path d="M160 142 C168 136 180 136 188 140" fill="none" stroke="#1E1E1C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 140 C222 136 234 136 242 142" fill="none" stroke="#1E1E1C" stroke-width="4" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M166 168 C170 162 180 162 184 168" fill="none" stroke="#1E1E1C" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M218 168 C222 162 232 162 236 168" fill="none" stroke="#1E1E1C" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#1E1E1C" stroke-width="3">
+    <circle cx="175" cy="166" r="23"/>
+    <circle cx="228" cy="166" r="23"/>
+    <path d="M198 162 C200 158 204 158 205 162"/>
+    <path d="M152 162 L144 158"/>
+  </g>
+  <path d="M160 152 L170 148" stroke="#FBF9F4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M213 152 L223 148" stroke="#FBF9F4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- nose -->
+  <path d="M203 176 C200 190 197 198 206 200" fill="none" stroke="#C8957A" stroke-width="3" stroke-linecap="round"/>
+  <!-- smile -->
+  <path d="M184 214 Q202 230 220 214 Q202 222 184 214 Z" fill="#A8432E"/>
+  <path d="M184 214 Q202 230 220 214" fill="none" stroke="#A8432E" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9CDE9"/><stop offset="1" stop-color="#B4A1D2"/>
+    </linearGradient>
+    <linearGradient id="honey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3B54A"/><stop offset=".6" stop-color="#D98A24"/><stop offset="1" stop-color="#A9571A"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" x2="1">
+      <stop offset="0" stop-color="#8E4614" stop-opacity=".55"/><stop offset="1" stop-color="#8E4614" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" x2="1">
+      <stop offset="0" stop-color="#4A3570"/><stop offset=".45" stop-color="#7B5BA6"/><stop offset="1" stop-color="#3D2B5E"/>
+    </linearGradient>
+    <symbol id="label" viewBox="0 0 200 180" preserveAspectRatio="none">
+      <rect width="200" height="180" fill="#F6EEDC"/>
+      <path d="M0 120 L30 70 L48 96 L78 40 L104 86 L124 60 L150 104 L172 74 L200 112 L200 180 L0 180 Z" fill="#9C8FB4"/>
+      <path d="M0 140 L40 108 L70 130 L110 96 L150 128 L200 110 L200 180 L0 180 Z" fill="#6F5B92"/>
+      <g fill="#C9A3E8"><circle cx="30" cy="150" r="4"/><circle cx="34" cy="142" r="3.5"/><circle cx="38" cy="134" r="3"/><circle cx="160" cy="152" r="4"/><circle cx="164" cy="144" r="3.5"/><circle cx="167" cy="136" r="3"/><circle cx="90" cy="160" r="4"/><circle cx="93" cy="152" r="3.5"/></g>
+      <g transform="translate(150 34)"><ellipse cx="0" cy="0" rx="10" ry="7" fill="#F3B54A"/><path d="M-4 -6 V6 M2 -6 V6" stroke="#2E2236" stroke-width="2"/><ellipse cx="-3" cy="-9" rx="7" ry="5" fill="#fff" opacity=".85"/><ellipse cx="5" cy="-9" rx="6" ry="4" fill="#fff" opacity=".85"/></g>
+      <path d="M118 44 q8 -10 16 -4 q8 6 14 -4" stroke="#2E2236" stroke-width="1.2" fill="none" stroke-dasharray="3 3"/>
+    </symbol>
+    <symbol id="sprig" viewBox="0 0 40 120">
+      <path d="M20 120 C18 80 22 50 20 10" stroke="#5E7F4A" stroke-width="3" fill="none"/>
+      <g fill="#8C63C2"><ellipse cx="20" cy="12" rx="6" ry="9"/><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="26" rx="6" ry="8"/><ellipse cx="14" cy="42" rx="6" ry="8"/><ellipse cx="26" cy="42" rx="6" ry="8"/><ellipse cx="20" cy="56" rx="6" ry="8"/></g>
+      <ellipse cx="10" cy="86" rx="10" ry="4" fill="#5E7F4A" transform="rotate(-30 10 86)"/><ellipse cx="30" cy="80" rx="10" ry="4" fill="#5E7F4A" transform="rotate(30 30 80)"/>
+    </symbol>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <!-- karst backdrop -->
+  <path d="M0 520 L80 380 L130 450 L210 300 L290 440 L350 360 L430 480 L520 330 L600 460 L680 350 L770 470 L860 310 L940 440 L1020 360 L1110 470 L1200 400 L1200 640 L0 640 Z" fill="#C4B3DD"/>
+  <path d="M0 600 L120 500 L220 560 L340 470 L460 560 L560 500 L700 580 L820 490 L940 560 L1060 500 L1200 560 L1200 900 L0 900 Z" fill="#A893C9" opacity=".7"/>
+  <circle cx="930" cy="200" r="70" fill="#F6EEDC" opacity=".55"/>
+  <!-- table -->
+  <rect y="720" width="1200" height="180" fill="#8E6A4C"/>
+  <rect y="720" width="1200" height="10" fill="#A9825F"/>
+  <g fill="#000" opacity=".22"><ellipse cx="300" cy="736" rx="120" ry="12"/><ellipse cx="600" cy="738" rx="160" ry="14"/><ellipse cx="900" cy="736" rx="120" ry="12"/></g>
+
+  <!-- left jar -->
+  <g transform="translate(200 410)">
+    <path d="M0 40 L200 40 L200 320 L0 320 Z" fill="url(#honey)"/>
+    <path d="M0 40 L40 40 L40 320 L0 320 Z" fill="url(#side)"/><path d="M160 40 L200 40 L200 320 L160 320 Z" fill="#8E4614" opacity=".35"/>
+    <rect x="50" y="56" width="10" height="250" fill="#fff" opacity=".28"/>
+    <path d="M10 0 L190 0 L196 40 L4 40 Z" fill="url(#lid)"/>
+    <rect x="4" y="34" width="192" height="8" fill="#2E2236" opacity=".35"/>
+    <use href="#label" x="0" y="130" width="200" height="140"/>
+    <rect x="0" y="130" width="200" height="34" fill="#7B5BA6"/>
+    <text x="100" y="153" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="16" fill="#F6EEDC">Mật hoa bạc hà</text>
+    <text x="100" y="292" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F6EEDC">150g</text>
+  </g>
+  <!-- right jar -->
+  <g transform="translate(800 410)">
+    <path d="M0 40 L200 40 L200 320 L0 320 Z" fill="url(#honey)"/>
+    <path d="M0 40 L40 40 L40 320 L0 320 Z" fill="url(#side)"/><path d="M160 40 L200 40 L200 320 L160 320 Z" fill="#8E4614" opacity=".35"/>
+    <rect x="50" y="56" width="10" height="250" fill="#fff" opacity=".28"/>
+    <path d="M10 0 L190 0 L196 40 L4 40 Z" fill="url(#lid)"/>
+    <use href="#label" x="0" y="130" width="200" height="140"/>
+    <rect x="0" y="130" width="200" height="34" fill="#7B5BA6"/>
+    <text x="100" y="153" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="16" fill="#F6EEDC">Tam giác mạch</text>
+    <text x="100" y="292" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F6EEDC">150g</text>
+  </g>
+  <!-- center jar -->
+  <g transform="translate(450 250)">
+    <path d="M0 60 L300 60 L300 488 L0 488 Z" fill="url(#honey)"/>
+    <path d="M0 60 L56 60 L56 488 L0 488 Z" fill="url(#side)"/><path d="M244 60 L300 60 L300 488 L244 488 Z" fill="#8E4614" opacity=".35"/>
+    <rect x="70" y="80" width="14" height="390" fill="#fff" opacity=".3"/><rect x="92" y="80" width="5" height="390" fill="#fff" opacity=".2"/>
+    <path d="M14 0 L286 0 L294 60 L6 60 Z" fill="url(#lid)"/>
+    <path d="M60 14 H240 M40 30 H260" stroke="#C9A3E8" stroke-width="2" opacity=".5"/>
+    <!-- twine + tag -->
+    <path d="M6 64 Q150 84 294 64" stroke="#E8D8B0" stroke-width="4" fill="none"/>
+    <path d="M250 74 L270 140" stroke="#E8D8B0" stroke-width="2"/>
+    <g transform="translate(262 140) rotate(12)"><rect x="-24" y="0" width="56" height="74" rx="4" fill="#F6EEDC"/><circle cx="4" cy="10" r="4" fill="#B4A1D2"/><text x="4" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#7B5BA6">2025</text></g>
+    <use href="#label" x="0" y="160" width="300" height="270"/>
+    <rect x="0" y="160" width="300" height="96" fill="#F6EEDC"/>
+    <text x="150" y="206" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="34" fill="#2E2236">Mật ong</text>
+    <text x="150" y="240" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="26" fill="#7B5BA6">Bạc Hà</text>
+    <rect x="0" y="400" width="300" height="30" fill="#2E2236"/>
+    <text x="150" y="420" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#F6EEDC">ĐỒNG VĂN, HÀ GIANG  ·  250G</text>
+  </g>
+
+  <!-- honeycomb chunk -->
+  <g transform="translate(110 760)">
+    <path d="M0 40 L160 20 L200 70 L40 96 Z" fill="#E8A33D"/>
+    <g fill="none" stroke="#B8691C" stroke-width="3">
+      <path d="M30 50 l12 -8 l14 4 l2 12 l-12 8 l-14 -4 z"/><path d="M70 44 l12 -8 l14 4 l2 12 l-12 8 l-14 -4 z"/><path d="M110 38 l12 -8 l14 4 l2 12 l-12 8 l-14 -4 z"/><path d="M60 72 l12 -8 l14 4 l2 12 l-12 8 l-14 -4 z"/><path d="M100 66 l12 -8 l14 4 l2 12 l-12 8 l-14 -4 z"/><path d="M140 60 l12 -8 l14 4 l2 12 l-12 8 l-14 -4 z"/>
+    </g>
+  </g>
+  <!-- dipper -->
+  <g transform="translate(980 790) rotate(-12)">
+    <rect x="-200" y="-6" width="200" height="12" rx="6" fill="#C79A69"/>
+    <ellipse cx="20" cy="0" rx="34" ry="26" fill="#C79A69"/>
+    <path d="M-6 -20 H46 M-10 -8 H50 M-10 4 H50 M-6 16 H46" stroke="#8E6A4C" stroke-width="3"/>
+    <path d="M20 26 Q22 50 18 70" stroke="#E8A33D" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- sprigs -->
+  <use href="#sprig" x="400" y="620" width="40" height="120" transform="rotate(-14 420 680)"/>
+  <use href="#sprig" x="760" y="630" width="36" height="110" transform="rotate(10 778 685)"/>
+  <use href="#sprig" x="1080" y="600" width="44" height="130" transform="rotate(18 1102 665)"/>
+</svg>

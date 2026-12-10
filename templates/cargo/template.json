@@ -1,0 +1,28 @@
+{
+  "name": "cargo",
+  "collection": "web",
+  "title": "Hải trình logistics",
+  "persona": "Logistics, xuất nhập khẩu, forwarder",
+  "tags": [
+    "business"
+  ],
+  "description": "Tên đặt cỡ lớn kiểu tạp chí, ảnh cảng container thật đặt khung trong hero cùng chân dung nhỏ. Hải đồ tàu chạy theo cuộn, lô hàng là thẻ container có ảnh tàu, bãi, kho thật và manifest Incoterms; khối liên hệ trên nền ảnh sông Sài Gòn.",
+  "palette": [
+    "#CFE7E6",
+    "#0F7173",
+    "#F2C14E",
+    "#0B1F2A",
+    "#EAF5F4"
+  ],
+  "fonts": [
+    "Archivo",
+    "IBM Plex Mono",
+    "Big Shoulders Stencil Display"
+  ],
+  "features": [
+    "Hero chữ lớn, ảnh cảng đặt khung",
+    "Hải đồ tàu chạy cảng theo cuộn",
+    "Lô hàng có ảnh thật và manifest",
+    "Số container ISO 6346, Incoterms 2020"
+  ]
+}

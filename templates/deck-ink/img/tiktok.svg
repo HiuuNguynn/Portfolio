@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#D0102E"/>
+  <path d="M-20 380c90-30 170 20 260-10s150-60 250-20 200 40 330-10V520H-20z" fill="#A40C25"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(92 70) rotate(-6)">
+      <rect width="180" height="340" rx="26" fill="#141012"/>
+      <rect x="12" y="14" width="156" height="312" rx="18" fill="#FBF8F3"/>
+      <rect x="66" y="22" width="48" height="8" rx="4" fill="#141012"/>
+      <text x="26" y="66" font-size="12" font-weight="700" fill="#D0102E">HOOK · 0–3s</text>
+      <text x="26" y="96" font-size="19" font-weight="900" fill="#141012">"Sorry" không</text>
+      <text x="26" y="120" font-size="19" font-weight="900" fill="#141012">phải lúc nào</text>
+      <text x="26" y="144" font-size="19" font-weight="900" fill="#141012">cũng là xin lỗi</text>
+      <rect x="26" y="168" width="128" height="7" rx="3.5" fill="#d8d0cc"/>
+      <rect x="26" y="182" width="104" height="7" rx="3.5" fill="#d8d0cc"/>
+      <circle cx="90" cy="252" r="30" fill="#D0102E"/>
+      <path d="M82 238l22 14-22 14z" fill="#fff"/>
+    </g>
+    <g transform="translate(310 46)">
+      <rect width="180" height="340" rx="26" fill="#141012"/>
+      <rect x="12" y="14" width="156" height="312" rx="18" fill="#211b1f"/>
+      <rect x="66" y="22" width="48" height="8" rx="4" fill="#3b3237"/>
+      <text x="26" y="66" font-size="12" font-weight="700" fill="#ff8a9c">CẢNH 2 · 4–20s</text>
+      <rect x="26" y="84" width="128" height="80" rx="8" fill="#3b3237"/>
+      <circle cx="62" cy="116" r="14" fill="#FBF8F3"/><rect x="84" y="108" width="56" height="7" rx="3.5" fill="#FBF8F3"/><rect x="84" y="122" width="40" height="7" rx="3.5" fill="#7a7075"/>
+      <rect x="26" y="182" width="128" height="7" rx="3.5" fill="#7a7075"/>
+      <rect x="26" y="198" width="110" height="7" rx="3.5" fill="#7a7075"/>
+      <rect x="26" y="214" width="120" height="7" rx="3.5" fill="#7a7075"/>
+      <rect x="26" y="250" width="128" height="34" rx="17" fill="#FBF8F3"/>
+      <text x="44" y="272" font-size="12" font-weight="700" fill="#141012">Excuse me, …?</text>
+    </g>
+    <g transform="translate(528 70) rotate(6)">
+      <rect width="180" height="340" rx="26" fill="#141012"/>
+      <rect x="12" y="14" width="156" height="312" rx="18" fill="#FBF8F3"/>
+      <rect x="66" y="22" width="48" height="8" rx="4" fill="#141012"/>
+      <text x="26" y="66" font-size="12" font-weight="700" fill="#D0102E">CTA · 21–30s</text>
+      <text x="26" y="104" font-size="40" font-weight="900" fill="#141012">Lưu</text>
+      <text x="26" y="146" font-size="40" font-weight="900" fill="#D0102E">lại!</text>
+      <rect x="26" y="170" width="120" height="7" rx="3.5" fill="#d8d0cc"/>
+      <g transform="translate(118 206)">
+        <circle r="17" fill="#141012"/><path d="M-7-1a5 5 0 0 1 7-5 5 5 0 0 1 7 5c0 6-7 10-7 10s-7-4-7-10z" fill="#D0102E"/>
+        <text x="-14" y="34" font-size="11" font-weight="700" fill="#141012">128K</text>
+      </g>
+    </g>
+  </g>
+  <circle cx="72" cy="60" r="8" fill="#FBF8F3"/><circle cx="740" cy="430" r="10" fill="#141012"/><circle cx="716" cy="452" r="5" fill="#141012"/>
+</svg>

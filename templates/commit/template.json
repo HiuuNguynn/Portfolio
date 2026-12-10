@@ -1,0 +1,28 @@
+{
+  "name": "commit",
+  "title": "Một năm viết code",
+  "persona": "Sinh viên IT, fresher",
+  "tags": [
+    "student",
+    "dev"
+  ],
+  "collection": "web",
+  "description": "Bìa tạp chí bằng ảnh thật: cảnh viết code lúc nửa đêm phủ toàn màn hình, tên đặt lớn ở vùng tối, thẻ đeo hackathon nhỏ giữ ảnh chân dung thật. Bên dưới là bản đồ một năm commit, repo có ảnh dự án và popup README, bảng điểm gọn.",
+  "palette": [
+    "#F5F7F2",
+    "#121A12",
+    "#2BB673",
+    "#FF8A3D"
+  ],
+  "fonts": [
+    "Fira Sans",
+    "Cousine"
+  ],
+  "features": [
+    "Hero kiểu bìa tạp chí với ảnh thật và chú thích",
+    "Thẻ đeo hackathon giữ ảnh chân dung thật",
+    "Bản đồ chấm một năm code",
+    "Repo có ảnh dự án và popup README",
+    "Bảng điểm và huy hiệu"
+  ]
+}

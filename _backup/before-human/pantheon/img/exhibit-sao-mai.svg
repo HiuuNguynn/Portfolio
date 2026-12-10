@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<title>Xe điện Sao Mai: chiến dịch Đi êm như đêm</title>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#070B1C"/><stop offset=".55" stop-color="#16224A"/><stop offset=".72" stop-color="#3B3F66"/><stop offset=".8" stop-color="#8A6A62"/><stop offset=".84" stop-color="#1A1E33"/>
+  </linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1B1F33"/><stop offset="1" stop-color="#05070F"/>
+  </linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFE7B0" stop-opacity=".85"/><stop offset="1" stop-color="#FFE7B0" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF7A45" stop-opacity="0"/><stop offset=".5" stop-color="#FF9A5C" stop-opacity=".9"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="moonglow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#F7E9C8" stop-opacity=".35"/><stop offset="1" stop-color="#F7E9C8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="400" height="500" fill="url(#sky)"/>
+<!-- stars -->
+<g fill="#F3EBDD">
+  <circle cx="40" cy="160" r="1"/><circle cx="92" cy="128" r=".8"/><circle cx="150" cy="176" r="1.2"/><circle cx="214" cy="140" r=".8"/>
+  <circle cx="262" cy="190" r="1"/><circle cx="352" cy="150" r=".9"/><circle cx="318" cy="216" r=".7"/><circle cx="66" cy="230" r=".7"/>
+  <circle cx="122" cy="250" r=".9"/><circle cx="378" cy="250" r=".8"/><circle cx="186" cy="214" r=".6"/>
+</g>
+<!-- crescent moon -->
+<circle cx="312" cy="96" r="60" fill="url(#moonglow)"/>
+<path d="M312 70A26 26 0 1 0 336 110A21 21 0 1 1 312 70Z" fill="#F3E6C6"/>
+
+<!-- distant city line -->
+<path d="M0 408L0 392L18 392L18 384L34 384L34 396L52 396L52 380L64 380L64 394L90 394L90 388L118 388L118 398L150 398L150 386L170 386L170 400L230 400L230 390L252 390L252 382L268 382L268 396L300 396L300 388L330 388L330 398L362 398L362 386L384 386L384 396L400 396L400 408Z" fill="#0D1126"/>
+<g fill="#FFD48A" opacity=".7"><rect x="22" y="388" width="2" height="2"/><rect x="56" y="386" width="2" height="2"/><rect x="156" y="391" width="2" height="2"/><rect x="256" y="388" width="2" height="2"/><rect x="368" y="391" width="2" height="2"/></g>
+
+<!-- road -->
+<path d="M0 500L0 410L400 410L400 500Z" fill="url(#road)"/>
+<path d="M150 500C190 470 250 440 400 418" fill="none" stroke="url(#trail)" stroke-width="3" filter="url(#glow)"/>
+<path d="M150 500C190 470 250 440 400 418" fill="none" stroke="#FFE0B0" stroke-width=".8" opacity=".9"/>
+<path d="M60 500C120 466 210 436 400 414" fill="none" stroke="#F3EBDD" stroke-width="1" stroke-dasharray="10 12" opacity=".25"/>
+
+<g transform="translate(205 470) scale(1.45) translate(-205 -470)">
+<!-- headlight beam -->
+<path d="M262 438L400 404L400 470Z" fill="url(#beam)" opacity=".55"/>
+<!-- scooter silhouette -->
+<g fill="#04050B">
+  <circle cx="160" cy="456" r="19"/><circle cx="248" cy="456" r="19"/>
+  <path d="M150 452C152 430 170 424 196 424L226 424C234 410 246 404 256 404L262 404L266 412L256 414C250 424 252 440 262 452L230 452C226 444 210 440 196 442C186 444 180 448 178 452Z"/>
+  <path d="M250 404L256 376L262 376L258 404Z"/><rect x="250" y="372" width="22" height="5" rx="2"/>
+  <path d="M176 424C178 414 190 410 206 410L222 412L222 424Z"/>
+</g>
+<g fill="none" stroke="#2A3360" stroke-width="1.2"><circle cx="160" cy="456" r="12"/><circle cx="248" cy="456" r="12"/></g>
+<circle cx="264" cy="408" r="4" fill="#FFF1CF"/><circle cx="264" cy="408" r="10" fill="#FFE7B0" opacity=".6" filter="url(#glow2)"/>
+<path d="M150 440L144 440" stroke="#FF5A3C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="146" cy="440" r="7" fill="#FF5A3C" opacity=".5" filter="url(#glow)"/>
+</g>
+
+<!-- headline -->
+<text x="30" y="64" font-family="Arial, 'DejaVu Sans', sans-serif" font-weight="700" font-size="44" fill="#F3EBDD" letter-spacing="-1">ĐI ÊM</text>
+<text x="30" y="110" font-family="Arial, 'DejaVu Sans', sans-serif" font-weight="700" font-size="44" fill="#F3EBDD" letter-spacing="-1">NHƯ ĐÊM</text>
+<rect x="30" y="126" width="28" height="3" fill="#FF9A5C"/>
+<text x="30" y="146" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="9" fill="#AEB6D8" letter-spacing="2.5">SAO MAI E1 · 0 DECIBEN THỪA</text>
+<text x="370" y="488" text-anchor="end" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="8" fill="#AEB6D8" letter-spacing="2">SAO MAI</text>
+</svg>

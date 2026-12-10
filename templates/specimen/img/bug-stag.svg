@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 220" width="200" height="220">
+  <defs>
+    <linearGradient id="el" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C55B40"/><stop offset=".55" stop-color="#A43F2B"/><stop offset="1" stop-color="#7A2C1F"/>
+    </linearGradient>
+    <linearGradient id="pr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7E3626"/><stop offset="1" stop-color="#5A271C"/>
+    </linearGradient>
+    <g id="h">
+      <g fill="none" stroke="#2E2A24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M124 84 L146 76 L156 60"/><path d="M156 60 l2 -6 M156 60 l5 -2"/>
+        <path d="M128 118 L154 120 L168 108"/><path d="M168 108 l5 -2"/>
+        <path d="M126 146 L148 162 L154 184"/><path d="M154 184 l4 4"/>
+      </g>
+      <path d="M114 58 L132 52 L140 42" fill="none" stroke="#2E2A24" stroke-width="1.6" stroke-linecap="round"/>
+      <g stroke="#2E2A24" stroke-width="1.4" stroke-linecap="round"><path d="M140 42 l6 -2 M139 44 l6 1 M138 46 l5 3"/></g>
+      <path d="M108 56 C120 50 130 38 128 20 C126 16 122 16 121 20 C121 26 119 30 116 32 C118 34 118 38 114 40 C112 46 108 48 102 50 Z" fill="#5A271C" stroke="#2E2A24" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M124 20 C126 26 125 32 122 36" fill="none" stroke="#F6EEDC" stroke-width="1.2" opacity=".5" stroke-linecap="round"/>
+      <path d="M100 100 C122 100 136 112 137 132 C138 162 124 190 100 196 Z" fill="url(#el)" stroke="#2E2A24" stroke-width="2"/>
+      <g fill="none" stroke="#2E2A24" stroke-width=".9" opacity=".3" stroke-linecap="round">
+        <path d="M110 108 C116 130 116 160 108 188"/><path d="M120 108 C126 130 126 158 118 182"/>
+      </g>
+      <path d="M100 76 C116 76 130 80 132 90 C132 98 120 102 100 102 Z" fill="url(#pr)" stroke="#2E2A24" stroke-width="2"/>
+      <circle cx="118" cy="62" r="4" fill="#2E2A24"/>
+      <circle cx="117" cy="61" r="1.2" fill="#F6EEDC"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="204" rx="42" ry="6" fill="#2E2A24" opacity=".08"/>
+  <path d="M100 50 C112 50 122 56 122 64 C122 72 112 78 100 78 C88 78 78 72 78 64 C78 56 88 50 100 50 Z" fill="#5A271C" stroke="#2E2A24" stroke-width="2"/>
+  <use xlink:href="#h"/>
+  <use xlink:href="#h" transform="matrix(-1 0 0 1 200 0)"/>
+  <path d="M100 102 V195" stroke="#2E2A24" stroke-width="1.8"/>
+  <path d="M74 118 C70 134 72 152 78 166" fill="none" stroke="#fff" stroke-width="4" opacity=".28" stroke-linecap="round"/>
+  <ellipse cx="88" cy="85" rx="8" ry="2.6" fill="#fff" opacity=".25"/>
+</svg>

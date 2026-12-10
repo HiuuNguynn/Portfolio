@@ -1,0 +1,16 @@
+{
+  "name": "quanan",
+  "title": "Bảng hiệu quán nhà",
+  "persona": "Chủ quán ăn, quán cơm",
+  "tags": ["food", "business"],
+  "collection": "web",
+  "description": "Bảng hiệu tôn đỏ chữ vàng, ghế nhựa và tô bún bốc khói, bảng giá xanh bấm món vào phiếu rồi chép tin nhắn gửi Zalo.",
+  "palette": ["#FFF8EC", "#D62828", "#FCBF49", "#1E3A2F"],
+  "fonts": ["Chonburi", "Maitree"],
+  "features": [
+    "Bảng hiệu báo Đang mở",
+    "Bảng giá bấm thêm món",
+    "Phiếu gọi món chép Zalo",
+    "Giờ mở cửa và bản đồ"
+  ]
+}

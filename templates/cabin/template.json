@@ -1,0 +1,36 @@
+{
+  "name": "cabin",
+  "collection": "soft",
+  "scroll": "parallax",
+  "title": "Ô cửa khoang bay",
+  "persona": "Tiếp viên, trưởng tiếp viên",
+  "tags": [
+    "business"
+  ],
+  "description": "Xanh phấn, mực navy và vàng champagne: chân dung thật in thành ảnh lồng khung nghiêng trên nền biển mây chụp từ cửa sổ máy bay, ô cửa sổ đổi giờ trong ngày bằng ảnh trời thật.",
+  "palette": [
+    "#E3ECF7",
+    "#1B2A4A",
+    "#D4B483",
+    "#F4A9A0"
+  ],
+  "fonts": [
+    "Trirong",
+    "Livvic",
+    "Mynerve"
+  ],
+  "features": [
+    "Ảnh lồng khung trên nền mây thật",
+    "Cửa sổ máy bay đổi giờ theo cuộn",
+    "Kỹ năng thành thẻ an toàn",
+    "Nhật ký chặng bay và ảnh Tân Sơn Nhất"
+  ],
+  "persona_long": "Tiếp viên hàng không, trưởng tiếp viên, nhân viên mặt đất hay người làm dịch vụ khách hàng cao cấp muốn hãng tuyển dụng thấy ngay sự bình tĩnh, ngoại ngữ và chứng chỉ của mình",
+  "features_long": [
+    "Hero kiểu bìa tạp chí: ảnh biển mây lúc bình minh làm nền (trên điện thoại là ảnh ô cửa sổ dọc), chân dung thật in thành ảnh lồng khung champagne đặt nghiêng, có nhãn chú thích viết tay; tên đặt rất lớn",
+    "Ô cửa sổ máy bay chứa ảnh bầu trời thật, được chỉnh màu theo cuộn từ bình minh, trưa tới hoàng hôn và đêm; có nút kéo rèm cửa",
+    "Kỹ năng in thành thẻ hướng dẫn an toàn ba nếp gấp với hình chỉ dẫn, mở ra từng nếp khi cuộn tới",
+    "Kinh nghiệm là nhật ký chặng bay với mã sân bay lớn, cạnh ảnh sân đỗ Tân Sơn Nhất; chứng chỉ và hoạt động ngoài giờ là bảng kẻ mảnh",
+    "Dự án hiện trên màn hình sau ghế bằng ảnh thật kèm vòng kết quả; phần liên hệ nền navy với cửa sổ hoàng hôn và nút chép email; tắt chuyển động thì mọi thứ đứng yên"
+  ]
+}

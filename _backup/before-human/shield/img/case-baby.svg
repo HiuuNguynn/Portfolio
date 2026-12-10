@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF5EF"/><stop offset="1" stop-color="#DDEBE0"/></linearGradient></defs>
+  <rect width="320" height="220" rx="22" fill="url(#bg)"/>
+  <!-- comparison sheet -->
+  <rect x="24" y="26" width="180" height="170" rx="14" fill="#FFFDF8" stroke="#C9DFCF" stroke-width="2"/>
+  <rect x="24" y="26" width="180" height="30" rx="14" fill="#2F6B4F"/>
+  <rect x="24" y="44" width="180" height="12" fill="#2F6B4F"/>
+  <g fill="#FFF8EC" opacity=".9"><rect x="38" y="37" width="40" height="7" rx="3.5"/><circle cx="120" cy="41" r="4"/><circle cx="148" cy="41" r="4"/><circle cx="176" cy="41" r="4"/></g>
+  <g>
+    <rect x="36" y="66" width="156" height="28" rx="8" fill="#FCEBC6"/>
+    <rect x="44" y="76" width="46" height="8" rx="4" fill="#C98A1F"/>
+  </g>
+  <g fill="#D6E3D9"><rect x="44" y="108" width="40" height="8" rx="4"/><rect x="44" y="136" width="52" height="8" rx="4"/><rect x="44" y="164" width="36" height="8" rx="4"/></g>
+  <g stroke="#EADFC8" stroke-width="1.5"><path d="M36 126h156M36 154h156M36 100h156"/></g>
+  <!-- ticks and dashes -->
+  <g fill="#2F6B4F">
+    <circle cx="120" cy="80" r="7"/><circle cx="148" cy="80" r="7"/><circle cx="176" cy="80" r="7"/>
+    <circle cx="120" cy="112" r="7"/><circle cx="148" cy="112" r="7"/>
+    <circle cx="120" cy="140" r="7"/><circle cx="176" cy="140" r="7"/>
+    <circle cx="148" cy="168" r="7"/>
+  </g>
+  <g fill="none" stroke="#FFF8EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M116.5 80l2.5 2.5 4.5-5M144.5 80l2.5 2.5 4.5-5M172.5 80l2.5 2.5 4.5-5M116.5 112l2.5 2.5 4.5-5M144.5 112l2.5 2.5 4.5-5M116.5 140l2.5 2.5 4.5-5M172.5 140l2.5 2.5 4.5-5M144.5 168l2.5 2.5 4.5-5"/>
+  </g>
+  <g stroke="#C9D6CC" stroke-width="3" stroke-linecap="round"><path d="M172 112h8M116 168h8M172 168h8M144 140h8"/></g>
+  <!-- budget gauge -->
+  <g transform="translate(262 92)">
+    <circle r="40" fill="#FFFDF8"/>
+    <circle r="31" fill="none" stroke="#E3EEE5" stroke-width="10"/>
+    <circle r="31" fill="none" stroke="#E8A93B" stroke-width="10" stroke-linecap="round" stroke-dasharray="15.6 195" transform="rotate(-90)"/>
+    <path d="M-9 4h18M0-5v18" stroke="none"/>
+    <path d="M-8 6c0-8 4-14 8-14s8 6 8 14" fill="#2F6B4F" opacity=".14"/>
+  </g>
+  <!-- baby bottle -->
+  <g transform="translate(244 146) rotate(-14)">
+    <rect x="4" y="0" width="24" height="10" rx="3" fill="#E8A93B"/>
+    <path d="M10 0c0-10 3-14 6-14s6 4 6 14z" fill="#F4C9A6"/>
+    <rect x="0" y="9" width="32" height="44" rx="10" fill="#FFFDF8" stroke="#9CC2A8" stroke-width="2.5"/>
+    <rect x="2" y="28" width="28" height="23" rx="8" fill="#E3EEE5"/>
+    <g stroke="#9CC2A8" stroke-width="2" stroke-linecap="round"><path d="M22 20h6M22 30h6M22 40h6"/></g>
+  </g>
+  <path d="M296 160l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z" fill="#E8A93B"/>
+</svg>

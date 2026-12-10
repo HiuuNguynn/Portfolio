@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 520" width="440" height="520">
+  <defs>
+    <linearGradient id="blz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A7D5D"/>
+      <stop offset="1" stop-color="#2A6047"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A3428"/>
+      <stop offset="1" stop-color="#2E211B"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6D3B5"/>
+      <stop offset="1" stop-color="#EFC29F"/>
+    </linearGradient>
+  </defs>
+  <!-- hair behind -->
+  <path d="M136 214C124 126 170 82 222 82c56 0 98 42 88 132-5 46 3 76 17 92-28 13-56 8-70-6H183c-14 14-42 19-70 6 14-16 26-46 23-92z" fill="url(#hair)"/>
+  <!-- waving arm -->
+  <path d="M312 430C352 410 384 372 386 300" fill="none" stroke="#2F6B4F" stroke-width="50" stroke-linecap="round"/>
+  <path d="M362 282h48" stroke="#FFF6E6" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#F2C9A6">
+    <rect x="364" y="186" width="11" height="44" rx="5.5" transform="rotate(-12 369 230)"/>
+    <rect x="377" y="176" width="11" height="52" rx="5.5" transform="rotate(-4 382 228)"/>
+    <rect x="390" y="176" width="11" height="52" rx="5.5" transform="rotate(4 395 228)"/>
+    <rect x="402" y="186" width="11" height="44" rx="5.5" transform="rotate(12 407 230)"/>
+    <rect x="356" y="222" width="11" height="36" rx="5.5" transform="rotate(-42 361 256)"/>
+    <path d="M364 226h50v26c0 16-10 26-25 26s-25-10-25-26z"/>
+  </g>
+  <path d="M374 250q14 8 28 0" fill="none" stroke="#DDA982" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M58 520c4-98 52-158 122-182l40 34 40-34c70 24 118 84 122 182z" fill="url(#blz)"/>
+  <path d="M182 336l38 68 38-68-12-10h-52z" fill="#FFF6E6"/>
+  <path d="M196 330l24 44 24-44" fill="none" stroke="#EADCC2" stroke-width="3" stroke-linejoin="round"/>
+  <!-- lapels -->
+  <path d="M180 338l40 68-22 34-52-82z" fill="#245540"/>
+  <path d="M260 338l-40 68 22 34 52-82z" fill="#245540"/>
+  <path d="M146 358l52 82" stroke="#4F9472" stroke-width="2" opacity=".6"/>
+  <path d="M294 358l-52 82" stroke="#4F9472" stroke-width="2" opacity=".6"/>
+  <!-- umbrella brooch -->
+  <g transform="translate(300 418)">
+    <path d="M-15 2a15 13 0 0 1 30 0q-3.7-3-7.5 0-3.7-3-7.5 0-3.7-3-7.5 0-3.7-3-7.5 0z" fill="#E8A93B"/>
+    <path d="M0 2v13a3.5 3.5 0 0 1-7 0" fill="none" stroke="#E8A93B" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <!-- neck -->
+  <path d="M194 262h52v66c-10 12-42 12-52 0z" fill="url(#skin)"/>
+  <path d="M194 282c16 14 36 14 52 0v-16h-52z" fill="#E2AE88" opacity=".7"/>
+  <!-- ears -->
+  <ellipse cx="152" cy="212" rx="11" ry="17" fill="#EFC29F"/>
+  <ellipse cx="288" cy="212" rx="11" ry="17" fill="#EFC29F"/>
+  <circle cx="151" cy="233" r="4.5" fill="#E8A93B"/>
+  <circle cx="289" cy="233" r="4.5" fill="#E8A93B"/>
+  <!-- face -->
+  <path d="M152 196c0-56 32-78 68-78s68 22 68 78c0 52-28 94-68 94s-68-42-68-94z" fill="url(#skin)"/>
+  <!-- fringe -->
+  <path d="M146 196c-4-64 36-98 82-96 46 2 72 38 66 92-16-30-42-50-82-52-20 12-40 34-66 56z" fill="url(#hair)"/>
+  <path d="M206 112c26-6 52 4 66 24" fill="none" stroke="#6B4C3B" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <!-- brows -->
+  <path d="M180 188q14-8 28-2" fill="none" stroke="#3A2A22" stroke-width="4" stroke-linecap="round"/>
+  <path d="M232 186q14-6 28 2" fill="none" stroke="#3A2A22" stroke-width="4" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="195" cy="212" rx="6.5" ry="8" fill="#2A1F1A"/>
+  <ellipse cx="245" cy="212" rx="6.5" ry="8" fill="#2A1F1A"/>
+  <circle cx="197.5" cy="209" r="2.2" fill="#fff"/>
+  <circle cx="247.5" cy="209" r="2.2" fill="#fff"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#B9822A" stroke-width="3">
+    <circle cx="195" cy="213" r="19"/>
+    <circle cx="245" cy="213" r="19"/>
+    <path d="M214 210q6-5 12 0M176 208l-22-4M264 208l22-4"/>
+  </g>
+  <!-- blush, nose, smile -->
+  <ellipse cx="178" cy="246" rx="13" ry="7" fill="#F2A58E" opacity=".5"/>
+  <ellipse cx="262" cy="246" rx="13" ry="7" fill="#F2A58E" opacity=".5"/>
+  <path d="M221 224q-5 16 3 20" fill="none" stroke="#D99A78" stroke-width="3" stroke-linecap="round"/>
+  <path d="M203 258q17 15 34 0q-17 5-34 0z" fill="#B5534A" stroke="#B5534A" stroke-width="3" stroke-linejoin="round"/>
+</svg>

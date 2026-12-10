@@ -1,0 +1,37 @@
+{
+  "name": "smile",
+  "title": "Nụ cười rạng rỡ",
+  "persona": "Nha sĩ, chỉnh nha",
+  "tags": [
+    "health"
+  ],
+  "collection": "soft",
+  "scroll": "pinned-story",
+  "description": "Nền aqua nhạt, đầu trang aqua pastel, ảnh chân dung thật trong khung cong viền vàng chiếm nửa trang, tên serif lớn, sơ đồ hàm răng vào hàng khi cuộn và phiếu hẹn chọn giờ.",
+  "palette": [
+    "#EAF8FA",
+    "#C9EEF2",
+    "#4B5FD6",
+    "#FFD45C",
+    "#1C2340"
+  ],
+  "fonts": [
+    "Gelasio",
+    "Comfortaa",
+    "Playpen Sans"
+  ],
+  "features": [
+    "Ảnh chân dung thật tràn trang",
+    "Sơ đồ hàm răng khi cuộn",
+    "So sánh trước/sau trên sơ đồ",
+    "Phiếu hẹn chọn giờ, gửi email"
+  ],
+  "persona_long": "Nha sĩ chỉnh nha, nha sĩ thẩm mỹ hay nha sĩ tổng quát muốn khách thấy một người thật, nói rõ ràng và có kết quả kiểm chứng được",
+  "features_long": [
+    "Đầu trang chia đôi: ảnh chân dung thật tràn mép trái, tên in serif lớn, một câu giới thiệu có nét gạch tay và ba dòng thông tin kẻ chỉ mảnh",
+    "Phần Về mình có ảnh làm việc lớn kèm ảnh chi tiết nhỏ, hai con số viết thành câu có ngữ cảnh và danh sách chuyên môn theo nhóm",
+    "Kinh nghiệm là danh sách kẻ chỉ cạnh một ảnh dọc tại ghế khám, mỗi phần có số thứ tự và nhãn chữ in hoa nhỏ",
+    "Hành trình khám, quét 3D, niềng, duy trì: sơ đồ hàm ghim lại, cuộn tới đâu răng vào hàng tới đó, có mắc cài và đường tham chiếu",
+    "Ca trước/sau kéo so sánh trên sơ đồ răng đánh số FDI, phiếu hẹn chọn giờ rồi mở email soạn sẵn; tắt chuyển động thì cuộn thường"
+  ]
+}

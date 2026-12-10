@@ -1,0 +1,25 @@
+{
+  "name": "boho",
+  "title": "Vòm nắng boho",
+  "persona": "HLV yoga, nhà dinh dưỡng",
+  "tags": ["sport", "health"],
+  "collection": "soft",
+  "scroll": "parallax",
+  "description": "Tông kem, đất nung và ô liu: chân dung trong khung vòm dưới mặt trời lặn dần khi cuộn, thẻ lớp hình vòm và bát dinh dưỡng xoay theo ngày.",
+  "palette": ["#F6EFE4", "#C98B7B", "#7A7A4A", "#3A2F28"],
+  "fonts": ["Pridi", "KoHo", "Pattaya"],
+  "features": [
+    "Mặt trời lặn sau khung vòm",
+    "Thẻ lớp đổi trời theo giờ",
+    "Bát ăn tuần đổi theo ngày",
+    "Chuỗi hạt gỗ kể hành trình"
+  ],
+  "persona_long": "Huấn luyện viên yoga, pilates, chuyên viên dinh dưỡng hay người dẫn retreat muốn học viên thấy mình nhẹ nhàng, đều đặn và đáng tin",
+  "features_long": [
+    "Chân dung đứng trong khung vòm, cầu vồng boho và bó hoa khô tách lớp khi cuộn, mặt trời chìm dần sau vòm",
+    "Bốn con số nằm trong bốn hốc vòm, phần giới thiệu có tấm treo macramé ghi lời nhắc trên thảm",
+    "Lịch lớp là thẻ vòm: mặt trời hoặc trăng tự đặt theo giờ học, sáng hồng, trưa vàng, tối có sao",
+    "Kinh nghiệm xâu trên chuỗi hạt gỗ, tua rua cuối chuỗi là học vấn",
+    "Bát dinh dưỡng bảy ngày: bấm T2 đến CN, bát xoay và đổi thành phần; tắt chuyển động thì cuộn thường"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "skyline",
+  "collection": "night",
+  "title": "Thành phố lên đèn",
+  "persona": "Môi giới bất động sản cao cấp",
+  "tags": [
+    "business"
+  ],
+  "description": "Bìa tạp chí với ảnh sông Sài Gòn về đêm và chân dung in khung; căn chào bán bằng ảnh nội thất thật, bản đồ ghim, phiếu hẹn xem nhà.",
+  "palette": [
+    "#0D1B2A",
+    "#F4EFE6",
+    "#FFC977",
+    "#415A77"
+  ],
+  "fonts": [
+    "Libre Bodoni",
+    "Plus Jakarta Sans"
+  ],
+  "features": [
+    "Bìa ảnh thành phố đêm",
+    "Căn chào bán bằng ảnh thật",
+    "Lọc căn, ghim bản đồ",
+    "Phiếu hẹn xem nhà"
+  ],
+  "persona_long": "Chuyên viên tư vấn căn hộ hạng sang, penthouse, biệt thự hay nhà phố muốn khách thấy ngay căn đang chào, mức giá và đặt được lịch xem trong một trang",
+  "features_long": [
+    "Đầu trang kiểu bìa tạp chí: tên lớn trên nền ảnh thành phố về đêm, chân dung thật in khung giấy, chú thích địa điểm và giờ chụp",
+    "Căn nổi bật in lớn kèm nhận xét của môi giới, các căn còn lại xếp lưới; ảnh nội thất sáng lên khi rê chuột",
+    "Lọc theo loại nhà, bản đồ mini có ghim đánh số khớp với thẻ căn; căn đã chốt gom thành bảng riêng",
+    "Phần giới thiệu có ảnh phụ in tông xanh đêm, hai con số viết thành câu, chặng đường nghề dạng sổ cái",
+    "Phiếu hẹn xem nhà chọn loại nhà và khung giờ, báo lỗi ngay cạnh ô, mở sẵn email gửi môi giới"
+  ]
+}

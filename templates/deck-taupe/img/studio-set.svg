@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="ssg" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" seed="72" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer><feFuncA type="table" tableValues="0 0.24"/></feComponentTransfer>
+</filter>
+<radialGradient id="ssv" cx=".5" cy=".48" r=".75">
+  <stop offset=".55" stop-color="#20140e" stop-opacity="0"/><stop offset="1" stop-color="#20140e" stop-opacity="0.42"/>
+</radialGradient>
+<filter id="ssb4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="ssb10" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="ssb22" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="ssb2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<linearGradient id="sswall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d7a6b"/><stop offset=".5" stop-color="#b3a090"/><stop offset="1" stop-color="#cbb8a4"/></linearGradient>
+<linearGradient id="sspaper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9cbbd"/><stop offset=".62" stop-color="#e8ddd0"/><stop offset=".78" stop-color="#d7c8b8"/><stop offset="1" stop-color="#e2d6c8"/></linearGradient>
+<linearGradient id="ssfloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9c8877"/><stop offset="1" stop-color="#6f5d50"/></linearGradient>
+<radialGradient id="ssdiff" cx=".45" cy=".45" r=".6"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f4efe8"/><stop offset="1" stop-color="#cfc6bb"/></radialGradient>
+<linearGradient id="sswin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f2e3cc"/></linearGradient>
+<linearGradient id="ssbeam" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e6" stop-opacity=".55"/><stop offset="1" stop-color="#fff6e6" stop-opacity="0"/></linearGradient>
+<linearGradient id="sswood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6a52"/><stop offset=".5" stop-color="#a7836a"/><stop offset="1" stop-color="#6e533f"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#sswall)"/>
+<rect y="610" width="1200" height="190" fill="url(#ssfloor)"/>
+<!-- window -->
+<path d="M930 70 Q1030 -10 1130 70 L1130 560 L930 560Z" fill="#6f5c4e"/>
+<path d="M944 80 Q1030 12 1116 80 L1116 548 L944 548Z" fill="url(#sswin)"/>
+<path d="M1030 30 L1030 548 M944 230 L1116 230 M944 390 L1116 390" stroke="#6f5c4e" stroke-width="8"/>
+<path d="M930 70 L700 800 L1240 800 L1130 560Z" fill="url(#ssbeam)" filter="url(#ssb22)"/>
+<!-- paper sweep -->
+<path d="M330 40 L850 40 L850 600 Q850 690 940 700 L230 700 Q330 690 330 600Z" fill="url(#sspaper)"/>
+<rect x="318" y="28" width="544" height="16" rx="8" fill="#3d322c"/>
+<g opacity=".55" filter="url(#ssb10)"><path d="M560.0 640.0 L670.0 640.0 L615.6 674.0 L505.6 674.0Z" fill="#fff4e2" /><path d="M682.0 640.0 L792.0 640.0 L737.6 674.0 L627.6 674.0Z" fill="#fff4e2" /><path d="M486.4 686.0 L596.4 686.0 L542.0 720.0 L432.0 720.0Z" fill="#fff4e2" /><path d="M608.4 686.0 L718.4 686.0 L664.0 720.0 L554.0 720.0Z" fill="#fff4e2" /></g>
+<!-- stool -->
+<ellipse cx="590" cy="700" rx="90" ry="12" fill="#4a3a30" opacity=".35" filter="url(#ssb10)"/>
+<path d="M556 520 L540 700 M624 520 L640 700 M562 520 L596 700 M618 520 L584 700" stroke="url(#sswood)" stroke-width="7" stroke-linecap="round"/>
+<path d="M548 636 L632 636" stroke="#7c5f4a" stroke-width="5"/>
+<ellipse cx="590" cy="520" rx="62" ry="14" fill="#9b7a61"/>
+<ellipse cx="590" cy="516" rx="62" ry="13" fill="#b89478"/>
+<!-- softbox -->
+<path d="M230 420 L230 700 M230 640 L170 760 M230 640 L290 760 M230 640 L232 770" stroke="#2b2522" stroke-width="5" stroke-linecap="round"/>
+<polygon points="340.9,345.9 275.9,410.9 184.1,410.9 119.1,345.9 119.1,254.1 184.1,189.1 275.9,189.1 340.9,254.1" fill="#2a2320"/>
+<polygon points="326.1,339.8 269.8,396.1 190.2,396.1 133.9,339.8 133.9,260.2 190.2,203.9 269.8,203.9 326.1,260.2" fill="url(#ssdiff)"/>
+<circle cx="230" cy="300" r="150" fill="#fff8ec" opacity=".25" filter="url(#ssb22)"/>
+<!-- pampas -->
+<path d="M1040 470 Q1063 380 1005 283" stroke="#a48d70" stroke-width="2" fill="none"/><path d="M1040 470 Q1024 380 1061 268" stroke="#a48d70" stroke-width="2" fill="none"/><path d="M1040 470 Q1041 380 980 292" stroke="#a48d70" stroke-width="2" fill="none"/><path d="M1040 470 Q1015 380 1038 291" stroke="#a48d70" stroke-width="2" fill="none"/><path d="M1040 470 Q1027 380 1032 285" stroke="#a48d70" stroke-width="2" fill="none"/><path d="M1040 470 Q1069 380 1087 255" stroke="#a48d70" stroke-width="2" fill="none"/><path d="M1040 470 Q1055 380 1012 270" stroke="#a48d70" stroke-width="2" fill="none"/><ellipse cx="1059" cy="277" rx="22" ry="58" transform="rotate(-18 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/><ellipse cx="1023" cy="285" rx="21" ry="60" transform="rotate(9 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/><ellipse cx="1023" cy="232" rx="21" ry="49" transform="rotate(-21 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/><ellipse cx="1011" cy="288" rx="14" ry="59" transform="rotate(-5 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/><ellipse cx="1057" cy="240" rx="14" ry="56" transform="rotate(-26 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/><ellipse cx="1007" cy="224" rx="17" ry="47" transform="rotate(8 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/><ellipse cx="1003" cy="279" rx="19" ry="54" transform="rotate(7 1040 330)" fill="#efe2cc" opacity=".8" filter="url(#ssb4)"/>
+<path d="M1018 470 L1062 470 L1056 560 Q1040 572 1024 560Z" fill="#cdbba7"/>
+<path d="M1018 470 L1062 470 L1060 488 L1020 488Z" fill="#b6a28d"/>
+<ellipse cx="1040" cy="566" rx="40" ry="6" fill="#3a2c24" opacity=".3" filter="url(#ssb4)"/>
+<rect width="1200" height="800" fill="url(#ssv)"/>
+<rect width="1200" height="800" filter="url(#ssg)" style="mix-blend-mode:overlay"/>
+</svg>

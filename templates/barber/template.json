@@ -1,0 +1,36 @@
+{
+  "name": "barber",
+  "collection": "night",
+  "title": "Tiệm hớt tóc đêm",
+  "persona": "Barber, thợ cắt tóc nam",
+  "tags": [
+    "fashion",
+    "creative"
+  ],
+  "description": "Tiệm barber cổ điển về đêm bằng ảnh thật: tên lớn trên dải ảnh toàn cảnh bên trong tiệm, ảnh chân dung in nhỏ, cột sọc xoay theo nhịp cuộn, ảnh trước/sau kéo so sánh và phiếu hẹn gửi qua Zalo hoặc email.",
+  "palette": [
+    "#141210",
+    "#F1E7D6",
+    "#C8102E",
+    "#2B4C8C"
+  ],
+  "fonts": [
+    "Bevan",
+    "Commissioner"
+  ],
+  "features": [
+    "Dải ảnh toàn cảnh tiệm thật",
+    "Thanh kéo ảnh trước và sau",
+    "Bảng giá thêm vào phiếu",
+    "Chọn giờ, gửi Zalo/email"
+  ],
+  "persona_long": "Barber, thợ cắt tóc nam hay chủ tiệm nhỏ muốn khách xem bảng giá, thấy tay nghề qua ảnh trước/sau và tự chọn giờ trống mà không cần phần mềm đặt lịch",
+  "features_long": [
+    "Tên người thợ in cỡ lớn trên dải ảnh ngang toàn cảnh bên trong tiệm, kèm ảnh chân dung thật in như tấm ảnh rửa, dòng chú thích giờ chụp, giá khởi điểm và giờ mở cửa",
+    "Cột barber đỏ, kem, xanh cố định bên phải, sọc xoay theo vị trí cuộn và sáng dần theo tiến độ đọc; trên điện thoại thành dải sọc dưới thanh điều hướng",
+    "Thanh kéo so sánh ảnh thật trước/sau khi cắt bằng chuột, chạm hoặc phím mũi tên, chuyển qua lại giữa các ca fade, rẽ ngôi, tỉa râu",
+    "Phần Về tôi có ảnh ghế cắt tóc và ảnh chi tiết biển vẽ tay trước cửa, hai con số viết thành một câu, hành trình nghề theo năm",
+    "Bảng giá theo nhóm có thời gian, ghi chú, nhãn được chọn nhiều và nút + để thêm dịch vụ vào phiếu hẹn",
+    "Chọn ngày, giờ trống, dịch vụ; phiếu hẹn tự cộng tiền và thời gian, chép sẵn tin nhắn Zalo hoặc mở email, không cần máy chủ"
+  ]
+}

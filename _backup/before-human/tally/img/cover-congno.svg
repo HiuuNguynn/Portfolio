@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Đối chiếu sổ công nợ với thư xác nhận nhà cung cấp">
+  <rect width="640" height="400" fill="#EFEDE5"/>
+  <g font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" style="font-variant-numeric:tabular-nums" font-size="12" fill="#1C1C1C">
+    <!-- left: ledger -->
+    <rect x="34" y="62" width="250" height="300" rx="14" fill="#FFFFFF" stroke="#1C1C1C" stroke-opacity=".14"/>
+    <text x="54" y="92" font-size="10.5" letter-spacing=".1em" fill="#5B5A55">SỔ CÔNG NỢ · 331</text>
+    <!-- right: confirmations -->
+    <rect x="356" y="62" width="250" height="300" rx="14" fill="#FFFFFF" stroke="#1C1C1C" stroke-opacity=".14"/>
+    <text x="376" y="92" font-size="10.5" letter-spacing=".1em" fill="#5B5A55">THƯ XÁC NHẬN NCC</text>
+    <g stroke="#1C1C1C" stroke-opacity=".08"><path d="M34 106h250M356 106h250"/></g>
+    <!-- rows -->
+    <g>
+      <g transform="translate(0 0)">
+        <rect x="54" y="122" width="64" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="264" y="130" text-anchor="end">418.200.000</text>
+        <rect x="376" y="122" width="64" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="586" y="130" text-anchor="end">418.200.000</text>
+      </g>
+      <g transform="translate(0 38)">
+        <rect x="54" y="122" width="88" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="264" y="130" text-anchor="end">92.450.000</text>
+        <rect x="376" y="122" width="88" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="586" y="130" text-anchor="end">92.450.000</text>
+      </g>
+      <g transform="translate(0 76)">
+        <rect x="54" y="122" width="72" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="264" y="130" text-anchor="end">1.206.000.000</text>
+        <rect x="376" y="122" width="72" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="586" y="130" text-anchor="end" fill="#D7263D">1.164.000.000</text>
+      </g>
+      <g transform="translate(0 114)">
+        <rect x="54" y="122" width="100" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="264" y="130" text-anchor="end">57.300.000</text>
+        <rect x="376" y="122" width="100" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="586" y="130" text-anchor="end">57.300.000</text>
+      </g>
+      <g transform="translate(0 152)">
+        <rect x="54" y="122" width="58" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="264" y="130" text-anchor="end">330.900.000</text>
+        <rect x="376" y="122" width="58" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="586" y="130" text-anchor="end">330.900.000</text>
+      </g>
+      <g transform="translate(0 190)">
+        <rect x="54" y="122" width="80" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="264" y="130" text-anchor="end">24.180.000</text>
+        <rect x="376" y="122" width="80" height="7" rx="3.5" fill="#1C1C1C" opacity=".5"/><text x="586" y="130" text-anchor="end">24.180.000</text>
+      </g>
+    </g>
+    <!-- connectors with ticks -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#1C1C1C" stroke-opacity=".18" stroke-dasharray="3 5"><path d="M284 126h72M284 164h72M284 240h72M284 278h72M284 316h72"/></g>
+      <g stroke="#1F8A4C" stroke-width="2.6">
+        <circle cx="320" cy="126" r="11" fill="#FFFFFF"/><path d="M315 126l4 4 7-8"/>
+        <circle cx="320" cy="164" r="11" fill="#FFFFFF"/><path d="M315 164l4 4 7-8"/>
+        <circle cx="320" cy="240" r="11" fill="#FFFFFF"/><path d="M315 240l4 4 7-8"/>
+        <circle cx="320" cy="278" r="11" fill="#FFFFFF"/><path d="M315 278l4 4 7-8"/>
+        <circle cx="320" cy="316" r="11" fill="#FFFFFF"/><path d="M315 316l4 4 7-8"/>
+      </g>
+      <path d="M284 202h72" stroke="#D7263D" stroke-width="2" stroke-dasharray="3 5"/>
+      <rect x="288" y="190" width="64" height="24" rx="12" fill="#D7263D"/>
+    </g>
+    <text x="320" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Δ 42 tr</text>
+    <!-- red circle + note -->
+    <ellipse cx="540" cy="202" rx="58" ry="17" fill="none" stroke="#D7263D" stroke-width="2.4" transform="rotate(-4 540 202)"/>
+        <!-- header progress -->
+    <text x="34" y="44" font-size="11" letter-spacing=".1em" fill="#5B5A55">ĐÃ KHỚP</text>
+    <rect x="110" y="35" width="360" height="10" rx="5" fill="#1C1C1C" opacity=".08"/>
+    <rect x="110" y="35" width="355" height="10" rx="5" fill="#1F8A4C"/>
+    <text x="606" y="44" text-anchor="end" font-weight="700">1.184 / 1.200</text>
+  </g>
+</svg>

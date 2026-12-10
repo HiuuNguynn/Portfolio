@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" role="img" aria-label="Bìa: serum rau má"><title>Bìa: serum rau má</title>
+<rect width="360" height="640" fill="#E8F2E4"/>
+<rect y="430" width="360" height="210" fill="#D6E8CF"/>
+<path transform="translate(-10 150) rotate(-20) scale(1.6)" d="M0 0 C20 -30 60 -30 80 0 C60 30 20 30 0 0Z" fill="#8DBF83"/><path transform="translate(-10 150) rotate(-20) scale(1.6)" d="M4 0 L74 0" stroke="#fff" stroke-width="2" opacity=".5"/><path transform="translate(250 110) rotate(200) scale(1.3)" d="M0 0 C20 -30 60 -30 80 0 C60 30 20 30 0 0Z" fill="#A9D39C"/><path transform="translate(250 110) rotate(200) scale(1.3)" d="M4 0 L74 0" stroke="#fff" stroke-width="2" opacity=".5"/><path transform="translate(230 470) rotate(-150) scale(1.5)" d="M0 0 C20 -30 60 -30 80 0 C60 30 20 30 0 0Z" fill="#7DB273"/><path transform="translate(230 470) rotate(-150) scale(1.5)" d="M4 0 L74 0" stroke="#fff" stroke-width="2" opacity=".5"/><path transform="translate(10 520) rotate(-40) scale(1.2)" d="M0 0 C20 -30 60 -30 80 0 C60 30 20 30 0 0Z" fill="#A9D39C"/><path transform="translate(10 520) rotate(-40) scale(1.2)" d="M4 0 L74 0" stroke="#fff" stroke-width="2" opacity=".5"/>
+<ellipse cx="180" cy="470" rx="96" ry="18" fill="#BCD9B2"/>
+<rect x="128" y="260" width="104" height="210" rx="26" fill="#F5FBF2" stroke="#fff" stroke-width="4"/>
+<rect x="128" y="330" width="104" height="140" rx="0" fill="#BFE0B4" opacity=".7"/>
+<rect x="128" y="440" width="104" height="30" rx="0" fill="#BFE0B4"/>
+<rect x="152" y="200" width="56" height="64" rx="10" fill="#1A1033"/>
+<ellipse cx="180" cy="192" rx="24" ry="22" fill="#1A1033"/>
+<rect x="144" y="286" width="12" height="160" rx="6" fill="#fff" opacity=".7"/>
+<circle cx="180" cy="380" r="18" fill="none" stroke="#5E9455" stroke-width="3"/>
+<path d="M180 366 C188 374 188 386 180 394 C172 386 172 374 180 366Z" fill="#5E9455"/>
+<g fill="#fff" opacity=".85"><circle cx="96" cy="300" r="6"/><circle cx="84" cy="330" r="3.5"/><circle cx="272" cy="340" r="5"/><circle cx="284" cy="310" r="3"/></g></svg>

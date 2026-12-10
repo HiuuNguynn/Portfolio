@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Poster talkshow: bong bóng thoại trắng trên nền xanh điện">
+  <rect width="400" height="500" fill="#3D5AFE"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="1" opacity=".25">
+    <circle cx="200" cy="200" r="120"/><circle cx="200" cy="200" r="160"/><circle cx="200" cy="200" r="200"/>
+  </g>
+  <path d="M84 110h232a30 30 0 0 1 30 30v120a30 30 0 0 1-30 30H180l-56 50 10-50H84a30 30 0 0 1-30-30V140a30 30 0 0 1 30-30z" fill="#FFFFFF"/>
+  <circle cx="148" cy="200" r="14" fill="#0A0A0A"/>
+  <circle cx="200" cy="200" r="14" fill="#0A0A0A"/>
+  <circle cx="252" cy="200" r="14" fill="#3D5AFE"/>
+  <text x="32" y="432" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="78" letter-spacing="-3">TALK</text>
+  <rect x="32" y="448" width="336" height="2" fill="#FFFFFF"/>
+  <text x="32" y="478" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">12 CAMPUS TOUR</text>
+  <text x="368" y="478" fill="#0A0A0A" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="3">2024</text>
+</svg>

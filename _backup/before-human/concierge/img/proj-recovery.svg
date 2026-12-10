@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" role="img" aria-label="Vòng xử lý phàn nàn bốn bước: lắng nghe, xin lỗi, sửa lỗi, gọi lại, biến khuôn mặt buồn thành vui">
+  <rect width="440" height="240" rx="22" fill="#EEF1F5"/>
+  <circle cx="30" cy="30" r="58" fill="#E2E7EE"/>
+  <circle cx="420" cy="220" r="58" fill="#FBF0D2"/>
+
+  <!-- frowning bubble -->
+  <g transform="translate(26 70)">
+    <path d="M0 18C0 8 8 0 18 0h68c10 0 18 8 18 18v42c0 10-8 18-18 18H40l-18 16 4-16h-8C8 78 0 70 0 60z" fill="#FFFFFF" stroke="#D3DAE4" stroke-width="2"/>
+    <circle cx="36" cy="32" r="4.5" fill="#2E4057"/><circle cx="68" cy="32" r="4.5" fill="#2E4057"/>
+    <path d="M36 58c8-9 24-9 32 0" fill="none" stroke="#2E4057" stroke-width="4" stroke-linecap="round"/>
+    <path d="M28 22l12 4M76 22l-12 4" stroke="#2E4057" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- loop -->
+  <g transform="translate(220 120)">
+    <circle r="66" fill="none" stroke="#C9D1DC" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+    <path d="M-20-63A66 66 0 0 1 46-47" fill="none" stroke="#E8B4A0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M40-56l9 8-12 3" fill="none" stroke="#E8B4A0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- center smile medal -->
+    <circle r="30" fill="#F7E1A1"/>
+    <circle r="30" fill="none" stroke="#E2C66F" stroke-width="2"/>
+    <circle cx="-10" cy="-6" r="3.5" fill="#2E4057"/><circle cx="10" cy="-6" r="3.5" fill="#2E4057"/>
+    <path d="M-12 6c6 9 18 9 24 0" fill="none" stroke="#2E4057" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- 4 nodes -->
+    <g>
+      <circle cx="0" cy="-66" r="20" fill="#2E4057"/>
+      <path d="M-5-72a7 7 0 1 1 10 6c-3 2-3 5-3 7a4 4 0 0 1-7 1" fill="none" stroke="#F7E1A1" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="66" cy="0" r="20" fill="#E8B4A0"/>
+      <path d="M66 9c-10-7-14-11-14-16a6 6 0 0 1 14-3 6 6 0 0 1 14 3c0 5-4 9-14 16z" fill="#FFFFFF"/>
+      <circle cx="0" cy="66" r="20" fill="#2E4057"/>
+      <path d="M-7 73l10-10m0 0a6 6 0 1 0 6-6l-3 3-3-3 3-3" fill="none" stroke="#F7E1A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="-66" cy="0" r="20" fill="#F7E1A1" stroke="#E2C66F" stroke-width="2"/>
+      <path d="M-74-8h4l2 5-3 2a10 10 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2 15 15 0 0 1-15-15 2 2 0 0 1 2-2z" fill="#2E4057"/>
+    </g>
+  </g>
+
+  <!-- smiling bubble -->
+  <g transform="translate(310 62)">
+    <path d="M0 18C0 8 8 0 18 0h68c10 0 18 8 18 18v42c0 10-8 18-18 18h-8l4 16-18-16H18C8 78 0 70 0 60z" fill="#2E4057"/>
+    <path d="M30 34c3-6 10-6 13 0M61 34c3-6 10-6 13 0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M34 48c8 12 28 12 36 0z" fill="#E8B4A0" stroke="#E8B4A0" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M96 -4l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#F7E1A1"/>
+  </g>
+  <!-- stars row -->
+  <g fill="#E2B85A" transform="translate(318 180)">
+    <path d="M10 0l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L0 7.3l7-.8z"/>
+    <path transform="translate(22 0)" d="M10 0l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L0 7.3l7-.8z"/>
+    <path transform="translate(44 0)" d="M10 0l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L0 7.3l7-.8z"/>
+    <path transform="translate(66 0)" d="M10 0l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L0 7.3l7-.8z"/>
+    <path transform="translate(88 0)" d="M10 0l3 6.5 7 .8-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L0 7.3l7-.8z"/>
+  </g>
+  <g fill="#C9D1DC" transform="translate(40 186)"><rect width="74" height="8" rx="4"/><rect y="14" width="50" height="8" rx="4"/></g>
+</svg>

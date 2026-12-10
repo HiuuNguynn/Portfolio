@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Tranh minh hoạ đường chân trời thành phố biển lúc hoàng hôn">
+  <rect width="600" height="400" fill="#F2B544"/>
+  <rect y="0" width="600" height="70" fill="#F7C866"/>
+  <rect y="70" width="600" height="60" fill="#F4BD55"/>
+  <circle cx="400" cy="230" r="120" fill="#FF5B1F"/>
+  <g fill="#F2B544" opacity=".9"><rect x="270" y="200" width="260" height="8"/><rect x="270" y="222" width="260" height="10"/><rect x="270" y="246" width="260" height="12"/></g>
+  <!-- ferris wheel -->
+  <g stroke="#13294B" stroke-width="4" fill="none">
+    <circle cx="120" cy="190" r="70"/>
+    <path d="M120 120v140M50 190h140M70 140l100 100M170 140l-100 100"/>
+  </g>
+  <g fill="#13294B"><circle cx="120" cy="120" r="7"/><circle cx="190" cy="190" r="7"/><circle cx="120" cy="260" r="7"/><circle cx="50" cy="190" r="7"/><circle cx="170" cy="140" r="7"/><circle cx="70" cy="240" r="7"/><circle cx="170" cy="240" r="7"/><circle cx="70" cy="140" r="7"/></g>
+  <path d="M100 300l20-40 20 40z" fill="#13294B"/>
+  <!-- towers -->
+  <g fill="#13294B">
+    <rect x="300" y="150" width="34" height="160"/>
+    <rect x="352" y="140" width="34" height="170"/>
+    <rect x="404" y="130" width="34" height="180"/>
+    <path d="M290 150h160l6-18H284z"/>
+    <rect x="470" y="210" width="40" height="100"/>
+    <rect x="518" y="180" width="30" height="130"/>
+    <rect x="232" y="230" width="44" height="80"/>
+  </g>
+  <g fill="#F7C866" opacity=".8"><rect x="476" y="222" width="6" height="6"/><rect x="490" y="222" width="6" height="6"/><rect x="476" y="238" width="6" height="6"/><rect x="524" y="196" width="6" height="6"/><rect x="536" y="210" width="6" height="6"/><rect x="240" y="244" width="6" height="6"/><rect x="256" y="258" width="6" height="6"/></g>
+  <!-- sea -->
+  <rect y="300" width="600" height="100" fill="#1F6E6A"/>
+  <g fill="none" stroke="#F2B544" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M30 330h60M150 342h90M320 330h120M480 350h80M60 370h110M260 378h70M400 374h120"/>
+  </g>
+  <!-- plane -->
+  <g transform="translate(470 74) rotate(-14)" fill="#13294B">
+    <path d="M-60 0c0-5 4-7 10-7h70l22-26h12l-10 26h24l10-12h8l-5 19 5 19h-8l-10-12h-24l10 26h-12l-22-26h-70c-6 0-10-2-10-7z"/>
+  </g>
+  <path d="M60 96q150-50 330-26" stroke="#13294B" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" fill="none"/>
+</svg>

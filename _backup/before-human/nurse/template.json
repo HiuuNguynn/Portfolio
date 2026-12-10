@@ -1,0 +1,25 @@
+{
+  "name": "nurse",
+  "title": "Ca trực bơ kem",
+  "persona": "Điều dưỡng, nữ hộ sinh",
+  "tags": ["health"],
+  "collection": "soft",
+  "scroll": "mask-reveal",
+  "description": "Tông kem bơ, đỏ chăm sóc và xanh sage: thẻ trực đeo trên cuộn dây, phiếu theo dõi vẽ nhịp tim và thư cảm ơn của người nhà.",
+  "palette": ["#FFF8E6", "#E5484D", "#9BC1A3", "#23324A"],
+  "fonts": ["Merriweather", "Merriweather Sans", "Fuzzy Bubbles"],
+  "features": [
+    "Thẻ trực đeo đung đưa",
+    "Phiếu theo dõi vẽ nhịp tim",
+    "Bìa kẹp kế hoạch chăm sóc",
+    "Thư cảm ơn người nhà"
+  ],
+  "persona_long": "Điều dưỡng hồi sức, điều dưỡng cấp cứu, nữ hộ sinh hay điều dưỡng trưởng muốn ê-kíp, người bệnh và người nhà thấy mình vững tay mà ấm áp",
+  "features_long": [
+    "Phần đầu là thẻ trực đeo trên cuộn dây rút, đung đưa nhẹ trước vầng sáng kem bơ, có ảnh chân dung, giờ ca trực, mã vạch và ba bong bóng huy hiệu",
+    "Bốn con số nằm trên phiếu theo dõi giấy ô li: đường nhịp tim và SpO₂ tự vẽ từ trái sang phải, mỗi đỉnh nhịp in ra một con số",
+    "Giới thiệu đi kèm bìa kẹp hồ sơ với tờ kế hoạch chăm sóc có ô đã đánh dấu; kinh nghiệm là sổ bàn giao ca có con dấu",
+    "Hoạt động là những miếng băng cá nhân, dự án là ba bìa hồ sơ có tab màu, lời khen là thư tay dán băng keo và giấy note",
+    "Mỗi khối hiện ra bằng một vệt quét như màn hình theo dõi; tắt chuyển động thì cuộn thường, mọi thứ hiện ngay"
+  ]
+}

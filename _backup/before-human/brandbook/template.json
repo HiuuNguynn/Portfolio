@@ -1,0 +1,26 @@
+{
+  "name": "brandbook",
+  "title": "Sổ tay thương hiệu",
+  "persona": "Quản lý thương hiệu, marketing",
+  "tags": [
+    "marketing"
+  ],
+  "collection": "web",
+  "description": "Một cuốn brand book: bìa cà tím và mục lục, bảng màu chép HEX, thang chữ chứa kỹ năng, logo nên và không nên, chiến dịch là ứng dụng.",
+  "palette": [
+    "#F4F1EC",
+    "#3B1F3F",
+    "#F7B7A3",
+    "#D99A2B"
+  ],
+  "fonts": [
+    "Ysabeau",
+    "Andada Pro"
+  ],
+  "features": [
+    "Bìa sách kèm mục lục",
+    "Bảng màu chép mã HEX",
+    "Thang chữ là kỹ năng",
+    "Logo nên và không nên"
+  ]
+}

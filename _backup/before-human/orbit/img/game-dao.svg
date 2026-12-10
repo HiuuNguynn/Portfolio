@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FD3F0"/>
+      <stop offset=".6" stop-color="#CDEFF0"/>
+      <stop offset="1" stop-color="#FFE9C9"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4CC6C0"/>
+      <stop offset="1" stop-color="#1D7F9A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="120" cy="70" r="34" fill="#FFF6DC"/>
+  <!-- low-poly clouds -->
+  <g fill="#fff" opacity=".9">
+    <path d="M380 70 l20 -18 28 4 16 -12 26 10 12 16 -102 0z"/>
+    <path d="M520 120 l14 -12 22 2 12 -8 18 8 8 10 -74 0z" opacity=".8"/>
+    <path d="M40 150 l14 -10 20 2 10 -8 18 8 8 8 -70 0z" opacity=".7"/>
+  </g>
+  <!-- sea -->
+  <rect x="0" y="230" width="640" height="170" fill="url(#sea)"/>
+  <g fill="#8CE3DA" opacity=".6">
+    <path d="M0 230 L160 230 L80 248Z"/><path d="M200 252 L360 236 L300 262Z"/><path d="M420 240 L640 232 L560 258Z"/>
+    <path d="M40 300 L180 284 L120 314Z"/><path d="M380 320 L560 300 L480 336Z"/>
+  </g>
+  <!-- far island -->
+  <g>
+    <path d="M440 232 L490 170 L520 196 L560 150 L610 232Z" fill="#7FB98A"/>
+    <path d="M490 170 L520 196 L500 232 L440 232Z" fill="#5E9C72"/>
+    <path d="M560 150 L610 232 L560 232 L540 200Z" fill="#6AA97C"/>
+  </g>
+  <!-- main island -->
+  <g>
+    <path d="M60 262 L130 160 L180 200 L240 120 L320 262Z" fill="#6CC28A"/>
+    <path d="M130 160 L180 200 L150 262 L60 262Z" fill="#4FA570"/>
+    <path d="M240 120 L320 262 L250 262 L220 196Z" fill="#5BB37C"/>
+    <path d="M180 200 L240 120 L220 196 L150 262Z" fill="#7ED29A"/>
+    <path d="M228 136 L240 120 L254 146Z" fill="#fff"/>
+    <path d="M40 262 L340 262 L320 276 L64 276Z" fill="#E9D3A4"/>
+    <!-- tiny lighthouse -->
+    <rect x="276" y="222" width="10" height="40" fill="#fff"/><rect x="276" y="234" width="10" height="6" fill="#E9785B"/><rect x="276" y="248" width="10" height="6" fill="#E9785B"/>
+    <path d="M272 222 L290 222 L281 212Z" fill="#E9785B"/>
+    <!-- low-poly trees -->
+    <path d="M96 262 L108 226 L120 262Z" fill="#2F7D55"/><path d="M110 262 L122 232 L134 262Z" fill="#3A8F62"/>
+  </g>
+  <!-- small rock island -->
+  <path d="M380 300 L400 276 L420 290 L440 300Z" fill="#8F9DA8"/><path d="M400 276 L420 290 L410 300 L380 300Z" fill="#76858F"/>
+  <!-- wind streams -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".85">
+    <path d="M150 120 C230 90 300 130 380 110 C430 98 460 110 500 96" stroke-width="3" stroke-dasharray="40 14"/>
+    <path d="M200 160 C260 140 330 170 400 150" stroke-width="2" stroke-dasharray="26 12" opacity=".7"/>
+  </g>
+  <!-- paper glider -->
+  <g transform="translate(400 130) rotate(-14)">
+    <path d="M-60 -8 L52 0 L-40 26 Z" fill="#FFFFFF"/>
+    <path d="M-60 -8 L52 0 L-28 6 Z" fill="#E5EEF5"/>
+    <path d="M-28 6 L52 0 L-40 26 Z" fill="#C6D6E4"/>
+    <path d="M-60 -8 L-28 6 L-40 26" stroke="#9FB3C6" stroke-width="1.5" fill="none"/>
+    <path d="M-62 -6 C-90 -10 -110 0 -140 -6" stroke="#E9785B" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="8 6"/>
+  </g>
+  <!-- glider shadow on sea -->
+  <ellipse cx="400" cy="330" rx="40" ry="6" fill="#0F5C70" opacity=".35"/>
+  <!-- HUD: wind compass -->
+  <g transform="translate(580 340)">
+    <circle r="36" fill="#0F3D4F" opacity=".6"/>
+    <circle r="36" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <path d="M-20 10 L22 -12 L4 2 Z" fill="#fff"/>
+    <path d="M0 -36 v8 M0 36 v-8 M-36 0 h8 M36 0 h-8" stroke="#fff" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="20" y="350" width="170" height="10" rx="5" fill="#0F3D4F" opacity=".5"/>
+    <rect x="20" y="350" width="118" height="10" rx="5" fill="#E9785B"/>
+  </g>
+</svg>

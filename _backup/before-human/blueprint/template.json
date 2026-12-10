@@ -1,0 +1,35 @@
+{
+  "name": "blueprint",
+  "collection": "night",
+  "title": "Bản vẽ công trình",
+  "persona": "Kỹ sư xây dựng, QLDA",
+  "tags": [
+    "business"
+  ],
+  "description": "Tờ bản vẽ xanh có khung tên kỹ thuật; toà nhà mọc từng tầng cùng cần trục khi cuộn, mỗi dự án là bản vẽ kèm biểu đồ tiến độ.",
+  "palette": [
+    "#0F2D52",
+    "#EAF2FF",
+    "#FFC300",
+    "#8A96A3"
+  ],
+  "fonts": [
+    "IBM Plex Sans Condensed",
+    "Overpass",
+    "Overpass Mono"
+  ],
+  "features": [
+    "Toà nhà mọc lên khi cuộn",
+    "Khung tên bản vẽ kỹ thuật",
+    "Dự án kèm biểu đồ Gantt",
+    "Sự nghiệp vẽ thành tiến độ"
+  ],
+  "persona_long": "Kỹ sư kết cấu, chỉ huy trưởng công trường hay quản lý dự án xây dựng muốn chủ đầu tư thấy ngay năng lực tính toán, công trình đã làm và khả năng giữ tiến độ",
+  "features_long": [
+    "Tờ bản vẽ xanh có lưới toạ độ, khung viền đánh số vùng và khung tên kỹ thuật ghi kỹ sư chủ trì, tỷ lệ, số hiệu và tiến độ thi công",
+    "Mặt đứng toà nhà vẽ nét trắng mọc lên từng tầng theo vị trí cuộn, cần trục tháp vàng cẩu cấu kiện, cao độ sàn chạy theo và cắm cờ khi cất nóc",
+    "Dự án là tờ bản vẽ thật (mặt bằng kết cấu, mặt đứng cầu, mặt cắt khung thép, chi tiết gia cố) kèm khung tên, kết quả và biểu đồ Gantt kế hoạch so với thực tế",
+    "Kinh nghiệm vẽ thành biểu đồ tiến độ theo năm, năng lực là bảng ký hiệu, lời chủ đầu tư là biên bản nghiệm thu đóng dấu vàng",
+    "Phần liên hệ dạng khung tên: email, điện thoại, Zalo, hồ sơ năng lực PDF"
+  ]
+}

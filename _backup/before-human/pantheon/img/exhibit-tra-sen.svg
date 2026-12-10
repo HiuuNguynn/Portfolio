@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<title>Trà Sen Mộc: chiến dịch Tĩnh</title>
+<defs>
+  <radialGradient id="bg" cx=".5" cy=".34" r=".8">
+    <stop offset="0" stop-color="#2F4A3E"/><stop offset=".6" stop-color="#1F3329"/><stop offset="1" stop-color="#13201A"/>
+  </radialGradient>
+  <linearGradient id="tin" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#B9AE95"/><stop offset=".18" stop-color="#F3EBD9"/><stop offset=".42" stop-color="#E8DEC8"/><stop offset=".8" stop-color="#A99E86"/><stop offset="1" stop-color="#6E6553"/>
+  </linearGradient>
+  <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1E3329"/><stop offset=".22" stop-color="#355546"/><stop offset=".8" stop-color="#1C2F26"/><stop offset="1" stop-color="#101b16"/>
+  </linearGradient>
+  <linearGradient id="lid" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8C6E36"/><stop offset=".25" stop-color="#E9CD8C"/><stop offset=".55" stop-color="#C9A45C"/><stop offset="1" stop-color="#5E4A24"/>
+  </linearGradient>
+  <radialGradient id="petal" cx=".5" cy="1" r="1">
+    <stop offset="0" stop-color="#F4E3DC"/><stop offset=".7" stop-color="#E3B2AA"/><stop offset="1" stop-color="#C98D86"/>
+  </radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="11"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 .96  0 0 0 0 .88  0 0 0 .9 -.48"/>
+  </filter>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" filter="url(#paper)" opacity=".25"/>
+
+<!-- lotus leaf disc -->
+<circle cx="200" cy="300" r="128" fill="#2B463A"/>
+<g stroke="#3E5F4F" stroke-width="1.2" fill="none" opacity=".9">
+  <path d="M200 300L200 172M200 300L290 210M200 300L328 300M200 300L290 390M200 300L200 428M200 300L110 390M200 300L72 300M200 300L110 210"/>
+  <circle cx="200" cy="300" r="128"/>
+</g>
+
+<!-- lotus line drawing -->
+<g fill="none" stroke="#EFE6D2" stroke-width="1.4" stroke-linecap="round" opacity=".92">
+  <path d="M200 70C182 96 180 132 200 160C220 132 218 96 200 70Z"/>
+  <path d="M200 160C170 150 150 120 152 92C176 100 194 128 200 160Z"/>
+  <path d="M200 160C230 150 250 120 248 92C224 100 206 128 200 160Z"/>
+  <path d="M200 162C160 166 128 148 116 124C146 120 180 138 200 162Z"/>
+  <path d="M200 162C240 166 272 148 284 124C254 120 220 138 200 162Z"/>
+  <path d="M200 164C176 176 146 176 128 166"/><path d="M200 164C224 176 254 176 272 166"/>
+</g>
+<path d="M200 70C182 96 180 132 200 160C220 132 218 96 200 70Z" fill="url(#petal)" opacity=".85"/>
+<g fill="#C9A45C"><circle cx="200" cy="150" r="2"/><circle cx="194" cy="146" r="1.5"/><circle cx="206" cy="146" r="1.5"/></g>
+
+<!-- steam -->
+<g fill="none" stroke="#EFE6D2" stroke-width="1.2" stroke-linecap="round" opacity=".4">
+  <path d="M186 206C178 196 192 188 184 178"/><path d="M200 210C192 198 208 190 200 178"/><path d="M214 206C206 196 220 188 212 178"/>
+</g>
+
+<!-- tin shadow -->
+<ellipse cx="206" cy="420" rx="86" ry="14" fill="#0a120e" opacity=".7" filter="url(#soft)"/>
+<!-- tin body -->
+<path d="M132 250L132 408A68 14 0 0 0 268 408L268 250Z" fill="url(#tin)"/>
+<rect x="132" y="290" width="136" height="76" fill="url(#band)"/>
+<path d="M132 290A68 12 0 0 0 268 290" fill="none" stroke="#C9A45C" stroke-width="1.2" opacity=".8"/>
+<path d="M132 366A68 12 0 0 0 268 366" fill="none" stroke="#C9A45C" stroke-width="1.2" opacity=".8"/>
+<!-- lid -->
+<path d="M128 236L128 254A72 14 0 0 0 272 254L272 236Z" fill="url(#lid)"/>
+<ellipse cx="200" cy="236" rx="72" ry="14" fill="#E2C47E"/>
+<ellipse cx="200" cy="236" rx="60" ry="10" fill="none" stroke="#8C6E36" stroke-width="1" opacity=".6"/>
+<!-- label on band -->
+<text x="200" y="333" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="30" fill="#EFE6D2" letter-spacing="6">TĨNH</text>
+<text x="200" y="352" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="7.5" fill="#C9A45C" letter-spacing="3">TRÀ SEN TÂY HỒ</text>
+<!-- red seal -->
+<rect x="186" y="380" width="28" height="18" rx="2" fill="#A3362C"/>
+<path d="M192 389h16M200 383v12" stroke="#F3D9C8" stroke-width="1.6"/>
+
+<!-- poster type -->
+<text x="30" y="52" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="9" fill="#C9A45C" letter-spacing="3">TRÀ SEN MỘC · MÙA TẾT</text>
+<text x="370" y="470" text-anchor="end" font-family="Georgia, 'DejaVu Serif', serif" font-size="14" fill="#EFE6D2" font-style="italic">Pha chậm. Uống tĩnh.</text>
+<line x1="30" y1="466" x2="150" y2="466" stroke="#C9A45C" stroke-width="1" opacity=".7"/>
+</svg>

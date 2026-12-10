@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2231"/><stop offset=".75" stop-color="#1F4A5A"/><stop offset="1" stop-color="#2F6470"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#F2B530" stop-opacity=".55"/><stop offset="1" stop-color="#F2B530" stop-opacity="0"/></radialGradient>
+    <symbol id="fish" viewBox="0 0 60 24"><path d="M0 12 Q18 0 40 12 Q18 24 0 12 Z M40 12 L56 2 L52 12 L56 22 Z" fill="#8FC1BE"/></symbol>
+    <clipPath id="frame"><rect width="800" height="1030"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="1030" fill="url(#sky)"/>
+    <g fill="#F5E6BF">
+      <circle cx="90" cy="120" r="2"/><circle cx="180" cy="80" r="1.6"/><circle cx="300" cy="150" r="2.2"/><circle cx="420" cy="70" r="1.5"/><circle cx="700" cy="110" r="2"/><circle cx="620" cy="200" r="1.4"/><circle cx="60" cy="260" r="1.6"/><circle cx="360" cy="260" r="1.4"/><circle cx="760" cy="300" r="1.8"/><circle cx="240" cy="330" r="1.4"/>
+    </g>
+    <!-- moon -->
+    <mask id="cres"><rect width="800" height="1030" fill="#fff"/><circle cx="296" cy="270" r="96" fill="#000"/></mask>
+    <circle cx="250" cy="300" r="170" fill="#F5E6BF" opacity=".06"/>
+    <circle cx="250" cy="300" r="110" fill="#F5E6BF" mask="url(#cres)"/>
+    <circle cx="246" cy="296" r="110" fill="none" stroke="#F2B530" stroke-width="2" opacity=".35" mask="url(#cres)"/>
+    <!-- trees -->
+    <path d="M0 600 L0 500 C50 480 90 500 120 490 C170 470 210 500 250 488 C300 474 340 500 380 492 C440 480 470 508 520 496 C580 482 620 504 680 490 C730 480 770 492 800 486 L800 600 Z" fill="#0A1A24"/>
+    <!-- fishing net (vo) -->
+    <g stroke="#F5E6BF" stroke-width="2" fill="none" opacity=".85">
+      <path d="M520 600 L640 380"/><path d="M560 470 Q640 520 720 470"/><path d="M560 470 L640 380 L720 470"/>
+      <path d="M580 476 L640 380 M600 486 L640 380 M620 492 L640 380 M660 492 L640 380 M680 486 L640 380 M700 476 L640 380"/>
+      <path d="M590 440 Q640 466 690 440 M608 414 Q640 430 672 414"/>
+    </g>
+    <!-- water -->
+    <rect y="600" width="800" height="430" fill="#14384A"/>
+    <g fill="#F5E6BF" opacity=".55"><rect x="200" y="640" width="90" height="5" rx="2"/><rect x="216" y="664" width="60" height="4" rx="2"/><rect x="226" y="686" width="40" height="4" rx="2"/></g>
+    <path d="M0 820 C140 800 260 830 400 816 C560 800 680 826 800 810 V1030 H0 Z" fill="#0B2433"/>
+    <!-- boats with lanterns -->
+    <g>
+      <circle cx="160" cy="700" r="80" fill="url(#glow)"/>
+      <path d="M60 760 Q170 790 290 756 Q282 778 262 784 L90 786 Q68 778 60 760 Z" fill="#05121A"/>
+      <path d="M160 760 L160 690" stroke="#05121A" stroke-width="5"/>
+      <path d="M146 690 L174 690 L170 716 L150 716 Z" fill="#F2B530"/><rect x="152" y="684" width="16" height="6" fill="#E86A3E"/>
+      <path d="M100 760 L100 730 Q112 718 124 730 L126 760 Z" fill="#E86A3E"/>
+      <path d="M90 722 L112 700 L134 722 Z" fill="#F5E6BF"/>
+    </g>
+    <g>
+      <circle cx="560" cy="770" r="100" fill="url(#glow)"/>
+      <path d="M420 840 Q570 880 720 834 Q710 862 684 870 L460 872 Q432 862 420 840 Z" fill="#05121A"/>
+      <path d="M600 840 L600 752" stroke="#05121A" stroke-width="6"/>
+      <path d="M582 752 L618 752 L612 786 L588 786 Z" fill="#F2B530"/><rect x="590" y="744" width="20" height="8" fill="#E86A3E"/>
+      <path d="M490 840 L490 790 Q506 774 522 790 L526 842 Z" fill="#2C6B5E"/>
+      <circle cx="506" cy="772" r="13" fill="#b7754d"/>
+      <path d="M478 772 L506 740 L534 772 Z" fill="#F5E6BF"/>
+      <path d="M516 800 C560 812 590 820 640 820" stroke="#F5E6BF" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+    </g>
+    <!-- reflections -->
+    <g fill="#F2B530" opacity=".5"><rect x="150" y="800" width="20" height="5" rx="2"/><rect x="144" y="814" width="32" height="4" rx="2"/><rect x="588" y="890" width="24" height="5" rx="2"/><rect x="580" y="906" width="40" height="4" rx="2"/><rect x="592" y="922" width="16" height="4" rx="2"/></g>
+    <use href="#fish" x="120" y="930" width="56" height="22"/><use href="#fish" x="300" y="960" width="44" height="18"/><use href="#fish" x="660" y="970" width="50" height="20"/>
+  </g>
+  <rect y="1030" width="800" height="170" fill="#F5E6BF"/>
+  <text x="48" y="1112" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="64" fill="#0E2231">Mùa nước nổi</text>
+  <text x="50" y="1156" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="1" fill="#C0532B">IV. Đêm thả lưới bên sông Tiền</text>
+  <text x="752" y="1156" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1F4A5A">G. Bảo, 2024</text>
+</svg>

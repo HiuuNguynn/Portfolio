@@ -1,0 +1,37 @@
+{
+  "name": "ielts",
+  "collection": "web",
+  "title": "Luyện thi IELTS",
+  "persona": "Giáo viên IELTS, luyện thi",
+  "tags": [
+    "education"
+  ],
+  "description": "Ảnh chân dung thật in ra, dán băng keo trên trang vở kẻ dòng, tên đặt cỡ lớn; máy tính band IELTS làm tròn đúng luật, thang khoá học theo band, tường điểm học viên và thẻ từ vựng kiểu thẻ ghi nhớ.",
+  "palette": [
+    "#F1F8D8",
+    "#DDE1FF",
+    "#6C7BFF",
+    "#C8F169",
+    "#14142B"
+  ],
+  "fonts": [
+    "Wix Madefor Display",
+    "Wix Madefor Text",
+    "Reddit Mono"
+  ],
+  "features": [
+    "Chân dung thật dán trên trang vở",
+    "Máy tính band làm tròn chuẩn",
+    "Thang khoá học theo band",
+    "Thẻ từ vựng lật hai mặt"
+  ],
+  "persona_long": "Giáo viên IELTS, người mở lớp luyện thi riêng hay trung tâm nhỏ muốn học viên và phụ huynh tự tính band, chọn đúng lớp và thấy kết quả thật của học trò",
+  "features_long": [
+    "Đầu trang kiểu trang vở: dòng kẻ và lề đôi, tên giáo viên đặt cỡ lớn, ảnh chân dung thật in viền trắng dán băng keo lime hơi nghiêng, phiếu điểm L/R/W/S tự tính Overall. Không có ảnh thì tấm in hiện chữ cái đầu trên giấy kẻ",
+    "Máy tính band với bốn thanh trượt dùng được bằng phím mũi tên: điểm Overall làm tròn đúng luật IELTS (.25 lên .5, .75 lên band kế), biểu đồ cột có vạch trung bình và ô quy tắc đang áp dụng",
+    "Ảnh lớp học thật kèm chú thích đánh số phía trên thang khoá học; vạch 'Bạn' chạy trên trục band, khoá phù hợp sáng màu lime, nút gửi điểm cho giáo viên soạn sẵn email",
+    "Tường kết quả học viên: điểm trước → sau trên trục band, thẻ nổi bật có ảnh bài chữa bút đỏ và lời học viên, hai con số viết thành một câu có bối cảnh",
+    "Thẻ từ vựng band 7+ kiểu thẻ ghi nhớ kẻ dòng, lật hai mặt (phiên âm, nghĩa, câu ví dụ, collocation), nút lật tất cả, ảnh học viên ghi sổ bên cạnh; trên điện thoại thành dải vuốt ngang",
+    "Mục Về cô với ảnh bàn chấm bài thật, danh sách kỹ năng kẻ hairline, hành trình đứng lớp và học vấn"
+  ]
+}

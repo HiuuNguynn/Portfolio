@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sơ đồ xếp pallet trong container 40 feet cao">
+<rect width="1200" height="800" fill="#E8F1F2"/>
+<text x="80" y="110" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#0F7173">LOAD PLAN · 40'HC · HDLU 318062-4</text>
+<text x="80" y="156" font-family="Helvetica Neue,Arial,sans-serif" font-size="34" font-weight="700" fill="#0B1F2A">14 xưởng, 1 container</text>
+<line x1="90" x2="1110" y1="214" y2="214" stroke="#0B1F2A" stroke-width="1.5"/><line x1="90" x2="90" y1="204" y2="224" stroke="#0B1F2A" stroke-width="1.5"/><line x1="1110" x2="1110" y1="204" y2="224" stroke="#0B1F2A" stroke-width="1.5"/>
+<rect x="530.0" y="200" width="140" height="28" fill="#E8F1F2"/><text x="600.0" y="221" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#0B1F2A" text-anchor="middle">12,03 m</text>
+<rect x="90" y="250" width="1020" height="300" rx="6" fill="#F6FAFA" stroke="#0B1F2A" stroke-width="5"/>
+<rect x="84" y="244" width="28" height="28" rx="3" fill="#0B1F2A"/>
+<rect x="1088" y="244" width="28" height="28" rx="3" fill="#0B1F2A"/>
+<rect x="84" y="528" width="28" height="28" rx="3" fill="#0B1F2A"/>
+<rect x="1088" y="528" width="28" height="28" rx="3" fill="#0B1F2A"/>
+<rect x="110.0" y="264" width="86" height="132" rx="4" fill="#0F7173"/>
+<path d="M118.0 330.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="153.0" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P01</text>
+<rect x="110.0" y="404" width="86" height="132" rx="4" fill="#F2C14E"/>
+<path d="M118.0 470.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="153.0" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P02</text>
+<rect x="199.4" y="264" width="86" height="132" rx="4" fill="#0B1F2A"/>
+<path d="M207.4 330.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="242.4" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P03</text>
+<rect x="199.4" y="404" width="86" height="132" rx="4" fill="#7FB3B5"/>
+<path d="M207.4 470.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="242.4" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P04</text>
+<rect x="288.8" y="264" width="86" height="132" rx="4" fill="#C9DCDF"/>
+<path d="M296.8 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="331.8" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P05</text>
+<rect x="288.8" y="404" width="86" height="132" rx="4" fill="#0F7173"/>
+<path d="M296.8 470.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="331.8" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P06</text>
+<rect x="378.2" y="264" width="86" height="132" rx="4" fill="#F2C14E"/>
+<path d="M386.2 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="421.2" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P07</text>
+<rect x="378.2" y="404" width="86" height="132" rx="4" fill="#7FB3B5"/>
+<path d="M386.2 470.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="421.2" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P08</text>
+<rect x="467.6" y="264" width="86" height="132" rx="4" fill="#0B1F2A"/>
+<path d="M475.6 330.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="510.6" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P09</text>
+<rect x="467.6" y="404" width="86" height="132" rx="4" fill="#C9DCDF"/>
+<path d="M475.6 470.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="510.6" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P10</text>
+<rect x="557.0" y="264" width="86" height="132" rx="4" fill="#F2C14E"/>
+<path d="M565.0 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="600.0" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P11</text>
+<rect x="557.0" y="404" width="86" height="132" rx="4" fill="#0F7173"/>
+<path d="M565.0 470.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="600.0" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P12</text>
+<rect x="646.4" y="264" width="86" height="132" rx="4" fill="#7FB3B5"/>
+<path d="M654.4 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="689.4" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P13</text>
+<rect x="646.4" y="404" width="86" height="132" rx="4" fill="#0B1F2A"/>
+<path d="M654.4 470.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="689.4" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P14</text>
+<rect x="735.8" y="264" width="86" height="132" rx="4" fill="#7FB3B5"/>
+<path d="M743.8 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="778.8" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P15</text>
+<rect x="735.8" y="404" width="86" height="132" rx="4" fill="#F2C14E"/>
+<path d="M743.8 470.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="778.8" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P16</text>
+<rect x="825.2" y="264" width="86" height="132" rx="4" fill="#0B1F2A"/>
+<path d="M833.2 330.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="868.2" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P17</text>
+<rect x="825.2" y="404" width="86" height="132" rx="4" fill="#0F7173"/>
+<path d="M833.2 470.0 h70" stroke="#E8F1F2" stroke-opacity=".25" stroke-width="2"/>
+<text x="868.2" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#E8F1F2" text-anchor="middle">P18</text>
+<rect x="914.6" y="264" width="86" height="132" rx="4" fill="#C9DCDF"/>
+<path d="M922.6 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="957.6" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P19</text>
+<rect x="914.6" y="404" width="86" height="132" rx="4" fill="#7FB3B5"/>
+<path d="M922.6 470.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="957.6" y="434" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P20</text>
+<rect x="1004.0" y="264" width="86" height="132" rx="4" fill="#F2C14E"/>
+<path d="M1012.0 330.0 h70" stroke="#0B1F2A" stroke-opacity=".25" stroke-width="2"/>
+<text x="1047.0" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#0B1F2A" text-anchor="middle">P21</text>
+<rect x="1004.0" y="404" width="86" height="132" rx="4" fill="none" stroke="#0B1F2A" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1110 270v260" stroke="#0B1F2A" stroke-width="3"/>
+<text x="1124" y="400.0" font-family="Helvetica Neue,Arial,sans-serif" letter-spacing="1" font-size="15" fill="#0B1F2A" transform="rotate(90 1124 400.0)" text-anchor="middle">CỬA</text>
+<rect x="90" y="610" width="22" height="22" rx="4" fill="#0F7173"/><text x="122" y="628" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" fill="#0B1F2A">Xưởng A–C</text>
+<rect x="260" y="610" width="22" height="22" rx="4" fill="#F2C14E"/><text x="292" y="628" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" fill="#0B1F2A">Xưởng D–G</text>
+<rect x="430" y="610" width="22" height="22" rx="4" fill="#0B1F2A"/><text x="462" y="628" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" fill="#0B1F2A">Xưởng H–J</text>
+<rect x="600" y="610" width="22" height="22" rx="4" fill="#7FB3B5"/><text x="632" y="628" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" fill="#0B1F2A">Xưởng K–M</text>
+<rect x="770" y="610" width="22" height="22" rx="4" fill="#C9DCDF"/><text x="802" y="628" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" fill="#0B1F2A">Xưởng N</text>
+<text x="90" y="712" font-family="Helvetica Neue,Arial,sans-serif" letter-spacing="1" font-size="18" fill="#0F7173">THỂ TÍCH ĐÃ DÙNG</text>
+<rect x="330" y="696" width="640" height="20" rx="10" fill="#C9DCDF"/><rect x="330" y="696" width="614" height="20" rx="10" fill="#0F7173"/>
+<text x="1110" y="716" font-family="Helvetica Neue,Arial,sans-serif" font-size="30" font-weight="800" fill="#0B1F2A" text-anchor="end">96%</text>
+</svg>

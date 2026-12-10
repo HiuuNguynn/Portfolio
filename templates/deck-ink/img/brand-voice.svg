@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#ECE5DA"/>
+  <ellipse cx="400" cy="458" rx="330" ry="22" fill="#141012" opacity=".12"/>
+  <g transform="translate(80 54)" font-family="Georgia, 'Times New Roman', serif">
+    <path d="M0 14C80 0 200 0 320 18V404C200 388 80 390 0 400Z" fill="#141012"/>
+    <path d="M640 14C560 0 440 0 320 18V404C440 388 560 390 640 400Z" fill="#141012"/>
+    <path d="M14 26C90 14 200 14 316 30V392C200 378 90 378 14 388Z" fill="#FBF8F3"/>
+    <path d="M626 26C550 14 440 14 324 30V392C440 378 550 378 626 388Z" fill="#fff"/>
+    <path d="M316 30V392" stroke="#cfc6bd" stroke-width="2"/>
+    <text x="46" y="92" font-size="15" letter-spacing="3" fill="#D0102E" font-family="Arial, Helvetica, sans-serif" font-weight="700">HẠT MỘC CAFÉ</text>
+    <text x="44" y="156" font-size="56" font-weight="700" fill="#141012">Brand</text>
+    <text x="44" y="214" font-size="56" font-weight="700" font-style="italic" fill="#D0102E">Voice</text>
+    <path d="M46 236c60-8 130-6 200 4" stroke="#D0102E" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6c6366">
+      <text x="46" y="290">Ấm · Gần · Có chút dí dỏm</text>
+      <rect x="46" y="314" width="34" height="34" rx="4" fill="#141012"/>
+      <rect x="88" y="314" width="34" height="34" rx="4" fill="#D0102E"/>
+      <rect x="130" y="314" width="34" height="34" rx="4" fill="#C9A27A"/>
+      <rect x="172" y="314" width="34" height="34" rx="4" fill="#ECE5DA" stroke="#cfc6bd"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#141012">
+      <text x="352" y="74" font-weight="700" letter-spacing="2" fill="#6c6366">GIỌNG VĂN</text>
+      <text x="352" y="104">Thân thiện</text><text x="548" y="104" text-anchor="end">Trang trọng</text>
+      <rect x="352" y="112" width="240" height="6" rx="3" fill="#e3dbd7"/><circle cx="400" cy="115" r="9" fill="#D0102E"/>
+      <text x="352" y="146">Vui đùa</text><text x="548" y="146" text-anchor="end">Nghiêm túc</text>
+      <rect x="352" y="154" width="240" height="6" rx="3" fill="#e3dbd7"/><circle cx="452" cy="157" r="9" fill="#D0102E"/>
+      <rect x="352" y="196" width="112" height="150" rx="8" fill="#F1F7F0"/>
+      <rect x="476" y="196" width="118" height="150" rx="8" fill="#FBEDEF"/>
+      <text x="366" y="222" font-weight="700" fill="#1e7a4a">✓ NÊN</text>
+      <text x="490" y="222" font-weight="700" fill="#D0102E">✗ TRÁNH</text>
+      <rect x="366" y="238" width="84" height="7" rx="3.5" fill="#b9d5c2"/><rect x="366" y="254" width="70" height="7" rx="3.5" fill="#b9d5c2"/>
+      <rect x="366" y="270" width="80" height="7" rx="3.5" fill="#b9d5c2"/><rect x="366" y="286" width="60" height="7" rx="3.5" fill="#b9d5c2"/>
+      <rect x="490" y="238" width="86" height="7" rx="3.5" fill="#efc0c7"/><rect x="490" y="254" width="66" height="7" rx="3.5" fill="#efc0c7"/>
+      <rect x="490" y="270" width="80" height="7" rx="3.5" fill="#efc0c7"/><rect x="490" y="286" width="56" height="7" rx="3.5" fill="#efc0c7"/>
+      <text x="590" y="372" text-anchor="end" fill="#9a9094">12</text>
+    </g>
+  </g>
+  <path d="M690 64l40-8-6 64-16-10-14 12z" fill="#D0102E"/>
+</svg>

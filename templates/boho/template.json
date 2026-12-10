@@ -1,0 +1,39 @@
+{
+  "name": "boho",
+  "title": "Vòm nắng boho",
+  "persona": "HLV yoga, nhà dinh dưỡng",
+  "tags": [
+    "sport",
+    "health"
+  ],
+  "collection": "soft",
+  "scroll": "parallax",
+  "description": "Nền trang cát nhạt, đầu trang hồng phấn pastel, phối tương đồng cát, hồng và ô liu; hồng đất và ô liu chỉ là điểm nhấn nhỏ. Ảnh thật sáng, màu thật: chân dung tập yoga trong khung vòm, thẻ lớp là ảnh phòng tập phủ màu nhẹ theo giờ học, bát ăn thật xoay theo từng ngày.",
+  "palette": [
+    "#F3EEDF",
+    "#F2DCD3",
+    "#E9E7CF",
+    "#C98B7B",
+    "#7A7A4A",
+    "#8A4A3B"
+  ],
+  "fonts": [
+    "Pridi",
+    "KoHo",
+    "Pattaya"
+  ],
+  "features": [
+    "Ảnh chân dung cắt khung vòm",
+    "Ảnh lớp học phủ màu theo giờ",
+    "Bát ăn thật xoay theo ngày",
+    "Chuỗi hạt gỗ kể hành trình"
+  ],
+  "persona_long": "Huấn luyện viên yoga, pilates, chuyên viên dinh dưỡng hay người dẫn retreat muốn học viên thấy mình nhẹ nhàng, đều đặn và đáng tin",
+  "features_long": [
+    "Đầu trang trên nền hồng phấn pastel phủ kín màn hình: ảnh tập yoga cắt khung vòm chiếm khoảng 60% bên trái, màu thật sáng, có chú thích nơi chụp; tên, vai trò, lớp gần nhất và nút ô liu nằm bên phải",
+    "Phần giới thiệu viết như tạp chí: đoạn mở đầu lớn, hai ghi chú kẻ chỉ mảnh, tấm thiệp lời nhắc dán băng keo và một con số lớn viết thành câu",
+    "Lịch lớp là thẻ ảnh vòm trên dải ô liu nhạt: ảnh phòng tập phủ màu nhẹ theo giờ học (sáng hồng, trưa tự nhiên, chiều đất nung nhạt, tối ô liu nhạt); lớp không có ảnh hiện ô màu pastel kèm địa điểm",
+    "Kinh nghiệm xâu trên chuỗi hạt gỗ, tua rua cuối chuỗi là học vấn; dự án là ảnh in viền giấy có số thứ tự và chú thích",
+    "Thực đơn bảy ngày: bấm T2 đến CN, bát ăn thật xoay nhẹ, vòng ngoài là biểu đồ tỉ lệ thành phần; tắt chuyển động thì không xoay, không parallax"
+  ]
+}

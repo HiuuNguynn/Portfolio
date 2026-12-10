@@ -1,0 +1,25 @@
+{
+  "name": "metrics",
+  "collection": "web",
+  "title": "Dashboard phân tích",
+  "persona": "Data analyst, BI, phân tích",
+  "tags": ["business", "finance"],
+  "description": "Portfolio như một ứng dụng phân tích: thanh bên dẫn đường theo trang, biểu đồ SVG tự vẽ, thẻ KPI có sparkline, dự án lọc theo SQL, Python, Power BI.",
+  "palette": ["#F1F5F9", "#0F172A", "#0EA5A4", "#F59E0B"],
+  "fonts": ["Manrope", "JetBrains Mono"],
+  "features": [
+    "Thanh bên tự sáng theo mục",
+    "Biểu đồ đổi được chỉ số",
+    "Lọc dự án theo công cụ",
+    "Giao diện tối, nhớ lựa chọn"
+  ],
+  "persona_long": "Chuyên viên phân tích dữ liệu, BI developer, data analyst bán lẻ, thương mại điện tử hay tài chính muốn hồ sơ trông như chính chiếc dashboard họ xây mỗi ngày",
+  "features_long": [
+    "Cả trang là một ứng dụng phân tích: thanh bên trái là mục lục, tự sáng theo phần đang đọc, thu gọn thành biểu tượng trên máy tính bảng và thành ngăn kéo trên điện thoại",
+    "Đầu trang có thẻ hồ sơ và biểu đồ đường lớn theo quý, có ghi chú mốc, rê chuột hoặc dùng phím mũi tên để xem từng điểm, nút chuyển giữa ba chỉ số",
+    "Bốn thẻ KPI đếm lên theo định dạng số Việt, kèm chip tăng giảm và sparkline",
+    "Vòng donut một tuần làm việc, thanh mức độ thành thạo và Gantt kinh nghiệm kèm học vấn",
+    "Dự án là thẻ có ảnh dashboard minh hoạ, lọc theo SQL, Python, Power BI với chuyển động FLIP, bấm vào mở ngăn chi tiết",
+    "Nút giao diện tối ghi nhớ lựa chọn, khối liên hệ có nút chép email"
+  ]
+}

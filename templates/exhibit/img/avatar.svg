@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FA59E"/><stop offset="1" stop-color="#5F7872"/>
+    </linearGradient>
+    <linearGradient id="sweater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDA941"/><stop offset="1" stop-color="#B9852A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="420" r="300" fill="#A5B8B1" opacity=".55"/>
+  <!-- brush strokes texture -->
+  <g stroke="#ffffff" stroke-opacity=".08" stroke-width="18" stroke-linecap="round">
+    <path d="M60 160 L240 130"/><path d="M560 120 L740 160"/><path d="M80 860 L260 830"/><path d="M600 900 L760 870"/>
+  </g>
+
+  <!-- torso -->
+  <path d="M110 1000 C120 820 220 700 400 690 C580 700 680 820 690 1000 Z" fill="url(#sweater)"/>
+  <g stroke="#A9781F" stroke-width="3" opacity=".5" fill="none"><path d="M180 1000 C190 900 220 830 260 790"/><path d="M620 1000 C610 900 580 830 540 790"/></g>
+  <!-- collar -->
+  <path d="M330 690 L400 770 L470 690 L450 680 L400 730 L350 680 Z" fill="#F4EFE6"/>
+  <path d="M352 686 L400 780 L448 686" fill="none" stroke="#9E7220" stroke-width="10" stroke-linejoin="round"/>
+  <!-- neck -->
+  <path d="M358 600 L442 600 L452 690 Q400 726 348 690 Z" fill="#DDAA85"/>
+  <path d="M358 620 Q400 670 442 620 V600 H358 Z" fill="#C48D68" opacity=".7"/>
+  <g transform="translate(0 56)">
+  <!-- ears -->
+  <ellipse cx="294" cy="420" rx="22" ry="34" fill="#DDAA85"/>
+  <ellipse cx="506" cy="420" rx="22" ry="34" fill="#DDAA85"/>
+  <!-- pencil behind ear -->
+  <g transform="rotate(-62 520 380)">
+    <rect x="440" y="370" width="170" height="20" fill="#F2C443"/>
+    <rect x="440" y="370" width="170" height="7" fill="#F8D772"/>
+    <rect x="420" y="370" width="22" height="20" fill="#E58B8B"/>
+    <rect x="440" y="370" width="10" height="20" fill="#B7B7B7"/>
+    <path d="M610 370 L640 380 L610 390 Z" fill="#E9CBA0"/><path d="M630 377 L640 380 L630 383 Z" fill="#2B2224"/>
+  </g>
+  <!-- face -->
+  <path d="M300 390 C298 270 502 270 500 390 C500 482 462 556 400 562 C338 556 300 482 300 390 Z" fill="#EBBC95"/>
+  <!-- hair -->
+  <path d="M296 384 C280 292 330 222 410 222 C490 222 530 286 506 384 C498 352 488 330 470 318 C430 330 380 320 340 300 C320 326 306 352 296 384 Z" fill="#1E1A1D"/>
+  <path d="M340 300 C370 280 420 270 470 318 C440 300 400 296 372 304 Z" fill="#3A3236"/>
+  <path d="M410 222 C440 210 470 214 486 228 C460 222 436 226 420 236 Z" fill="#1E1A1D"/>
+  <!-- brows -->
+  <path d="M332 372 Q356 358 380 366" stroke="#1E1A1D" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M420 366 Q444 358 468 372" stroke="#1E1A1D" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="357" cy="408" rx="8" ry="9" fill="#2B2224"/>
+  <ellipse cx="443" cy="408" rx="8" ry="9" fill="#2B2224"/>
+  <circle cx="360" cy="405" r="2.5" fill="#fff"/><circle cx="446" cy="405" r="2.5" fill="#fff"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#2B2224" stroke-width="6">
+    <circle cx="357" cy="408" r="38"/><circle cx="443" cy="408" r="38"/>
+    <path d="M395 404 Q400 396 405 404"/><path d="M319 400 L300 392"/><path d="M481 400 L500 392"/>
+  </g>
+  <path d="M335 388 L350 380" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <path d="M421 388 L436 380" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <!-- nose, mouth, cheeks -->
+  <path d="M402 428 Q412 470 396 476" stroke="#BF8862" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M368 506 Q400 528 432 506" stroke="#8E4B3C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="330" cy="470" rx="20" ry="10" fill="#E88E7A" opacity=".35"/>
+  <ellipse cx="470" cy="470" rx="20" ry="10" fill="#E88E7A" opacity=".35"/>
+  </g>
+  <!-- ink spot on sweater -->
+  <circle cx="560" cy="880" r="10" fill="#1E3A5F" opacity=".7"/><circle cx="576" cy="896" r="5" fill="#1E3A5F" opacity=".7"/>
+</svg>

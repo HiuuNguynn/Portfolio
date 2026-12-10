@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Biển quảng cáo và chai sữa hạt Đồng Xanh">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7EFE4"/><stop offset="1" stop-color="#F6F1E6"/></linearGradient>
+    <linearGradient id="bt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FC27A"/><stop offset=".45" stop-color="#B6DA9C"/><stop offset="1" stop-color="#7DB067"/></linearGradient>
+    <clipPath id="face"><rect x="262" y="134" width="676" height="368"/></clipPath>
+    <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21543A"/><stop offset="1" stop-color="#1A4630"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <!-- far city -->
+  <g fill="#D3DED0">
+    <rect x="0" y="470" width="90" height="230"/><rect x="100" y="420" width="70" height="280"/><rect x="180" y="500" width="110" height="200"/>
+    <rect x="910" y="440" width="80" height="260"/><rect x="1000" y="380" width="90" height="320"/><rect x="1100" y="480" width="100" height="220"/>
+  </g>
+  <g fill="#E7EFE4" opacity=".9">
+    <rect x="112" y="440" width="12" height="16"/><rect x="138" y="440" width="12" height="16"/><rect x="112" y="470" width="12" height="16"/><rect x="138" y="500" width="12" height="16"/>
+    <rect x="1016" y="400" width="14" height="18"/><rect x="1046" y="400" width="14" height="18"/><rect x="1016" y="432" width="14" height="18"/><rect x="1046" y="464" width="14" height="18"/>
+  </g>
+  <!-- billboard poles -->
+  <rect x="452" y="520" width="22" height="210" fill="#5F6B5C"/><rect x="726" y="520" width="22" height="210" fill="#5F6B5C"/>
+  <rect x="430" y="512" width="340" height="12" fill="#4D574B"/>
+  <!-- billboard -->
+  <rect x="246" y="118" width="708" height="400" rx="6" fill="#3C463A"/>
+  <rect x="262" y="134" width="676" height="368" fill="url(#bd)"/>
+  <g clip-path="url(#face)"><circle cx="820" cy="230" r="170" fill="#2C6A48"/>
+  <circle cx="872" cy="196" r="64" fill="#F2C14E" opacity=".9"/></g>
+  <text x="300" y="250" font-family="Georgia, serif" font-size="66" font-style="italic" fill="#F4F1EC">Một ngụm</text>
+  <text x="300" y="330" font-family="Georgia, serif" font-size="66" font-style="italic" fill="#B6DA9C">xanh.</text>
+  <rect x="300" y="372" width="150" height="4" fill="#F2C14E"/>
+  <text x="300" y="420" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#D9E7D2" letter-spacing="1">Bữa sáng cho cả nhà</text>
+  <text x="300" y="470" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F4F1EC" letter-spacing="4">ĐỒNG XANH</text>
+  <!-- bottle on billboard -->
+  <g transform="translate(690 196)">
+    <rect x="22" y="0" width="56" height="26" rx="6" fill="#F4F1EC"/>
+    <path d="M18 26H82V48C104 64 110 86 110 110V286C110 298 100 306 88 306H12C0 306 -10 298 -10 286V110C-10 86 -4 64 18 48Z" fill="url(#bt)"/>
+    <rect x="-10" y="138" width="120" height="104" fill="#F4F1EC"/>
+    <path d="M30 210C30 176 50 160 72 156C70 184 56 204 30 210Z" fill="#2F855A"/>
+    <path d="M30 210C40 196 52 182 66 168" stroke="#F4F1EC" stroke-width="2" fill="none"/>
+    <rect x="12" y="222" width="76" height="6" rx="3" fill="#21543A"/>
+  </g>
+  <!-- billboard lights -->
+  <g fill="#4D574B"><rect x="330" y="100" width="40" height="10" rx="3"/><rect x="580" y="100" width="40" height="10" rx="3"/><rect x="830" y="100" width="40" height="10" rx="3"/></g>
+  <!-- ground + shelf -->
+  <rect x="0" y="700" width="1200" height="200" fill="#E6DCCB"/>
+  <rect x="0" y="700" width="1200" height="10" fill="#D6C9B3"/>
+  <!-- foreground bottles -->
+  <g transform="translate(150 470)">
+    <ellipse cx="50" cy="318" rx="70" ry="12" fill="#3B1F3F" opacity=".12"/>
+    <rect x="28" y="0" width="44" height="22" rx="5" fill="#F4F1EC"/>
+    <path d="M24 22H76V40C94 54 98 72 98 92V300C98 310 90 316 80 316H20C10 316 2 310 2 300V92C2 72 6 54 24 40Z" fill="url(#bt)"/>
+    <rect x="2" y="122" width="96" height="88" fill="#F4F1EC"/>
+    <text x="50" y="160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#21543A" letter-spacing="2">HẠNH NHÂN</text>
+    <path d="M34 196C34 176 46 166 60 164C58 182 50 192 34 196Z" fill="#2F855A"/>
+  </g>
+  <g transform="translate(270 490)">
+    <ellipse cx="50" cy="298" rx="66" ry="11" fill="#3B1F3F" opacity=".12"/>
+    <rect x="28" y="0" width="44" height="22" rx="5" fill="#F4F1EC"/>
+    <path d="M24 22H76V40C94 54 98 72 98 92V280C98 290 90 296 80 296H20C10 296 2 290 2 280V92C2 72 6 54 24 40Z" fill="#E9D7A8"/>
+    <rect x="2" y="118" width="96" height="84" fill="#21543A"/>
+    <text x="50" y="156" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F4F1EC" letter-spacing="2">ÓC CHÓ</text>
+    <circle cx="50" cy="180" r="10" fill="#F2C14E"/>
+  </g>
+  <g transform="translate(880 520)">
+    <ellipse cx="80" cy="262" rx="110" ry="12" fill="#3B1F3F" opacity=".12"/>
+    <path d="M0 60L80 20L160 60V250L80 270L0 250Z" fill="#2F855A"/>
+    <path d="M80 20L160 60L80 100L0 60Z" fill="#8FC27A"/>
+    <path d="M80 100V270L160 250V60Z" fill="#21543A"/>
+    <path d="M18 128C18 104 36 92 56 90C54 114 42 126 18 128Z" fill="#F4F1EC"/>
+    <rect x="96" y="150" width="46" height="6" rx="3" fill="#B6DA9C"/><rect x="96" y="166" width="32" height="6" rx="3" fill="#B6DA9C"/>
+  </g>
+</svg>

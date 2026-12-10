@@ -1,0 +1,25 @@
+{
+  "name": "cabin",
+  "collection": "soft",
+  "scroll": "parallax",
+  "title": "Ô cửa khoang bay",
+  "persona": "Tiếp viên, trưởng tiếp viên",
+  "tags": ["business"],
+  "description": "Xanh phấn, mực navy và vàng champagne: bầu trời trong những ô cửa sổ máy bay chuyển từ bình minh tới đêm khi cuộn, kỹ năng in thành thẻ an toàn.",
+  "palette": ["#E3ECF7", "#1B2A4A", "#D4B483", "#F4A9A0"],
+  "fonts": ["Trirong", "Livvic", "Mynerve"],
+  "features": [
+    "Bầu trời cửa sổ đổi theo cuộn",
+    "Kỹ năng thành thẻ an toàn",
+    "Kinh nghiệm là thẻ hành lý",
+    "Dự án trên màn hình ghế"
+  ],
+  "persona_long": "Tiếp viên hàng không, trưởng tiếp viên, nhân viên mặt đất hay người làm dịch vụ khách hàng cao cấp muốn hãng tuyển dụng thấy ngay sự bình tĩnh, ngoại ngữ và chứng chỉ của mình",
+  "features_long": [
+    "Mọi ô cửa sổ máy bay dùng chung một đồng hồ: bầu trời bên trong đi từ bình minh, trưa, hoàng hôn tới đêm sao theo nhịp cuộn, mây trôi lệch tốc độ",
+    "Nền mây, cửa sổ và huy hiệu chuyển động ở ba tốc độ khác nhau tạo chiều sâu; đồng hồ giờ địa phương trên thanh menu đổi theo",
+    "Kỹ năng in thành thẻ hướng dẫn an toàn ba nếp gấp có hình minh hoạ, mở ra từng nếp khi cuộn tới",
+    "Kinh nghiệm là thẻ hành lý treo trên thanh champagne, đung đưa khi rê chuột; chứng chỉ là huy hiệu cài áo",
+    "Dự án hiện trên màn hình sau ghế kèm vòng kết quả; thẻ cảm ơn có cửa sổ đêm và nút chép email; tắt chuyển động thì cuộn thường"
+  ]
+}

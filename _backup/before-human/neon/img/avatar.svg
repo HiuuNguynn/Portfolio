@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440">
+  <defs>
+    <linearGradient id="skin" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#B9805F"/>
+      <stop offset=".45" stop-color="#DDAA86"/>
+      <stop offset="1" stop-color="#EBC2A0"/>
+    </linearGradient>
+    <linearGradient id="neck" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#9C6247"/>
+      <stop offset=".55" stop-color="#C8906E"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0F161E"/>
+      <stop offset=".6" stop-color="#1B2733"/>
+      <stop offset="1" stop-color="#22384A"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151C25"/>
+      <stop offset="1" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22E1FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#22E1FF" stop-opacity=".04"/>
+    </linearGradient>
+    <radialGradient id="cupGlow" cx=".5" cy=".5" r=".5">
+      <stop offset=".6" stop-color="#22E1FF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22E1FF" stop-opacity=".55"/>
+    </radialGradient>
+  </defs>
+
+  <!-- hoodie body -->
+  <path d="M28 440 C30 372 70 334 136 314 L176 302 L224 302 L264 314 C330 334 370 372 372 440 Z" fill="url(#hood)"/>
+  <!-- rim light on right shoulder -->
+  <path d="M264 314 C330 334 370 372 372 440" fill="none" stroke="#22E1FF" stroke-width="3" stroke-opacity=".75" stroke-linecap="round"/>
+  <path d="M136 314 C82 330 40 362 30 420" fill="none" stroke="#5C7A8C" stroke-width="2" stroke-opacity=".35" stroke-linecap="round"/>
+
+  <!-- headphone band behind the neck -->
+  <path d="M150 300 C150 262 250 262 250 300" fill="none" stroke="#0B1016" stroke-width="10" stroke-linecap="round"/>
+  <!-- neck -->
+  <path d="M174 238 L226 238 L230 306 C214 318 186 318 170 306 Z" fill="url(#neck)"/>
+  <path d="M174 250 C190 268 212 268 226 250 L227 266 C212 282 188 282 173 266 Z" fill="#8A543D" opacity=".55"/>
+
+  <!-- rolled hood collar -->
+  <path d="M128 318 C136 292 156 284 172 294 C178 318 190 334 200 338 C210 334 222 318 228 294 C244 284 264 292 272 318 C258 350 230 364 200 364 C170 364 142 350 128 318 Z" fill="#141D27"/>
+  <path d="M228 294 C244 284 264 292 272 318 C258 350 230 364 200 364" fill="none" stroke="#22E1FF" stroke-opacity=".45" stroke-width="2"/>
+  <!-- drawstrings -->
+  <path d="M184 350 C182 372 184 392 180 414" stroke="#C9EEF6" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M216 350 C218 372 216 392 220 412" stroke="#C9EEF6" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <rect x="176" y="410" width="8" height="14" rx="3" fill="#6E8C9A"/>
+  <rect x="216" y="408" width="8" height="14" rx="3" fill="#6E8C9A"/>
+
+  <!-- headphones resting on the neck -->
+  <g>
+    <rect x="114" y="282" width="46" height="62" rx="20" fill="#0D141B" transform="rotate(-18 137 313)"/>
+    <rect x="120" y="290" width="34" height="46" rx="15" fill="none" stroke="#22E1FF" stroke-width="2.5" stroke-opacity=".55" transform="rotate(-18 137 313)"/>
+    <rect x="240" y="282" width="46" height="62" rx="20" fill="#121B24" transform="rotate(18 263 313)"/>
+    <rect x="246" y="290" width="34" height="46" rx="15" fill="none" stroke="#22E1FF" stroke-width="2.5" transform="rotate(18 263 313)"/>
+    <circle cx="263" cy="313" r="5" fill="#22E1FF"/>
+  </g>
+
+  <!-- ears -->
+  <path d="M132 166 C116 160 110 178 116 196 C120 210 130 214 138 210 Z" fill="#B9805F"/>
+  <path d="M268 166 C284 160 290 178 284 196 C280 210 270 214 262 210 Z" fill="#E4B793"/>
+  <path d="M284 180 C287 192 283 204 274 209" fill="none" stroke="#22E1FF" stroke-opacity=".7" stroke-width="2"/>
+
+  <!-- face -->
+  <path d="M132 146 C132 96 164 72 200 72 C238 72 268 96 268 146 L266 190 C262 228 238 260 200 266 C162 260 138 228 134 190 Z" fill="url(#skin)"/>
+  <!-- right rim light on jaw -->
+  <path d="M268 150 L266 190 C262 228 238 260 200 266" fill="none" stroke="#9FF2FF" stroke-width="2.5" stroke-opacity=".7" stroke-linecap="round"/>
+  <!-- cheek shadow -->
+  <path d="M136 196 C146 232 168 252 196 258 C170 246 152 226 146 196 Z" fill="#9F6A4E" opacity=".35"/>
+
+  <!-- brows -->
+  <path d="M148 150 C158 142 176 142 188 148" fill="none" stroke="#11161D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M212 148 C224 142 242 142 252 150" fill="none" stroke="#11161D" stroke-width="6" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M158 178 C164 171 178 171 184 178 C178 183 164 183 158 178 Z" fill="#1A1410"/>
+  <path d="M216 178 C222 171 236 171 242 178 C236 183 222 183 216 178 Z" fill="#1A1410"/>
+  <circle cx="174" cy="176" r="1.6" fill="#fff"/>
+  <circle cx="232" cy="176" r="1.6" fill="#fff"/>
+  <!-- nose -->
+  <path d="M202 186 C200 198 194 208 192 212 C196 217 204 217 210 213" fill="none" stroke="#A86C50" stroke-width="3" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M182 232 C192 241 208 241 218 232" fill="none" stroke="#7E3F2E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M188 240 C196 245 204 245 212 240" fill="none" stroke="#C88A6C" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+
+  <!-- glasses -->
+  <rect x="146" y="160" width="48" height="36" rx="12" fill="url(#lens)" stroke="#0A0E13" stroke-width="5"/>
+  <rect x="206" y="160" width="48" height="36" rx="12" fill="url(#lens)" stroke="#0A0E13" stroke-width="5"/>
+  <path d="M194 172 C198 168 202 168 206 172" fill="none" stroke="#0A0E13" stroke-width="4"/>
+  <path d="M146 170 L134 166" stroke="#0A0E13" stroke-width="4" stroke-linecap="round"/>
+  <path d="M254 170 L266 166" stroke="#0A0E13" stroke-width="4" stroke-linecap="round"/>
+  <path d="M232 164 L246 190" stroke="#E8FCFF" stroke-width="3" stroke-opacity=".55" stroke-linecap="round"/>
+  <path d="M238 164 L244 175" stroke="#E8FCFF" stroke-width="2" stroke-opacity=".35" stroke-linecap="round"/>
+  <path d="M172 164 L184 186" stroke="#E8FCFF" stroke-width="2.5" stroke-opacity=".3" stroke-linecap="round"/>
+  <path d="M254 168 L254 188" stroke="#22E1FF" stroke-width="2" stroke-opacity=".8" stroke-linecap="round"/>
+
+  <!-- hair -->
+  <path d="M128 168 C116 112 136 62 186 50 C222 42 262 54 278 90 C288 112 284 140 272 166 C270 146 266 128 256 116 C246 128 222 132 204 126 C192 134 170 138 154 132 C146 140 140 152 138 170 Z" fill="url(#hair)"/>
+  <!-- undercut sides -->
+  <path d="M132 168 C128 150 130 136 136 128 L140 150 Z" fill="#26313C"/>
+  <path d="M270 166 C274 150 274 136 268 126 L262 150 Z" fill="#2C3B48"/>
+  <!-- strands -->
+  <path d="M160 70 C190 62 226 66 250 84" fill="none" stroke="#2A3746" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M150 92 C182 76 222 80 256 104" fill="none" stroke="#243140" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M204 126 C214 112 228 104 246 104" fill="none" stroke="#2A3746" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M154 132 C164 118 180 108 196 106" fill="none" stroke="#2A3746" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- rim light on hair -->
+  <path d="M224 46 C248 46 268 62 278 90 C288 112 284 140 272 166" fill="none" stroke="#22E1FF" stroke-width="3" stroke-linecap="round" stroke-opacity=".85"/>
+</svg>

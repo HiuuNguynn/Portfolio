@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Key visual chiến dịch Mùa da khoẻ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE3EA"/><stop offset="1" stop-color="#F7B7C9"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C77B3A"/><stop offset=".45" stop-color="#E9A35E"/><stop offset="1" stop-color="#B86A2C"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="590" cy="230" r="170" fill="#FFF4F7" opacity=".7"/>
+  <g fill="#6FB48A">
+    <path d="M470 420c10-90 60-150 140-170-40 50-60 110-70 170z" opacity=".9"/>
+    <path d="M720 430c-6-80-40-140-110-170 34 52 48 108 50 170z" opacity=".75"/>
+    <ellipse cx="460" cy="150" rx="46" ry="40" fill="#8BC9A0"/>
+    <ellipse cx="730" cy="120" rx="38" ry="34" fill="#8BC9A0"/>
+    <ellipse cx="700" cy="330" rx="30" ry="27"/>
+  </g>
+  <path d="M460 150v60M730 120v50" stroke="#4E9A6C" stroke-width="4"/>
+  <rect x="560" y="70" width="60" height="44" rx="10" fill="#2E2A33"/>
+  <rect x="576" y="40" width="28" height="36" rx="12" fill="#2E2A33"/>
+  <rect x="530" y="110" width="120" height="250" rx="26" fill="url(#glass)"/>
+  <rect x="546" y="126" width="16" height="200" rx="8" fill="#fff" opacity=".35"/>
+  <rect x="548" y="190" width="84" height="110" rx="8" fill="#FFF8EE"/>
+  <text x="590" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#3B2D2A">Sen Mộc</text>
+  <text x="590" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#6B5A55">SERUM RAU MÁ</text>
+  <path d="M570 270h40" stroke="#6FB48A" stroke-width="3"/>
+  <text x="590" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#6B5A55">30 ml</text>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#3B1F2B">
+    <text x="56" y="128" font-size="44" font-weight="700">Da bạn đang</text>
+    <text x="56" y="182" font-size="44" font-weight="700">mệt chỗ nào?</text>
+  </g>
+  <text x="58" y="228" font-family="Arial, sans-serif" font-size="18" fill="#7A3B52">Khoẻ từ gốc, không cần trắng sau 7 ngày.</text>
+  <rect x="56" y="262" width="176" height="44" rx="22" fill="#3B1F2B"/>
+  <text x="144" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FDE3EA">Mùa da khoẻ</text>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#7A3B52">
+    <circle cx="66" cy="356" r="10" fill="#fff"/><text x="62" y="361" font-size="12" fill="#3B1F2B">1</text><text x="86" y="361">"Da mình bí sau mùa nồm" Linh, 24 tuổi</text>
+    <circle cx="66" cy="388" r="10" fill="#fff"/><text x="62" y="393" font-size="12" fill="#3B1F2B">2</text><text x="86" y="393">"Thức khuya là nổi mụn" Quân, 27 tuổi</text>
+  </g>
+</svg>

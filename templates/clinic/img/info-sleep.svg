@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" role="img" aria-label="Số giờ ngủ khuyến nghị theo độ tuổi">
+  <rect width="560" height="340" rx="28" fill="#F1F9F6"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+  <!-- grid: 6h at x=130, 30px per hour -->
+  <g fill="#163238" font-size="16">
+    <text x="36" y="90">0–3 th</text><text x="36" y="142">4–11 th</text><text x="36" y="194">1–2 tuổi</text><text x="36" y="246">3–5 tuổi</text>
+  </g>
+  <text x="36" y="40" font-size="14" fill="#5A7478">Giờ ngủ mỗi ngày, kể cả ngủ ngày</text>
+  <g stroke="#D6E9E2" stroke-width="2">
+    <path d="M190 56 V262"/><path d="M310 56 V262"/><path d="M430 56 V262"/>
+  </g>
+  <g fill="#7E979D" font-size="16" text-anchor="middle">
+    <text x="190" y="292">8h</text><text x="310" y="292">12h</text><text x="430" y="292">16h</text>
+  </g>
+  <g transform="translate(0 84)">
+    <rect x="370" y="-14" width="90" height="28" rx="14" fill="#1A7F74"/>
+    <text x="472" y="6" font-size="16" fill="#163238">14–17</text>
+  </g>
+  <g transform="translate(0 136)">
+    <rect x="310" y="-14" width="120" height="28" rx="14" fill="#2B8A80"/>
+    <text x="442" y="6" font-size="16" fill="#163238">12–16</text>
+  </g>
+  <g transform="translate(0 188)">
+    <rect x="280" y="-14" width="90" height="28" rx="14" fill="#5DB7A6"/>
+    <text x="382" y="6" font-size="16" fill="#163238">11–14</text>
+  </g>
+  <g transform="translate(0 240)">
+    <rect x="250" y="-14" width="90" height="28" rx="14" fill="#FF7A63"/>
+    <text x="352" y="6" font-size="16" fill="#163238">10–13</text>
+  </g>
+  </g>
+</svg>

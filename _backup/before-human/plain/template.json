@@ -1,0 +1,25 @@
+{
+  "name": "plain",
+  "title": "Trang học giả",
+  "persona": "Giảng viên, nhà nghiên cứu",
+  "tags": [
+    "education"
+  ],
+  "collection": "web",
+  "description": "Chỉ có chữ: một cột serif hẹp trên nền giấy, ghi chú bên lề, công bố có DOI lọc theo loại, chép trích dẫn một chạm, có nền tối.",
+  "palette": [
+    "#FFFEFB",
+    "#111111",
+    "#2453FF",
+    "#66635C"
+  ],
+  "fonts": [
+    "Noto Serif"
+  ],
+  "features": [
+    "Ghi chú bên lề kiểu sách",
+    "Công bố lọc theo loại",
+    "Chép trích dẫn một chạm",
+    "Chuyển nền sáng, tối"
+  ]
+}

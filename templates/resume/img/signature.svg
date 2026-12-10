@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 90" role="img" aria-label="Chữ ký">
+  <g fill="none" stroke="#1E2A3A" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="2.4" d="M14 64 C22 30 36 16 42 28 C48 42 32 68 22 74 C40 60 58 40 66 46 C71 52 58 66 64 66 C72 66 80 44 86 46 C90 50 84 64 90 64 C98 64 104 40 110 44 C114 50 106 64 114 62 C124 60 128 44 134 46 C138 50 132 64 140 60 C150 54 160 26 167 31 C172 38 150 70 162 66 C178 60 194 48 230 36"/>
+    <path stroke-width="1.8" d="M28 80 C88 70 158 72 214 62"/>
+    <path stroke-width="2" d="M120 30 L123 28"/>
+  </g>
+</svg>

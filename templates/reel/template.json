@@ -1,0 +1,37 @@
+{
+  "name": "reel",
+  "title": "Phòng dựng đêm",
+  "persona": "Dựng phim, chỉnh màu, quay phim",
+  "tags": [
+    "media"
+  ],
+  "collection": "night",
+  "description": "Nền than chì với chấm REC đỏ: màn hình showreel chiếu khung hình phim thật quay ở Việt Nam, có khung letterbox và timecode chạy, thanh timeline dựng phim làm thanh cuộn, rê chuột để tua từng dự án.",
+  "palette": [
+    "#121212",
+    "#F4F1EA",
+    "#FF3B30",
+    "#2A2A2A"
+  ],
+  "fonts": [
+    "Anybody",
+    "Geist",
+    "Geist Mono"
+  ],
+  "features": [
+    "Showreel ảnh phim thật, letterbox và timecode",
+    "Timeline dựng phim làm thanh cuộn",
+    "Rê chuột tua khung hình dự án",
+    "Kéo so sánh màu LOG và grade",
+    "Chân dung thật ở phần giới thiệu"
+  ],
+  "persona_long": "Video editor, colorist, quay phim hay đạo diễn hậu kỳ muốn khách hàng thấy ngay nhịp dựng và chất màu của mình",
+  "features_long": [
+    "Màn hình showreel phát các khung hình dự án (ảnh thật, khung letterbox 2.39:1) với cắt cứng, timecode 25 khung/giây, chấm REC và nút phát/tạm dừng; có link video thì phát video thật",
+    "Thanh timeline cố định dưới đáy: mỗi mục là một clip trên track V1, đầu đọc đỏ chạy theo vị trí cuộn, bấm hoặc kéo để nhảy mục",
+    "Thẻ dự án 16:9 ghi nơi quay: rê chuột hoặc vuốt ngang để tua qua từng cảnh, có phím mũi tên cho bàn phím",
+    "Khung so sánh màu trước/sau kéo được có chú thích, kinh nghiệm trình bày như danh sách EDL, nhận xét hiện như phụ đề phim",
+    "Chân dung thật ở phần giới thiệu (thiếu ảnh thì hiện chữ cái đầu), ảnh hậu trường làm nền phần liên hệ",
+    "Tắt chuyển động thì showreel đứng ở khung đầu, mọi phần hiện tĩnh"
+  ]
+}

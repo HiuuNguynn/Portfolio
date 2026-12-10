@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ánh xạ hệ thống tài khoản cũ sang hệ thống ERP mới">
+  <rect width="640" height="400" fill="#EFEDE5"/>
+  <g font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" style="font-variant-numeric:tabular-nums" font-size="12" fill="#1C1C1C">
+    <!-- old -->
+    <rect x="36" y="40" width="200" height="252" rx="14" fill="#FFFFFF" stroke="#1C1C1C" stroke-opacity=".14"/>
+    <text x="56" y="68" font-size="10.5" letter-spacing=".1em" fill="#5B5A55">TK CŨ · 312</text>
+    <!-- new -->
+    <rect x="404" y="40" width="200" height="252" rx="14" fill="#FFFFFF" stroke="#1C1C1C" stroke-opacity=".14"/>
+    <text x="424" y="68" font-size="10.5" letter-spacing=".1em" fill="#5B5A55">TK MỚI · ERP</text>
+    <g>
+      <text x="56" y="106" font-weight="700">1111</text><rect x="104" y="98" width="70" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="56" y="144" font-weight="700">1121</text><rect x="104" y="136" width="96" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="56" y="182" font-weight="700">1311</text><rect x="104" y="174" width="58" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="56" y="220" font-weight="700">1561</text><rect x="104" y="212" width="84" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="56" y="258" font-weight="700">3311</text><rect x="104" y="250" width="66" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="424" y="106" font-weight="700">111.01</text><rect x="490" y="98" width="70" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="424" y="144" font-weight="700">112.01</text><rect x="490" y="136" width="90" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="424" y="182" font-weight="700">131.10</text><rect x="490" y="174" width="56" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="424" y="220" font-weight="700">156.20</text><rect x="490" y="212" width="80" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+      <text x="424" y="258" font-weight="700">331.10</text><rect x="490" y="250" width="62" height="7" rx="3.5" fill="#1C1C1C" opacity=".4"/>
+    </g>
+    <g fill="none" stroke-width="2" stroke-linecap="round">
+      <path d="M236 102C320 102 320 102 404 102" stroke="#1C1C1C" stroke-opacity=".55"/>
+      <path d="M236 140C320 140 320 140 404 140" stroke="#1C1C1C" stroke-opacity=".55"/>
+      <path d="M236 178C320 178 320 216 404 216" stroke="#1F8A4C"/>
+      <path d="M236 216C320 216 320 178 404 178" stroke="#1F8A4C"/>
+      <path d="M236 254C320 254 320 254 404 254" stroke="#1C1C1C" stroke-opacity=".55"/>
+    </g>
+    <g fill="#EFEDE5" stroke="#1C1C1C" stroke-opacity=".5"><circle cx="236" cy="102" r="4"/><circle cx="236" cy="140" r="4"/><circle cx="236" cy="178" r="4"/><circle cx="236" cy="216" r="4"/><circle cx="236" cy="254" r="4"/><circle cx="404" cy="102" r="4"/><circle cx="404" cy="140" r="4"/><circle cx="404" cy="178" r="4"/><circle cx="404" cy="216" r="4"/><circle cx="404" cy="254" r="4"/></g>
+    <!-- trial balance bar -->
+    <rect x="36" y="312" width="568" height="56" rx="14" fill="#1C1C1C"/>
+    <g fill="#FBFAF6">
+      <text x="58" y="337" font-size="10" letter-spacing=".1em" opacity=".7">TỔNG NỢ</text>
+      <text x="58" y="355" font-weight="700" font-size="13">48.212.900.000</text>
+      <text x="286" y="350" font-size="18" text-anchor="middle">=</text>
+      <text x="330" y="337" font-size="10" letter-spacing=".1em" opacity=".7">TỔNG CÓ</text>
+      <text x="330" y="355" font-weight="700" font-size="13">48.212.900.000</text>
+    </g>
+    <circle cx="570" cy="340" r="16" fill="#1F8A4C"/>
+    <path d="M562 340l6 6 10-12" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

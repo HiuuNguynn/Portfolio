@@ -1,0 +1,27 @@
+{
+  "name": "namecard",
+  "title": "Danh thiếp tham vấn",
+  "persona": "Chuyên viên tâm lý, coach",
+  "tags": [
+    "health"
+  ],
+  "collection": "web",
+  "description": "Màn đầu là một tấm danh thiếp màu mơ nhạt đặt trên ảnh nền góc cửa sổ có tách trà, sáng và phủ nhẹ màu xanh xô thơm: ảnh chân dung thật gắn trên thẻ, nút Đặt lịch, gọi/Zalo/email, mã QR và Lưu danh bạ; bên dưới là ảnh phòng tham vấn, bảng giá, các bước và hỏi đáp, cả trang dịu sáng.",
+  "palette": [
+    "#E7EFE4",
+    "#FBE3CC",
+    "#1F4E5A",
+    "#F2B880"
+  ],
+  "fonts": [
+    "Gentium Book Plus",
+    "Niramit"
+  ],
+  "features": [
+    "Danh thiếp có cuống QR, ảnh chân dung thật",
+    "Ảnh nền thật sáng, phủ nhẹ màu xanh xô thơm, ảnh màu thật",
+    "Tải danh bạ .vcf",
+    "Hộp đặt lịch chọn khung giờ",
+    "Vòng thở mảnh phía sau tấm thẻ"
+  ]
+}

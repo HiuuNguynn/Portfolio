@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Chuỗi video ngắn thử đồ cùng khách">
+<defs><pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.6" fill="#333"/></pattern></defs>
+<rect width="400" height="500" fill="#111"/>
+<rect width="400" height="500" fill="url(#d)"/>
+<g transform="rotate(-10 110 260)"><rect x="40" y="130" width="140" height="250" rx="16" fill="#fff"/><rect x="50" y="140" width="120" height="230" rx="10" fill="#FFE14D"/>
+<path d="M110 186 C124 186 130 196 132 206 L146 214 L140 236 L134 232 C134 280 140 320 148 356 L72 356 C80 320 86 280 86 232 L80 236 L74 214 L88 206 C90 196 96 186 110 186Z" fill="#111"/></g>
+<g transform="rotate(9 292 250)"><rect x="222" y="120" width="140" height="250" rx="16" fill="#fff"/><rect x="232" y="130" width="120" height="230" rx="10" fill="#fff" stroke="#111" stroke-width="3"/>
+<path d="M292 176 L318 196 L312 216 L306 212 L328 346 L256 346 L278 212 L272 216 L266 196Z" fill="#FF2E7E" stroke="#111" stroke-width="3"/></g>
+<g><rect x="126" y="96" width="150" height="270" rx="18" fill="#FF2E7E" stroke="#fff" stroke-width="8"/>
+<path d="M201 140 C218 140 226 152 228 164 L246 172 L240 198 L232 194 C230 240 236 290 244 336 L158 336 C166 290 172 240 170 194 L162 198 L156 172 L174 164 C176 152 184 140 201 140Z" fill="#fff" stroke="#111" stroke-width="3"/>
+<path d="M170 250 L232 250" stroke="#111" stroke-width="5"/>
+<circle cx="201" cy="230" r="30" fill="#111" opacity=".85"/><path d="M193 216 L217 230 L193 244Z" fill="#FFE14D"/></g>
+<g transform="translate(200 420)"><rect x="-92" y="-22" width="184" height="44" rx="22" fill="#FFE14D"/>
+<path d="M-70 0 C-60 -12 -42 -12 -32 0 C-42 12 -60 12 -70 0Z" fill="none" stroke="#111" stroke-width="3"/><circle cx="-51" cy="0" r="5" fill="#111"/>
+<rect x="-20" y="-6" width="96" height="12" rx="6" fill="#111"/></g>
+</svg>

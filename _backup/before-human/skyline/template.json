@@ -1,0 +1,24 @@
+{
+  "name": "skyline",
+  "collection": "night",
+  "title": "Thành phố lên đèn",
+  "persona": "Môi giới bất động sản cao cấp",
+  "tags": ["business"],
+  "description": "Thành phố về đêm vẽ bằng SVG, cửa sổ sáng dần theo nhịp cuộn; căn đang chào là thẻ giá, diện tích, ghim bản đồ và phiếu đặt lịch xem nhà.",
+  "palette": ["#0D1B2A", "#F4EFE6", "#FFC977", "#415A77"],
+  "fonts": ["Libre Bodoni", "Plus Jakarta Sans"],
+  "features": [
+    "Cửa sổ sáng dần khi cuộn",
+    "Thẻ căn kèm ghim bản đồ",
+    "Lọc căn theo loại nhà",
+    "Phiếu đặt lịch xem nhà"
+  ],
+  "persona_long": "Chuyên viên tư vấn căn hộ hạng sang, penthouse, biệt thự hay nhà phố muốn khách thấy ngay căn đang chào, mức giá và đặt được lịch xem trong một trang",
+  "features_long": [
+    "Đường chân trời thành phố ven sông vẽ bằng SVG, hàng nghìn ô cửa bật đèn dần theo vị trí cuộn, kèm giờ đêm và số ô đang sáng",
+    "Chân dung minh hoạ trong khung cửa sổ vòm sáng ấm, huy hiệu đánh giá và dòng chứng chỉ hành nghề",
+    "Thẻ căn có trạng thái, giá, đơn giá, diện tích, phòng ngủ, tầng; ghim đánh số trên bản đồ mini sáng theo thẻ đang xem",
+    "Lọc căn theo loại nhà, căn đã chốt hiện mờ, quy trình bốn bước với ô cửa sáng lần lượt",
+    "Phiếu đặt lịch xem nhà chọn loại nhà và khung giờ, mở sẵn email gửi môi giới"
+  ]
+}

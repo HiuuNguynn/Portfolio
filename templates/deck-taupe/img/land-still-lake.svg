@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="lsg" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" seed="42" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer><feFuncA type="table" tableValues="0 0.22"/></feComponentTransfer>
+</filter>
+<radialGradient id="lsv" cx=".5" cy=".48" r=".75">
+  <stop offset=".55" stop-color="#20140e" stop-opacity="0"/><stop offset="1" stop-color="#20140e" stop-opacity="0.36"/>
+</radialGradient>
+<filter id="lsb4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="lsb10" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="lsb22" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="lsb2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<linearGradient id="lssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3d4cc"/><stop offset="1" stop-color="#eee6d6"/></linearGradient>
+<linearGradient id="lswater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9d6c8"/><stop offset="1" stop-color="#7d8679"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#lssky)"/>
+<path d="M-20 500 L30 500 C30 266.0 102.0 240 150 240 C198.0 240 270 266.0 270 500 L270 500 C270 230.0 336.0 200 380 200 C424.0 200 490 230.0 490 500 L480 500 C480 293.0 564.0 270 620 270 C676.0 270 760 293.0 760 500 L760 500 C760 212.0 832.0 180 880 180 C928.0 180 1000 212.0 1000 500 L970 500 C970 275.0 1048.0 250 1100 250 C1152.0 250 1230 275.0 1230 500 L1220 500Z" fill="#a7ad9f"/><rect y="300" width="1200" height="120" fill="#f1ebdd" opacity=".5" filter="url(#lsb22)"/>
+<path d="M-20 500 L-50 500 C-50 338.0 16.0 320 60 320 C104.0 320 170 338.0 170 500 L180 500 C180 311.0 252.0 290 300 290 C348.0 290 420 311.0 420 500 L450 500 C450 356.0 516.0 340 560 340 C604.0 340 670 356.0 670 500 L650 500 C650 302.0 728.0 280 780 280 C832.0 280 910 302.0 910 500 L900 500 C900 329.0 972.0 310 1020 310 C1068.0 310 1140 329.0 1140 500 L1120 500 C1120 293.0 1180.0 270 1220 270 C1260.0 270 1320 293.0 1320 500 L1220 500Z" fill="#7f8b7d"/><rect y="400" width="1200" height="80" fill="#efe7d8" opacity=".45" filter="url(#lsb22)"/>
+<path d="M-20 500 L40 500 C40 392.0 136.0 380 200 380 C264.0 380 360 392.0 360 500 L520 500 C520 410.0 640.0 400 720 400 C800.0 400 920 410.0 920 500 L990 500 C990 374.0 1086.0 360 1150 360 C1214.0 360 1310 374.0 1310 500 L1220 500Z" fill="#58665a"/>
+<rect y="500" width="1200" height="300" fill="url(#lswater)"/>
+<g transform="translate(0 1000) scale(1 -1)" opacity=".5" filter="url(#lsb4)"><path d="M-20 500 L40 500 C40 392.0 136.0 380 200 380 C264.0 380 360 392.0 360 500 L520 500 C520 410.0 640.0 400 720 400 C800.0 400 920 410.0 920 500 L990 500 C990 374.0 1086.0 360 1150 360 C1214.0 360 1310 374.0 1310 500 L1220 500Z" fill="#58665a"/><path d="M-20 500 L-50 500 C-50 338.0 16.0 320 60 320 C104.0 320 170 338.0 170 500 L180 500 C180 311.0 252.0 290 300 290 C348.0 290 420 311.0 420 500 L450 500 C450 356.0 516.0 340 560 340 C604.0 340 670 356.0 670 500 L650 500 C650 302.0 728.0 280 780 280 C832.0 280 910 302.0 910 500 L900 500 C900 329.0 972.0 310 1020 310 C1068.0 310 1140 329.0 1140 500 L1120 500 C1120 293.0 1180.0 270 1220 270 C1260.0 270 1320 293.0 1320 500 L1220 500Z" fill="#7f8b7d"/></g>
+<path d="M536 510 h243" stroke="#f3eee2" stroke-width="1.2" opacity="0.36"/><path d="M713 521 h189" stroke="#f3eee2" stroke-width="1.2" opacity="0.17"/><path d="M902 532 h147" stroke="#f3eee2" stroke-width="1.2" opacity="0.29"/><path d="M563 543 h184" stroke="#f3eee2" stroke-width="1.2" opacity="0.38"/><path d="M447 554 h76" stroke="#f3eee2" stroke-width="1.2" opacity="0.26"/><path d="M71 565 h104" stroke="#f3eee2" stroke-width="1.2" opacity="0.28"/><path d="M287 576 h180" stroke="#f3eee2" stroke-width="1.2" opacity="0.19"/><path d="M1057 587 h245" stroke="#f3eee2" stroke-width="1.2" opacity="0.28"/><path d="M901 598 h186" stroke="#f3eee2" stroke-width="1.2" opacity="0.29"/><path d="M176 609 h254" stroke="#f3eee2" stroke-width="1.2" opacity="0.21"/><path d="M1078 620 h203" stroke="#f3eee2" stroke-width="1.2" opacity="0.22"/><path d="M1150 631 h223" stroke="#f3eee2" stroke-width="1.2" opacity="0.19"/><path d="M1053 642 h203" stroke="#f3eee2" stroke-width="1.2" opacity="0.21"/><path d="M780 653 h216" stroke="#f3eee2" stroke-width="1.2" opacity="0.20"/><path d="M289 664 h199" stroke="#f3eee2" stroke-width="1.2" opacity="0.28"/><path d="M1019 675 h111" stroke="#f3eee2" stroke-width="1.2" opacity="0.25"/><path d="M234 686 h188" stroke="#f3eee2" stroke-width="1.2" opacity="0.15"/><path d="M772 697 h67" stroke="#f3eee2" stroke-width="1.2" opacity="0.28"/><path d="M90 708 h192" stroke="#f3eee2" stroke-width="1.2" opacity="0.38"/><path d="M1114 719 h204" stroke="#f3eee2" stroke-width="1.2" opacity="0.18"/><path d="M190 730 h236" stroke="#f3eee2" stroke-width="1.2" opacity="0.19"/><path d="M1103 741 h177" stroke="#f3eee2" stroke-width="1.2" opacity="0.25"/><path d="M827 752 h128" stroke="#f3eee2" stroke-width="1.2" opacity="0.21"/><path d="M1009 763 h92" stroke="#f3eee2" stroke-width="1.2" opacity="0.23"/><path d="M975 774 h194" stroke="#f3eee2" stroke-width="1.2" opacity="0.23"/><path d="M392 785 h167" stroke="#f3eee2" stroke-width="1.2" opacity="0.30"/><path d="M532 796 h93" stroke="#f3eee2" stroke-width="1.2" opacity="0.33"/>
+<rect y="496" width="1200" height="10" fill="#efe9db" opacity=".6" filter="url(#lsb4)"/>
+<!-- boat -->
+<g transform="translate(700 640)">
+<path d="M-90 0 Q0 14 90 0 L80 10 Q0 22 -80 10Z" fill="#2c2722"/>
+<path d="M-6 0 L-4 -40 L8 -40 L10 0Z" fill="#2c2722"/><path d="M-14 -40 L20 -40 L12 -52 L-6 -52Z" fill="#3b342d"/>
+<path d="M30 -2 L70 -60" stroke="#2c2722" stroke-width="3"/>
+<g transform="scale(1 -1) translate(0 -24)" opacity=".3"><path d="M-90 0 Q0 14 90 0 L80 10 Q0 22 -80 10Z" fill="#2c2722"/><path d="M-6 0 L-4 -40 L8 -40 L10 0Z" fill="#2c2722"/></g>
+</g>
+<rect width="1200" height="800" fill="url(#lsv)"/>
+<rect width="1200" height="800" filter="url(#lsg)" style="mix-blend-mode:overlay"/>
+</svg>

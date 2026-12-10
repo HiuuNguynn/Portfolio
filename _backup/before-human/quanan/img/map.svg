@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#FBEFD8"/>
+
+  <!-- canal + park -->
+  <path d="M600 300 C540 310 500 340 470 400 L600 400 Z" fill="#CFE0D6"/>
+  <path d="M600 314 C548 324 512 350 488 400" fill="none" stroke="#B5CFC1" stroke-width="2"/>
+  <rect x="24" y="290" width="150" height="88" rx="14" fill="#DCE6C6"/>
+  <g fill="#A9C38E"><circle cx="54" cy="318" r="11"/><circle cx="82" cy="338" r="13"/><circle cx="118" cy="314" r="10"/><circle cx="144" cy="346" r="12"/><circle cx="62" cy="356" r="9"/></g>
+
+  <!-- blocks -->
+  <g fill="#F2DDB6">
+    <rect x="24" y="24" width="88" height="80" rx="8"/>
+    <rect x="24" y="118" width="88" height="96" rx="8"/>
+    <rect x="166" y="24" width="140" height="60" rx="8"/>
+    <rect x="166" y="98" width="68" height="116" rx="8"/>
+    <rect x="248" y="98" width="58" height="56" rx="8"/>
+    <rect x="248" y="166" width="58" height="48" rx="8"/>
+    <rect x="356" y="24" width="96" height="58" rx="8"/>
+    <rect x="356" y="96" width="96" height="118" rx="8"/>
+    <rect x="474" y="24" width="102" height="190" rx="8"/>
+    <rect x="200" y="290" width="120" height="88" rx="8"/>
+    <rect x="340" y="290" width="110" height="60" rx="8"/>
+  </g>
+  <!-- small houses along alley -->
+  <g fill="#EBCF9E">
+    <rect x="356" y="104" width="22" height="20" rx="3"/><rect x="356" y="130" width="22" height="20" rx="3"/><rect x="356" y="156" width="22" height="20" rx="3"/><rect x="356" y="182" width="22" height="24" rx="3"/>
+    <rect x="284" y="104" width="22" height="20" rx="3"/><rect x="284" y="172" width="22" height="20" rx="3"/>
+  </g>
+  <!-- market -->
+  <rect x="166" y="24" width="140" height="60" rx="8" fill="#F6C9A8"/>
+  <g transform="translate(222 40)">
+    <path d="M0 10 L14 0 L28 10 Z" fill="#D62828"/>
+    <rect x="3" y="10" width="22" height="14" fill="#FFF8EC" stroke="#D62828" stroke-width="2"/>
+  </g>
+
+  <!-- main roads -->
+  <rect x="0" y="228" width="600" height="48" fill="#FFFFFF"/>
+  <path d="M0 252 H600" stroke="#EAD8B4" stroke-width="2.5" stroke-dasharray="16 12"/>
+  <rect x="124" y="0" width="30" height="400" fill="#FFFFFF"/>
+  <rect x="460" y="0" width="0" height="0"/>
+  <!-- alleys -->
+  <rect x="320" y="0" width="22" height="228" fill="#FFFFFF"/>
+  <rect x="234" y="154" width="86" height="12" fill="#FFFFFF"/>
+  <rect x="452" y="84" width="22" height="144" fill="#FFFFFF"/>
+
+  <!-- labels -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#9A8664" letter-spacing="3">
+    <text x="462" y="246" font-size="12">ĐƯỜNG SỐ 9</text>
+    <text x="0" y="0" font-size="12" transform="translate(144 380) rotate(-90)">ĐƯỜNG SỐ 4</text>
+    <text x="0" y="0" font-size="11" transform="translate(336 84) rotate(-90)">HẺM 42</text>
+    <text x="236" y="76" font-size="11" text-anchor="middle">CHỢ</text>
+  </g>
+
+  <!-- route -->
+  <path d="M40 252 H331 V146" fill="none" stroke="#D62828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 10"/>
+
+  <!-- compass -->
+  <g transform="translate(560 356)">
+    <circle r="20" fill="#FFF8EC" stroke="#1E3A2F" stroke-width="1.5"/>
+    <path d="M0 -14 L6 4 L0 0 L-6 4 Z" fill="#1E3A2F"/>
+    <text y="15" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#1E3A2F" text-anchor="middle">B</text>
+  </g>
+</svg>

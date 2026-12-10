@@ -1,0 +1,27 @@
+{
+  "name": "rays",
+  "title": "Tia sáng nơ-ron",
+  "persona": "Kỹ sư AI/ML",
+  "tags": [
+    "dev"
+  ],
+  "collection": "night",
+  "description": "Bìa tạp chí xanh đêm: ảnh thật hành lang phòng máy phủ kín hero, tiêu đề serif đặt giữa; mạng nơ-ron kỹ năng sáng dần từng lớp khi cuộn, dự án là model card có ảnh bối cảnh thật và chỉ số.",
+  "palette": [
+    "#070B1F",
+    "#E6EBFF",
+    "#FFFFFF",
+    "#6C8CFF"
+  ],
+  "fonts": [
+    "Literata",
+    "Onest",
+    "Chivo Mono"
+  ],
+  "features": [
+    "Hero bìa tạp chí với ảnh thật phủ kín",
+    "Chân dung ảnh thật có chú thích",
+    "Mạng nơ-ron kỹ năng sáng theo cuộn",
+    "Model card có ảnh bối cảnh và đường loss"
+  ]
+}

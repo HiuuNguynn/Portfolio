@@ -1,0 +1,26 @@
+{
+  "name": "neon",
+  "title": "Bảng lệnh neon",
+  "persona": "Lập trình viên frontend",
+  "tags": [
+    "dev"
+  ],
+  "collection": "night",
+  "description": "Nền đen lưới mảnh, xanh điện neon: đoạn code nối dây sáng sang thẻ giao diện nó tạo ra, bảng lệnh ⌘K để nhảy mục và chép email.",
+  "palette": [
+    "#06080C",
+    "#D7F7FF",
+    "#22E1FF",
+    "#12202A"
+  ],
+  "fonts": [
+    "Inter Tight",
+    "JetBrains Mono"
+  ],
+  "features": [
+    "Bảng lệnh ⌘K thật sự",
+    "Code nối dây sang giao diện",
+    "Bật tắt hiệu ứng, lưới nền",
+    "Dự án kèm chỉ số hiệu năng"
+  ]
+}

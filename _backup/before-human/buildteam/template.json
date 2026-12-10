@@ -1,0 +1,11 @@
+{
+  "name": "buildteam",
+  "title": "Đội sửa nhà",
+  "persona": "Đội thiết kế, thi công nhỏ",
+  "tags": ["business", "design"],
+  "collection": "web",
+  "description": "Lưới đen trắng như bản vẽ, chữ NHÀ MỘC khổng lồ cùng con dấu gạch, năm thẻ thành viên và thanh kéo so sánh trước/sau.",
+  "palette": ["#F5F5F0", "#111111", "#B5482F", "#D9D9D4"],
+  "fonts": ["Darker Grotesque", "Asap Condensed"],
+  "features": ["Thanh kéo trước và sau", "Thẻ đội ngũ năm người", "Quy trình như thước dây", "Phiếu báo giá gửi email"]
+}

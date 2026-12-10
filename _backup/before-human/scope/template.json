@@ -1,0 +1,24 @@
+{
+  "name": "scope",
+  "collection": "night",
+  "title": "Bàn đo hổ phách",
+  "persona": "Kỹ sư nhúng và IoT",
+  "tags": ["dev"],
+  "description": "Máy hiện sóng phát sáng hổ phách phản ứng theo con trỏ, đường mạch in tự vẽ giữa các phần, dự án là thiết bị kèm bảng thông số.",
+  "palette": ["#0A0C0A", "#FFE3A3", "#FFB000", "#7A5200"],
+  "fonts": ["Space Grotesk", "IBM Plex Mono"],
+  "features": [
+    "Máy hiện sóng theo con trỏ",
+    "Đường mạch in vẽ khi cuộn",
+    "Thiết bị kèm bảng thông số",
+    "Kinh nghiệm dạng máy logic"
+  ],
+  "persona_long": "Kỹ sư nhúng, IoT hay thiết kế phần cứng muốn khách thấy ngay mình làm ra thiết bị thật: bo mạch, firmware, con số đo được ngoài hiện trường",
+  "features_long": [
+    "Máy hiện sóng phosphor hổ phách vẽ bằng canvas: rê chuột đổi tần số và biên độ, núm TIME/DIV, VOLTS/DIV và ba dạng tín hiệu SIN, PWM, UART",
+    "Đường mạch in nhiều làn với via, sáng dần theo vị trí cuộn giữa các phần",
+    "Chân dung minh hoạ dưới kính soi mạch và bảng thông số kiểu datasheet",
+    "Kỹ năng là sơ đồ chân của một con chip, đánh số chân như vỏ DIP thật",
+    "Dự án là thiết bị: ảnh bo mạch tự vẽ, mã thiết bị, bảng thông số và con số kết quả; kinh nghiệm hiển thị như các kênh của máy phân tích logic"
+  ]
+}

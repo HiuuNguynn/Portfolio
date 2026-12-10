@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<title>Gốm Lam Thủy: hệ nhận diện Men lam</title>
+<defs>
+  <linearGradient id="v1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#173B6E"/><stop offset=".3" stop-color="#3A6EB0"/><stop offset=".5" stop-color="#2A5B9A"/><stop offset="1" stop-color="#0E2448"/>
+  </linearGradient>
+  <linearGradient id="v2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#CFC6B4"/><stop offset=".3" stop-color="#F7F2E8"/><stop offset="1" stop-color="#A49B89"/>
+  </linearGradient>
+  <linearGradient id="glazeDrip" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2A5B9A"/><stop offset="1" stop-color="#2A5B9A" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="sh"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="5"/>
+    <feColorMatrix values="0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .32  0 0 0 .7 -.38"/>
+  </filter>
+  <clipPath id="cv3"><path d="M282 300C268 300 262 286 268 270C274 256 276 246 272 236L312 236C308 246 310 256 316 270C322 286 316 300 302 300Z"/></clipPath>
+</defs>
+<rect width="400" height="500" fill="#EFE8DA"/>
+<rect width="400" height="500" filter="url(#paper)" opacity=".35"/>
+<!-- grid -->
+<g stroke="#1F4E8C" stroke-width=".5" opacity=".18">
+  <path d="M30 0V500M370 0V500M0 30H400M0 470H400M200 30V200M30 200H370"/>
+</g>
+
+<!-- logo mark -->
+<g transform="translate(200 104)">
+  <circle r="46" fill="#1F4E8C"/>
+  <circle r="38" fill="none" stroke="#EFE8DA" stroke-width="1.2"/>
+  <path d="M-30 6C-20 -4 -10 -4 0 6C10 16 20 16 30 6" fill="none" stroke="#EFE8DA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M-26 -8C-16 -18 -6 -18 4 -8" fill="none" stroke="#EFE8DA" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <path d="M-22 20C-12 10 -2 10 8 20C14 26 20 26 26 20" fill="none" stroke="#EFE8DA" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+</g>
+<text x="200" y="178" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="17" fill="#1F4E8C" letter-spacing="7">LAM THỦY</text>
+
+<!-- vases -->
+<ellipse cx="200" cy="420" rx="150" ry="10" fill="#6f6656" opacity=".35" filter="url(#sh)"/>
+<!-- tall vase -->
+<path d="M104 418C78 418 66 392 72 360C78 330 98 312 100 292C101 280 96 270 94 262L126 262C124 270 119 280 120 292C122 312 142 330 148 360C154 392 142 418 116 418Z" fill="url(#v1)"/>
+<g fill="none" stroke="#EFE8DA" stroke-width="1.3" opacity=".75">
+  <path d="M76 350C88 344 98 356 110 350C122 344 132 356 144 350"/>
+  <path d="M72 372C86 366 98 378 110 372C122 366 134 378 148 372"/>
+  <path d="M74 394C86 388 98 400 110 394C122 388 134 400 146 394"/>
+</g>
+<path d="M84 330C88 322 92 316 96 312" stroke="#BFD4F0" stroke-width="2.5" opacity=".6" fill="none" stroke-linecap="round"/>
+<!-- round jar -->
+<path d="M200 420C160 420 150 396 152 372C154 346 170 330 182 324L182 312L218 312L218 324C230 330 246 346 248 372C250 396 240 420 200 420Z" fill="url(#v2)"/>
+<path d="M152 372C154 346 170 330 182 324L218 324C230 330 246 346 248 372C220 386 180 386 152 372Z" fill="url(#v1)"/>
+<g fill="url(#glazeDrip)"><path d="M168 376C170 392 174 394 176 380Z"/><path d="M196 384C198 404 203 404 204 384Z"/><path d="M226 378C228 396 232 394 234 376Z"/></g>
+<path d="M164 352C170 340 178 334 186 332" stroke="#BFD4F0" stroke-width="2.5" opacity=".55" fill="none" stroke-linecap="round"/>
+<!-- small bottle -->
+<g transform="translate(0 118)">
+  <path d="M282 300C268 300 262 286 268 270C274 256 276 246 272 236L312 236C308 246 310 256 316 270C322 286 316 300 302 300Z" fill="url(#v2)"/>
+  <g clip-path="url(#cv3)"><rect x="260" y="230" width="70" height="40" fill="url(#v1)"/>
+    <path d="M260 270C272 264 284 276 296 270C306 264 316 274 330 270" stroke="#1F4E8C" stroke-width="1.4" fill="none" opacity=".6"/></g>
+</g>
+
+<!-- swatches -->
+<g transform="translate(30 440)">
+  <rect width="26" height="14" fill="#1F4E8C"/><rect x="30" width="26" height="14" fill="#3A6EB0"/><rect x="60" width="26" height="14" fill="#BFD4F0"/><rect x="90" width="26" height="14" fill="#EFE8DA" stroke="#1F4E8C" stroke-width=".6"/>
+</g>
+<text x="370" y="451" text-anchor="end" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="8" fill="#1F4E8C" letter-spacing="2">MEN LAM · BÁT TRÀNG</text>
+<text x="30" y="56" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="8" fill="#1F4E8C" letter-spacing="2" opacity=".8">SÁCH THƯƠNG HIỆU · TR. 04</text>
+</svg>

@@ -1,0 +1,35 @@
+{
+  "name": "speakeasy",
+  "collection": "night",
+  "title": "Quầy bar ẩn",
+  "persona": "Bartender, mixologist, barista",
+  "tags": [
+    "food",
+    "creative"
+  ],
+  "description": "Quầy bar ẩn về đêm bằng ảnh thật: nửa trái là bartender đang làm việc, nửa phải là tên và biển mật khẩu tối nay; ly cocktail rót từng lớp khi cuộn, kệ rượu thật với nhãn kỹ năng, thực đơn có ảnh ly.",
+  "palette": [
+    "#0B1B1E",
+    "#F4B942",
+    "#B23A48",
+    "#D8EEF0"
+  ],
+  "fonts": [
+    "Philosopher",
+    "Oswald"
+  ],
+  "features": [
+    "Hero chia đôi, ảnh thật bên trái",
+    "Ly rót từng lớp khi cuộn",
+    "Ảnh kệ rượu với nhãn kỹ năng",
+    "Sổ thực đơn mở theo tab, bìa là ảnh ly"
+  ],
+  "persona_long": "Bartender, mixologist, barista hay người làm quầy bar muốn khách và chủ quán thấy công thức gốc, thực đơn đã thiết kế và nhận đặt tiệc riêng",
+  "features_long": [
+    "Hero chia 60/40: ảnh thật bartender đang làm việc bên trái kèm ảnh chi tiết in viền giấy, tên và biển đồng khắc mật khẩu tối nay bên phải",
+    "Mỗi công thức là một thẻ: sơ đồ ly được rót đầy từng nguyên liệu theo nhịp cuộn, số ml đếm theo",
+    "Ảnh thật kệ rượu sau quầy, kỹ năng đặt lên kệ thành những nhãn chữ có ghi chú",
+    "Thực đơn đã thiết kế mở như cuốn menu gập đôi với bìa là ảnh ly thật, giải thưởng đi cùng ảnh ba ly mang đi thi",
+    "Lời khách viết trên khăn giấy, phiếu đặt tiệc chọn loại tiệc, ngày, số khách rồi gửi email"
+  ]
+}

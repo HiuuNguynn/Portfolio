@@ -1,0 +1,25 @@
+{
+  "name": "y2k",
+  "title": "Sticker Y2K",
+  "persona": "Sinh viên ngành thiết kế",
+  "tags": ["student", "design"],
+  "collection": "bold",
+  "description": "Nắp laptop chrome dán đầy sticker 3D kéo thả được, tên chữ chrome, dải chữ chạy theo sóng hồng và thẻ dự án óng ánh kiểu Y2K.",
+  "palette": ["#E6E8EE", "#111111", "#FF4FB8", "#8FD3FF"],
+  "fonts": ["Coiny", "Baloo Bhai 2"],
+  "features": [
+    "Sticker chrome kéo thả",
+    "Dải chữ chạy theo sóng",
+    "Thẻ dự án ánh hologram",
+    "Con trỏ pixel, đĩa CD"
+  ],
+  "persona_long": "Sinh viên thiết kế đồ hoạ, minh hoạ hay branding thế hệ Gen Z muốn portfolio vui mắt, cá tính mà vẫn đọc rõ ràng",
+  "features_long": [
+    "Mở trang là nắp laptop chrome dán sticker 3D: ngôi sao, tim hồng, bướm, đĩa CD, chân dung tròn; kéo thả bằng chuột, chạm hoặc phím mũi tên, có nút xếp lại",
+    "Tên viết chữ chrome viền đen bóng hồng, câu giới thiệu ngắn, chip emoji và hai nút gọi hành động",
+    "Dải chữ hồng chạy theo đường sóng dưới hero, con số nằm trong huy hiệu răng cưa",
+    "Giới thiệu dạng tấm sticker sheet có thẻ HELLO, kinh nghiệm là tracklist bìa đĩa CD đang quay",
+    "Dự án là thẻ sưu tầm có ánh hologram theo chuột, kết quả số lớn và hàng bước Mình đã làm",
+    "Lời nhận xét hiện trên màn hình điện thoại nắp gập, liên hệ là thiệp cảm ơn kèm dải ảnh dán"
+  ]
+}

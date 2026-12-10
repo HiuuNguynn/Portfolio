@@ -1,0 +1,24 @@
+{
+  "name": "aurora",
+  "collection": "night",
+  "title": "Cực quang thiết kế",
+  "persona": "Product designer, UI/UX",
+  "tags": ["design"],
+  "description": "Nền đêm có dải cực quang theo chuột, hero là bảng thử design system: đổi màu nhấn, bo góc, độ đậm chữ là cả trang đổi theo.",
+  "palette": ["#0B0B12", "#EDEBFF", "#8B5CF6", "#22D3EE"],
+  "fonts": ["Mona Sans", "Geist Mono"],
+  "features": [
+    "Cực quang bám theo con trỏ",
+    "Bảng thử design system",
+    "Thẻ dự án kính mờ",
+    "Quy trình vẽ như user flow"
+  ],
+  "persona_long": "Product designer, UI/UX designer hay design system designer muốn khách hàng chạm tay vào cách mình nghĩ về token, màu và chữ ngay từ màn hình đầu tiên",
+  "features_long": [
+    "Ba dải cực quang tím, xanh ngọc, hồng trôi theo con trỏ và tự lắc nhẹ khi đứng yên",
+    "Hero là bảng thử: chọn màu nhấn, kéo bo góc, độ đậm và độ rộng chữ, bật đường đo khoảng cách, cả trang đổi theo",
+    "Tiêu đề lớn có khung chọn kiểu Figma với nhãn lớp và kích thước",
+    "Thẻ dự án kính mờ kèm vai trò, nền tảng và kết quả đo được",
+    "Quy trình làm việc vẽ thành user flow, kinh nghiệm và lời khen gọn trên nền tối"
+  ]
+}

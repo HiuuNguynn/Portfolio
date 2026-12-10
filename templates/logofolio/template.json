@@ -1,0 +1,27 @@
+{
+  "name": "logofolio",
+  "title": "Lưới logo",
+  "persona": "Thiết kế logo, nhận diện",
+  "tags": [
+    "design"
+  ],
+  "collection": "web",
+  "description": "Lưới logo đen trắng chính là hero: một ô là chân dung thật đen trắng chú thích đỏ, một ô là dấu riêng dựng trên lưới; rê chuột hiện lưới dựng hình và câu chuyện, ảnh xưởng thật có dấu in lên danh thiếp.",
+  "palette": [
+    "#FAFAF7",
+    "#0E0E0E",
+    "#FF3B1F",
+    "#F1F1EC"
+  ],
+  "fonts": [
+    "Asap",
+    "Noto Sans Mono"
+  ],
+  "features": [
+    "Hero là lưới logo, có ô chân dung thật",
+    "Rê chuột hiện lưới dựng hình",
+    "Ô trống cuối lưới mời gửi brief",
+    "Ảnh xưởng thật, dấu riêng in lên danh thiếp",
+    "Hồ sơ âm bản, dương bản"
+  ]
+}

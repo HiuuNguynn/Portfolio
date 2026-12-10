@@ -1,0 +1,24 @@
+{
+  "name": "deco",
+  "collection": "night",
+  "title": "Sảnh Art Deco",
+  "persona": "Quản lý khách sạn, resort",
+  "tags": ["business"],
+  "description": "Khách sạn Art Deco về đêm: ngọc lục bảo, hồng phấn và họa tiết quạt; mặt số thang máy dẫn đường, cửa đồng mở ra từng tầng.",
+  "palette": ["#0B2B26", "#EFE8DF", "#F4C2C2", "#154640"],
+  "fonts": ["Imbue", "Raleway"],
+  "features": [
+    "Mặt số thang máy làm menu",
+    "Cửa đồng mở từng tầng",
+    "Chân dung trong vòm quạt",
+    "Danh bạ tầng cho kinh nghiệm"
+  ],
+  "persona_long": "Tổng quản lý, giám đốc khối phòng, quản lý F&B hay chuyên gia tiền khai trương khách sạn và khu nghỉ dưỡng muốn một trang sang trọng, ít chữ, đậm chất sảnh khách sạn",
+  "features_long": [
+    "Mặt số thang máy kiểu Art Deco treo dưới thanh điều hướng: kim chỉ tầng xoay theo vị trí cuộn, bấm số để lên tầng; trên điện thoại thu gọn thành nút chọn tầng",
+    "Mỗi phần là một tầng, hai cánh cửa hoa văn quạt viền hồng phấn mở ra khi khách cuộn tới",
+    "Chân dung minh hoạ đứng trong vòm cửa sổ Art Deco với mặt trời hồng phấn và hai huy hiệu số liệu",
+    "Công trình là thẻ khách sạn vẽ bằng SVG kèm con số kết quả; kinh nghiệm trình bày như bảng danh bạ tầng ở sảnh",
+    "Tầng lời khách nền ngọc trai, tầng liên hệ là vòm cửa lớn với nút email và điện thoại"
+  ]
+}

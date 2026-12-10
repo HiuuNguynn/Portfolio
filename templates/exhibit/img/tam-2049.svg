@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A1E5C"/><stop offset="1" stop-color="#0E1230"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB36B"/><stop offset=".6" stop-color="#FF6F61"/><stop offset="1" stop-color="#C2306A"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16737F"/><stop offset="1" stop-color="#0B3E4E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#FFC23D"/><stop offset="1" stop-color="#D98E14"/>
+    </linearGradient>
+    <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="1200" fill="url(#bg)"/>
+  <!-- sun disc with scanlines -->
+  <circle cx="480" cy="470" r="330" fill="url(#sun)"/>
+  <g stroke="#2A1E5C" stroke-width="6" opacity=".55">
+    <path d="M150 600 H810 M156 640 H804 M168 676 H792 M184 710 H776 M206 742 H754 M234 770 H726"/>
+  </g>
+  <!-- skyline -->
+  <g fill="#120F2E">
+    <path d="M0 860 L0 760 L60 760 L60 700 L100 700 L100 780 L150 780 L150 640 L176 610 L202 640 L202 800 L250 800 L250 720 L300 720 L300 860 Z"/>
+    <path d="M960 860 L960 740 L900 740 L900 660 L870 630 L840 660 L840 780 L790 780 L790 700 L740 700 L740 820 L700 820 L700 860 Z"/>
+  </g>
+  <g fill="#FFC23D" opacity=".8">
+    <rect x="70" y="716" width="8" height="10"/><rect x="84" y="740" width="8" height="10"/><rect x="164" y="660" width="8" height="10"/><rect x="164" y="700" width="8" height="10"/><rect x="264" y="740" width="8" height="10"/><rect x="852" y="680" width="8" height="10"/><rect x="852" y="720" width="8" height="10"/><rect x="756" y="720" width="8" height="10"/><rect x="916" y="760" width="8" height="10"/>
+  </g>
+  <!-- bridge truss -->
+  <g stroke="#4FF0E5" stroke-width="2" opacity=".35" fill="none">
+    <path d="M0 880 H960"/><path d="M0 880 L60 830 L120 880 L180 830 L240 880 L300 830 L360 880 L420 830 L480 880 L540 830 L600 880 L660 830 L720 880 L780 830 L840 880 L900 830 L960 880"/><path d="M60 830 H900"/>
+  </g>
+
+  <!-- scarf tails behind -->
+  <path d="M372 440 C330 560 330 700 360 760 L400 740 C384 660 390 560 410 470 Z" fill="#15101F"/>
+  <path d="M588 440 C630 560 640 690 610 760 L570 740 C584 660 576 560 552 470 Z" fill="#15101F"/>
+  <!-- back hair -->
+  <ellipse cx="480" cy="455" rx="118" ry="135" fill="#1A1325"/>
+
+  <!-- body -->
+  <path d="M220 1200 C230 930 300 760 480 728 C660 760 730 930 740 1200 Z" fill="url(#jacket)"/>
+  <!-- neck -->
+  <path d="M446 560 L514 560 L520 700 Q480 724 440 700 Z" fill="#E4B08C"/>
+  <path d="M446 600 Q480 640 514 600 L514 560 L446 560 Z" fill="#C98F6E" opacity=".6"/>
+  <!-- yem -->
+  <path d="M414 712 Q480 742 546 712 L590 830 L480 1000 L370 830 Z" fill="#E2384D"/>
+  <path d="M414 712 L380 650 M546 712 L580 650" stroke="#E2384D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M420 760 Q480 790 540 760" stroke="#FF8A7A" stroke-width="3" fill="none" opacity=".7"/>
+  <!-- jacket panels -->
+  <path d="M220 1200 C232 960 296 800 410 740 L470 1200 Z" fill="#0F5866"/>
+  <path d="M740 1200 C728 960 664 800 550 740 L490 1200 Z" fill="#0F5866"/>
+  <g stroke="#4FF0E5" stroke-width="5" fill="none" filter="url(#neon)" stroke-linecap="round">
+    <path d="M410 742 L466 1200"/><path d="M550 742 L494 1200"/>
+  </g>
+  <!-- sash -->
+  <path d="M340 1040 Q480 1080 620 1040 L628 1080 Q480 1120 332 1080 Z" fill="#7FD957"/>
+  <path d="M470 1070 L440 1200 L470 1196 L486 1086 Z" fill="#7FD957"/>
+
+  <!-- ears -->
+  <ellipse cx="398" cy="470" rx="14" ry="22" fill="#E4B08C"/>
+  <ellipse cx="562" cy="470" rx="14" ry="22" fill="#E4B08C"/>
+  <circle cx="397" cy="506" r="11" fill="none" stroke="#4FF0E5" stroke-width="3" filter="url(#neon)"/>
+  <!-- face -->
+  <path d="M400 440 C398 352 562 352 560 440 C560 520 524 586 480 590 C436 586 400 520 400 440 Z" fill="#F1C7A5"/>
+  <!-- bangs -->
+  <path d="M404 430 C410 396 440 384 470 392 C450 410 440 428 436 446 C426 432 414 428 404 430 Z" fill="#1A1325"/>
+  <path d="M556 430 C550 396 520 384 490 392 C510 410 520 428 524 446 C534 432 546 428 556 430 Z" fill="#1A1325"/>
+  <!-- khan mo qua -->
+  <path d="M372 446 C356 330 420 286 480 286 C540 286 604 330 588 446 C572 414 542 396 504 392 L480 438 L456 392 C418 396 388 414 372 446 Z" fill="#15101F"/>
+  <path d="M372 446 C388 414 418 396 456 392 L480 438 L504 392 C542 396 572 414 588 446" stroke="#4FF0E5" stroke-width="4" fill="none" filter="url(#neon)" stroke-linejoin="round"/>
+  <path d="M430 318 Q480 300 530 318" stroke="#2C2440" stroke-width="3" fill="none"/>
+  <!-- brows -->
+  <path d="M424 452 Q444 440 462 448" stroke="#1A1325" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M498 448 Q516 440 536 452" stroke="#1A1325" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- eyes looking toward bird -->
+  <path d="M424 480 Q444 464 464 480 Q444 492 424 480 Z" fill="#fff"/>
+  <path d="M498 480 Q518 464 538 480 Q518 492 498 480 Z" fill="#fff"/>
+  <circle cx="452" cy="478" r="8" fill="#2A1E5C"/><circle cx="526" cy="478" r="8" fill="#2A1E5C"/>
+  <circle cx="455" cy="475" r="2.5" fill="#fff"/><circle cx="529" cy="475" r="2.5" fill="#fff"/>
+  <path d="M422 479 Q444 460 466 478" stroke="#1A1325" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M496 478 Q518 460 540 479" stroke="#1A1325" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- blush, nose, lips -->
+  <ellipse cx="428" cy="520" rx="18" ry="9" fill="#FF8A8A" opacity=".45"/>
+  <ellipse cx="534" cy="520" rx="18" ry="9" fill="#FF8A8A" opacity=".45"/>
+  <path d="M484 496 Q490 516 480 522" stroke="#C98F6E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M462 548 Q480 540 498 548 Q480 562 462 548 Z" fill="#D9485A"/>
+  <!-- neon face mark -->
+  <path d="M540 506 L552 500 M542 516 L554 512" stroke="#4FF0E5" stroke-width="3" stroke-linecap="round" filter="url(#neon)"/>
+
+  <!-- robot oriole on shoulder -->
+  <g transform="translate(640 650)">
+    <path d="M-30 70 L-70 120 L-40 112 L-30 140 Z" fill="#15101F"/>
+    <path d="M-40 60 C-40 10 0 -20 40 -10 C70 -2 80 30 70 56 C56 92 -10 100 -40 60 Z" fill="url(#gold)"/>
+    <path d="M-20 40 C10 20 40 30 56 52 C30 70 0 70 -20 40 Z" fill="#D98E14"/>
+    <path d="M-12 44 L44 54 M-4 34 L48 46" stroke="#8a5a0a" stroke-width="2"/>
+    <circle cx="44" cy="10" r="16" fill="#15101F"/>
+    <circle cx="48" cy="8" r="7" fill="#4FF0E5" filter="url(#neon)"/>
+    <path d="M70 12 L100 22 L70 30 Z" fill="#E2384D"/>
+    <path d="M-10 92 L-14 116 M14 94 L12 118" stroke="#15101F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M20 -10 L22 -34 M10 -36 L34 -32" stroke="#15101F" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- song notes -->
+  <g fill="#4FF0E5" filter="url(#neon)">
+    <path d="M760 560 L760 500 L790 492 L790 548" stroke="#4FF0E5" stroke-width="4" fill="none"/>
+    <ellipse cx="752" cy="562" rx="12" ry="9"/><ellipse cx="782" cy="550" rx="12" ry="9"/>
+    <path d="M820 470 L820 420" stroke="#4FF0E5" stroke-width="4"/><ellipse cx="812" cy="472" rx="11" ry="8"/>
+  </g>
+
+  <!-- caption -->
+  <text x="56" y="96" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="54" fill="#FFE08A">Tấm, 2049</text>
+  <text x="58" y="132" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#C9C2F0">Thiết kế nhân vật chính, bản màu cuối</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "name": "kinder",
+  "title": "Thế giới sáp màu",
+  "persona": "Giáo viên mầm non, bảo mẫu",
+  "tags": ["education"],
+  "collection": "soft",
+  "scroll": "parallax",
+  "description": "Một thế giới vẽ bằng sáp màu: đồi cỏ trôi theo nhiều lớp, khối gỗ đếm số, thời khoá biểu tranh trên dây phơi và tranh của các bé.",
+  "palette": ["#FFF7E8", "#F25C54", "#4D9DE0", "#F7C548"],
+  "fonts": ["Grandstander", "K2D"],
+  "features": [
+    "Đồi sáp màu trôi nhiều lớp",
+    "Khối gỗ đồ chơi đếm số",
+    "Thời khoá biểu tranh lật",
+    "Tường tranh của các bé"
+  ],
+  "persona_long": "Giáo viên mầm non, bảo mẫu, chủ nhóm trẻ hay giáo viên năng khiếu cho trẻ nhỏ muốn ba mẹ thấy ngay một lớp học ấm áp, vui và có nề nếp",
+  "features_long": [
+    "Hero là bức tranh sáp màu: mặt trời làm hào quang sau chân dung, đồi cỏ, ngôi nhà và con diều trôi ở các độ sâu khác nhau khi cuộn",
+    "Bốn con số là bốn khối gỗ đồ chơi đỏ, xanh, vàng, lục rơi xuống nảy nhẹ; giới thiệu viết trên trang vở ô li cạnh tranh bé vẽ cô",
+    "Một ngày ở lớp là thời khoá biểu bằng tranh kẹp trên dây phơi, bấm để lật xem các con học gì, ô đang diễn ra theo giờ thật có nhãn Bây giờ",
+    "Kinh nghiệm là ô nhảy lò cò, viên sỏi nhảy tới công việc đang xem; dự án là tranh trẻ con dán băng keo trên tường lớp",
+    "Lời nhắn phụ huynh trên giấy sổ liên lạc, thiệp cảm ơn bằng giấy màu có nút chép email; tắt chuyển động thì cuộn thường, không trôi"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "scholar",
+  "collection": "soft",
+  "scroll": "stack",
+  "title": "Hồ sơ du học",
+  "persona": "Học sinh, du học sinh",
+  "tags": [
+    "student",
+    "education"
+  ],
+  "description": "Xanh sea-glass và cam tem thư: các trang hồ sơ xếp chồng có tab phân mục, bảng điểm vòng tròn, danh sách tự tích, phong bì sáp mở thư.",
+  "palette": [
+    "#E6F3EE",
+    "#12343B",
+    "#F08A4B",
+    "#FFF9EF"
+  ],
+  "fonts": [
+    "Crimson Pro",
+    "Signika",
+    "Square Peg"
+  ],
+  "features": [
+    "Trang hồ sơ xếp chồng",
+    "Danh sách hồ sơ tự tích",
+    "Bảng điểm vòng IELTS, SAT",
+    "Phong bì sáp mở thư"
+  ],
+  "persona_long": "Học sinh cấp ba, sinh viên năm nhất hay người đang săn học bổng muốn hội đồng tuyển sinh thấy ngay điểm số, câu chuyện và những việc mình đã làm",
+  "features_long": [
+    "Đầu trang là chân dung minh hoạ trong vòng viền thư máy bay cam và xanh, dấu bưu điện, máy bay giấy bay theo đường chấm và ba bong bóng điểm số",
+    "Mỗi phần là một tờ giấy trong tập hồ sơ: cuộn xuống thì tờ sau trượt lên phủ tờ trước, tờ cũ thu nhỏ và các tab đánh số xếp thành mục lục",
+    "Bảng điểm có vòng tròn tự lấp theo thang điểm và con dấu xác nhận; bìa hồ sơ có danh sách tự đánh dấu từng mục rồi đóng dấu Đã nộp",
+    "Kinh nghiệm đi cùng trích bài luận trên giấy kẻ dòng có lời phê ở lề; hoạt động ngoại khoá là huy hiệu ghim trên bảng nỉ, giải thưởng có nơ",
+    "Thư cảm ơn có các dòng liên hệ và nút chép email, phong bì niêm sáp tự mở ra tấm thiệp có chân dung thứ hai; tắt chuyển động thì cuộn thường"
+  ]
+}

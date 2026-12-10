@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="800" height="500" fill="#FFF1E6"/>
+  <circle cx="680" cy="80" r="150" fill="#FF8A3D" opacity=".12"/>
+  <circle cx="90" cy="460" r="120" fill="#2BB673" opacity=".1"/>
+  <!-- chat window -->
+  <rect x="150" y="40" width="500" height="430" rx="22" fill="#FFFFFF"/>
+  <rect x="150" y="40" width="500" height="66" rx="22" fill="#121A12"/>
+  <rect x="150" y="84" width="500" height="22" fill="#121A12"/>
+  <circle cx="190" cy="73" r="18" fill="#2BB673"/>
+  <path d="M182 66h16v14h-16zM186 62v4M194 62v4" stroke="#121A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+  <text x="220" y="70" fill="#FFFFFF" font-size="16" font-weight="700">Bot lịch thi</text>
+  <circle cx="224" cy="86" r="4" fill="#2BB673"/>
+  <text x="234" y="90" fill="#9FB3A6" font-size="12">đang hoạt động</text>
+  <!-- user bubble -->
+  <rect x="400" y="128" width="226" height="44" rx="18" fill="#2BB673"/>
+  <text x="418" y="156" fill="#FFFFFF" font-size="15">Tuần này mình thi môn gì?</text>
+  <!-- bot reply -->
+  <rect x="174" y="190" width="300" height="34" rx="16" fill="#F2F4EF"/>
+  <text x="192" y="212" fill="#121A12" font-size="14">Bạn có 3 môn, xếp theo ngày nhé:</text>
+  <g transform="translate(174 236)">
+    <rect width="300" height="54" rx="14" fill="#FFFFFF" stroke="#E1E6DE" stroke-width="2"/>
+    <rect x="12" y="10" width="40" height="34" rx="8" fill="#FF8A3D"/>
+    <text x="32" y="25" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">T3</text>
+    <text x="32" y="39" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">16</text>
+    <rect x="64" y="14" width="140" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="64" y="30" width="96" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="286" y="32" text-anchor="end" fill="#A84B14" font-size="12" font-weight="700">07:30</text>
+  </g>
+  <g transform="translate(174 298)">
+    <rect width="300" height="54" rx="14" fill="#FFFFFF" stroke="#E1E6DE" stroke-width="2"/>
+    <rect x="12" y="10" width="40" height="34" rx="8" fill="#121A12"/>
+    <text x="32" y="25" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">T5</text>
+    <text x="32" y="39" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">18</text>
+    <rect x="64" y="14" width="120" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="64" y="30" width="110" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="286" y="32" text-anchor="end" fill="#5E685E" font-size="12" font-weight="700">13:00</text>
+  </g>
+  <g transform="translate(174 360)">
+    <rect width="300" height="54" rx="14" fill="#FFFFFF" stroke="#E1E6DE" stroke-width="2"/>
+    <rect x="12" y="10" width="40" height="34" rx="8" fill="#121A12"/>
+    <text x="32" y="25" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">T7</text>
+    <text x="32" y="39" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">20</text>
+    <rect x="64" y="14" width="150" height="9" rx="4.5" fill="#121A12"/>
+    <rect x="64" y="30" width="80" height="7" rx="3.5" fill="#121A12" opacity=".3"/>
+    <text x="286" y="32" text-anchor="end" fill="#5E685E" font-size="12" font-weight="700">09:00</text>
+  </g>
+  <!-- quick replies -->
+  <rect x="488" y="300" width="146" height="34" rx="17" fill="none" stroke="#2BB673" stroke-width="2"/>
+  <text x="561" y="322" text-anchor="middle" fill="#17794A" font-size="13" font-weight="600">Nhắc trước 1 ngày</text>
+  <rect x="488" y="344" width="146" height="34" rx="17" fill="none" stroke="#2BB673" stroke-width="2"/>
+  <text x="561" y="366" text-anchor="middle" fill="#17794A" font-size="13" font-weight="600">Xem phòng thi</text>
+  <!-- input -->
+  <rect x="174" y="428" width="400" height="28" rx="14" fill="#F2F4EF"/>
+  <circle cx="606" cy="442" r="16" fill="#FF8A3D"/>
+  <path d="M600 442h12M607 437l5 5-5 5" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

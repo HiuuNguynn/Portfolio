@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Poster lễ ra mắt: điện thoại phát trực tiếp với biểu tượng bông lúa">
+  <rect width="400" height="500" fill="#0A0A0A"/>
+  <g stroke="#3D5AFE" stroke-width="1" opacity=".35">
+    <path d="M0 60h400M0 120h400M0 180h400M0 240h400M0 300h400M0 360h400"/>
+  </g>
+  <rect x="122" y="50" width="156" height="300" rx="26" fill="#14151B" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="134" y="74" width="132" height="252" rx="10" fill="#3D5AFE"/>
+  <rect x="180" y="60" width="40" height="6" rx="3" fill="#FFFFFF" opacity=".5"/>
+  <path d="M200 290V140" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#FFFFFF">
+    <ellipse cx="186" cy="160" rx="9" ry="18" transform="rotate(-30 186 160)"/>
+    <ellipse cx="214" cy="176" rx="9" ry="18" transform="rotate(30 214 176)"/>
+    <ellipse cx="186" cy="196" rx="9" ry="18" transform="rotate(-30 186 196)"/>
+    <ellipse cx="214" cy="212" rx="9" ry="18" transform="rotate(30 214 212)"/>
+    <ellipse cx="186" cy="232" rx="9" ry="18" transform="rotate(-30 186 232)"/>
+    <ellipse cx="200" cy="134" rx="8" ry="16"/>
+  </g>
+  <rect x="146" y="88" width="48" height="20" rx="10" fill="#0A0A0A"/>
+  <circle cx="158" cy="98" r="4" fill="#FF4D4D"/>
+  <text x="166" y="103" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="11">LIVE</text>
+  <text x="32" y="432" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="76" letter-spacing="-3">LAUNCH</text>
+  <rect x="32" y="448" width="336" height="2" fill="#3D5AFE"/>
+  <text x="32" y="478" fill="#8C9EFF" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">82K VIEWS</text>
+  <text x="368" y="478" fill="#FFFFFF" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3">08 · 2024</text>
+</svg>

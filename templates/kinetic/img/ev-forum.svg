@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Poster hội nghị: mạng lưới điểm nối nhau trên nền trắng">
+  <rect width="400" height="500" fill="#F4F5F8"/>
+  <g fill="none" stroke="#0A0A0A" stroke-width="1.4">
+    <path d="M60 90L150 150L250 100L340 170M150 150L120 250L230 230L250 100M230 230L320 290L340 170M120 250L80 330L200 350L230 230M200 350L320 290"/>
+  </g>
+  <g fill="#0A0A0A"><circle cx="60" cy="90" r="7"/><circle cx="150" cy="150" r="9"/><circle cx="120" cy="250" r="7"/><circle cx="80" cy="330" r="6"/><circle cx="320" cy="290" r="8"/><circle cx="340" cy="170" r="7"/></g>
+  <circle cx="250" cy="100" r="20" fill="#3D5AFE"/>
+  <circle cx="230" cy="230" r="30" fill="#3D5AFE"/>
+  <circle cx="200" cy="350" r="14" fill="#3D5AFE"/>
+  <g fill="#3D5AFE" opacity=".18">
+    <rect x="0" y="0" width="400" height="10"/>
+  </g>
+  <text x="32" y="430" fill="#0A0A0A" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="70" letter-spacing="-2">FORUM</text>
+  <text x="368" y="430" fill="#3D5AFE" text-anchor="end" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="70" letter-spacing="-2">25</text>
+  <rect x="32" y="448" width="336" height="2" fill="#0A0A0A"/>
+  <text x="32" y="478" fill="#0A0A0A" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">38 SPEAKERS · 1 DAY</text>
+</svg>

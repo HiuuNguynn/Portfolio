@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <defs><clipPath id="frame"><rect width="480" height="260"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+  <rect width="480" height="260" fill="#E6F3EE"/>
+  <circle cx="400" cy="46" r="70" fill="#D3EAE2"/>
+  <path d="M0 214h480v46H0z" fill="#D3EAE2"/>
+  <!-- shelf -->
+  <rect x="44" y="40" width="226" height="186" rx="10" fill="#2F6F73"/>
+  <rect x="54" y="50" width="206" height="78" rx="4" fill="#245C5F"/>
+  <rect x="54" y="138" width="206" height="78" rx="4" fill="#245C5F"/>
+  <g>
+    <rect x="62" y="64" width="16" height="64" rx="2" fill="#F08A4B"/>
+    <rect x="80" y="58" width="20" height="70" rx="2" fill="#FFF9EF"/>
+    <rect x="102" y="70" width="14" height="58" rx="2" fill="#86BFAD"/>
+    <rect x="118" y="62" width="18" height="66" rx="2" fill="#F6C59F"/>
+    <rect x="138" y="74" width="12" height="54" rx="2" fill="#FFF9EF"/>
+    <path d="M154 128l14-62 14 3-14 62z" fill="#F08A4B"/>
+    <rect x="190" y="66" width="18" height="62" rx="2" fill="#B5D9CC"/>
+    <rect x="210" y="60" width="22" height="68" rx="2" fill="#FFF9EF"/>
+    <rect x="234" y="72" width="16" height="56" rx="2" fill="#F6C59F"/>
+    <path d="M84 70h12M84 76h12M214 74h14M214 80h14" stroke="#C9B89A" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="62" y="150" width="20" height="66" rx="2" fill="#B5D9CC"/>
+    <rect x="84" y="158" width="14" height="58" rx="2" fill="#F08A4B"/>
+    <rect x="100" y="146" width="22" height="70" rx="2" fill="#FFF9EF"/>
+    <rect x="124" y="156" width="16" height="60" rx="2" fill="#86BFAD"/>
+    <rect x="142" y="150" width="18" height="66" rx="2" fill="#F6C59F"/>
+    <rect x="200" y="170" width="44" height="46" rx="6" fill="#FFF9EF"/>
+    <path d="M222 170v-14c0-8 12-8 12-16M222 160c-6-4-14-2-16-10" stroke="#86BFAD" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="236" cy="142" rx="9" ry="6" fill="#86BFAD" transform="rotate(-30 236 142)"/>
+    <ellipse cx="204" cy="150" rx="9" ry="6" fill="#86BFAD" transform="rotate(30 204 150)"/>
+  </g>
+  <!-- open bilingual book -->
+  <g transform="translate(286 92)">
+    <path d="M0 16C28 4 60 4 84 16v120C60 124 28 124 0 136z" fill="#FFF9EF" stroke="#E2D5BC" stroke-width="2"/>
+    <path d="M168 16c-28-12-60-12-84 0v120c24-12 56-12 84 0z" fill="#FFFFFF" stroke="#E2D5BC" stroke-width="2"/>
+    <rect x="14" y="28" width="56" height="40" rx="6" fill="#F6C59F"/>
+    <circle cx="32" cy="44" r="8" fill="#FFF9EF"/><path d="M14 68l20-16 14 10 22-18v24z" fill="#F08A4B"/>
+    <rect x="98" y="28" width="56" height="40" rx="6" fill="#B5D9CC"/>
+    <circle cx="116" cy="44" r="8" fill="#FFF9EF"/><path d="M98 68l20-16 14 10 22-18v24z" fill="#2F6F73"/>
+    <path d="M14 82h52M14 92h44M14 102h50" stroke="#F08A4B" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <path d="M98 82h52M98 92h40M98 102h48" stroke="#2F6F73" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <rect x="22" y="-16" width="38" height="22" rx="11" fill="#F08A4B"/>
+    <rect x="108" y="-16" width="38" height="22" rx="11" fill="#2F6F73"/>
+    <text x="41" y="-1" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">VI</text>
+    <text x="127" y="-1" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">EN</text>
+  </g>
+  <!-- library card -->
+  <g transform="rotate(-6 410 214)">
+    <rect x="360" y="190" width="96" height="56" rx="6" fill="#fff" stroke="#E2D5BC" stroke-width="2"/>
+    <path d="M372 206h48M372 218h70M372 230h56" stroke="#CFE0DA" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="438" cy="206" r="7" fill="#F08A4B"/>
+  </g>
+  </g>
+</svg>

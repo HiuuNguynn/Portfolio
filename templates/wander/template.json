@@ -1,0 +1,27 @@
+{
+  "name": "wander",
+  "title": "Bản đồ lữ hành",
+  "persona": "Travel creator, trưởng đoàn",
+  "tags": [
+    "media"
+  ],
+  "collection": "web",
+  "description": "Bìa tạp chí: ảnh thật Hà Giang tràn màn hình, tên in lớn trên khoảng trời; mỗi chuyến đi là một bưu thiếp ảnh thật, lộ trình tự vẽ trên bản đồ Việt Nam khi cuộn.",
+  "palette": [
+    "#EFE6D2",
+    "#3F5B3A",
+    "#E9785B",
+    "#A8D0E6"
+  ],
+  "fonts": [
+    "Bricolage Grotesque",
+    "Fraunces"
+  ],
+  "features": [
+    "Hero bìa tạp chí ảnh thật, chú thích nơi chụp",
+    "Bản đồ tự vẽ lộ trình khi cuộn",
+    "Chuyến đi thành bưu thiếp ảnh thật",
+    "Ảnh chân dung in khung giấy",
+    "Ảnh nền thật cho phần liên hệ"
+  ]
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Chân dung minh hoạ sinh viên y khoa">
+  <defs>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E3444"/>
+      <stop offset="1" stop-color="#1B1F2A"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7DCC8"/>
+      <stop offset="1" stop-color="#F0CBB1"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EEF1F8"/>
+      <stop offset=".25" stop-color="#FFFFFF"/>
+      <stop offset=".75" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9EDF7"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1F2430" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- bun + back hair -->
+    <circle cx="200" cy="78" r="38" fill="url(#hair)"/>
+    <path d="M168 66c10-8 22-11 34-10" fill="none" stroke="#5A6278" stroke-width="2"/>
+    <path d="M128 194c-6-74 30-112 72-112s78 38 72 112c-2 18-6 32-12 40-20 6-40-2-60-2s-40 8-60 2c-6-8-10-22-12-40z" fill="url(#hair)"/>
+    <!-- neck -->
+    <path d="M178 248v68c10 14 36 14 46 0v-68z" fill="#EDC4A8"/>
+    <path d="M178 272c14 18 32 18 46 0" fill="none" stroke="#D9A88A" stroke-width="2"/>
+    <!-- coat -->
+    <path d="M44 480c2-78 36-122 96-140l36-16c10 14 40 14 50 0l36 16c60 18 94 62 96 140z" fill="url(#coat)"/>
+    <!-- scrub v-neck -->
+    <path d="M174 326l27 74 27-74c-12 12-42 12-54 0z" fill="#3D5DBB"/>
+    <path d="M182 332l19 50 19-50c-8 5-30 5-38 0z" fill="#2445A8" stroke="none"/>
+    <!-- lapels -->
+    <path d="M176 326l-32 16 18 48-10 10 48 70z" fill="#F7F8FB"/>
+    <path d="M226 326l32 16-18 48 10 10-48 70z" fill="#F7F8FB"/>
+    <!-- pocket with pens -->
+    <rect x="108" y="388" width="8" height="34" rx="3.5" fill="#C8312F"/>
+    <rect x="121" y="394" width="7" height="28" rx="3" fill="#2445A8"/>
+    <path d="M94 412h56v44c0 5-4 9-9 9h-38c-5 0-9-4-9-9z" fill="#FFFFFF"/>
+    <!-- name badge -->
+    <rect x="252" y="404" width="72" height="34" rx="8" fill="#FFFFFF"/>
+    <path d="M264 427c-6-4-8-8-6-11 2-3 5-2 6 0 1-2 4-3 6 0 2 3 0 7-6 11z" fill="#C8312F" stroke="#C8312F" stroke-width="2"/>
+    <path d="M282 416h30M282 426h20" stroke="#9AA3B8" stroke-width="3"/>
+    <!-- stethoscope -->
+    <path d="M182 318c-30 10-46 50-38 92 3 16 12 26 24 28" fill="none" stroke="#3A4050" stroke-width="5.5"/>
+    <path d="M220 318c26 10 38 40 32 74" fill="none" stroke="#3A4050" stroke-width="5.5"/>
+    <circle cx="174" cy="442" r="13" fill="#DDE2EC"/>
+    <circle cx="174" cy="442" r="6.5" fill="#B8C1D4" stroke-width="2"/>
+    <!-- ears -->
+    <ellipse cx="141" cy="190" rx="10" ry="16" fill="#F0CBB1"/>
+    <ellipse cx="259" cy="190" rx="10" ry="16" fill="#F0CBB1"/>
+    <circle cx="141" cy="210" r="3.6" fill="#C8312F" stroke="none"/>
+    <circle cx="259" cy="210" r="3.6" fill="#C8312F" stroke="none"/>
+    <!-- face -->
+    <path d="M142 178c0-48 26-72 58-72s58 24 58 72c0 46-26 82-58 82s-58-36-58-82z" fill="url(#skin)"/>
+    <!-- bangs, swept to the left -->
+    <path d="M140 180c-8-58 30-90 66-88 40 2 64 32 58 86-10-26-26-42-50-52-18 24-46 40-74 54z" fill="url(#hair)"/>
+    <path d="M214 128c-14 22-34 36-58 46" fill="none" stroke="#5A6278" stroke-width="2"/>
+    <path d="M226 110c14 10 24 24 30 42" fill="none" stroke="#5A6278" stroke-width="2"/>
+    <!-- brows -->
+    <path d="M164 170q14-8 26-2M212 168q12-6 26 2" fill="none" stroke-width="3"/>
+    <!-- eyes -->
+    <ellipse cx="178" cy="191" rx="5.6" ry="7" fill="#1F2430" stroke="none"/>
+    <ellipse cx="222" cy="191" rx="5.6" ry="7" fill="#1F2430" stroke="none"/>
+    <circle cx="180" cy="188" r="1.8" fill="#fff" stroke="none"/>
+    <circle cx="224" cy="188" r="1.8" fill="#fff" stroke="none"/>
+    <path d="M170 184l-5-3M230 184l5-3" fill="none" stroke-width="2.2"/>
+    <!-- nose + mouth -->
+    <path d="M201 200q-5 13 2 17" fill="none" stroke="#B9826A" stroke-width="2.2"/>
+    <path d="M186 229q14 13 28 0q-14 5-28 0z" fill="#D65A52" stroke-width="2.2"/>
+    <!-- blush -->
+    <ellipse cx="163" cy="214" rx="12" ry="7" fill="#E8837B" opacity=".42" stroke="none"/>
+    <ellipse cx="237" cy="214" rx="12" ry="7" fill="#E8837B" opacity=".42" stroke="none"/>
+  </g>
+</svg>

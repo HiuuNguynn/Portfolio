@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Kết quả chạy envguard trong terminal">
+  <defs>
+    <style>
+      .m{font-family:'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace;font-size:21px}
+      .d{fill:#cdd6e4}.g{fill:#7ee0a8}.r{fill:#ff8a7a}.y{fill:#ffd37a}.c{fill:#7cc8ff}.f{fill:#6e7a90}
+    </style>
+  </defs>
+  <rect width="1200" height="750" fill="#c9d6e8"/>
+  <rect x="60" y="50" width="1080" height="650" rx="16" fill="#182030"/>
+  <path d="M60 66a16 16 0 0 1 16-16h1048a16 16 0 0 1 16 16v32H60z" fill="#232d40"/>
+  <circle cx="96" cy="74" r="8" fill="#ff6b6b"/><circle cx="122" cy="74" r="8" fill="#ffc857"/><circle cx="148" cy="74" r="8" fill="#5bd18b"/>
+  <text x="600" y="81" text-anchor="middle" class="m f" font-size="17">~/shop-api · zsh</text>
+
+  <g class="m">
+    <text x="100" y="150"><tspan class="g">❯</tspan><tspan class="d"> envguard check --schema env.schema.yml</tspan></text>
+    <text x="100" y="196" class="f">envguard v1.6.2 · đọc .env.production (14 biến)</text>
+    <text x="100" y="250"><tspan class="g">  ✔</tspan><tspan class="d"> DATABASE_URL        </tspan><tspan class="f">postgres://…  url</tspan></text>
+    <text x="100" y="286"><tspan class="g">  ✔</tspan><tspan class="d"> PORT                </tspan><tspan class="f">8080          int</tspan></text>
+    <text x="100" y="322"><tspan class="g">  ✔</tspan><tspan class="d"> JWT_SECRET          </tspan><tspan class="f">********      min 32</tspan></text>
+    <text x="100" y="358"><tspan class="r">  ✖</tspan><tspan class="d"> REDIS_URL           </tspan><tspan class="r">thiếu, bắt buộc</tspan></text>
+    <text x="100" y="394"><tspan class="y">  ▲</tspan><tspan class="d"> LOG_LEVEL           </tspan><tspan class="y">"verbose" không thuộc [debug info warn]</tspan></text>
+    <text x="100" y="430"><tspan class="g">  ✔</tspan><tspan class="d"> SENTRY_DSN          </tspan><tspan class="f">https://…     url</tspan></text>
+    <text x="100" y="466" class="f">  … 8 biến khác hợp lệ</text>
+    <text x="100" y="530"><tspan class="r">1 lỗi</tspan><tspan class="d">, </tspan><tspan class="y">1 cảnh báo</tspan><tspan class="d">, 12 hợp lệ trong 4ms</tspan></text>
+    <text x="100" y="566"><tspan class="c">gợi ý:</tspan><tspan class="d"> thêm REDIS_URL vào secrets của môi trường production</tspan></text>
+    <text x="100" y="626"><tspan class="g">❯</tspan><tspan class="d"> </tspan></text>
+    <rect x="132" y="607" width="12" height="25" fill="#cdd6e4"/>
+  </g>
+</svg>

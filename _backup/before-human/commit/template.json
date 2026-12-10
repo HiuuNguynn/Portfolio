@@ -1,0 +1,27 @@
+{
+  "name": "commit",
+  "title": "Một năm viết code",
+  "persona": "Sinh viên IT, fresher",
+  "tags": [
+    "student",
+    "dev"
+  ],
+  "collection": "web",
+  "description": "Nền trắng xanh, chấm commit xanh lá và cam: thẻ đeo hackathon đung đưa, bản đồ chấm một năm viết code, repo kèm popup README và bảng điểm gọn.",
+  "palette": [
+    "#F5F7F2",
+    "#121A12",
+    "#2BB673",
+    "#FF8A3D"
+  ],
+  "fonts": [
+    "Fira Sans",
+    "Cousine"
+  ],
+  "features": [
+    "Thẻ đeo hackathon đung đưa",
+    "Bản đồ chấm một năm code",
+    "Repo có popup README",
+    "Bảng điểm và huy hiệu"
+  ]
+}

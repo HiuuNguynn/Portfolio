@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Key visual ra mắt snack Bắp Mây">
+<title>Key visual ra mắt snack Bắp Mây</title>
+<defs>
+<radialGradient id="g1" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#E5482B"/></radialGradient>
+<linearGradient id="pouch" x1="0" x2="1"><stop offset="0" stop-color="#1D6FD8"/><stop offset=".55" stop-color="#2E86F0"/><stop offset="1" stop-color="#1657B4"/></linearGradient>
+<linearGradient id="foil" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<g id="pc"><path d="M0,-14 C9,-20 20,-12 17,-2 C26,2 23,16 12,16 C8,24 -6,24 -9,16 C-20,17 -24,4 -15,-2 C-18,-12 -8,-20 0,-14Z" fill="#FFF4D6"/><path d="M-6,-6 C-2,-10 4,-9 6,-5 M-9,6 C-4,10 4,10 9,5" stroke="#F2C35B" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="800" height="600" fill="url(#g1)"/>
+<g stroke="#FFD25A" stroke-width="10" stroke-linecap="round" opacity=".9">
+<path d="M400,300 L400,40 M400,300 L590,90 M400,300 L700,230 M400,300 L690,420 M400,300 L560,560 M400,300 L240,560 M400,300 L110,420 M400,300 L100,230 M400,300 L210,90" stroke-dasharray="2 30"/>
+</g>
+<circle cx="400" cy="300" r="190" fill="#FFD25A" opacity=".25"/>
+<ellipse cx="400" cy="520" rx="150" ry="22" fill="#7A1E10" opacity=".35" filter="url(#sh)"/>
+<g transform="translate(400,300) rotate(-6)">
+<path d="M-118,-196 L118,-196 L124,-176 C134,-60 138,80 126,196 L-126,196 C-138,80 -134,-60 -124,-176Z" fill="url(#pouch)"/>
+<path d="M-118,-196 L118,-196 L120,-178 L-120,-178Z" fill="#0E3F86"/>
+<g stroke="#0E3F86" stroke-width="2" opacity=".6"><path d="M-112,-188 h224"/></g>
+<path d="M-110,-170 C-118,-60 -120,40 -112,180 L-80,180 C-90,40 -88,-60 -80,-170Z" fill="url(#foil)"/>
+<circle cx="0" cy="-70" r="78" fill="#FFD25A"/>
+<path d="M-60,-118 C-20,-150 40,-148 70,-110" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+<text x="0" y="-78" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="52" fill="#E5482B">BẮP</text>
+<text x="0" y="-26" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="52" fill="#E5482B">MÂY</text>
+<rect x="-84" y="22" width="168" height="30" rx="15" fill="#fff"/>
+<text x="0" y="43" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#1657B4">VỊ PHÔ MAI</text>
+<use href="#pc" transform="translate(-40,110) scale(1.5)"/><use href="#pc" transform="translate(10,128) scale(1.7) rotate(40)"/><use href="#pc" transform="translate(56,100) scale(1.3) rotate(-30)"/><use href="#pc" transform="translate(-6,86) scale(1.1)"/>
+<text x="-100" y="182" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#CFE1FF">45g</text>
+</g>
+<use href="#pc" transform="translate(160,140) scale(2.2) rotate(20)"/>
+<use href="#pc" transform="translate(640,170) scale(2.6) rotate(-25)"/>
+<use href="#pc" transform="translate(110,430) scale(1.8) rotate(60)"/>
+<use href="#pc" transform="translate(680,450) scale(2) rotate(10)"/>
+<use href="#pc" transform="translate(600,320) scale(1.2) rotate(-60)"/>
+<use href="#pc" transform="translate(220,320) scale(1.3) rotate(30)"/>
+<g font-family="Arial Black, Arial, sans-serif" font-weight="900" fill="#fff">
+<text x="40" y="72" font-size="30" transform="rotate(-8 40 72)">giòn tan!</text>
+</g>
+<g transform="translate(640,64) rotate(10)"><circle r="46" fill="#1657B4"/><text y="-4" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="20" fill="#FFD25A">MỚI</text><text y="18" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#fff">ra mắt</text></g>
+</svg>

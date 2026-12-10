@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Minh hoạ đồi cà phê và biểu đồ doanh thu">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4EBD6"/>
+      <stop offset="1" stop-color="#E9EFE3"/>
+    </linearGradient>
+    <pattern id="rows" width="22" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="5" fill="#2E6B4F"/>
+      <circle cx="10" cy="5" r="1.6" fill="#C0392B"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="512" cy="92" r="40" fill="#F2C46B" opacity=".75"/>
+  <path d="M0 210 C 120 150 220 170 320 200 C 420 230 520 160 640 180 L640 400 L0 400 Z" fill="#9DBB8E"/>
+  <path d="M0 260 C 140 210 260 230 380 262 C 480 288 560 250 640 240 L640 400 L0 400 Z" fill="#5E9373"/>
+  <!-- coffee rows -->
+  <g opacity=".95">
+    <path d="M0 300 C 160 260 300 280 640 280 L640 300 C 300 300 160 284 0 322 Z" fill="url(#rows)"/>
+    <path d="M0 336 C 170 300 330 318 640 316 L640 336 C 330 338 170 322 0 358 Z" fill="url(#rows)"/>
+    <path d="M0 372 C 180 340 350 356 640 352 L640 372 C 350 376 180 362 0 394 Z" fill="url(#rows)"/>
+  </g>
+  <!-- coop warehouse -->
+  <g transform="translate(70 168)">
+    <rect x="0" y="34" width="132" height="70" fill="#E9EFE3" stroke="#1B1B1B" stroke-width="3"/>
+    <path d="M-10 40 L66 0 L142 40 Z" fill="#C0392B" stroke="#1B1B1B" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="48" y="60" width="36" height="44" fill="#23553F" stroke="#1B1B1B" stroke-width="3"/>
+    <rect x="14" y="52" width="22" height="16" fill="#F4EBD6" stroke="#1B1B1B" stroke-width="2.5"/>
+    <rect x="96" y="52" width="22" height="16" fill="#F4EBD6" stroke="#1B1B1B" stroke-width="2.5"/>
+    <rect x="28" y="16" width="76" height="14" rx="2" fill="#F4EBD6" stroke="#1B1B1B" stroke-width="2"/>
+    <text x="66" y="27" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" font-weight="700" fill="#1B1B1B">HTX</text>
+  </g>
+  <!-- sacks -->
+  <g transform="translate(214 236)" stroke="#1B1B1B" stroke-width="2.5">
+    <path d="M0 36 C 0 8 10 4 18 4 C 26 4 36 8 36 36 Z" fill="#D9C39A"/>
+    <path d="M30 36 C 30 12 40 8 48 8 C 56 8 66 12 66 36 Z" fill="#E3CFA8"/>
+  </g>
+  <!-- revenue card -->
+  <g transform="translate(372 44)">
+    <rect x="6" y="8" width="220" height="168" rx="12" fill="#1B1B1B" opacity=".12"/>
+    <rect width="220" height="168" rx="12" fill="#FFFFFF" stroke="#1B1B1B" stroke-width="3"/>
+    <text x="18" y="30" font-family="Verdana, sans-serif" font-size="12" font-weight="700" fill="#23553F">DOANH THU HTX</text>
+    <line x1="18" y1="140" x2="202" y2="140" stroke="#1B1B1B" stroke-width="2"/>
+    <rect x="26" y="104" width="26" height="36" fill="#BFD3C4"/>
+    <rect x="66" y="92" width="26" height="48" fill="#BFD3C4"/>
+    <rect x="106" y="84" width="26" height="56" fill="#8FB59D"/>
+    <rect x="146" y="58" width="26" height="82" fill="#23553F"/>
+    <path d="M39 98 L79 86 L119 76 L159 46" stroke="#C0392B" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150 42 L162 44 L158 56" stroke="#C0392B" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="196" y="72" text-anchor="end" font-family="Verdana, sans-serif" font-size="15" font-weight="700" fill="#C0392B">+42%</text>
+    <text x="39" y="157" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" fill="#555">22</text>
+    <text x="79" y="157" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" fill="#555">23</text>
+    <text x="119" y="157" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" fill="#555">24</text>
+    <text x="159" y="157" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" fill="#555">25</text>
+  </g>
+  <!-- coffee cherry branch -->
+  <g transform="translate(560 250)">
+    <path d="M0 0 C 20 40 30 80 40 150" stroke="#3E2A1E" stroke-width="5" fill="none"/>
+    <ellipse cx="-6" cy="40" rx="26" ry="11" transform="rotate(-30 -6 40)" fill="#2E6B4F"/>
+    <ellipse cx="44" cy="64" rx="26" ry="11" transform="rotate(30 44 64)" fill="#3E7D5E"/>
+    <circle cx="18" cy="48" r="8" fill="#C0392B" stroke="#1B1B1B" stroke-width="2"/>
+    <circle cx="30" cy="56" r="8" fill="#A8322A" stroke="#1B1B1B" stroke-width="2"/>
+    <circle cx="22" cy="64" r="8" fill="#C0392B" stroke="#1B1B1B" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "clay",
+  "title": "Xưởng nặn đất sét",
+  "persona": "3D artist, motion designer",
+  "tags": [
+    "creative"
+  ],
+  "collection": "web",
+  "description": "Hồ sơ 3D artist do chữ dẫn dắt: tên đặt rất lớn, cạnh đó là ảnh chân dung và ảnh đôi tay nặn đất thật. Nhân vật đất sét nằm trong lưới tác phẩm, còn khay màu đất thì kéo thả được, thả ra là bật về.",
+  "palette": [
+    "#FFDDD1",
+    "#9EE6CF",
+    "#2D2440",
+    "#B9A7FF"
+  ],
+  "fonts": [
+    "Baloo 2",
+    "Readex Pro"
+  ],
+  "features": [
+    "Hero chữ lớn với ảnh chân dung và ảnh xưởng thật",
+    "Khay bảng màu đất kéo thả, bật lại",
+    "Lưới tác phẩm 3D, bìa lún khi bấm",
+    "Hộp chi tiết dự án",
+    "Đường kẻ mảnh, chú thích ảnh có số hình"
+  ]
+}

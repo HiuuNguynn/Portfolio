@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="4" fill="#C9301E"/>
+    </pattern>
+    <radialGradient id="fade" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="m"><rect width="1000" height="1000" fill="url(#fade)"/></mask>
+    <mask id="m2"><rect width="1000" height="1000" fill="url(#fade)" transform="rotate(180 500 500)"/></mask>
+    <symbol id="basket" viewBox="0 0 100 70">
+      <path d="M2 4 L98 4 Q94 62 50 68 Q6 62 2 4 Z" fill="#1D1A3A"/>
+      <path d="M10 20 L90 20 M14 36 L86 36 M24 52 L76 52" stroke="#FFC93C" stroke-width="4" opacity=".8"/>
+    </symbol>
+  </defs>
+  <rect width="1000" height="1000" fill="#E8432E"/>
+  <rect width="1000" height="1000" fill="url(#dots)" mask="url(#m)" opacity=".55"/>
+  <rect width="1000" height="880" fill="url(#dots)" mask="url(#m2)" opacity=".3"/>
+
+  <!-- emblem -->
+  <circle cx="500" cy="370" r="212" fill="#FFC93C"/>
+  <circle cx="500" cy="370" r="236" fill="none" stroke="#FFF4E0" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round"/>
+  <!-- conical hat -->
+  <path d="M432 300 L500 196 L568 300 Q500 316 432 300 Z" fill="#1D1A3A"/>
+  <path d="M470 246 L530 246 M454 272 L546 272" stroke="#FFC93C" stroke-width="4" opacity=".6"/>
+  <!-- pole -->
+  <path d="M300 312 Q500 368 700 312" stroke="#1D1A3A" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <!-- ropes -->
+  <g stroke="#1D1A3A" stroke-width="5" fill="none">
+    <path d="M322 320 L284 438 M322 320 L360 438"/>
+    <path d="M678 320 L640 438 M678 320 L716 438"/>
+  </g>
+  <!-- left basket: banh mi -->
+  <g transform="rotate(-18 322 430)"><rect x="268" y="400" width="116" height="40" rx="20" fill="#C9672C"/><path d="M290 410 L304 428 M318 408 L332 428 M346 408 L360 428" stroke="#F2B266" stroke-width="5" stroke-linecap="round"/></g>
+  <use href="#basket" x="266" y="430" width="112" height="78"/>
+  <!-- right basket: sticky rice -->
+  <path d="M630 440 Q678 384 726 440 Z" fill="#FFF4E0"/>
+  <circle cx="662" cy="420" r="5" fill="#E8432E"/><circle cx="690" cy="412" r="5" fill="#E8432E"/><circle cx="704" cy="428" r="5" fill="#E8432E"/>
+  <use href="#basket" x="622" y="430" width="112" height="78"/>
+
+  <!-- wordmark -->
+  <text x="500" y="790" text-anchor="middle" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="220" letter-spacing="6" fill="#FFF4E0" stroke="#FFF4E0" stroke-width="12" stroke-linejoin="round">GÁNH</text>
+  <text x="500" y="850" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="30" fill="#1D1A3A">bánh mì, xôi và chè, gánh từ năm 1998</text>
+
+  <!-- pattern band -->
+  <rect y="890" width="1000" height="110" fill="#1D1A3A"/>
+  <g fill="#FFC93C">
+    <g id="b"><path d="M30 922 L90 922 Q86 966 60 970 Q34 966 30 922 Z"/><circle cx="130" cy="946" r="9" fill="#E8432E"/></g>
+    <use href="#b" x="150"/><use href="#b" x="300"/><use href="#b" x="450"/><use href="#b" x="600"/><use href="#b" x="750"/><use href="#b" x="900"/>
+  </g>
+</svg>

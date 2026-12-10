@@ -1,0 +1,1303 @@
+{
+ "sky": {
+  "small": 8,
+  "tiny": 16,
+  "noalt": 0,
+  "emoji": 41,
+  "lowc": 19,
+  "over": -15,
+  "smallEx": [
+   "Văn A ☁ 95x26",
+   "VI 36x32",
+   "EN 36x32"
+  ],
+  "lowEx": [
+   "01 2.0",
+   "Bộ nhận diện thươn 4.2",
+   "Mây Bakery 1.7"
+  ]
+ },
+ "clinic": {
+  "small": 2,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 6,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "DOI\n10.0000/tnkls.20 275x43",
+   "Xem chi tiết 94x23"
+  ],
+  "lowEx": [
+   "Gửi yêu cầu 4.0"
+  ]
+ },
+ "classroom": {
+  "small": 16,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 4,
+  "lowc": 13,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua phần mở đầu 194x43",
+   "Cô Mai Anh 148x23",
+   "Học thử 81x42"
+  ],
+  "lowEx": [
+   "Bền bỉ, đều tay! 4.3",
+   "Nhớ tên gần hết 4.3",
+   "Tiến bộ rõ rệt 4.3"
+  ]
+ },
+ "ledger": {
+  "small": 8,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 4,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Quang Huy 130x24",
+   "Tải báo cáo (CV) 45x35",
+   "Mô hình tài chính\n30 196x31"
+  ],
+  "lowEx": []
+ },
+ "counsel": {
+  "small": 4,
+  "tiny": 3,
+  "noalt": 0,
+  "emoji": 3,
+  "lowc": 4,
+  "over": -15,
+  "smallEx": [
+   "P\nMinh Đức 130x26",
+   "Đọc bài\n: Bảo vệ cổ  49x19",
+   "INPUT 18x18"
+  ],
+  "lowEx": [
+   "TP. Hồ Chí Minh 4.4",
+   "Phụ lục đính kèm,  4.0",
+   "Phụ lục đính kèm,  4.0"
+  ]
+ },
+ "kitchen": {
+  "small": 5,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 7,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bếp Lộc ✦ 94x23",
+   "Đặt bàn 89x43",
+   "Lật thẻ công thức 170x40"
+  ],
+  "lowEx": []
+ },
+ "lens": {
+  "small": 1,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 23,
+  "lowc": 0,
+  "over": -12,
+  "smallEx": [
+   "Hồ Nhật Minh 168x35"
+  ],
+  "lowEx": []
+ },
+ "runway": {
+  "small": 4,
+  "tiny": 4,
+  "noalt": 0,
+  "emoji": 11,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "Diệp✦ 64x31",
+   "Đặt lịch 87x44",
+   "↗ 11x29"
+  ],
+  "lowEx": [
+   "03/2021 – 05/2023, 4.4"
+  ]
+ },
+ "pulse": {
+  "small": 11,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 4,
+  "lowc": 4,
+  "over": -15,
+  "smallEx": [
+   "Huy 71x23",
+   "INPUT 84x38",
+   "INPUT 77x38"
+  ],
+  "lowEx": [
+   "6 năm huấn luyện 1.2",
+   "320+ học viên đồng 1.2",
+   "4.180 kg mỡ đã giả 1.2"
+  ]
+ },
+ "pharmacy": {
+  "small": 9,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 8,
+  "lowc": 3,
+  "over": -15,
+  "smallEx": [
+   "Ngọc Ánh 154x31",
+   "Mở cả tuần 113x38",
+   "01\nHộp nhắc thuốc ch 260x37"
+  ],
+  "lowEx": [
+   "01 2.8",
+   "02 2.8",
+   "03 2.8"
+  ]
+ },
+ "vows": {
+  "small": 0,
+  "tiny": 7,
+  "noalt": 0,
+  "emoji": 6,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [],
+  "lowEx": []
+ },
+ "shield": {
+  "small": 5,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 11,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Thu Hiền 114x24",
+   "2022 – nay 104x42",
+   "2019 – 2022 104x42"
+  ],
+  "lowEx": []
+ },
+ "cabin": {
+  "small": 4,
+  "tiny": 6,
+  "noalt": 0,
+  "emoji": 10,
+  "lowc": 10,
+  "over": -15,
+  "smallEx": [
+   "Hoàng Yến 91x21",
+   "⇕\nKéo rèm 88x25",
+   "⧉\nChép email 157x43"
+  ],
+  "lowEx": [
+   "Xin chào quý khách 4.1",
+   "Đôi dòng về mình 4.1",
+   "Những nơi mình đã  4.1"
+  ]
+ },
+ "scholar": {
+  "small": 5,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 7,
+  "lowc": 3,
+  "over": -6,
+  "smallEx": [
+   "Hà Phương 107x27",
+   "Góc sách hai thứ tiế 217x27",
+   "Podcast “Nói đi, đừn 265x27"
+  ],
+  "lowEx": [
+   "06/2025 – nay 4.1",
+   "07/2025 – 08/2025 4.1",
+   "04/2024 4.1"
+  ]
+ },
+ "smile": {
+  "small": 14,
+  "tiny": 5,
+  "noalt": 0,
+  "emoji": 12,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "Tú ✦ 80x31",
+   "Đặt lịch hẹn 110x35",
+   "🔍\nKhám 42x42"
+  ],
+  "lowEx": [
+   "Trước 1.1"
+  ]
+ },
+ "polish": {
+  "small": 16,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 8,
+  "lowc": 0,
+  "over": -14,
+  "smallEx": [
+   "Kiều Oanh 118x30",
+   "Đặt lịch 82x36",
+   "Vẽ tay nghệ thuật 170x33"
+  ],
+  "lowEx": []
+ },
+ "boho": {
+  "small": 14,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 7,
+  "lowc": 2,
+  "over": -15,
+  "smallEx": [
+   "Diệu Linh 117x30",
+   "Xem chi tiết → 96x27",
+   "Xem chi tiết → 96x27"
+  ],
+  "lowEx": [
+   "còn 2 chỗ 4.3",
+   "520 kcal 4.3"
+  ]
+ },
+ "nurse": {
+  "small": 4,
+  "tiny": 6,
+  "noalt": 0,
+  "emoji": 20,
+  "lowc": 3,
+  "over": -15,
+  "smallEx": [
+   "Mai Hương 142x32",
+   "Liên hệ 82x37",
+   "Chép email 97x35"
+  ],
+  "lowEx": [
+   "An toàn người bệnh 4.5",
+   "Kiểm soát nhiễm kh 4.0",
+   "chồng người bệnh 4.3"
+  ]
+ },
+ "kinder": {
+  "small": 5,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 6,
+  "lowc": 8,
+  "over": -15,
+  "smallEx": [
+   "Cô Diệp 113x34",
+   "Xem tranh của lớp\n→ 194x44",
+   "Về cô\n↓ 94x44"
+  ],
+  "lowEx": [
+   "Xem tranh của lớp 3.3",
+   "180+ 2.9",
+   "98% 2.2"
+  ]
+ },
+ "anatomy": {
+  "small": 7,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 15,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "Minh Thư 148x28",
+   "Chép email 94x35",
+   "LinkedIn 103x37"
+  ],
+  "lowEx": [
+   "SẢN 2.9"
+  ]
+ },
+ "concierge": {
+  "small": 6,
+  "tiny": 23,
+  "noalt": 0,
+  "emoji": 11,
+  "lowc": 7,
+  "over": -15,
+  "smallEx": [
+   "Khánh Ngân 153x30",
+   "Xem chi tiết → 91x31",
+   "Xem chi tiết → 91x31"
+  ],
+  "lowEx": [
+   "Quy trình quầy · 2 4.2",
+   "Chăm sóc khách · 2 4.2",
+   "Trải nghiệm · 2025 4.2"
+  ]
+ },
+ "deck-pop": {
+  "small": 18,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 1,
+  "lowc": 3,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua thanh điều hư 1x1",
+   "Ngọc Hân 116x32",
+   "ngochan.example.com 193x23"
+  ],
+  "lowEx": [
+   "Bỏ qua thanh điều  1.0",
+   "Ngọc Hân 1.0",
+   "01 / 09 1.0"
+  ]
+ },
+ "deck-ink": {
+  "small": 10,
+  "tiny": 8,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua, tới nội dung 157x34",
+   "LÝ BẢO NGÂN 121x26",
+   "Trang trước 40x40"
+  ],
+  "lowEx": []
+ },
+ "deck-burst": {
+  "small": 10,
+  "tiny": 26,
+  "noalt": 0,
+  "emoji": 2,
+  "lowc": 8,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 170x43",
+   "K 38x38",
+   "Slide trước 38x38"
+  ],
+  "lowEx": [
+   "01 3.5",
+   "02 3.5",
+   "03 3.5"
+  ]
+ },
+ "deck-doodle": {
+  "small": 5,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 170x43",
+   "hachau.example.com 166x22",
+   "0900 000 000 111x22"
+  ],
+  "lowEx": []
+ },
+ "deck-taupe": {
+  "small": 8,
+  "tiny": 23,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 158x42",
+   "K\n·\nT 46x40",
+   "kieuthanhtruc.exampl 202x20"
+  ],
+  "lowEx": []
+ },
+ "deck-noir": {
+  "small": 8,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 152x42",
+   "Lâm Tuấn Kiệt 91x22",
+   "Mục lục 80x32"
+  ],
+  "lowEx": []
+ },
+ "deck-retro": {
+  "small": 10,
+  "tiny": 25,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "Xem dự án 117x42",
+   "Đặt lịch 98x42",
+   "quynhmakeup.example. 267x17"
+  ],
+  "lowEx": [
+   "01 4.3"
+  ]
+ },
+ "deck-zine": {
+  "small": 9,
+  "tiny": 19,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua bìa 118x40",
+   "khaiphache.example.c 299x20",
+   "0900 000 000 299x20"
+  ],
+  "lowEx": []
+ },
+ "deck-blob": {
+  "small": 3,
+  "tiny": 9,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "0900 000 000 127x25",
+   "thanhnha@example.com 233x25",
+   "Chép 56x34"
+  ],
+  "lowEx": []
+ },
+ "deck-sale": {
+  "small": 5,
+  "tiny": 31,
+  "noalt": 0,
+  "emoji": 1,
+  "lowc": 12,
+  "over": -15,
+  "smallEx": [
+   "0900 000 000 287x20",
+   "bich.closet@example. 232x20",
+   "Chép 55x30"
+  ],
+  "lowEx": [
+   "LIVE 20:00 3.5",
+   "B 3.5",
+   "LIVE 20:00 3.5"
+  ]
+ },
+ "deck-gala": {
+  "small": 20,
+  "tiny": 29,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 2,
+  "over": -15,
+  "smallEx": [
+   "XEM DỰ ÁN 127x41",
+   "HẸN CÀ PHÊ 133x41",
+   "01 35x35"
+  ],
+  "lowEx": [
+   "01 1.0",
+   "Nhận lịch cưới mùa 4.1"
+  ]
+ },
+ "deck-tour": {
+  "small": 8,
+  "tiny": 23,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "Xem các tour 132x42",
+   "Đặt lịch dẫn đoàn 162x42",
+   "0900 000 000 251x18"
+  ],
+  "lowEx": [
+   "85 2.5"
+  ]
+ },
+ "sunny": {
+  "small": 5,
+  "tiny": 35,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Thư 75x30",
+   "Tải CV 66x22",
+   "LinkedIn\nin/minhthu- 185x30"
+  ],
+  "lowEx": []
+ },
+ "bento": {
+  "small": 9,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 32,
+  "over": -15,
+  "smallEx": [
+   "Gia Hưng 114x26",
+   "Liên hệ 95x42",
+   "gia.hung@example.com 247x26"
+  ],
+  "lowEx": [
+   "Học tập 1.9",
+   "3.72 1.0",
+   "/4.0 1.6"
+  ]
+ },
+ "atelier": {
+  "small": 0,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [],
+  "lowEx": []
+ },
+ "casebook": {
+  "small": 2,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Khánh Vy 119x30",
+   "Lên đầu trang ↑ 103x22"
+  ],
+  "lowEx": []
+ },
+ "workspace": {
+  "small": 28,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 176x42",
+   "Thu gọn danh sách mụ 22x22",
+   "🌿\nLương Thu Trang 251x30"
+  ],
+  "lowEx": []
+ },
+ "mediakit": {
+  "small": 6,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 11,
+  "over": -15,
+  "smallEx": [
+   "Mây 97x34",
+   "0900 000 000 107x24",
+   "TikTok\n@may.ngocmai 176x42"
+  ],
+  "lowEx": [
+   "2,4 tr 1.2",
+   "lượt xem 1.2",
+   "3,1 tr 1.2"
+  ]
+ },
+ "metrics": {
+  "small": 29,
+  "tiny": 20,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 6,
+  "over": 11,
+  "smallEx": [
+   "Mở menu 38x38",
+   "Đức Anh 98x30",
+   "Giao diện tối 38x38"
+  ],
+  "lowEx": [
+   "▼ 2.1",
+   "▲ 3.0",
+   "▲ 3.0"
+  ]
+ },
+ "lineart": {
+  "small": 1,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "thaonguyen.ve@exampl 264x38"
+  ],
+  "lowEx": []
+ },
+ "marble": {
+  "small": 6,
+  "tiny": 20,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bảo Ngọc Interiors 205x36",
+   "Kéo để so sánh trước 343x1",
+   "Instagram @baongoc.i 201x19"
+  ],
+  "lowEx": []
+ },
+ "cover": {
+  "small": 13,
+  "tiny": 74,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "MỸ LINH\nSỐ 08 136x23",
+   "Tải CV 46x24",
+   "Xem hồ sơ sự kiện 343x26"
+  ],
+  "lowEx": []
+ },
+ "clay": {
+  "small": 9,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 2,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Hải Nam 115x30",
+   "Hòn bi mực: kéo, hoặ 27x27",
+   "Tải hồ sơ năng lực 151x36"
+  ],
+  "lowEx": []
+ },
+ "wander": {
+  "small": 0,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 2,
+  "lowc": 2,
+  "over": -15,
+  "smallEx": [],
+  "lowEx": [
+   "03 4.4",
+   "Về mình 4.4"
+  ]
+ },
+ "broadsheet": {
+  "small": 25,
+  "tiny": 38,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 192x42",
+   "TRANG NHẤT 102x37",
+   "PHÓNG SỰ 85x37"
+  ],
+  "lowEx": []
+ },
+ "tally": {
+  "small": 0,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [],
+  "lowEx": []
+ },
+ "cargo": {
+  "small": 5,
+  "tiny": 34,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "dinhlong@example.com 180x26",
+   "Sao chép 73x30",
+   "0900 000 000 180x26"
+  ],
+  "lowEx": []
+ },
+ "ielts": {
+  "small": 9,
+  "tiny": 9,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 1,
+  "over": -15,
+  "smallEx": [
+   "INPUT 275x36",
+   "INPUT 275x36",
+   "INPUT 275x36"
+  ],
+  "lowEx": [
+   "Học sinh lớp 12 3.9"
+  ]
+ },
+ "bloom": {
+  "small": 16,
+  "tiny": 18,
+  "noalt": 0,
+  "emoji": 1,
+  "lowc": 5,
+  "over": -15,
+  "smallEx": [
+   "Giấy kraft, 30.000đ 36x36",
+   "Hồng phấn, 40.000đ 36x36",
+   "Lụa kem, 50.000đ 36x36"
+  ],
+  "lowEx": [
+   "Liên hệ 3.8",
+   "Nhận lịch hoa cưới 4.2",
+   "@tiemhoanhien 3.9"
+  ]
+ },
+ "logofolio": {
+  "small": 4,
+  "tiny": 4,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "TẢI HỒ SƠ NĂNG LỰC 143x17",
+   "khang@example.com 240x42",
+   "HỒ SƠ NĂNG LỰC 111x24"
+  ],
+  "lowEx": []
+ },
+ "brandbook": {
+  "small": 7,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "INPUT 166x28",
+   "Một ngụm xanh 149x25",
+   "Hộp giấy, không nhựa 204x25"
+  ],
+  "lowEx": []
+ },
+ "namecard": {
+  "small": 9,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Chia sẻ danh thiếp 42x42",
+   "Facebook 84x36",
+   "Podcast 74x36"
+  ],
+  "lowEx": []
+ },
+ "resume": {
+  "small": 9,
+  "tiny": 30,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua tới nội dung 174x43",
+   "ĐM\nLã Đức Minh 150x36",
+   "điểm chính 40x40"
+  ],
+  "lowEx": []
+ },
+ "plain": {
+  "small": 52,
+  "tiny": 8,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Mạc Thu Hương 119x28",
+   "Chuyển sang nền tối 19x27",
+   "Mục lục 80x37"
+  ],
+  "lowEx": []
+ },
+ "verde": {
+  "small": 5,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Hôm nay09/12 145x38",
+   "Hạ chí21/6 145x38",
+   "Xuân phân20/3 145x38"
+  ],
+  "lowEx": []
+ },
+ "buildteam": {
+  "small": 9,
+  "tiny": 2,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "0900 000 000 156x29",
+   "0900 000 000 246x43",
+   "baogia@example.com 141x21"
+  ],
+  "lowEx": []
+ },
+ "commit": {
+  "small": 5,
+  "tiny": 6,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "README 310x40",
+   "README 310x40",
+   "README 310x40"
+  ],
+  "lowEx": []
+ },
+ "quanan": {
+  "small": 19,
+  "tiny": 3,
+  "noalt": 0,
+  "emoji": 3,
+  "lowc": 2,
+  "over": -15,
+  "smallEx": [
+   "ĐT: 0900 000 000 133x18",
+   "+ 38x38",
+   "+ 38x38"
+  ],
+  "lowEx": [
+   "Từ năm 3.9",
+   "Quán Cô Bảy 3.0"
+  ]
+ },
+ "aurora": {
+  "small": 12,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Tuệ Lâm 113x30",
+   "Tím 30x30",
+   "Lục lam 30x30"
+  ],
+  "lowEx": []
+ },
+ "neon": {
+  "small": 8,
+  "tiny": 2,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 57,
+  "over": -15,
+  "smallEx": [
+   "nhatquang\n.dev 131x24",
+   "Menu 89x40",
+   "Bảng điều phối Sao M 281x34"
+  ],
+  "lowEx": [
+   "01 2.5",
+   "() { 4.3",
+   "02 2.5"
+  ]
+ },
+ "rays": {
+  "small": 12,
+  "tiny": 4,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Quốc Bảo 111x28",
+   "01 37x30",
+   "02 37x30"
+  ],
+  "lowEx": []
+ },
+ "orbit": {
+  "small": 10,
+  "tiny": 4,
+  "noalt": 0,
+  "emoji": 1,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Lạc Thiên Phúc\nGAME  223x34",
+   "LÁI THỬ 107x35",
+   "Xem trang game 148x25"
+  ],
+  "lowEx": []
+ },
+ "pantheon": {
+  "small": 14,
+  "tiny": 13,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "GK\nÔng Gia Khiêm 173x36",
+   "HẸN TRAO ĐỔI 130x38",
+   "HẸN MỘT BUỔI TRAO ĐỔ 216x32"
+  ],
+  "lowEx": []
+ },
+ "reel": {
+  "small": 27,
+  "tiny": 24,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua, tới nội dung 179x42",
+   "QUÁCH HỮU TÀI 130x19",
+   "Gửi brief 91x40"
+  ],
+  "lowEx": []
+ },
+ "vinyl": {
+  "small": 10,
+  "tiny": 20,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Linh Đan 119x26",
+   "Đặt vé 83x38",
+   "Đặt vé 83x38"
+  ],
+  "lowEx": []
+ },
+ "scope": {
+  "small": 10,
+  "tiny": 42,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua đến nội dung 1x1",
+   "Mạc Văn Toàn 155x30",
+   "Liên hệ 78x38"
+  ],
+  "lowEx": []
+ },
+ "founder": {
+  "small": 13,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 1,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "HM\nNinh Hà My 125x30",
+   "Mở menu 40x40",
+   "Hẹn cà phê 104x40"
+  ],
+  "lowEx": []
+ },
+ "adsglass": {
+  "small": 17,
+  "tiny": 35,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Trọng Nghĩa 139x32",
+   "Đặt lịch audit 133x42",
+   "Đăng ký 85x36"
+  ],
+  "lowEx": []
+ },
+ "skyline": {
+  "small": 24,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Âu Quang Vinh, về đầ 30x34",
+   "Đặt lịch 101x36",
+   "Tất cả6 83x37"
+  ],
+  "lowEx": []
+ },
+ "deco": {
+  "small": 7,
+  "tiny": 6,
+  "noalt": 0,
+  "emoji": 1,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "KIM PHƯỢNG TRINH 132x14",
+   "Khai trương Lam Kiều 250x36",
+   "Năm phút đầu tiên ở  211x36"
+  ],
+  "lowEx": []
+ },
+ "blueprint": {
+  "small": 10,
+  "tiny": 69,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "VTK\nVi Trung Kiên 154x36",
+   "Xem dự án 303x43",
+   "Tải hồ sơ năng lực 303x43"
+  ],
+  "lowEx": []
+ },
+ "barber": {
+  "small": 45,
+  "tiny": 6,
+  "noalt": 0,
+  "emoji": 2,
+  "lowc": 3,
+  "over": -15,
+  "smallEx": [
+   "Duy Barber 134x34",
+   "Đặt lịch 105x38",
+   "Thêm Cắt & tạo kiểu  40x40"
+  ],
+  "lowEx": [
+   "Chưa chọn 3.4",
+   "Chưa chọn 3.4",
+   "Chưa chọn 3.4"
+  ]
+ },
+ "forge": {
+  "small": 1,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "luchaidang@example.c 269x32"
+  ],
+  "lowEx": []
+ },
+ "couture": {
+  "small": 0,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [],
+  "lowEx": []
+ },
+ "motor": {
+  "small": 7,
+  "tiny": 12,
+  "noalt": 0,
+  "emoji": 6,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Màu Đỏ Racing 34x34",
+   "Màu Bạc Ánh Trăng 34x34",
+   "Màu Trắng Ngọc Trai 34x34"
+  ],
+  "lowEx": []
+ },
+ "speakeasy": {
+  "small": 6,
+  "tiny": 22,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Tải CV (PDF) 88x19",
+   "khoa.bartender@examp 305x40",
+   "Tiệc riêng 100x42"
+  ],
+  "lowEx": []
+ },
+ "code": {
+  "small": 12,
+  "tiny": 6,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 7,
+  "over": 0,
+  "smallEx": [
+   "Bỏ qua tới nội dung 1x1",
+   "Mở thư mục dự án 40x40",
+   "Mở bảng lệnh: tìm fi 36x36"
+  ],
+  "lowEx": [
+   "khoa-portfolio / 4.2",
+   "khoa-portfolio 3.8",
+   "› 3.8"
+  ]
+ },
+ "notebook": {
+  "small": 10,
+  "tiny": 1,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua, tới nội dung 183x42",
+   "Lê Thu Hà 94x31",
+   "Tải CV 97x39"
+  ],
+  "lowEx": []
+ },
+ "exhibit": {
+  "small": 24,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Phạm Gia Bảo 105x29",
+   "Tác phẩm 54x32",
+   "Nghệ sĩ 42x32"
+  ],
+  "lowEx": []
+ },
+ "journey": {
+  "small": 10,
+  "tiny": 33,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "TÂM 80x34",
+   "Check-in 80x37",
+   "Xem chi tiết chặng b 191x40"
+  ],
+  "lowEx": []
+ },
+ "swiss": {
+  "small": 8,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Đỗ Khánh Linh 254x24",
+   "Mục lục 75x29",
+   "Mở ứng dụng email 343x27"
+  ],
+  "lowEx": []
+ },
+ "desktop": {
+  "small": 0,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 5,
+  "over": 0,
+  "smallEx": [],
+  "lowEx": [
+   "Kinh nghiệm 3.0",
+   "Kỹ năng 3.0",
+   "CV 3.0"
+  ]
+ },
+ "passbook": {
+  "small": 14,
+  "tiny": 39,
+  "noalt": 0,
+  "emoji": 4,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua, tới nội dung 201x37",
+   "PS\nSổ của Thịnh 175x36",
+   "CHỦ SỔ 59x30"
+  ],
+  "lowEx": []
+ },
+ "specimen": {
+  "small": 11,
+  "tiny": 32,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 0,
+  "over": -15,
+  "smallEx": [
+   "Bỏ qua, tới nội dung 196x42",
+   "Nº07\nĐường Minh Triế 180x34",
+   "Liên hệ 86x36"
+  ],
+  "lowEx": []
+ },
+ "y2k": {
+  "small": 4,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 5,
+  "lowc": 1,
+  "over": -13,
+  "smallEx": [
+   "Ánh sao 37x37",
+   "Xem case\nTrà sữa Mây 85x44",
+   "Xem case\nSóng 2K 85x44"
+  ],
+  "lowEx": [
+   "HELLO! 3.0"
+  ]
+ },
+ "kinetic": {
+  "small": 5,
+  "tiny": 0,
+  "noalt": 0,
+  "emoji": 0,
+  "lowc": 2,
+  "over": -15,
+  "smallEx": [
+   "01MC 54x40",
+   "02DIỄN GIẢ 94x40",
+   "03NGƯỜI KỂ CHUYỆN 158x40"
+  ],
+  "lowEx": [
+   "02 3.7",
+   "03 3.7"
+  ]
+ }
+}

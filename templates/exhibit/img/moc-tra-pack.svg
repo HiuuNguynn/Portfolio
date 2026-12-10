@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <symbol id="mark" viewBox="-120 -120 240 240">
+      <path d="M-82 2 Q0 118 82 2 Z" fill="currentColor"/>
+      <path d="M0 2 C-58 -28 -54 -96 18 -112 C34 -60 30 -22 0 2 Z" fill="#8FA77A"/>
+      <path d="M-34 78 L34 78" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+    </symbol>
+    <linearGradient id="kraft" x1="0" x2="1">
+      <stop offset="0" stop-color="#B98C5E"/><stop offset=".55" stop-color="#CFA678"/><stop offset="1" stop-color="#A97D51"/>
+    </linearGradient>
+    <linearGradient id="tin1" x1="0" x2="1">
+      <stop offset="0" stop-color="#16291f"/><stop offset=".35" stop-color="#2c5240"/><stop offset=".6" stop-color="#1F3B2D"/><stop offset="1" stop-color="#132219"/>
+    </linearGradient>
+    <linearGradient id="tin2" x1="0" x2="1">
+      <stop offset="0" stop-color="#a8741f"/><stop offset=".35" stop-color="#e3ac4d"/><stop offset=".6" stop-color="#D49B3A"/><stop offset="1" stop-color="#97661a"/>
+    </linearGradient>
+    <symbol id="leaf" viewBox="-20 -20 40 40"><path d="M0 -16 C-11 -6 -11 6 0 16 C11 6 11 -6 0 -16 Z" fill="#2c4a30"/><path d="M0 -13 L0 13" stroke="#5f7d55" stroke-width="1.5"/></symbol>
+  </defs>
+  <rect width="1200" height="900" fill="#AEB99A"/>
+  <circle cx="980" cy="160" r="300" fill="#BCC6A9"/>
+  <!-- shadows -->
+  <g fill="#3c4a33" opacity=".28">
+    <ellipse cx="300" cy="812" rx="200" ry="22"/>
+    <ellipse cx="660" cy="818" rx="160" ry="16"/>
+    <ellipse cx="940" cy="806" rx="90" ry="14"/>
+    <ellipse cx="1090" cy="806" rx="80" ry="12"/>
+  </g>
+  <!-- Kraft pouch -->
+  <path d="M150 210 L450 210 L478 800 L122 800 Z" fill="url(#kraft)"/>
+  <path d="M150 210 L450 210 L452 246 L148 246 Z" fill="#9b7047"/>
+  <path d="M146 262 L454 262" stroke="#8e6640" stroke-width="3" stroke-dasharray="2 6"/>
+  <rect x="190" y="360" width="220" height="300" fill="#F4EEE2"/>
+  <rect x="190" y="360" width="220" height="70" fill="#1F3B2D"/>
+  <use href="#mark" x="272" y="372" width="56" height="56" color="#F4EEE2"/>
+  <text x="300" y="478" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="30" fill="#1F3B2D">Ô long</text>
+  <text x="300" y="508" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="20" fill="#5A3E2B">Cầu Đất</text>
+  <path d="M250 532 L350 532" stroke="#D49B3A" stroke-width="2"/>
+  <text x="300" y="568" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1F3B2D">Sao tay, ủ lửa than</text>
+  <text x="300" y="630" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1F3B2D">100g</text>
+  <path d="M122 800 L478 800 L470 760 L130 760 Z" fill="#000" opacity=".08"/>
+
+  <!-- Menu card -->
+  <g transform="translate(520 150)">
+    <rect width="290" height="650" fill="#F4EEE2"/>
+    <rect x="14" y="14" width="262" height="622" fill="none" stroke="#1F3B2D" stroke-width="1.5"/>
+    <use href="#mark" x="115" y="40" width="60" height="60" color="#1F3B2D"/>
+    <text x="145" y="138" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="24" letter-spacing="6" fill="#1F3B2D">THỰC ĐƠN</text>
+    <g font-family="Georgia, 'DejaVu Serif', serif" font-size="18" fill="#1F3B2D">
+      <text x="34" y="200">Ô long Cầu Đất</text><text x="256" y="200" text-anchor="end">45</text>
+      <text x="34" y="222" font-size="13" font-style="italic" fill="#5A3E2B">hậu ngọt, hương hoa lan</text>
+      <text x="34" y="272">Trà sen Tây Hồ</text><text x="256" y="272" text-anchor="end">55</text>
+      <text x="34" y="294" font-size="13" font-style="italic" fill="#5A3E2B">ướp trong bông sen đêm</text>
+      <text x="34" y="344">Hồng trà mật ong</text><text x="256" y="344" text-anchor="end">49</text>
+      <text x="34" y="366" font-size="13" font-style="italic" fill="#5A3E2B">mật rừng Bảo Lộc</text>
+      <text x="34" y="416">Atiso đỏ</text><text x="256" y="416" text-anchor="end">39</text>
+      <text x="34" y="438" font-size="13" font-style="italic" fill="#5A3E2B">chua nhẹ, uống lạnh</text>
+      <text x="34" y="488">Trà thông non</text><text x="256" y="488" text-anchor="end">59</text>
+      <text x="34" y="510" font-size="13" font-style="italic" fill="#5A3E2B">chỉ có mùa xuân</text>
+    </g>
+    <path d="M34 560 L256 560" stroke="#D49B3A" stroke-width="1.5"/>
+    <text x="145" y="596" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5A3E2B">Mở cửa 6:00 – 21:00, mỗi ngày</text>
+  </g>
+
+  <!-- Tins -->
+  <g>
+    <rect x="860" y="420" width="160" height="380" fill="url(#tin1)"/>
+    <ellipse cx="940" cy="800" rx="80" ry="14" fill="#132219"/>
+    <rect x="852" y="390" width="176" height="56" fill="url(#tin1)"/>
+    <ellipse cx="940" cy="390" rx="88" ry="16" fill="#3a6650"/>
+    <rect x="860" y="530" width="160" height="170" fill="#E9E2D3" opacity=".95"/>
+    <use href="#mark" x="910" y="546" width="60" height="60" color="#1F3B2D"/>
+    <text x="940" y="640" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="20" fill="#1F3B2D">Trà sen</text>
+    <text x="940" y="668" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5A3E2B">50g, Tây Hồ</text>
+  </g>
+  <g>
+    <rect x="1030" y="500" width="140" height="300" fill="url(#tin2)"/>
+    <ellipse cx="1100" cy="800" rx="70" ry="12" fill="#97661a"/>
+    <rect x="1023" y="476" width="154" height="46" fill="url(#tin2)"/>
+    <ellipse cx="1100" cy="476" rx="77" ry="14" fill="#efc271"/>
+    <rect x="1030" y="580" width="140" height="130" fill="#1F3B2D"/>
+    <use href="#mark" x="1076" y="592" width="48" height="48" color="#F4EEE2"/>
+    <text x="1100" y="672" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="18" fill="#F4EEE2">Hồng trà</text>
+    <text x="1100" y="694" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#B9C7A6">mật ong</text>
+  </g>
+  <!-- loose leaves -->
+  <use href="#leaf" x="560" y="812" width="34" height="34" transform="rotate(20 577 829)"/>
+  <use href="#leaf" x="604" y="828" width="26" height="26" transform="rotate(-40 617 841)"/>
+  <use href="#leaf" x="80" y="830" width="30" height="30" transform="rotate(70 95 845)"/>
+  <use href="#leaf" x="820" y="836" width="28" height="28" transform="rotate(-10 834 850)"/>
+  <use href="#leaf" x="760" y="846" width="22" height="22" transform="rotate(50 771 857)"/>
+</svg>

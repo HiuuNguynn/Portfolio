@@ -1,0 +1,25 @@
+{
+  "name": "deck-retro",
+  "title": "Retro thập niên 70",
+  "persona": "Makeup artist, beauty, cô dâu",
+  "tags": ["fashion", "creative"],
+  "collection": "deck",
+  "scroll": "slides",
+  "description": "Bộ slide retro thập niên 70 màu kem, mù tạt, ô liu, sô-cô-la: khối màu bo tròn, cổng vòm cầu vồng, bảng phấn mắt, thanh kéo trước/sau.",
+  "palette": ["#F3E9D2", "#E3A72F", "#6B7A3A", "#4A2C21"],
+  "fonts": ["Tilt Warp", "Work Sans", "Pacifico"],
+  "features": [
+    "Sọc màu lướt chuyển slide",
+    "Thanh kéo trước và sau",
+    "Kỹ năng thành bảng phấn",
+    "Người đứng trong cổng vòm"
+  ],
+  "persona_long": "Makeup artist trang điểm cô dâu, editorial, sự kiện, chuyên viên beauty hay làm tóc muốn hồ sơ trông như một bộ slide retro ấm áp, có ảnh trước và sau để khách tin ngay",
+  "features_long": [
+    "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 09, thanh tiến độ ba sọc, chấm điều hướng hình ô phấn, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #skills cho từng slide",
+    "Chuyển slide bằng bảy dải màu bo tròn mù tạt, gạch, ô liu, sô-cô-la lướt ngang qua màn hình; chữ khổng lồ nhô lên từng chữ cái, khối màu quét vào, hình người bật ra",
+    "Bìa có chữ PORTFOLIO đổ bóng kiểu 70s, người tách nền đứng trong cổng vòm cầu vồng và lọt giữa các chữ cái",
+    "Kỹ năng dựng thành bảng phấn mắt với từng ô màu, kinh nghiệm là ba cột khối màu, slide Trước & Sau có thanh kéo so sánh gương mặt trước và sau khi trang điểm",
+    "Bốn tư thế người cắt dán viền kem cầm cọ, bảng phấn, son; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+  ]
+}

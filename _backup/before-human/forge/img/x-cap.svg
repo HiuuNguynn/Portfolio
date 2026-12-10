@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1100" width="400" height="1100" role="img" aria-label="Nắp trên và ổ bi">
+<defs>
+<linearGradient id="st" x1="0" x2="1" y1="0" y2="0">
+ <stop offset="0" stop-color="#2E343A"/><stop offset=".14" stop-color="#7C8690"/><stop offset=".34" stop-color="#E8ECEF"/>
+ <stop offset=".5" stop-color="#B4BCC3"/><stop offset=".78" stop-color="#4E575F"/><stop offset=".93" stop-color="#2A2F35"/><stop offset="1" stop-color="#6B4038"/>
+</linearGradient>
+<linearGradient id="gr" x1="0" x2="1" y1="0" y2="0">
+ <stop offset="0" stop-color="#16191C"/><stop offset=".22" stop-color="#3A4249"/><stop offset=".38" stop-color="#5D6770"/>
+ <stop offset=".55" stop-color="#323940"/><stop offset=".86" stop-color="#191C20"/><stop offset="1" stop-color="#4A2A24"/>
+</linearGradient>
+<linearGradient id="grv" x1="0" x2="0" y1="0" y2="1">
+ <stop offset="0" stop-color="#6A747D"/><stop offset=".45" stop-color="#343B42"/><stop offset="1" stop-color="#15181B"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" x2="1" y1="0" y2="0">
+ <stop offset=".7" stop-color="#FF4D2E" stop-opacity="0"/><stop offset="1" stop-color="#FF4D2E" stop-opacity=".42"/>
+</linearGradient>
+<linearGradient id="top" x1="0" x2="0" y1="0" y2="1">
+ <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<pattern id="knurl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+ <path d="M0 0V9" stroke="#E8ECEF" stroke-opacity=".16" stroke-width="1.2"/>
+</pattern>
+<pattern id="knurl2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+ <path d="M0 0V9" stroke="#000" stroke-opacity=".35" stroke-width="1.2"/>
+</pattern>
+</defs>
+<rect x="178" y="362" width="44" height="12" rx="2" fill="url(#gr)"/><rect x="178" y="362" width="44" height="12" rx="2" fill="url(#rim)"/><path d="M182 366H218M182 370H218" stroke="#9AA4AE" stroke-opacity=".5" stroke-width=".8"/><rect x="134" y="372" width="132" height="28" rx="4" fill="url(#st)"/><rect x="134" y="372" width="132" height="28" rx="4" fill="url(#rim)"/><rect x="136" y="373" width="128" height="6" rx="3" fill="url(#top)"/><path d="M136 391H264" stroke="#0F1113" stroke-opacity=".45" stroke-width="1.4"/><path d="M265.5 375 V397" stroke="#FF4D2E" stroke-width="5.2" opacity=".9" filter="url(#glow)"/><path d="M265.5 375 V397" stroke="#FF6A4D" stroke-width="1.32" stroke-linecap="round"/>
+</svg>

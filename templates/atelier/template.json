@@ -1,0 +1,26 @@
+{
+  "name": "atelier",
+  "title": "Xưởng kiến trúc",
+  "persona": "Kiến trúc sư nhà ở",
+  "tags": [
+    "design"
+  ],
+  "collection": "web",
+  "description": "Nền hồng đất nung, cát, đất sét: hero là tờ ảnh liên hoạn các ngôi nhà thật đã xây đặt trên khối đất nung tràn mép, câu mở đầu serif có chip chân dung, công trình xếp thành danh mục đánh số với ảnh xem trước bay theo chuột.",
+  "palette": [
+    "#EFD3C5",
+    "#C8553D",
+    "#E6C9A6",
+    "#7A3524"
+  ],
+  "fonts": [
+    "Newsreader",
+    "Inter Tight"
+  ],
+  "features": [
+    "Hero tờ ảnh liên hoạn công trình thật",
+    "Chip ảnh chân dung giữa câu",
+    "Danh mục công trình đánh số, ảnh bay theo chuột",
+    "Bảng dự án: ảnh thực tế và mặt bằng"
+  ]
+}

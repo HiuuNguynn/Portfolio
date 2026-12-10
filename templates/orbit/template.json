@@ -1,0 +1,35 @@
+{
+  "name": "orbit",
+  "collection": "night",
+  "title": "Quỹ đạo game",
+  "persona": "Lập trình viên game Unity",
+  "tags": [
+    "dev",
+    "creative"
+  ],
+  "description": "Tên lớn đặt trên ảnh thật dải Ngân Hà nhuộm tím xanh rực; tàu nhỏ bay quỹ đạo trên trời sao, lái được để nhặt sao; tên lửa làm thanh tiến trình.",
+  "palette": [
+    "#120A2E",
+    "#FF4FD8",
+    "#6EF3C5",
+    "#F4F1FF"
+  ],
+  "fonts": [
+    "Tektur",
+    "Lexend"
+  ],
+  "features": [
+    "Ảnh trời sao thật làm nền",
+    "Tàu nhỏ lái bằng phím hoặc chạm",
+    "Tên lửa bay theo tiến trình",
+    "Chân dung thật kèm ảnh góc làm việc"
+  ],
+  "persona_long": "Lập trình viên game Unity, gameplay programmer hay indie dev muốn khoe game đã phát hành, con số lượt tải và mời studio hợp tác trong một trang",
+  "features_long": [
+    "Đầu trang kiểu áp phích: tên rất lớn đặt trên ảnh thật dải Ngân Hà trên rừng thông, nhuộm xanh tím rực theo bảng màu; ảnh nền sao thật mờ phủ cả trang và trôi chậm khi cuộn",
+    "Tàu nhỏ bay theo quỹ đạo nét đứt trên bầu trời; bấm vào trời hoặc nhấn Lái thử tàu để lái bằng phím mũi tên hay chạm, nhặt sao xuất hiện quanh chữ",
+    "Tên lửa bay dọc quỹ đạo cong bên phải làm thanh tiến trình; mỗi hành tinh trên quỹ đạo là một mục, bấm để nhảy tới; trên điện thoại quỹ đạo nằm ngang dưới thanh menu",
+    "Game nổi bật kèm ảnh màn hình lớn, các game khác thành thẻ có thể loại, nền tảng, năm, con số kết quả và công nghệ",
+    "Phần Về mình có chân dung thật khung ngắm kiểu HUD, ảnh chi tiết góc làm việc đặt nghiêng, hai con số viết thành chú thích; phần liên hệ kết bằng dải ảnh thành phố về đêm"
+  ]
+}

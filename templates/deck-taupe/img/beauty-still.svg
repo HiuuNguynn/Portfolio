@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" width="900" height="1000" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="bsg" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" seed="98" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer><feFuncA type="table" tableValues="0 0.24"/></feComponentTransfer>
+</filter>
+<radialGradient id="bsv" cx=".5" cy=".48" r=".75">
+  <stop offset=".55" stop-color="#20140e" stop-opacity="0"/><stop offset="1" stop-color="#20140e" stop-opacity="0.42"/>
+</radialGradient>
+<filter id="bsb4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="bsb10" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="bsb22" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="bsb2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<linearGradient id="bsbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6D5C6"/><stop offset="1" stop-color="#C9B2A6"/></linearGradient>
+<linearGradient id="bscyl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3e8db"/><stop offset=".55" stop-color="#e2d2bf"/><stop offset="1" stop-color="#b9a48f"/></linearGradient>
+<linearGradient id="bscyl2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8979f"/><stop offset=".55" stop-color="#9d7c86"/><stop offset="1" stop-color="#755a63"/></linearGradient>
+<linearGradient id="bsglass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9845a"/><stop offset=".2" stop-color="#e7b88a"/><stop offset=".5" stop-color="#a86d42"/><stop offset="1" stop-color="#6e4126"/></linearGradient>
+<linearGradient id="bsgoldt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8885a"/><stop offset=".3" stop-color="#f1ddb0"/><stop offset=".6" stop-color="#c7a46c"/><stop offset="1" stop-color="#8a6c43"/></linearGradient>
+<radialGradient id="bssph" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fbf4ea"/><stop offset=".6" stop-color="#dccab6"/><stop offset="1" stop-color="#a8927e"/></radialGradient>
+<mask id="bsm"><rect width="900" height="1000" fill="#fff"/><g filter="url(#bsb10)"><path d="M-80.0 -120.0 L180.0 -120.0 L331.2 240.0 L71.2 240.0Z" fill="#000" /><path d="M214.0 -120.0 L474.0 -120.0 L625.2 240.0 L365.2 240.0Z" fill="#000" /><path d="M85.5 274.0 L345.5 274.0 L496.7 634.0 L236.7 634.0Z" fill="#000" /><path d="M379.5 274.0 L639.5 274.0 L790.7 634.0 L530.7 634.0Z" fill="#000" /><path d="M251.0 668.0 L511.0 668.0 L662.2 1028.0 L402.2 1028.0Z" fill="#000" /><path d="M545.0 668.0 L805.0 668.0 L956.2 1028.0 L696.2 1028.0Z" fill="#000" /></g></mask></defs>
+<rect width="900" height="1000" fill="url(#bsbg)"/>
+<rect y="700" width="900" height="300" fill="#d4c0b0"/>
+<rect y="700" width="900" height="6" fill="#c2ac9b"/>
+<!-- tall plinth -->
+<ellipse cx="300" cy="905" rx="150" ry="22" fill="#5a4234" opacity=".3" filter="url(#bsb10)"/>
+<rect x="170" y="520" width="250" height="385" fill="url(#bscyl)"/>
+<ellipse cx="295" cy="905" rx="125" ry="20" fill="#b9a48f"/>
+<ellipse cx="295" cy="520" rx="125" ry="22" fill="#f6ede2"/>
+<!-- short plinth -->
+<ellipse cx="610" cy="930" rx="150" ry="20" fill="#4a3530" opacity=".3" filter="url(#bsb10)"/>
+<rect x="490" y="720" width="230" height="210" fill="url(#bscyl2)"/>
+<ellipse cx="605" cy="930" rx="115" ry="18" fill="#755a63"/>
+<ellipse cx="605" cy="720" rx="115" ry="19" fill="#c3a3ab"/>
+<!-- serum bottle -->
+<ellipse cx="300" cy="520" rx="58" ry="10" fill="#4a3020" opacity=".35" filter="url(#bsb4)"/>
+<path d="M252 330 Q252 314 268 314 L332 314 Q348 314 348 330 L348 508 Q348 522 334 522 L266 522 Q252 522 252 508Z" fill="url(#bsglass)" opacity=".95"/>
+<rect x="262" y="330" width="10" height="176" rx="5" fill="#fff" opacity=".35"/>
+<rect x="268" y="410" width="64" height="62" fill="#f4ebe0" opacity=".92"/>
+<path d="M280 432 L320 432 M286 446 L314 446" stroke="#7b5a48" stroke-width="2.5"/>
+<rect x="276" y="270" width="48" height="46" rx="4" fill="#2a211d"/>
+<path d="M284 270 Q284 196 300 194 Q316 196 316 270Z" fill="#3a2e28"/>
+<rect x="282" y="278" width="6" height="34" fill="#fff" opacity=".2"/>
+<!-- lipstick -->
+<ellipse cx="590" cy="722" rx="40" ry="7" fill="#3a2427" opacity=".35" filter="url(#bsb4)"/>
+<rect x="562" y="600" width="52" height="120" rx="4" fill="url(#bsgoldt)"/>
+<rect x="568" y="560" width="40" height="44" fill="#d7c3a6"/>
+<path d="M570 560 L570 512 Q570 498 588 488 L606 482 L606 560Z" fill="#8a4e5c"/>
+<path d="M574 556 L574 514 Q576 504 586 498" stroke="#c98f9a" stroke-width="3" fill="none" opacity=".7"/>
+<!-- sphere and lid -->
+<circle cx="690" cy="676" r="44" fill="url(#bssph)"/>
+<ellipse cx="700" cy="722" rx="46" ry="6" fill="#3a2427" opacity=".3" filter="url(#bsb4)"/>
+<!-- dried flower -->
+<path d="M150 700 Q190 560 236 420" stroke="#8b765c" stroke-width="2.4" fill="none"/>
+<path d="M200 560 Q230 540 250 520 M180 620 Q150 590 140 560" stroke="#8b765c" stroke-width="1.8" fill="none"/>
+<g fill="#d8c19c"><circle cx="229" cy="422" r="6"/><circle cx="222" cy="408" r="8"/><circle cx="246" cy="409" r="7"/><circle cx="225" cy="433" r="6"/><circle cx="234" cy="408" r="4"/><circle cx="249" cy="427" r="4"/><circle cx="228" cy="412" r="4"/><circle cx="237" cy="418" r="7"/><circle cx="235" cy="408" r="8"/><circle cx="242" cy="412" r="6"/><circle cx="232" cy="408" r="6"/><circle cx="232" cy="406" r="7"/></g>
+<g fill="#cdb38c"><circle cx="244" cy="513" r="4"/><circle cx="244" cy="509" r="3"/><circle cx="255" cy="524" r="4"/><circle cx="258" cy="515" r="6"/><circle cx="257" cy="515" r="4"/><circle cx="254" cy="521" r="3"/><circle cx="253" cy="522" r="4"/></g>
+<rect width="900" height="1000" fill="#3a241c" opacity=".3" mask="url(#bsm)" style="mix-blend-mode:multiply"/>
+<rect width="900" height="1000" fill="url(#bsv)"/>
+<rect width="900" height="1000" filter="url(#bsg)" style="mix-blend-mode:overlay"/>
+</svg>

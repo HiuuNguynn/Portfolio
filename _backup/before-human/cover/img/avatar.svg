@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <title>Kha Mỹ Linh, minh hoạ chân dung</title>
+  <defs>
+    <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="7" result="d"/>
+      <feFlood flood-color="#fff"/>
+      <feComposite in2="d" operator="in" result="o"/>
+      <feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2C7AA"/>
+      <stop offset=".62" stop-color="#EDBD9E"/>
+      <stop offset="1" stop-color="#DDA184"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1517"/>
+      <stop offset="1" stop-color="#0A0A0A"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1F7"/>
+      <stop offset="1" stop-color="#FFD3E7"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1B1B1D"/>
+      <stop offset=".5" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#151516"/>
+    </linearGradient>
+    <clipPath id="faceclip">
+      <path d="M300 158C356 158 392 200 392 262C392 318 370 364 338 390C324 400 312 405 300 405C288 405 276 400 262 390C230 364 208 318 208 262C208 200 244 158 300 158Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#cut)">
+    <!-- neck -->
+    <path d="M272 360L270 470C270 490 284 502 300 502C316 502 330 490 330 470L328 360Z" fill="#E3AC8E"/>
+    <path d="M270 384C286 414 314 414 330 384L330 440C314 452 286 452 270 440Z" fill="#C98D71" opacity=".5"/>
+
+    <!-- body: silk top -->
+    <path d="M196 760L210 500C236 482 262 474 300 474C338 474 364 482 390 500L404 760Z" fill="url(#silk)"/>
+    <path d="M266 478L300 584L334 478C324 474 312 473 300 473C288 473 276 474 266 478Z" fill="#EBB497"/>
+    <path d="M266 478C274 520 288 556 300 584C312 556 326 520 334 478" fill="none" stroke="#F4B8D2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M300 584L300 760" stroke="#F7C4DB" stroke-width="2"/>
+
+    <!-- blazer -->
+    <path d="M0 760L12 610C20 552 60 520 116 506L234 478L262 520L252 760Z" fill="url(#coat)"/>
+    <path d="M600 760L588 610C580 552 540 520 484 506L366 478L338 520L348 760Z" fill="url(#coat)"/>
+    <path d="M28 590C46 548 80 524 120 512" fill="none" stroke="#3C3C40" stroke-width="3" stroke-linecap="round"/>
+    <path d="M572 590C554 548 520 524 480 512" fill="none" stroke="#2E2E31" stroke-width="3" stroke-linecap="round"/>
+    <!-- lapels -->
+    <path d="M234 478L204 566L246 590L226 624L284 760L252 760Z" fill="#232325"/>
+    <path d="M366 478L396 566L354 590L374 624L316 760L348 760Z" fill="#1E1E20"/>
+    <path d="M234 478L204 566L246 590L226 624L284 760" fill="none" stroke="#45454A" stroke-width="2"/>
+    <path d="M366 478L396 566L354 590L374 624L316 760" fill="none" stroke="#38383C" stroke-width="2"/>
+    <path d="M64 650C68 700 72 736 74 760M536 650C532 700 528 736 526 760" fill="none" stroke="#2A2A2C" stroke-width="2"/>
+    <!-- lapel pin -->
+    <circle cx="216" cy="612" r="13" fill="#FF2E93"/>
+    <circle cx="216" cy="612" r="5" fill="#FFE3F0"/>
+
+    <g transform="translate(0 22) rotate(-4 300 300)">
+    <!-- bun -->
+    <circle cx="306" cy="112" r="50" fill="url(#hair)"/>
+    <path d="M270 100C284 80 318 74 336 92M266 122C286 136 322 138 344 118M288 86C300 100 312 112 340 108" fill="none" stroke="#3A3236" stroke-width="3" stroke-linecap="round"/>
+    <!-- earpiece wire -->
+    <path d="M400 318C416 356 410 396 382 426C356 452 354 476 362 500" fill="none" stroke="#DAD5D8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M400 318C416 356 410 396 382 426C356 452 354 476 362 500" fill="none" stroke="#9E989B" stroke-width="5" stroke-dasharray="2 5" stroke-linecap="round"/>
+
+    <!-- ears -->
+    <path d="M390 266C406 258 416 270 412 292C408 312 398 322 388 318Z" fill="#E0A88A"/>
+    <path d="M210 266C194 258 184 270 188 292C192 312 202 322 212 318Z" fill="#E8B597"/>
+    <path d="M200 318L200 330" stroke="#C2185B" stroke-width="3"/><path d="M200 328C208 338 210 348 200 354C190 348 192 338 200 328Z" fill="#FF2E93"/>
+    <circle cx="401" cy="292" r="8" fill="#0A0A0A"/>
+    <circle cx="399" cy="290" r="3" fill="#5C5C60"/>
+
+    <!-- face -->
+    <path d="M300 158C356 158 392 200 392 262C392 318 370 364 338 390C324 400 312 405 300 405C288 405 276 400 262 390C230 364 208 318 208 262C208 200 244 158 300 158Z" fill="url(#skin)"/>
+    <g clip-path="url(#faceclip)">
+      <path d="M350 160C386 196 398 262 388 318C378 364 350 394 320 408L420 420L420 140Z" fill="#D69878" opacity=".35"/>
+      <ellipse cx="250" cy="318" rx="24" ry="12" fill="#FF7DB5" opacity=".2"/>
+      <ellipse cx="352" cy="318" rx="22" ry="11" fill="#FF7DB5" opacity=".2"/>
+      <path d="M262 300C262 330 276 340 300 342" fill="none" stroke="#E8AE90" stroke-width="2" opacity="0"/>
+    </g>
+
+    <!-- brows -->
+    <path d="M240 240C254 231 270 229 284 234" fill="none" stroke="#231A1C" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M318 233C332 228 348 229 362 238" fill="none" stroke="#231A1C" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- eyes: almond, lidded, winged liner -->
+    <path d="M244 274C252 264 270 262 282 271C272 279 254 281 244 274Z" fill="#fff"/>
+    <path d="M320 271C332 262 350 264 358 274C348 281 330 279 320 271Z" fill="#fff"/>
+    <circle cx="264" cy="271" r="7.5" fill="#2A1A14"/>
+    <circle cx="338" cy="271" r="7.5" fill="#2A1A14"/>
+    <circle cx="266.5" cy="268.5" r="2.2" fill="#fff"/>
+    <circle cx="340.5" cy="268.5" r="2.2" fill="#fff"/>
+    <path d="M286 271C274 259 252 260 242 272L232 266" fill="none" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M316 271C328 259 350 260 360 272L370 266" fill="none" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M248 258C258 252 272 252 282 258M320 258C330 252 344 252 354 258" fill="none" stroke="#C48A70" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+
+    <!-- nose -->
+    <path d="M304 282C306 298 311 312 309 320C305 325 297 325 292 322" fill="none" stroke="#B9775C" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- lips: a small confident smile -->
+    <path d="M276 350C286 344 294 342 300 346C306 342 314 344 324 350C314 353 286 353 276 350Z" fill="#C2185B"/>
+    <path d="M276 350C288 367 312 367 324 350C312 356 288 356 276 350Z" fill="#FF2E93"/>
+    <path d="M290 359C295 361 305 361 310 359" fill="none" stroke="#FF94C6" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- sleek pulled-back hair -->
+    <path d="M206 286C194 196 236 128 302 126C366 128 406 196 394 286C390 246 380 220 362 202C344 186 322 180 312 182C296 180 268 182 246 198C224 214 212 244 206 286Z" fill="url(#hair)"/>
+    <path d="M312 182C300 170 290 160 296 140" fill="none" stroke="#0A0A0A" stroke-width="3"/>
+    <path d="M226 210C240 172 268 148 300 140M250 196C266 170 284 156 306 148M340 150C362 160 380 182 388 214M326 186C346 172 360 168 372 176" fill="none" stroke="#3E3438" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

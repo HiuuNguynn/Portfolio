@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".35" r=".7">
+      <stop offset="0" stop-color="#8E2D3A"/>
+      <stop offset="1" stop-color="#561821"/>
+    </radialGradient>
+    <radialGradient id="lg" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#F4B942" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#F4B942" stop-opacity="0"/>
+    </radialGradient>
+    <g id="lantern">
+      <path d="M0 -70 L0 -40" stroke="#F4B942" stroke-width="2"/>
+      <rect x="-14" y="-44" width="28" height="8" rx="2" fill="#2A0D12"/>
+      <path d="M-14 -36 C-40 -30 -44 30 -14 36 L14 36 C44 30 40 -30 14 -36 Z" fill="#F4B942"/>
+      <path d="M-14 -36 C-26 -20 -26 20 -14 36 M14 -36 C26 -20 26 20 14 36 M0 -36 L0 36" stroke="#C9862E" stroke-width="2" fill="none"/>
+      <rect x="-14" y="36" width="28" height="8" rx="2" fill="#2A0D12"/>
+      <path d="M-6 44 L-8 66 M0 44 L0 70 M6 44 L8 66" stroke="#B23A48" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="524" rx="2" fill="none" stroke="#F4B942" stroke-width="2"/>
+  <path d="M60 530 V250 A140 140 0 0 1 340 250 V530" fill="none" stroke="#F4B942" stroke-width="1.4" opacity=".8"/>
+  <path d="M76 530 V254 A124 124 0 0 1 324 254 V530" fill="none" stroke="#F4B942" stroke-width=".8" opacity=".5"/>
+  <!-- alley rooftops -->
+  <path d="M34 530 V420 L70 400 L104 420 V380 H150 V430 L190 404 L226 430 V396 L262 372 L298 396 V440 H332 V410 H366 V530 Z" fill="#3A0F16"/>
+  <g fill="#F4B942" opacity=".7">
+    <rect x="118" y="400" width="10" height="14"/><rect x="242" y="410" width="10" height="14"/><rect x="342" y="430" width="8" height="12"/><rect x="62" y="440" width="10" height="14"/>
+  </g>
+  <!-- string -->
+  <path d="M34 150 Q200 230 366 150" stroke="#F4B942" stroke-width="1.5" fill="none" opacity=".8"/>
+  <circle cx="120" cy="262" r="60" fill="url(#lg)"/>
+  <circle cx="200" cy="292" r="72" fill="url(#lg)"/>
+  <circle cx="284" cy="262" r="60" fill="url(#lg)"/>
+  <path d="M120 180 V194 M200 189 V212 M284 181 V194" stroke="#F4B942" stroke-width="2"/>
+  <use href="#lantern" transform="translate(120 252) scale(.85)"/>
+  <use href="#lantern" transform="translate(200 280)"/>
+  <use href="#lantern" transform="translate(284 252) scale(.85)"/>
+  <!-- stars -->
+  <g fill="#F4B942">
+    <path d="M90 90 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/><path d="M310 80 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/><path d="M200 70 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+  </g>
+</svg>

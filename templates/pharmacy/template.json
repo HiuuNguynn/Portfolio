@@ -1,0 +1,39 @@
+{
+  "name": "pharmacy",
+  "title": "Tủ thuốc tím lilac",
+  "persona": "Dược sĩ, trình dược viên",
+  "tags": [
+    "health"
+  ],
+  "collection": "soft",
+  "scroll": "horizontal-chapter",
+  "description": "Nền oải hương nhạt, trường lilac nhạt ở đầu trang, tím violet chỉ điểm nhấn, ảnh thật: tên in to trên một phiếu tư vấn dùng thuốc, ảnh 3×4 kẹp ghim góc phiếu, kệ thuốc chụp thật phía sau; hộp thuốc tuần mở nắp và tờ hướng dẫn gấp mở ngang khi cuộn.",
+  "palette": [
+    "#EFE9FB",
+    "#E1D7F6",
+    "#7A4FD1",
+    "#BFE8D6",
+    "#2A1F44"
+  ],
+  "fonts": [
+    "Petrona",
+    "Varela Round",
+    "IBM Plex Mono",
+    "Playwrite VN"
+  ],
+  "features": [
+    "Phiếu tư vấn kẹp ảnh 3×4",
+    "Ảnh thật kệ thuốc, quầy thuốc",
+    "Hộp thuốc tuần mở nắp",
+    "Tờ hướng dẫn gấp mở ngang"
+  ],
+  "persona_long": "Dược sĩ lâm sàng, dược sĩ nhà thuốc, trình dược viên hay chuyên viên cảnh giác dược muốn người bệnh và đồng nghiệp thấy mình cẩn thận mà dễ gần",
+  "features_long": [
+    "Đầu trang là một phiếu tư vấn dùng thuốc: tên dược sĩ in cỡ lớn, số phiếu, mã vạch, các dòng Chỉ định / Cách dùng / Số lượng và chữ ký tay; ảnh chân dung 3×4 kẹp ghim ở góc phiếu",
+    "Ảnh kệ thuốc thật phía sau phiếu, khung trên nền lilac, ảnh sáng thoáng màu thật; ảnh chi tiết, phòng pha chế và quầy tư vấn in như ảnh rửa có chú thích",
+    "Hai con số viết thành một câu, không có hàng thống kê; tiêu đề mục đánh số kiểu hồ sơ bằng chữ đơn cách",
+    "Hộp thuốc bảy ngăn T2 đến CN: bấm từng nắp bật lên để thấy kỹ năng, có nút mở cả tuần",
+    "Dự án là tờ hướng dẫn gấp có ảnh thật: phần này ghim lại, cuộn xuống thì tờ trượt ngang và từng nếp mở phẳng; tắt chuyển động thì cuộn thường, tờ gấp lướt ngang",
+    "Thiếu ảnh vẫn đẹp: ô ảnh 3×4 hiện chữ viết tắt, nền kệ thuốc thành giấy kẻ dòng"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "forge",
+  "collection": "night",
+  "title": "Xưởng cơ khí neon",
+  "persona": "Kỹ sư thiết kế cơ khí",
+  "tags": [
+    "business",
+    "design"
+  ],
+  "description": "Ảnh xưởng thật chỉnh màu thép lạnh, hắt neon đỏ cam từ đường ghép; hero chia đôi ảnh trái, tên phải. Cuộn để tách lớp từng chi tiết, mỗi sản phẩm kèm bảng thông số và khung dung sai.",
+  "palette": [
+    "#0F1113",
+    "#E8ECEF",
+    "#FF4D2E",
+    "#9AA4AE"
+  ],
+  "fonts": [
+    "Chakra Petch",
+    "Saira"
+  ],
+  "features": [
+    "Hero ảnh xưởng thật kèm khung tên bản vẽ",
+    "Bản vẽ tách lớp khi cuộn",
+    "Ảnh sản phẩm chỉnh màu thép + neon",
+    "Khung dung sai GD&T thật"
+  ]
+}

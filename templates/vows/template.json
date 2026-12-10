@@ -1,0 +1,37 @@
+{
+  "name": "vows",
+  "collection": "soft",
+  "scroll": "mask-reveal",
+  "title": "Album cưới vén voan",
+  "persona": "Nhiếp ảnh cưới, pre-wedding",
+  "tags": [
+    "media",
+    "creative"
+  ],
+  "description": "Bìa tạp chí ảnh thật: cặp đôi trên hồ Tuyền Lâm, tên in lớn trên mặt nước; tờ ảnh thử khoanh bút chì, album bìa vải và thiệp hẹn ngày đều chứa ảnh cưới Việt Nam.",
+  "palette": [
+    "#FBF7F0",
+    "#8FA9C4",
+    "#2B3340",
+    "#C99A86"
+  ],
+  "fonts": [
+    "EB Garamond",
+    "Livvic",
+    "Allura"
+  ],
+  "features": [
+    "Bìa ảnh cưới tràn màn hình",
+    "Tờ ảnh thử bằng ảnh thật",
+    "Album bìa vải lật trang",
+    "Thiệp hẹn ngày kèm ảnh in"
+  ],
+  "persona_long": "Nhiếp ảnh gia cưới, pre-wedding, phóng sự gia đình hay ê-kíp quay chụp tiệc cưới muốn khách xem ảnh chậm rãi như mở một cuốn album thật",
+  "features_long": [
+    "Đầu trang là bìa tạp chí: một ảnh cưới thật tràn màn hình (hồ Tuyền Lâm, Đà Lạt), tên đặt lớn ở vùng nước lặng, chú thích địa điểm và giờ chụp ở chân bìa; không có ảnh thì thành bìa chữ nền xanh bụi",
+    "Phần Về mình là chân dung đen trắng in viền giấy có chú thích, chữ hoa thả đầu đoạn, một câu số liệu và hồ sơ kẻ chỉ mảnh",
+    "Kinh nghiệm là tờ ảnh thử (contact sheet) dán băng keo: mỗi nơi làm việc một dải phim ảnh thật (rước dâu, lễ gia tiên, Đà Lạt, Hội An), khung được chọn tự khoanh bút chì",
+    "Dự án là cuốn album bìa vải xanh: chọn chương bằng ruy băng, lớp giấy pelure lướt qua khi lật trang, ảnh có góc dán và polaroid chi tiết",
+    "Liên hệ là thiệp 'Save the date' với một tấm ảnh in, lịch nhỏ khoanh ngày và nút chép email; mỗi khối hiện ra như vén voan, tắt chuyển động thì hiện ngay"
+  ]
+}

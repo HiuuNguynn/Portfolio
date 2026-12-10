@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <!-- construction backdrop -->
+  <g fill="none" stroke="#FF3B1F" stroke-width="1.2">
+    <circle cx="200" cy="200" r="150"/>
+    <path d="M200 20V470M30 200H370" stroke-dasharray="5 5" opacity=".7"/>
+    <circle cx="200" cy="200" r="96" stroke-dasharray="3 5" opacity=".7"/>
+  </g>
+  <g fill="#FAFAF7" stroke="#FF3B1F" stroke-width="1.4">
+    <rect x="196" y="46" width="8" height="8"/><rect x="346" y="196" width="8" height="8"/><rect x="46" y="196" width="8" height="8"/>
+  </g>
+
+  <!-- body: black turtleneck -->
+  <path d="M52 480C58 392 116 350 200 346C284 350 342 392 348 480Z" fill="#0E0E0E"/>
+  <path d="M112 402C122 440 124 462 122 480M288 402C278 440 276 462 278 480" fill="none" stroke="#2A2A28" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- pencil behind the ear (drawn before the head) -->
+  <g transform="rotate(12 277 176)">
+    <rect x="271" y="112" width="12" height="122" fill="#FF3B1F"/>
+    <rect x="271" y="112" width="12" height="12" fill="#0E0E0E"/>
+    <rect x="271" y="126" width="12" height="3" fill="#FAFAF7" opacity=".55"/>
+  </g>
+
+  <!-- neck -->
+  <path d="M170 262H230V330C230 344 170 344 170 330Z" fill="#E4D5C1"/>
+  <path d="M170 272C186 292 214 292 230 272V286C214 302 186 302 170 286Z" fill="#D2BFA6"/>
+  <!-- collar -->
+  <path d="M154 318C170 334 230 334 246 318L252 352C228 372 172 372 148 352Z" fill="#1C1C1B"/>
+  <path d="M156 336C180 350 220 350 244 336" fill="none" stroke="#3A3A37" stroke-width="2.5"/>
+
+  <!-- ears -->
+  <ellipse cx="138" cy="208" rx="12" ry="19" fill="#E4D5C1"/>
+  <ellipse cx="262" cy="208" rx="12" ry="19" fill="#E4D5C1"/>
+  <path d="M136 200C132 206 134 214 140 218M264 200C268 206 266 214 260 218" fill="none" stroke="#C4AE92" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- head -->
+  <path d="M136 196C136 140 164 112 200 112C236 112 264 140 264 196C264 246 238 280 200 280C162 280 136 246 136 196Z" fill="#EDE2D2"/>
+
+  <!-- hair -->
+  <path d="M134 194C128 132 160 98 206 100C250 102 276 132 268 194L263 194C260 170 252 154 240 146C226 156 192 156 168 142C156 154 146 170 141 194Z" fill="#0E0E0E"/>
+  <path d="M168 142C186 150 214 152 240 146C214 158 186 158 168 142Z" fill="#0E0E0E"/>
+  <path d="M180 112C200 106 226 110 244 124" fill="none" stroke="#3A3A37" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- brows -->
+  <path d="M158 180C166 175 180 175 188 179M212 179C220 175 234 175 242 180" fill="none" stroke="#0E0E0E" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- glasses -->
+  <g fill="none" stroke="#0E0E0E" stroke-width="4.5">
+    <circle cx="173" cy="206" r="21"/>
+    <circle cx="227" cy="206" r="21"/>
+    <path d="M194 204C198 199 202 199 206 204"/>
+    <path d="M152 202L140 198M248 202L260 198" stroke-linecap="round"/>
+  </g>
+  <!-- eyes -->
+  <circle cx="174" cy="208" r="3.6" fill="#0E0E0E"/>
+  <circle cx="226" cy="208" r="3.6" fill="#0E0E0E"/>
+
+  <!-- nose + mouth -->
+  <path d="M202 214C198 230 196 238 206 240" fill="none" stroke="#B89F80" stroke-width="3" stroke-linecap="round"/>
+  <path d="M184 256C194 263 208 263 218 256" fill="none" stroke="#0E0E0E" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

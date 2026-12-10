@@ -1,0 +1,26 @@
+{
+  "name": "wander",
+  "title": "Bản đồ lữ hành",
+  "persona": "Travel creator, trưởng đoàn",
+  "tags": [
+    "media"
+  ],
+  "collection": "web",
+  "description": "Phong cảnh núi, ruộng bậc thang và biển chuyển động theo cuộn; mỗi chuyến đi là một bưu thiếp, lộ trình tự vẽ trên bản đồ Việt Nam.",
+  "palette": [
+    "#EFE6D2",
+    "#3F5B3A",
+    "#E9785B",
+    "#A8D0E6"
+  ],
+  "fonts": [
+    "Bricolage Grotesque",
+    "Fraunces"
+  ],
+  "features": [
+    "Phong cảnh nhiều lớp chuyển động",
+    "Bản đồ tự vẽ lộ trình",
+    "Chuyến đi thành bưu thiếp",
+    "Thẻ chuyến đi sắp tới"
+  ]
+}

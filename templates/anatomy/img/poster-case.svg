@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Biểu đồ nhiệt độ của ca bệnh giảm dần trong bốn tuần điều trị">
+  <rect width="320" height="220" rx="10" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#DCE3F4" stroke-width="1">
+      <path d="M44 40h260M44 74h260M44 108h260M44 142h260"/>
+    </g>
+    <path d="M44 28v148h262" fill="none" stroke="#1F2430" stroke-width="1.8"/>
+    <g font-size="10" fill="#646A7A">
+      <text x="14" y="44">40°</text><text x="14" y="78">39°</text><text x="14" y="112">38°</text><text x="14" y="146">37°</text>
+      <text x="58" y="192">T1</text><text x="122" y="192">T2</text><text x="186" y="192">T3</text><text x="250" y="192">T4</text>
+    </g>
+    <!-- antibiotic bar -->
+    <rect x="70" y="156" width="230" height="12" rx="6" fill="#DCE3F4" stroke="#2445A8" stroke-width="1.4"/>
+    <text x="78" y="165" font-size="9" fill="#2445A8">kháng sinh tĩnh mạch</text>
+    <!-- fever curve -->
+    <path d="M50 60l14-20 12 24 12-30 12 22 14-12 12 26 14-6 14 22 16 8 14 18 18 4 18 10 20 2 20 6 22 0" fill="none" stroke="#C8312F" stroke-width="2.6"/>
+    <g fill="#fff" stroke="#C8312F" stroke-width="2">
+      <circle cx="88" cy="34" r="3.4"/><circle cx="168" cy="96" r="3.4"/><circle cx="266" cy="134" r="3.4"/>
+    </g>
+    <path d="M88 26c10-12 26-14 36-6" fill="none" stroke="#1F2430" stroke-width="1.4"/>
+    <text x="128" y="24" font-size="10" fill="#1F2430">nhập viện</text>
+    <text x="236" y="126" font-size="10" fill="#C8312F">hết sốt</text>
+  </g>
+</svg>

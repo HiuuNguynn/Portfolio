@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" role="img" aria-label="Bản đồ gấp ba tờ với đường đi chấm chấm, ghim quán ăn và điện thoại hiện mã QR">
+  <defs>
+    <clipPath id="mp"><path d="M30 46l100-18 100 18 100-18v168l-100 18-100-18-100 18z"/></clipPath>
+  </defs>
+  <rect width="440" height="240" rx="22" fill="#FBF3DD"/>
+  <circle cx="420" cy="24" r="56" fill="#F7E6B4"/>
+  <circle cx="18" cy="226" r="44" fill="#F8E2D6"/>
+
+  <!-- map shadow -->
+  <path d="M36 54l100-18 100 18 100-18v168l-100 18-100-18-100 18z" fill="#2E4057" opacity=".12"/>
+  <g clip-path="url(#mp)">
+    <rect x="30" y="20" width="300" height="210" fill="#FFFCF8"/>
+    <!-- sea -->
+    <path d="M250 20h80v210h-60c10-40-16-60-6-100 6-26-24-60-14-110z" fill="#DCE3EC"/>
+    <path d="M276 70c8 4 16 4 24 0M282 120c8 4 16 4 24 0M276 170c8 4 16 4 24 0" fill="none" stroke="#B9C5D4" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- river -->
+    <path d="M30 150c40-10 60 10 100 0s60-30 90-20 30 10 40 0" fill="none" stroke="#C9D3DF" stroke-width="12" stroke-linecap="round"/>
+    <!-- roads -->
+    <g stroke="#EFE3D3" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M30 90h230M90 20v210M170 20l20 210M30 196c60-10 120 0 220-10"/>
+    </g>
+    <!-- park -->
+    <rect x="104" y="40" width="50" height="36" rx="10" fill="#F7E1A1" opacity=".7"/>
+    <!-- route -->
+    <path d="M60 206c10-40 30-56 60-60s40-40 70-50 40-30 54-36" fill="none" stroke="#2E4057" stroke-width="3.5" stroke-dasharray="1 9" stroke-linecap="round"/>
+    <!-- folds -->
+    <path d="M130 28v168l100 18V46z" fill="#2E4057" opacity=".05"/>
+    <path d="M130 28v168M230 46v168" stroke="#E9DACB" stroke-width="2"/>
+  </g>
+  <!-- pins -->
+  <g>
+    <g transform="translate(60 196)"><path d="M0 10c-12-14-16-20-16-28a16 16 0 0 1 32 0c0 8-4 14-16 28z" fill="#2E4057"/><circle cy="-18" r="7" fill="#F7E1A1"/></g>
+    <g transform="translate(122 140)"><path d="M0 10c-12-14-16-20-16-28a16 16 0 0 1 32 0c0 8-4 14-16 28z" fill="#E8B4A0"/><path d="M-8-20h16a8 8 0 0 1-16 0z" fill="#FFFFFF"/><path d="M-3-26l2-5M3-26l2-5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/></g>
+    <g transform="translate(192 92)"><path d="M0 10c-12-14-16-20-16-28a16 16 0 0 1 32 0c0 8-4 14-16 28z" fill="#E8B4A0"/><path d="M-6-24h10v6a5 5 0 0 1-10 0z" fill="#FFFFFF"/><path d="M4-22a3 3 0 0 1 0 6" fill="none" stroke="#FFFFFF" stroke-width="1.8"/></g>
+    <g transform="translate(244 62)"><path d="M0 10c-12-14-16-20-16-28a16 16 0 0 1 32 0c0 8-4 14-16 28z" fill="#E8B4A0"/><path d="M0-25l2 4.5 5 .6-3.7 3.4 1 5L0-14l-4.3 2.5 1-5L-7-20l5-.6z" fill="#FFFFFF"/></g>
+  </g>
+
+  <!-- phone with QR -->
+  <g transform="translate(330 70) rotate(6)">
+    <rect width="86" height="150" rx="16" fill="#2E4057"/>
+    <rect x="7" y="14" width="72" height="122" rx="9" fill="#FFFCF8"/>
+    <rect x="34" y="6" width="18" height="4" rx="2" fill="#4A5F7E"/>
+    <g transform="translate(17 32)" fill="#2E4057">
+      <rect width="16" height="16" rx="2"/><rect x="36" width="16" height="16" rx="2"/><rect y="36" width="16" height="16" rx="2"/>
+      <rect x="4" y="4" width="8" height="8" fill="#FFFCF8"/><rect x="40" y="4" width="8" height="8" fill="#FFFCF8"/><rect x="4" y="40" width="8" height="8" fill="#FFFCF8"/>
+      <rect x="22" y="2" width="6" height="6"/><rect x="22" y="14" width="8" height="5"/><rect x="20" y="24" width="6" height="6"/><rect x="30" y="22" width="6" height="8"/>
+      <rect x="40" y="24" width="6" height="6"/><rect x="2" y="22" width="8" height="6"/><rect x="12" y="24" width="4" height="6"/><rect x="24" y="36" width="6" height="6"/>
+      <rect x="36" y="36" width="6" height="6"/><rect x="46" y="38" width="6" height="6"/><rect x="30" y="44" width="6" height="8"/><rect x="40" y="46" width="6" height="6"/>
+    </g>
+    <rect x="17" y="98" width="52" height="7" rx="3.5" fill="#E8B4A0"/>
+    <rect x="23" y="112" width="40" height="5" rx="2.5" fill="#C9D1DC"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+{
+  "name": "polish",
+  "title": "Tiệm móng anh đào",
+  "persona": "Thợ nail, nail artist",
+  "tags": [
+    "fashion",
+    "creative"
+  ],
+  "collection": "soft",
+  "scroll": "pinned-story",
+  "description": "Nền hồng phấn, phần đầu đỏ son, điểm xanh pistachio: tên in thật lớn kèm ảnh cận cảnh bộ móng và chân dung nhỏ, rồi khung ảnh thật đổi theo từng bộ móng khi cuộn.",
+  "palette": [
+    "#FAD4D2",
+    "#D7263D",
+    "#CFE3C4",
+    "#3B2321"
+  ],
+  "fonts": [
+    "Brygada 1918",
+    "Kodchasan",
+    "Charmonman"
+  ],
+  "features": [
+    "Tên lớn, ảnh móng đặt lồng",
+    "Ảnh thật đổi theo từng dự án",
+    "Bảng màu tay nghề",
+    "Bảng giá viền răng cưa"
+  ],
+  "persona_long": "Thợ nail, nail artist, chủ tiệm móng nhỏ hay người dạy vẽ móng muốn khách thấy tay nghề, gu màu và bảng giá rõ ràng ngay trên một trang",
+  "features_long": [
+    "Phần đầu do chữ dẫn dắt: tên in cỡ rất lớn, một câu nghiêng màu cherry, một ảnh cận cảnh bộ móng đặt lồng bên phải có chú thích, và một ảnh chân dung nhỏ như ảnh in cạnh lời giới thiệu",
+    "Giới thiệu dùng một con số lớn kèm chú thích và một con số viết thành câu, không có hàng bốn chỉ số",
+    "Kỹ năng là bảng màu tay nghề: mỗi kỹ thuật một mẫu sơn hình đầu móng, đặt cạnh ảnh chọn màu trên vòng mẫu",
+    "Kinh nghiệm là dòng thời gian kẻ chỉ mảnh: năm, tiệm, vai trò, việc đã làm",
+    "Dự án kể kiểu ghim: khung ảnh thật bên trái đứng yên, cuộn hoặc bấm ảnh thì đổi sang ảnh bộ móng của dự án đang đọc, nút chọn mang màu sơn chính",
+    "Bảng giá in trên tấm menu viền răng cưa, kèm lời khen dán băng keo; cuối trang là phiếu hẹn có ảnh góc tiệm và nút chép email. Tắt chuyển động thì cuộn thường, mỗi dự án hiện ảnh ngay trong thẻ"
+  ]
+}

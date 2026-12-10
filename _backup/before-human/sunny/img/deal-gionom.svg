@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Slide đề xuất ROI ba năm">
+  <rect width="640" height="400" fill="#FFC93C"/>
+  <circle cx="70" cy="360" r="140" fill="#FFF1C9" opacity=".45"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect x="58" y="44" width="524" height="312" rx="14" fill="#FFFDF6"/>
+  <rect x="58" y="44" width="524" height="312" rx="14" fill="none" stroke="#1B2559" stroke-opacity=".12"/>
+  <text x="88" y="92" font-size="12" font-weight="700" letter-spacing="1.5" fill="#1B2559" opacity=".55">ĐỀ XUẤT · 03/07</text>
+  <text x="88" y="126" font-size="26" font-weight="800" fill="#1B2559">ROI sau 3 năm</text>
+  <!-- cup -->
+  <g transform="translate(500 76)">
+    <path d="M0 10h40v24a20 20 0 0 1-20 20 20 20 0 0 1-20-20z" fill="#1B2559"/>
+    <path d="M40 16h6a9 9 0 0 1 0 18h-6" stroke="#1B2559" stroke-width="5" fill="none"/>
+    <path d="M12 -2c-4 4 4 6 0 10M24 -4c-4 4 4 6 0 10" stroke="#1B2559" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/>
+  </g>
+  <g stroke="#1B2559" stroke-opacity=".08"><path d="M88 190h464M88 240h464M88 290h464"/></g>
+  <rect x="110" y="278" width="62" height="42" rx="8" fill="#1B2559" opacity=".25"/>
+  <rect x="210" y="246" width="62" height="74" rx="8" fill="#1B2559" opacity=".45"/>
+  <rect x="310" y="208" width="62" height="112" rx="8" fill="#1B2559" opacity=".7"/>
+  <rect x="410" y="160" width="62" height="160" rx="8" fill="#1B2559"/>
+  <path d="M141 270L241 236 341 196 441 148" stroke="#FFC93C" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="1 10"/>
+  <g transform="translate(486 150)">
+    <rect x="0" y="-22" width="76" height="34" rx="17" fill="#FFC93C"/>
+    <text x="38" y="1" text-anchor="middle" font-size="15" font-weight="800" fill="#1B2559">+212%</text>
+  </g>
+  <g font-size="11" fill="#1B2559" opacity=".6" text-anchor="middle">
+    <text x="141" y="340">Năm 0</text><text x="241" y="340">Năm 1</text><text x="341" y="340">Năm 2</text><text x="441" y="340">Năm 3</text>
+  </g>
+  </g>
+</svg>

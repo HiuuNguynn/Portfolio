@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <defs>
+    <pattern id="fan" width="40" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 22 A20 20 0 0 1 40 22 M6 22 A14 14 0 0 1 34 22 M12 22 A8 8 0 0 1 28 22" fill="none" stroke="#F4B942" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".5">
+      <stop offset="0" stop-color="#1E4A50"/>
+      <stop offset="1" stop-color="#0D2427"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="34" y="34" width="332" height="492"/></clipPath>
+  </defs>
+  <rect width="400" height="560" fill="url(#glow)"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#F4B942" stroke-width="2"/>
+  <rect x="28" y="28" width="344" height="504" fill="none" stroke="#F4B942" stroke-width=".8" opacity=".7"/>
+  <g fill="#F4B942">
+    <path d="M18 18 h26 v4 h-22 v22 h-4z"/><path d="M382 18 h-26 v4 h22 v22 h4z"/>
+    <path d="M18 542 h26 v-4 h-22 v-22 h-4z"/><path d="M382 542 h-26 v-4 h22 v-22 h4z"/>
+  </g>
+  <g clip-path="url(#frame)">
+    <rect x="34" y="420" width="332" height="110" fill="url(#fan)"/>
+    <!-- rain -->
+    <g stroke="#D8EEF0" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+      <path d="M70 60 l-8 22"/><path d="M118 90 l-8 22"/><path d="M300 70 l-8 22"/><path d="M336 120 l-8 22"/>
+      <path d="M92 150 l-8 22"/><path d="M322 190 l-8 22"/><path d="M60 230 l-8 22"/><path d="M352 260 l-8 22"/>
+      <path d="M160 52 l-8 22"/><path d="M248 46 l-8 22"/><path d="M80 320 l-8 22"/><path d="M330 330 l-8 22"/>
+    </g>
+  </g>
+  <!-- moon -->
+  <circle cx="276" cy="128" r="30" fill="#F4B942"/>
+  <circle cx="290" cy="118" r="26" fill="#173C41"/>
+  <!-- umbrella -->
+  <g transform="translate(200 250)">
+    <path d="M-110 0 C-104 -70 -54 -104 0 -104 C54 -104 104 -70 110 0 C96 -12 80 -12 66 0 C52 -12 36 -12 22 0 C8 -12 -8 -12 -22 0 C-36 -12 -52 -12 -66 0 C-80 -12 -96 -12 -110 0 Z" fill="#B23A48"/>
+    <path d="M0 -104 C-26 -80 -40 -40 -44 0 M0 -104 C26 -80 40 -40 44 0 M0 -104 L0 0" stroke="#7E2431" stroke-width="3" fill="none"/>
+    <path d="M-110 0 C-104 -70 -54 -104 0 -104" stroke="#E0707D" stroke-width="3" fill="none" opacity=".6"/>
+    <rect x="-4" y="-122" width="8" height="20" rx="3" fill="#F4B942"/>
+    <path d="M0 0 L0 96 C0 116 -26 116 -26 96" stroke="#F4B942" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- coupe under the umbrella -->
+  <g transform="translate(200 420)">
+    <path d="M-40 -40 L40 -40 C40 -14 22 0 0 0 C-22 0 -40 -14 -40 -40 Z" fill="#D8EEF0" opacity=".18"/>
+    <path d="M-36 -32 L36 -32 C34 -12 18 -2 0 -2 C-18 -2 -34 -12 -36 -32 Z" fill="#F4B942"/>
+    <path d="M-40 -40 L40 -40 C40 -14 22 0 0 0 C-22 0 -40 -14 -40 -40 Z M0 0 L0 40 M-22 44 L22 44" stroke="#D8EEF0" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- rule -->
+  <path d="M120 490 H280" stroke="#F4B942" stroke-width="1"/>
+  <path d="M200 482 l8 8 -8 8 -8 -8z" fill="#F4B942"/>
+</svg>

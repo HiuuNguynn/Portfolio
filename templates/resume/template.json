@@ -1,0 +1,28 @@
+{
+  "name": "resume",
+  "title": "CV A4 pháp chế",
+  "persona": "Pháp chế, luật, văn phòng",
+  "tags": [
+    "legal",
+    "business"
+  ],
+  "collection": "web",
+  "description": "CV khổ A4 trên bàn xám như trình xem PDF: ảnh thẻ thật kẹp ghim góc trang, các mục đánh số như điều khoản, dải ảnh hồ sơ thật (ký hợp đồng, thẩm định, thương lượng) và nút in ra đúng hai trang.",
+  "palette": [
+    "#FFFFFF",
+    "#E9ECEF",
+    "#1E2A3A",
+    "#1C6E8C"
+  ],
+  "fonts": [
+    "Roboto Serif",
+    "Arimo"
+  ],
+  "features": [
+    "Ảnh thẻ thật kẹp ghim trên trang A4",
+    "Mục lục đánh số Điều",
+    "Dải ảnh hồ sơ có chú thích nơi, năm",
+    "Bút dạ quang bật tắt",
+    "In đúng hai trang A4"
+  ]
+}

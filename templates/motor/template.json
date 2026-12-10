@@ -1,0 +1,27 @@
+{
+  "name": "motor",
+  "title": "Showroom ô tô",
+  "persona": "Tư vấn bán ô tô",
+  "tags": [
+    "business"
+  ],
+  "collection": "night",
+  "description": "Bìa tạp chí: ảnh thật sảnh trưng bày lúc chiều tối tràn khung, tên in nghiêng cỡ lớn, chân dung nhỏ và dải thông số mẫu xe của tháng; thẻ xe ảnh thật có bộ lọc, máy tính trả góp và form lái thử.",
+  "palette": [
+    "#0B1220",
+    "#E10600",
+    "#C9CED6",
+    "#F5F7FA"
+  ],
+  "fonts": [
+    "Exo 2",
+    "Roboto Condensed"
+  ],
+  "features": [
+    "Hero bìa tạp chí với ảnh showroom thật",
+    "Dải thông số mẫu xe của tháng",
+    "Lọc thẻ xe theo dòng",
+    "Máy tính trả góp ước tính",
+    "Form đăng ký lái thử, báo lỗi cạnh ô nhập"
+  ]
+}

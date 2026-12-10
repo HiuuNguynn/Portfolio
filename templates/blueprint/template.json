@@ -1,0 +1,35 @@
+{
+  "name": "blueprint",
+  "collection": "night",
+  "title": "Bản vẽ công trình",
+  "persona": "Kỹ sư xây dựng, QLDA",
+  "tags": [
+    "business"
+  ],
+  "description": "Tờ bản vẽ xanh có khung tên kỹ thuật; ảnh công trường thật in tông xanh duotone phủ kín khung bản vẽ, mỗi dự án là ảnh hiện trường kèm khung tên và biểu đồ Gantt.",
+  "palette": [
+    "#0F2D52",
+    "#EAF2FF",
+    "#FFC300",
+    "#8A96A3"
+  ],
+  "fonts": [
+    "IBM Plex Sans Condensed",
+    "Overpass",
+    "Overpass Mono"
+  ],
+  "features": [
+    "Ảnh công trường duotone trong khung bản vẽ",
+    "Khung tên kỹ thuật bằng chữ",
+    "Dự án kèm ảnh hiện trường và Gantt",
+    "Sơ đồ mặt đứng thi công theo cuộn"
+  ],
+  "persona_long": "Kỹ sư kết cấu, chỉ huy trưởng công trường hay quản lý dự án xây dựng muốn chủ đầu tư thấy ngay năng lực tính toán, công trình đã làm và khả năng giữ tiến độ",
+  "features_long": [
+    "Đầu trang là tờ bản vẽ có khung viền đánh số vùng; ảnh cần trục, công trường thật được phủ tông xanh bản vẽ (duotone) nên ảnh nào của khách cũng ăn màu, kèm chú thích hình và khung tên ghi kỹ sư chủ trì, khu vực, số hiệu",
+    "Phần giới thiệu dùng ảnh làm việc thật có dấu xén góc như bản in, một ảnh chi tiết bản vẽ đặt nghiêng, và hai con số viết thành một câu ghi chú thay cho hàng số liệu",
+    "Năng lực là bảng ký hiệu đặt cạnh sơ đồ mặt đứng: toà nhà lên từng tầng khi cuộn, cần trục cẩu cấu kiện, cao độ sàn và thanh tiến độ chạy theo",
+    "Dự án là tờ bản vẽ có ảnh hiện trường, khung tên, kết quả và biểu đồ Gantt kế hoạch so với thực tế; kinh nghiệm vẽ thành biểu đồ tiến độ theo năm, lời chủ đầu tư là biên bản nghiệm thu đóng dấu",
+    "Phần liên hệ dạng khung tên: email, điện thoại, Zalo, hồ sơ năng lực PDF và một dòng lịch nhận việc"
+  ]
+}

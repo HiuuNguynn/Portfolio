@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Bảng tính hợp nhất báo cáo tài chính có cột loại trừ">
+  <rect width="640" height="400" fill="#EFEDE5"/>
+  <g font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" style="font-variant-numeric:tabular-nums" font-size="12" fill="#1C1C1C">
+    <!-- window -->
+    <rect x="36" y="34" width="568" height="340" rx="14" fill="#FFFFFF" stroke="#1C1C1C" stroke-opacity=".14"/>
+    <path d="M36 48a14 14 0 0 1 14-14h540a14 14 0 0 1 14 14v18H36z" fill="#1C1C1C"/>
+    <text x="56" y="55" fill="#FBFAF6" font-size="11" letter-spacing=".08em">HOP_NHAT_2023.xlsx</text>
+    <rect x="512" y="44" width="76" height="14" rx="7" fill="#1F8A4C"/>
+    <text x="550" y="55" fill="#FFFFFF" font-size="9.5" text-anchor="middle" letter-spacing=".06em">ĐÃ KHOÁ</text>
+    <!-- column headers -->
+    <rect x="36" y="66" width="568" height="28" fill="#F4F2EB"/>
+    <g font-size="10.5" fill="#5B5A55" letter-spacing=".06em">
+      <text x="56" y="84">KHOẢN MỤC</text>
+      <text x="282" y="84" text-anchor="end">MẸ</text>
+      <text x="358" y="84" text-anchor="end">CON A</text>
+      <text x="434" y="84" text-anchor="end">CON B</text>
+      <text x="510" y="84" text-anchor="end" fill="#D7263D">LOẠI TRỪ</text>
+      <text x="586" y="84" text-anchor="end">HỢP NHẤT</text>
+    </g>
+    <g stroke="#1C1C1C" stroke-opacity=".08">
+      <path d="M204 66v264M296 66v264M372 66v264M448 66v264M524 66v264"/>
+      <path d="M36 122h568M36 150h568M36 178h568M36 206h568M36 234h568M36 262h568M36 290h568"/>
+    </g>
+    <!-- rows -->
+    <g>
+      <rect x="56" y="104" width="96" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+      <rect x="56" y="132" width="120" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+      <rect x="56" y="160" width="84" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+      <rect x="56" y="188" width="110" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+      <rect x="56" y="216" width="70" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+      <rect x="56" y="244" width="128" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+      <rect x="56" y="272" width="92" height="7" rx="3.5" fill="#1C1C1C" opacity=".55"/>
+    </g>
+    <g text-anchor="end">
+      <text x="282" y="112">48.210</text><text x="358" y="112">12.480</text><text x="434" y="112">9.115</text><text x="510" y="112" fill="#D7263D">(6.020)</text><text x="586" y="112" font-weight="700">63.785</text>
+      <text x="282" y="140">22.904</text><text x="358" y="140">5.730</text><text x="434" y="140">4.002</text><text x="510" y="140" fill="#9A9890">—</text><text x="586" y="140" font-weight="700">32.636</text>
+      <text x="282" y="168">9.880</text><text x="358" y="168">3.140</text><text x="434" y="168">2.266</text><text x="510" y="168" fill="#D7263D">(1.250)</text><text x="586" y="168" font-weight="700">14.036</text>
+      <text x="282" y="196">15.310</text><text x="358" y="196">7.004</text><text x="434" y="196">3.990</text><text x="510" y="196" fill="#D7263D">(4.770)</text><text x="586" y="196" font-weight="700">21.534</text>
+      <text x="282" y="224">6.112</text><text x="358" y="224">1.208</text><text x="434" y="224">940</text><text x="510" y="224" fill="#9A9890">—</text><text x="586" y="224" font-weight="700">8.260</text>
+      <text x="282" y="252">3.450</text><text x="358" y="252">820</text><text x="434" y="252">515</text><text x="510" y="252" fill="#D7263D">(300)</text><text x="586" y="252" font-weight="700">4.485</text>
+      <text x="282" y="280">1.006</text><text x="358" y="280">402</text><text x="434" y="280">226</text><text x="510" y="280" fill="#9A9890">—</text><text x="586" y="280" font-weight="700">1.634</text>
+    </g>
+    <!-- total -->
+    <rect x="36" y="290" width="568" height="40" fill="#F4F2EB"/>
+    <text x="56" y="315" font-weight="700" letter-spacing=".06em">TỔNG CỘNG</text>
+    <g text-anchor="end" font-weight="700">
+      <text x="282" y="315">106.872</text><text x="358" y="315">30.784</text><text x="434" y="315">21.054</text><text x="510" y="315" fill="#D7263D">(12.340)</text><text x="586" y="315">146.370</text>
+    </g>
+    <path d="M524 321h66M524 325h66" stroke="#1C1C1C" stroke-width="1.4"/>
+    <!-- red pen circle on an elimination -->
+    <ellipse cx="489" cy="191" rx="34" ry="15" fill="none" stroke="#D7263D" stroke-width="2.4" transform="rotate(-6 489 191)"/>
+    <!-- tick marks -->
+    <path d="M184 103l4 5 8-11" fill="none" stroke="#1F8A4C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M208 131l4 5 8-11" fill="none" stroke="#1F8A4C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M172 159l4 5 8-11" fill="none" stroke="#1F8A4C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- sheet tabs -->
+    <g font-size="10.5">
+      <rect x="56" y="340" width="52" height="22" rx="6" fill="#F4F2EB"/><text x="82" y="355" text-anchor="middle">Mẹ</text>
+      <rect x="114" y="340" width="62" height="22" rx="6" fill="#F4F2EB"/><text x="145" y="355" text-anchor="middle">Con A</text>
+      <rect x="182" y="340" width="62" height="22" rx="6" fill="#F4F2EB"/><text x="213" y="355" text-anchor="middle">Con B</text>
+      <rect x="250" y="340" width="78" height="22" rx="6" fill="#FCE7EA"/><text x="289" y="355" text-anchor="middle" fill="#B21E31">Loại trừ</text>
+      <rect x="334" y="340" width="82" height="22" rx="6" fill="#1C1C1C"/><text x="375" y="355" text-anchor="middle" fill="#FFFFFF">Hợp nhất</text>
+    </g>
+    <text x="586" y="355" text-anchor="end" font-size="10.5" fill="#5B5A55">đơn vị: triệu đồng</text>
+  </g>
+</svg>

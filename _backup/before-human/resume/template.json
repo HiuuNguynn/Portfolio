@@ -1,0 +1,16 @@
+{
+  "name": "resume",
+  "title": "CV A4 pháp chế",
+  "persona": "Pháp chế, luật, văn phòng",
+  "tags": ["legal", "business"],
+  "collection": "web",
+  "description": "CV khổ A4 trắng trên bàn xám: các mục đánh số như điều khoản, bút dạ quang bật tắt, khối cam đoan có chữ ký và nút in ra đúng hai trang.",
+  "palette": ["#FFFFFF", "#E9ECEF", "#1E2A3A", "#1C6E8C"],
+  "fonts": ["Roboto Serif", "Arimo"],
+  "features": [
+    "Trang A4 như trình xem PDF",
+    "Mục lục đánh số Điều",
+    "Bút dạ quang bật tắt",
+    "In đúng hai trang A4"
+  ]
+}

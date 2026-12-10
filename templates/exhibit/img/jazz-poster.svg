@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1130" width="800" height="1130">
+  <defs>
+    <symbol id="rec" viewBox="-100 -100 200 200">
+      <circle r="100" fill="currentColor"/>
+      <g fill="none" stroke="#000" stroke-opacity=".22" stroke-width="1.5">
+        <circle r="92"/><circle r="84"/><circle r="76"/><circle r="68"/><circle r="60"/><circle r="52"/>
+      </g>
+      <path d="M-100 0 A100 100 0 0 1 0 -100 L0 -60 A60 60 0 0 0 -60 0 Z" fill="#fff" opacity=".12"/>
+      <circle r="34" fill="#F6E7C8"/>
+      <path d="M-34 0 H34 M-28 -18 H28 M-28 18 H28" stroke="currentColor" stroke-width="3" opacity=".6"/>
+      <circle r="5" fill="#14183A"/>
+    </symbol>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .18"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1130" fill="#14183A"/>
+  <!-- strings -->
+  <g stroke="#F6E7C8" stroke-width="1.5" opacity=".5">
+    <path d="M250 0 V140"/><path d="M560 0 V260"/><path d="M130 0 V400"/><path d="M680 0 V470"/>
+  </g>
+  <!-- lantern records -->
+  <use href="#rec" x="100" y="120" width="300" height="300" color="#E2412E"/>
+  <use href="#rec" x="420" y="240" width="280" height="280" color="#F2A93B"/>
+  <use href="#rec" x="40" y="390" width="190" height="190" color="#1FA59A"/>
+  <use href="#rec" x="590" y="460" width="180" height="180" color="#C2307A"/>
+  <!-- lantern caps -->
+  <g fill="#F6E7C8"><rect x="232" y="112" width="36" height="12" rx="2"/><rect x="542" y="232" width="36" height="12" rx="2"/><rect x="117" y="382" width="26" height="10" rx="2"/><rect x="667" y="452" width="26" height="10" rx="2"/></g>
+  <g stroke="#F6E7C8" stroke-width="2"><path d="M250 420 v30"/><path d="M560 520 v30"/><path d="M135 580 v24"/><path d="M680 640 v24"/></g>
+
+  <!-- title -->
+  <text x="48" y="740" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="128" fill="#F6E7C8" stroke="#F6E7C8" stroke-width="4" letter-spacing="-3">Hội An</text>
+  <text x="54" y="812" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="72" fill="#F2A93B">Jazz Week</text>
+  <text x="752" y="812" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="30" fill="#F6E7C8">12 – 15.03</text>
+
+  <!-- river as music staff -->
+  <g stroke="#F6E7C8" stroke-width="2" fill="none" opacity=".75">
+    <path d="M0 880 C160 866 320 894 480 878 C620 864 720 884 800 874"/>
+    <path d="M0 896 C160 882 320 910 480 894 C620 880 720 900 800 890"/>
+    <path d="M0 912 C160 898 320 926 480 910 C620 896 720 916 800 906"/>
+    <path d="M0 928 C160 914 320 942 480 926 C620 912 720 932 800 922"/>
+    <path d="M0 944 C160 930 320 958 480 942 C620 928 720 948 800 938"/>
+  </g>
+  <g>
+    <ellipse cx="140" cy="904" rx="12" ry="9" fill="#E2412E"/><path d="M152 904 V860" stroke="#E2412E" stroke-width="3"/>
+    <ellipse cx="300" cy="920" rx="12" ry="9" fill="#F2A93B"/><path d="M312 920 V876" stroke="#F2A93B" stroke-width="3"/>
+    <ellipse cx="470" cy="886" rx="12" ry="9" fill="#1FA59A"/><path d="M482 886 V842" stroke="#1FA59A" stroke-width="3"/>
+    <ellipse cx="640" cy="912" rx="12" ry="9" fill="#C2307A"/><path d="M652 912 V868" stroke="#C2307A" stroke-width="3"/>
+  </g>
+
+  <!-- lineup -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#F6E7C8">
+    <text x="48" y="1010"><tspan fill="#E2412E">●</tspan> Thứ Năm  Bộ tứ Sông Hoài</text>
+    <text x="48" y="1036"><tspan fill="#F2A93B">●</tspan> Thứ Sáu  Saxophone Phố Cổ</text>
+    <text x="420" y="1010"><tspan fill="#1FA59A">●</tspan> Thứ Bảy  Đêm Trịnh &amp; Swing</text>
+    <text x="420" y="1036"><tspan fill="#C2307A">●</tspan> Chủ Nhật  Big band Chùa Cầu</text>
+  </g>
+  <path d="M48 1068 H752" stroke="#F6E7C8" stroke-width="1" opacity=".3"/>
+  <text x="48" y="1098" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#A9AEDB">Bến sông Hoài, Hội An. Vào cửa tự do từ 19:30</text>
+  <text x="752" y="1098" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#A9AEDB">2026</text>
+  <rect width="800" height="1130" fill="#fff" filter="url(#grain)"/>
+</svg>

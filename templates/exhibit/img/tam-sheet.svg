@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#C9C3DA" stroke-width="1"/>
+    </pattern>
+    <symbol id="head" viewBox="340 270 280 340">
+      <ellipse cx="480" cy="455" rx="118" ry="135" fill="#1A1325"/>
+      <path d="M446 560 L514 560 L518 610 L442 610 Z" fill="#E4B08C"/>
+      <ellipse cx="398" cy="470" rx="14" ry="22" fill="#E4B08C"/>
+      <ellipse cx="562" cy="470" rx="14" ry="22" fill="#E4B08C"/>
+      <path d="M400 440 C398 352 562 352 560 440 C560 520 524 586 480 590 C436 586 400 520 400 440 Z" fill="#F1C7A5"/>
+      <path d="M404 430 C410 396 440 384 470 392 C450 410 440 428 436 446 C426 432 414 428 404 430 Z" fill="#1A1325"/>
+      <path d="M556 430 C550 396 520 384 490 392 C510 410 520 428 524 446 C534 432 546 428 556 430 Z" fill="#1A1325"/>
+      <path d="M372 446 C356 330 420 286 480 286 C540 286 604 330 588 446 C572 414 542 396 504 392 L480 438 L456 392 C418 396 388 414 372 446 Z" fill="#15101F"/>
+      <path d="M372 446 C388 414 418 396 456 392 L480 438 L504 392 C542 396 572 414 588 446" stroke="#22B8B0" stroke-width="5" fill="none" stroke-linejoin="round"/>
+      <ellipse cx="428" cy="520" rx="18" ry="9" fill="#FF8A8A" opacity=".45"/>
+      <ellipse cx="534" cy="520" rx="18" ry="9" fill="#FF8A8A" opacity=".45"/>
+    </symbol>
+  </defs>
+  <rect width="1200" height="800" fill="#ECE9F3"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".6"/>
+  <text x="60" y="80" font-family="Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="42" fill="#2A1E5C">Tấm, bảng biểu cảm</text>
+  <text x="62" y="112" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#5B5480">Khăn mỏ quạ giữ nguyên ở mọi góc, viền phản quang đổi theo cảm xúc</text>
+
+  <!-- three heads -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#2A1E5C" text-anchor="middle">
+    <g transform="translate(70 150)">
+      <circle cx="160" cy="190" r="170" fill="#fff" opacity=".7"/>
+      <use href="#head" x="30" y="30" width="260" height="316"/>
+      <g transform="translate(0 20)">
+      <!-- smile: eyes closed arcs -->
+      <path d="M106 205 Q124 192 142 205" stroke="#1A1325" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M178 205 Q196 192 214 205" stroke="#1A1325" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M142 268 Q160 286 178 268 Z" fill="#D9485A"/></g>
+      <text x="160" y="400">Vui</text>
+    </g>
+    <g transform="translate(440 150)">
+      <circle cx="160" cy="190" r="170" fill="#fff" opacity=".7"/>
+      <use href="#head" x="30" y="30" width="260" height="316"/>
+      <g transform="translate(0 20)">
+      <ellipse cx="124" cy="206" rx="13" ry="15" fill="#fff"/><ellipse cx="196" cy="206" rx="13" ry="15" fill="#fff"/>
+      <circle cx="124" cy="208" r="7" fill="#2A1E5C"/><circle cx="196" cy="208" r="7" fill="#2A1E5C"/>
+      <path d="M104 178 Q122 166 140 176 M180 176 Q198 166 216 178" stroke="#1A1325" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="160" cy="272" rx="10" ry="13" fill="#D9485A"/></g>
+      <text x="160" y="400">Ngạc nhiên</text>
+    </g>
+    <g transform="translate(810 150)">
+      <circle cx="160" cy="190" r="170" fill="#fff" opacity=".7"/>
+      <use href="#head" x="30" y="30" width="260" height="316"/>
+      <g transform="translate(0 20)">
+      <path d="M106 206 Q124 196 142 206 Q124 214 106 206 Z" fill="#fff"/><path d="M178 206 Q196 196 214 206 Q196 214 178 206 Z" fill="#fff"/>
+      <circle cx="126" cy="205" r="6" fill="#2A1E5C"/><circle cx="198" cy="205" r="6" fill="#2A1E5C"/>
+      <path d="M104 190 L142 196 M216 190 L178 196" stroke="#1A1325" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M144 272 L176 270" stroke="#D9485A" stroke-width="6" stroke-linecap="round"/></g>
+      <text x="160" y="400">Quyết tâm</text>
+    </g>
+  </g>
+
+  <!-- palette -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2A1E5C">
+    <rect x="60" y="610" width="140" height="80" rx="6" fill="#0F5866"/><text x="60" y="716">Áo tứ thân phản quang</text>
+    <rect x="230" y="610" width="140" height="80" rx="6" fill="#E2384D"/><text x="230" y="716">Yếm đỏ son</text>
+    <rect x="400" y="610" width="140" height="80" rx="6" fill="#4FF0E5"/><text x="400" y="716">Viền neon</text>
+    <rect x="570" y="610" width="140" height="80" rx="6" fill="#7FD957"/><text x="570" y="716">Thắt lưng cốm</text>
+    <rect x="740" y="610" width="140" height="80" rx="6" fill="#FFC23D"/><text x="740" y="716">Chim vàng anh</text>
+    <rect x="910" y="610" width="140" height="80" rx="6" fill="#15101F"/><text x="910" y="716">Khăn mỏ quạ</text>
+  </g>
+  <path d="M60 760 H1140" stroke="#2A1E5C" stroke-width="1" opacity=".3"/>
+  <text x="1140" y="784" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5B5480">Tấm 2049, tài liệu bàn giao cho đội vẽ truyện</text>
+</svg>

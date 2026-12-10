@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550">
+  <!-- Poster ba mặt của dự án Green School, minh hoạ hư cấu -->
+  <rect width="800" height="550" fill="#E6F2EA"/>
+  <path d="M0 0h800v40H0z" fill="#D6EADD"/>
+  <g fill="#CFE5D7"><circle cx="70" cy="90" r="34"/><circle cx="740" cy="70" r="26"/></g>
+  <rect y="440" width="800" height="110" fill="#E8CFA6"/>
+  <rect y="440" width="800" height="10" fill="#D6B98A"/>
+  <ellipse cx="400" cy="452" rx="330" ry="14" fill="#000" opacity=".08"/>
+  <!-- left panel -->
+  <polygon points="96,118 300,96 300,444 96,424" fill="#FFFFFF"/>
+  <polygon points="96,118 300,96 300,444 96,424" fill="none" stroke="#2F5B49" stroke-width="3"/>
+  <text x="128" y="148" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#2F5B49" transform="rotate(-6 128 148)">Survey</text>
+  <g transform="translate(0 -6)">
+    <line x1="126" y1="330" x2="276" y2="318" stroke="#24372F" stroke-width="2"/>
+    <rect x="136" y="250" width="22" height="78" fill="#7FC29B"/>
+    <rect x="168" y="222" width="22" height="104" fill="#D9473A"/>
+    <rect x="200" y="268" width="22" height="56" fill="#F2C230"/>
+    <rect x="232" y="290" width="22" height="32" fill="#6FA3D8"/>
+  </g>
+  <circle cx="160" cy="378" r="26" fill="#7FC29B"/>
+  <path d="M160 378V352a26 26 0 0 1 24 36z" fill="#F2C230"/>
+  <path d="M200 372h76M200 386h60M200 400h70" stroke="#B8C6BF" stroke-width="5" stroke-linecap="round"/>
+  <!-- center panel -->
+  <rect x="300" y="96" width="200" height="348" fill="#FFFDF2"/>
+  <rect x="300" y="96" width="200" height="348" fill="none" stroke="#2F5B49" stroke-width="3"/>
+  <rect x="316" y="112" width="168" height="54" rx="8" fill="#2F5B49"/>
+  <text x="400" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#F9D867">GREEN</text>
+  <text x="400" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">SCHOOL</text>
+  <circle cx="400" cy="262" r="66" fill="#9FCDF2"/>
+  <path d="M352 232c16-10 30 2 42-6s20 8 30 2c12-6 18 10 26 12-4 18-22 14-30 24s-24 4-34 14-26 0-34-10c-8-12 0-26 0-36z" fill="#7FC29B"/>
+  <path d="M374 316c10-6 22 0 30-6 8-4 18 2 22 8-14 10-38 10-52-2z" fill="#7FC29B"/>
+  <path d="M434 188c26-16 50-6 54 18-24 10-46 2-54-18z" fill="#4E9E6D"/>
+  <path d="M434 188c18 2 34 8 48 16" stroke="#2F5B49" stroke-width="2" fill="none"/>
+  <path d="M364 196c-22-18-46-12-54 10 22 12 44 8 54-10z" fill="#7FC29B"/>
+  <path d="M326 356h148M326 374h120M326 392h136M326 410h96" stroke="#C9D3CC" stroke-width="6" stroke-linecap="round"/>
+  <!-- right panel -->
+  <polygon points="500,96 704,118 704,424 500,444" fill="#FFFFFF"/>
+  <polygon points="500,96 704,118 704,424 500,444" fill="none" stroke="#2F5B49" stroke-width="3"/>
+  <g transform="rotate(-5 570 200)">
+    <rect x="522" y="140" width="96" height="112" fill="#fff" stroke="#DADFDA" stroke-width="2"/>
+    <rect x="530" y="148" width="80" height="74" fill="#DDEFE4"/>
+    <rect x="566" y="184" width="8" height="30" fill="#8A5A32"/>
+    <circle cx="570" cy="176" r="22" fill="#4E9E6D"/>
+  </g>
+  <g transform="rotate(6 650 240)">
+    <rect x="606" y="182" width="88" height="104" fill="#fff" stroke="#DADFDA" stroke-width="2"/>
+    <rect x="613" y="189" width="74" height="68" fill="#FFF1B8"/>
+    <path d="M642 202h16v8l6 8v34h-28v-34l6-8z" fill="#9FCDF2" stroke="#24372F" stroke-width="2"/>
+    <path d="M630 200l40 52M670 200l-40 52" stroke="#D9473A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="530" y="310" width="70" height="66" fill="#FFE27A" transform="rotate(-4 565 343)"/>
+  <path d="M540 330h48M540 344h40M540 358h44" stroke="#C99A12" stroke-width="4" stroke-linecap="round" transform="rotate(-4 565 343)"/>
+  <rect x="616" y="318" width="70" height="66" fill="#FFC9D3" transform="rotate(5 651 351)"/>
+  <path d="M628 340h46M628 354h36M628 368h42" stroke="#D9849A" stroke-width="4" stroke-linecap="round" transform="rotate(5 651 351)"/>
+  <!-- table items -->
+  <g transform="translate(40 0)">
+    <path d="M20 470h70l-8 60H28z" fill="#D9473A"/>
+    <rect x="16" y="462" width="78" height="12" rx="4" fill="#B93A2F"/>
+    <path d="M55 420c-30-6-34-36-14-44 4 20 14 30 14 44zM55 420c26-10 30-38 8-46-2 22-10 30-8 46z" fill="#4E9E6D"/>
+    <path d="M55 462v-46" stroke="#2F5B49" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-12 690 490)">
+    <rect x="640" y="484" width="110" height="12" rx="6" fill="#2F5B49"/>
+    <rect x="740" y="484" width="18" height="12" rx="3" fill="#24372F"/>
+  </g>
+  <rect x="610" y="500" width="96" height="11" rx="5" fill="#F2C230" transform="rotate(8 658 505)"/>
+</svg>

@@ -1,0 +1,35 @@
+{
+  "name": "sky",
+  "title": "Bầu trời mộng mơ",
+  "persona": "Sinh viên, Marketing, Truyền thông",
+  "tags": [
+    "marketing",
+    "student"
+  ],
+  "description": "Ảnh bầu trời thật làm nền hero, chân dung in như tấm ảnh dán băng keo kèm chú thích viết tay, polaroid phố Hà Nội, thẻ staff pass đung đưa, album có vé sự kiện và thẻ dự án có vòng điểm.",
+  "palette": [
+    "#d4e9fb",
+    "#9fd1ff",
+    "#2a74c8",
+    "#123662"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "Quicksand",
+    "Dancing Script"
+  ],
+  "features": [
+    "Ảnh thật, bối cảnh Hà Nội",
+    "Bento kinh nghiệm",
+    "Staff pass đung đưa",
+    "Song ngữ VI/EN"
+  ],
+  "persona_long": "",
+  "features_long": [
+    "Hero ảnh trời thật, chân dung in dán băng keo",
+    "Polaroid và album ảnh phố Hà Nội, Sài Gòn",
+    "Bento kinh nghiệm với ảnh sản phẩm thật",
+    "Staff pass, vé sự kiện & poster xoè",
+    "Vòng điểm, khung trình duyệt & song ngữ VI/EN"
+  ]
+}

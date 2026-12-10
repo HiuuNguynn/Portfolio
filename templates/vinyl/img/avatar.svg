@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0" stop-color="#3B1B29"/>
+      <stop offset="1" stop-color="#1A0F14"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB0C2"/>
+      <stop offset=".55" stop-color="#FF7A9C"/>
+      <stop offset="1" stop-color="#C9476C"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2C9B3"/>
+      <stop offset="1" stop-color="#E0A88F"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E1620"/>
+      <stop offset="1" stop-color="#160A10"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6E4757"/>
+      <stop offset="1" stop-color="#4A2E3A"/>
+    </linearGradient>
+    <clipPath id="sunClip"><circle cx="300" cy="268" r="206"/></clipPath>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <!-- grooves behind -->
+  <g fill="none" stroke="#F5EBDD" stroke-opacity=".05">
+    <circle cx="300" cy="268" r="236"/><circle cx="300" cy="268" r="252"/><circle cx="300" cy="268" r="268"/><circle cx="300" cy="268" r="290"/>
+  </g>
+  <!-- rose sun with retro cuts -->
+  <circle cx="300" cy="268" r="206" fill="url(#sun)"/>
+  <g clip-path="url(#sunClip)" fill="#2A1520">
+    <rect x="0" y="352" width="600" height="5"/>
+    <rect x="0" y="378" width="600" height="8"/>
+    <rect x="0" y="406" width="600" height="12"/>
+    <rect x="0" y="438" width="600" height="18"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#F5EBDD">
+    <path d="M96 116 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" opacity=".85"/>
+    <path d="M508 170 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity=".7"/>
+    <circle cx="140" cy="210" r="2" opacity=".6"/><circle cx="480" cy="96" r="2.2" opacity=".6"/><circle cx="530" cy="300" r="1.6" opacity=".5"/>
+  </g>
+
+  <!-- hair back -->
+  <path d="M300 112 C206 110 172 186 178 270 C184 340 160 398 176 452 C186 486 214 500 246 498 L262 360 L340 360 L356 498 C390 502 418 486 426 452 C440 396 416 340 422 270 C428 186 394 112 300 112 Z" fill="url(#hair)"/>
+  <path d="M196 300 C190 360 178 410 196 462" fill="none" stroke="#6E3A4E" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M406 300 C412 360 424 410 406 462" fill="none" stroke="#6E3A4E" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+
+  <!-- torso -->
+  <g transform="translate(0 -14)">
+  <path d="M96 600 C104 512 160 466 238 452 L300 470 L362 452 C440 466 496 512 504 600 Z" fill="url(#coat)"/>
+  <!-- cream top -->
+  <path d="M238 452 L300 470 L362 452 L344 520 L300 548 L256 520 Z" fill="#F5EBDD"/>
+  <path d="M256 520 L300 548 L344 520" fill="none" stroke="#D9C9B4" stroke-width="3"/>
+  <!-- lapels -->
+  <path d="M238 452 L256 520 L230 600 L196 600 C200 540 214 486 238 452 Z" fill="#5B3A47"/>
+  <path d="M362 452 L344 520 L370 600 L404 600 C400 540 386 486 362 452 Z" fill="#5B3A47"/>
+  <path d="M238 452 L256 520 L230 600" fill="none" stroke="#7E5868" stroke-width="2"/>
+  <path d="M362 452 L344 520 L370 600" fill="none" stroke="#7E5868" stroke-width="2"/>
+
+  <!-- headphones around neck -->
+  <path d="M226 404 C232 356 368 356 374 404" fill="none" stroke="#2A1520" stroke-width="13" stroke-linecap="round"/>
+  <path d="M226 404 C232 356 368 356 374 404" fill="none" stroke="#F5EBDD" stroke-width="7" stroke-linecap="round"/>
+  <g id="cups">
+    <rect x="200" y="392" width="46" height="58" rx="20" fill="#F5EBDD" transform="rotate(-14 223 421)"/>
+    <rect x="208" y="400" width="30" height="42" rx="13" fill="#FF7A9C" transform="rotate(-14 223 421)"/>
+    <rect x="354" y="392" width="46" height="58" rx="20" fill="#F5EBDD" transform="rotate(14 377 421)"/>
+    <rect x="362" y="400" width="30" height="42" rx="13" fill="#FF7A9C" transform="rotate(14 377 421)"/>
+  </g>
+
+  </g>
+  <!-- neck -->
+  <path d="M270 330 L330 330 L336 440 C322 468 278 468 264 440 Z" fill="#E0A88F"/>
+  <path d="M270 362 C288 384 312 384 330 362 L330 340 L270 340 Z" fill="#C98C76" opacity=".7"/>
+
+  <!-- face -->
+  <path d="M226 226 C226 150 374 150 374 226 C374 292 342 344 300 346 C258 344 226 292 226 226 Z" fill="url(#skin)"/>
+  <!-- ears -->
+  <ellipse cx="228" cy="252" rx="10" ry="18" fill="#E0A88F"/>
+  <ellipse cx="372" cy="252" rx="10" ry="18" fill="#E0A88F"/>
+  <circle cx="374" cy="282" r="9" fill="none" stroke="#F5EBDD" stroke-width="2.6"/>
+  <circle cx="226" cy="282" r="9" fill="none" stroke="#F5EBDD" stroke-width="2.6"/>
+
+  <!-- blush -->
+  <ellipse cx="262" cy="282" rx="17" ry="9" fill="#FF7A9C" opacity=".28"/>
+  <ellipse cx="338" cy="282" rx="17" ry="9" fill="#FF7A9C" opacity=".28"/>
+  <!-- brows -->
+  <path d="M250 228 Q268 218 286 225" fill="none" stroke="#2E1620" stroke-width="4" stroke-linecap="round"/>
+  <path d="M314 225 Q332 218 350 228" fill="none" stroke="#2E1620" stroke-width="4" stroke-linecap="round"/>
+  <!-- closed eyes -->
+  <path d="M254 252 Q269 263 285 252" fill="none" stroke="#3A1E28" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M315 252 Q331 263 346 252" fill="none" stroke="#3A1E28" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M256 255 l-5 4 M262 259 l-3 5 M338 259 l3 5 M344 255 l5 4" stroke="#3A1E28" stroke-width="2" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M302 258 Q296 284 304 290 Q298 294 292 291" fill="none" stroke="#C98C76" stroke-width="3" stroke-linecap="round"/>
+  <!-- lips, softly parted (singing) -->
+  <path d="M280 310 Q291 302 300 307 Q309 302 320 310 Q310 326 300 326 Q290 326 280 310 Z" fill="#C2506A"/>
+  <path d="M284 311 Q300 316 316 311" fill="none" stroke="#7E2C43" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="298" cy="318" rx="6" ry="2" fill="#F5A3B5" opacity=".6"/>
+
+  <!-- fringe, side part -->
+  <path d="M222 250 C214 166 264 120 318 122 C372 126 392 178 380 246 C370 204 348 180 318 172 C300 196 262 214 236 226 C228 232 224 240 222 250 Z" fill="url(#hair)"/>
+  <path d="M318 172 C330 150 344 140 366 138" fill="none" stroke="#6E3A4E" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M300 136 C276 150 254 176 240 214" fill="none" stroke="#6E3A4E" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <!-- hair clip -->
+  <rect x="340" y="164" width="30" height="8" rx="4" fill="#FF7A9C" transform="rotate(-24 355 168)"/>
+
+  <!-- rim light -->
+  <path d="M374 226 C374 292 342 344 300 346" fill="none" stroke="#FFB0C2" stroke-width="3" opacity=".55"/>
+</svg>

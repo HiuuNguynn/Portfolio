@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel creator · Trưởng đoàn</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#EFE6D2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23EFE6D2'/%3E%3Ccircle cx='20' cy='12' r='5' fill='%23E9785B'/%3E%3Cpath d='M3 26l8-11 6 7 4-4 8 8z' fill='%233F5B3A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:ital,opsz,wght@1,9..144,400..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#EFE6D2;
+  --sand-2:#E6DAC0;
+  --paper:#F8F2E4;
+  --ink:#1E2A22;
+  --ink-2:#38443B;      /* body text on sand (8.1:1) */
+  --muted:#566057;      /* meta text on sand (5.2:1) */
+  --moss:#3F5B3A;
+  --moss-2:#567450;
+  --coral:#E9785B;      /* shapes, large type, buttons with ink text */
+  --coral-ink:#A3452D;  /* small coral text on sand (5.1:1) */
+  --sky:#A8D0E6;
+  --sea:#D7E8EE;
+  --on-dark:#EFE6D2;
+  --on-dark-2:#D9D1BD;  /* secondary text on ink / dark photo overlay */
+  --shade:22,30,24;     /* rgb of photo overlays */
+  --line:rgba(30,42,34,.14);
+  --line-2:rgba(30,42,34,.28);
+  --sans:"Bricolage Grotesque","Be Vietnam Pro",system-ui,sans-serif;
+  --serif:"Fraunces",Georgia,"Noto Serif",serif;
+  --ease:cubic-bezier(.2,.75,.15,1);
+  --wrap:1280px;
+  --gut:clamp(20px,4vw,56px);
+  --top:72px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 16px)}
+body{margin:0;background:var(--sand);color:var(--ink-2);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variation-settings:"opsz" 16}
+button,input,textarea,select,code,pre,kbd{font-family:var(--sans);font-size:inherit;color:inherit}
+button{cursor:pointer}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--sans);color:var(--ink);font-weight:700;letter-spacing:-.025em;line-height:1.05}
+p,figure{margin:0}
+ul,ol,dl,dd{margin:0;padding:0;list-style:none}
+em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:-.01em}
+:focus-visible{outline:2.5px solid var(--coral-ink);outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
+.hero-foot :focus-visible,.contact :focus-visible{outline-color:var(--coral)}
+.hero.flat .hero-foot :focus-visible{outline-color:var(--coral-ink)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:16px;top:-60px;z-index:300;background:var(--ink);color:var(--sand);padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+.wrap{width:100%;max-width:calc(var(--wrap) + var(--gut)*2);margin-inline:auto;padding-inline:var(--gut)}
+.label{display:flex;align-items:baseline;gap:14px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-ink);padding-bottom:12px;border-bottom:1px solid var(--line-2);max-width:420px}
+.label span{font-variant-numeric:tabular-nums;color:var(--muted)}
+.h2{font-size:clamp(34px,4.6vw,64px);font-variation-settings:"opsz" 96;max-width:16ch;margin-top:22px}
+.h2 em{color:var(--moss)}
+section{position:relative}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;border:1.5px solid var(--ink);background:none;color:var(--ink);transition:background-color .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn:active{transform:scale(.98)}
+.btn-ink{background:var(--ink);color:var(--sand)}
+.btn-ink:hover{background:var(--moss);border-color:var(--moss)}
+.btn-line:hover{background:var(--ink);color:var(--sand)}
+.btn-coral{background:var(--coral);border-color:var(--coral);color:var(--ink)}
+.btn-coral:hover{background:#F08E73;border-color:#F08E73}
+.btn-light{border-color:rgba(239,230,210,.7);color:var(--on-dark)}
+.btn-light:hover{background:var(--on-dark);border-color:var(--on-dark);color:var(--ink)}
+
+/* ---------- header ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:100;transition:background-color .3s,box-shadow .3s}
+.top.solid{background:rgba(239,230,210,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.top-in{display:flex;align-items:center;gap:20px;min-height:var(--top)}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:19px;letter-spacing:-.02em;min-height:44px;white-space:nowrap}
+.logo svg{width:32px;height:32px;flex:none}
+.logo span{transition:opacity .3s}
+.top:not(.solid) .logo span.cov{opacity:0}
+.nav{display:flex;gap:2px}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 13px;text-decoration:none;font-size:15.5px;font-weight:500;color:var(--ink);border-radius:999px;transition:background-color .2s}
+.nav a:hover{background:rgba(30,42,34,.08)}
+.nav a[aria-current="true"]{background:rgba(30,42,34,.1)}
+.top .btn{min-height:44px;padding:10px 18px;font-size:15px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line-2);background:rgba(248,242,228,.7);align-items:center;justify-content:center}
+.menu-btn svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.drawer{position:fixed;inset:0;z-index:90;background:var(--sand);padding:calc(var(--top) + 24px) var(--gut) 32px;display:flex;flex-direction:column;gap:6px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.on{opacity:1;visibility:visible}
+.drawer a{font-size:30px;font-weight:700;letter-spacing:-.02em;color:var(--ink);text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.drawer .btn{margin-top:20px;font-size:17px;padding:14px}
+
+/* ---------- hero: editorial cover ---------- */
+.hero{position:relative;isolation:isolate;min-height:max(640px,100svh);display:flex;flex-direction:column;overflow:hidden;background:var(--sand)}
+.cover{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#DCD5CF 0%,#C8CCC6 30%,#87A077 56%,#3E5A33 100%)}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:50% 34%;filter:saturate(.9) contrast(1.03);transform:scale(1.035);transition:transform 2.4s var(--ease)}
+.cover.ok img{transform:none}
+.cover::before,.cover::after{content:"";position:absolute;inset:0;pointer-events:none}
+.cover::before{background:linear-gradient(180deg,rgba(239,230,210,.62) 0%,rgba(239,230,210,.26) 20%,rgba(239,230,210,0) 38%)}
+.cover::after{background:linear-gradient(0deg,rgba(var(--shade),.9) 0%,rgba(var(--shade),.72) 26%,rgba(var(--shade),.3) 46%,rgba(var(--shade),0) 62%)}
+.hero-in{flex:1;display:flex;flex-direction:column;padding-top:calc(var(--top) + clamp(10px,2.4vh,32px));padding-bottom:clamp(28px,5vh,56px)}
+.rh{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;padding-bottom:12px;border-bottom:1px solid rgba(30,42,34,.4);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.rh span:empty{display:none}
+.hero h1{margin:clamp(6px,1.4vh,18px) 0 0 -.05em;font-size:clamp(60px,14.6vw,236px);font-weight:760;line-height:.9;letter-spacing:-.055em;text-wrap:balance;font-variation-settings:"opsz" 96;color:var(--ink)}
+.hero-foot{margin-top:auto;padding-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:end;gap:28px 56px;color:var(--on-dark)}
+.tagline{font-size:clamp(30px,3.3vw,50px);font-weight:600;line-height:1.08;letter-spacing:-.03em;color:var(--on-dark);max-width:16ch;text-wrap:balance;font-variation-settings:"opsz" 72}
+.tagline em{position:relative;white-space:nowrap;font-weight:500;color:#fff}
+.tagline em::after{content:"";position:absolute;left:-2%;right:-3%;bottom:-.1em;height:.22em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 13C40 6 90 4 196 9' fill='none' stroke='%23E9785B' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.intro{margin-top:16px;font-size:clamp(17px,1.3vw,19px);line-height:1.5;color:var(--on-dark-2);max-width:42ch;text-wrap:pretty}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.cap{display:flex;flex-direction:column;gap:14px;text-align:right;font-size:14px;line-height:1.45;color:var(--on-dark-2);max-width:300px;justify-self:end}
+.cap p{padding-top:10px;border-top:1px solid rgba(239,230,210,.32)}
+.cap small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-2);opacity:.9}
+.cap b{color:var(--on-dark);font-weight:600}
+.vcap{display:none;position:absolute;right:max(4px,calc(var(--gut) - 22px));top:calc(var(--top) + 22px);writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
+/* no cover photo: a paper cover, all ink */
+.hero.flat{min-height:0;background:var(--sand)}
+.hero.flat .hero-foot{padding-top:clamp(56px,9vh,96px)}
+.hero.flat .cover{display:none}
+.hero.flat .hero-foot,.hero.flat .tagline,.hero.flat .cap b{color:var(--ink)}
+.hero.flat .tagline em{color:var(--moss)}
+.hero.flat .intro,.hero.flat .cap,.hero.flat .cap small{color:var(--ink-2)}
+.hero.flat .cap p{border-color:var(--line-2)}
+.hero.flat .btn-light{border-color:var(--ink);color:var(--ink)}
+.hero.flat .btn-light:hover{background:var(--ink);color:var(--sand)}
+
+/* ---------- trips (signature) ---------- */
+.trips{padding:clamp(72px,9vw,128px) 0 clamp(40px,6vw,80px)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
+.hint{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted)}
+.hint svg{width:34px;height:34px;flex:none}
+.tr-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:start}
+.tr-grid.nomap{grid-template-columns:1fr}
+.tr-grid.nomap .pcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:40px;padding:0}
+.map-wrap{position:sticky;top:calc(var(--top) + 20px);height:calc(100vh - var(--top) - 44px);max-height:800px;min-height:480px}
+.map-card{height:100%;display:flex;flex-direction:column;border-radius:6px;background:var(--sea);border:1px solid var(--line-2);overflow:hidden}
+.map-svg{flex:1;min-height:0;position:relative}
+.map-svg svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.m-vn{fill:var(--paper);stroke:var(--moss);stroke-width:1.1;stroke-linejoin:round}
+.m-nb{fill:#E7DFCB;stroke:rgba(63,91,58,.3);stroke-width:.8}
+.m-isl{fill:var(--paper);stroke:var(--moss);stroke-width:.8}
+.m-topo path{fill:none;stroke:var(--moss);stroke-width:.7;opacity:.28}
+.m-arch{fill:var(--moss);opacity:.75}
+.m-txt{font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.16em;fill:#6E7C70}
+.m-sea{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.4em;fill:#4E86A6}
+.m-isl-t{font-family:var(--sans);font-size:9.5px;font-weight:600;fill:#41718D}
+.r-plan{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-dasharray:1.5 5;stroke-linecap:round;opacity:.45}
+.r-done{fill:none;stroke:var(--coral);stroke-width:3.2;stroke-dasharray:7 6;stroke-linecap:round}
+.pin{cursor:pointer}
+.pin .o{fill:var(--paper);stroke:var(--moss);stroke-width:2;transition:fill .3s,stroke .3s}
+.pin .c{fill:var(--moss);transition:fill .3s}
+.pin.done .o{fill:var(--coral);stroke:var(--ink)}
+.pin.done .c{fill:var(--paper)}
+.pin .pl rect{fill:var(--paper);stroke:var(--line-2);stroke-width:.6}
+.pin .pl text{font-family:var(--sans);font-size:11px;font-weight:600;fill:var(--ink)}
+.pin.on .pl rect{fill:var(--ink);stroke:var(--ink)}
+.pin.on .pl text{fill:var(--sand)}
+.pin .ring{fill:none;stroke:var(--coral);stroke-width:2;opacity:0}
+.pin.on .ring{animation:ping 1.8s var(--ease) infinite}
+@keyframes ping{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
+.pin .ring{transform-box:fill-box;transform-origin:center}
+.trav .h{fill:var(--coral);opacity:.25}
+.trav .d{fill:var(--coral);stroke:var(--paper);stroke-width:2.5}
+.map-info{display:flex;align-items:center;gap:16px;padding:16px 20px;border-top:1px solid var(--line-2);background:var(--paper)}
+.mi-n{flex:none;font-weight:700;font-size:15px;letter-spacing:-.01em;color:var(--ink);font-variant-numeric:tabular-nums;padding-right:16px;border-right:1px solid var(--line-2)}
+.mi-t{min-width:0}
+.mi-t small{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mi-t b{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:26px;line-height:1.15;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mi-k{margin-left:auto;text-align:right;font-size:13px;color:var(--muted);line-height:1.3}
+.mi-k b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+
+.pcs{display:flex;flex-direction:column;gap:clamp(64px,14vh,150px);padding:4vh 0 18vh}
+.pc{--rot:-1deg;position:relative;background:var(--paper);border-radius:3px;padding:12px;border:1px solid var(--line);box-shadow:0 1px 0 rgba(30,42,34,.05),0 26px 44px -32px rgba(30,42,34,.55);transform:rotate(var(--rot));transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.pc:nth-child(even){--rot:.8deg}
+.pc.on,.pc:hover{transform:rotate(0) translateY(-4px);box-shadow:0 1px 0 rgba(30,42,34,.05),0 36px 54px -30px rgba(30,42,34,.6)}
+.pc-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--sand-2)}
+.pc-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) sepia(.06) contrast(1.03)}
+.pc-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px 24px;background:var(--sand-2);border:1px solid var(--line)}
+.pc-ph b{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(34px,4vw,56px);line-height:1;color:var(--moss);letter-spacing:-.02em}
+.pc-ph small{margin-top:8px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.stamp{position:absolute;top:12px;right:12px;width:64px;height:80px;padding:7px;background:var(--paper);-webkit-mask:radial-gradient(circle,transparent 2.4px,#000 2.9px) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;mask:radial-gradient(circle,transparent 2.4px,#000 2.9px) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;filter:drop-shadow(0 2px 3px rgba(30,42,34,.25))}
+.stamp i{display:block;height:48px;border-radius:1px;background:var(--moss) center/cover no-repeat}
+.stamp b{display:block;margin-top:2px;text-align:center;font-size:12px;line-height:1.2;font-weight:700;color:var(--coral-ink);letter-spacing:.06em}
+.pm{position:absolute;top:60px;right:58px;width:118px;color:var(--paper);opacity:.85;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.pm text{font-family:var(--sans);font-weight:700;fill:currentColor}
+.pc-img .pc-ph ~ .pm{color:var(--ink);opacity:.55;filter:none}
+.pc-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;padding:22px 10px 10px}
+.pc-msg{padding-right:24px}
+.pc-body.solo{grid-template-columns:1fr}
+.pc-body.solo .pc-msg{padding-right:0}
+.pc-place{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--coral-ink)}
+.pc h3{margin-top:4px;font-size:clamp(24px,2.2vw,30px);letter-spacing:-.025em;font-variation-settings:"opsz" 48}
+.pc-sum{margin-top:10px;font-size:16px;line-height:1.55;color:var(--ink-2)}
+.tags{margin-top:14px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pc-addr{padding-left:24px;border-left:1.5px dashed var(--line-2);display:flex;flex-direction:column}
+.pc-addr dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line-2);font-size:14.5px}
+.pc-addr dt{color:var(--muted)}
+.pc-addr dd{color:var(--ink);font-weight:600;text-align:right}
+.res{margin-top:16px}
+.res b{display:block;font-size:clamp(30px,3vw,40px);font-weight:700;letter-spacing:-.035em;line-height:1;color:var(--moss);font-variation-settings:"opsz" 96}
+.res span{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.35}
+.pc-link{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:16px;min-height:44px;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink)}
+.pc-link span{border-bottom:1.5px solid var(--coral)}
+.pc-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
+.pc-link:hover svg{transform:translateX(3px)}
+.pc-link::after{content:"";position:absolute;inset:0}
+
+/* ---------- services ---------- */
+.svc{padding:clamp(64px,8vw,120px) 0}
+.svc-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.svc-list li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:8px 24px;align-items:start;padding:26px 0;border-top:1px solid var(--line-2)}
+.svc-list li:last-child{border-bottom:1px solid var(--line-2)}
+.svc-ic{width:56px;height:56px;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:50%;transition:background-color .3s}
+.svc-ic svg{width:26px;height:26px;fill:none;stroke:var(--moss);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc-list li:hover .svc-ic{background:var(--paper)}
+.svc-list h3{font-size:clamp(22px,2vw,27px);letter-spacing:-.02em;padding-top:4px}
+.svc-list p{margin-top:6px;color:var(--ink-2);font-size:16px;max-width:42ch}
+.svc-meta{padding-top:9px;font-size:14.5px;font-weight:600;color:var(--moss);white-space:nowrap}
+
+/* ---------- about ---------- */
+.about{padding:clamp(64px,8vw,120px) 0;background:var(--sand-2)}
+.ab-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,96px);align-items:start}
+.print{max-width:460px;background:var(--paper);padding:12px 12px 0;border:1px solid var(--line);box-shadow:0 24px 40px -30px rgba(30,42,34,.55)}
+.print-img{aspect-ratio:4/5;overflow:hidden;background:var(--sand)}
+.print-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:saturate(.92) sepia(.05) contrast(1.02)}
+.print-ini{display:grid;place-items:center;width:100%;height:100%;font-family:var(--serif);font-style:italic;font-size:clamp(96px,14vw,180px);color:var(--moss);background:var(--sand-2)}
+.print figcaption{display:flex;justify-content:space-between;gap:16px;padding:12px 2px 14px;font-size:13px;line-height:1.4;color:var(--muted)}
+.print figcaption b{font-weight:600;color:var(--ink-2);white-space:nowrap}
+.print figcaption span{text-align:right}
+.bio{margin-top:22px;display:flex;flex-direction:column;gap:12px;font-size:clamp(17px,1.35vw,19px);line-height:1.6;max-width:50ch}
+.bio p:first-child{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;margin-top:32px;padding-top:18px;border-top:1px solid var(--line-2);max-width:620px}
+.facts.n1{grid-template-columns:1fr}
+.facts p{font-size:16px;line-height:1.5;color:var(--ink-2)}
+.facts b{font-size:1.25em;font-weight:700;color:var(--moss);letter-spacing:-.02em}
+.partners{margin-top:22px;font-size:15.5px;line-height:1.55;color:var(--ink-2);max-width:60ch}
+.partners small,.skills h3{display:block;margin-bottom:4px;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.skills{margin-top:22px}
+.skills p{font-size:15.5px;line-height:1.55;color:var(--ink-2);max-width:60ch}
+.ab-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ab-act:empty{display:none}
+
+/* ---------- path (experience) ---------- */
+.path{padding:clamp(64px,8vw,120px) 0}
+.path-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.trail{position:relative}
+.trail::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;border-left:2px dashed var(--line-2)}
+.trail li{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 24px;padding:0 0 30px 40px}
+.trail li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--sand);border:2.5px solid var(--moss)}
+.trail li:first-child::before{background:var(--coral);border-color:var(--ink)}
+.trail .per{font-size:14.5px;font-weight:600;color:var(--muted);padding-top:3px}
+.trail h3{font-size:21px;letter-spacing:-.02em}
+.trail h3 span{font-weight:500;color:var(--muted)}
+.trail p{margin-top:6px;font-size:16px;color:var(--ink-2)}
+.awards{margin-top:36px;max-width:420px}
+.awards h3{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:10px}
+.awards li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line-2)}
+.awards li > span{font-weight:700;color:var(--coral-ink);font-variant-numeric:tabular-nums;padding-top:1px}
+.awards b{display:block;color:var(--ink);font-size:16px;line-height:1.35}
+.awards small{display:block;margin-top:2px;font-size:14px;color:var(--muted)}
+
+/* ---------- voices ---------- */
+.voices{padding:0 0 clamp(72px,9vw,128px)}
+.v-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 clamp(32px,5vw,72px);margin-top:clamp(32px,4vw,56px)}
+.q{margin:0;padding:24px 0 28px;border-top:1px solid var(--line-2);display:flex;flex-direction:column}
+.q blockquote{margin:0;font-size:18px;line-height:1.55;color:var(--ink)}
+.q figcaption{margin-top:16px;font-size:14.5px;color:var(--muted);line-height:1.4}
+.q figcaption b{color:var(--ink);font-weight:600}
+.q.big{grid-row:span 2;padding-top:28px;border-top:2px solid var(--ink)}
+.q.big blockquote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(26px,2.7vw,38px);line-height:1.28;letter-spacing:-.015em}
+.q.big blockquote::before{content:"“";color:var(--coral-ink)}
+.q.big blockquote::after{content:"”";color:var(--coral-ink)}
+.v-grid.n1{grid-template-columns:minmax(0,1fr)}
+.v-grid.n1 .q.big{max-width:30ch}
+.v-grid.n2 .q.big{grid-row:auto}
+
+/* ---------- contact ---------- */
+.contact{background:var(--ink);color:var(--on-dark);overflow:hidden;isolation:isolate;padding:clamp(80px,10vw,150px) 0 0}
+.c-cover{position:absolute;inset:0;z-index:-1}
+.c-cover img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;filter:contrast(1.05)}
+.c-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--shade),.94) 0%,rgba(var(--shade),.8) 36%,rgba(var(--shade),.3) 70%,rgba(var(--shade),.12) 100%),linear-gradient(0deg,rgba(var(--shade),.85) 0%,rgba(var(--shade),0) 34%)}
+.c-in{position:relative}
+.contact .label{color:var(--coral);border-color:rgba(239,230,210,.3)}
+.contact h2{margin-top:22px;font-size:clamp(40px,6.4vw,96px);color:var(--on-dark);max-width:12ch;line-height:.98;letter-spacing:-.04em;font-variation-settings:"opsz" 96}
+.contact h2 em{color:var(--coral)}
+.avail{margin-top:20px;font-size:17px;color:var(--on-dark-2);max-width:44ch}
+.c-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.copy-ok{font-size:14px;color:var(--coral);min-height:20px;margin-top:10px}
+.socials{display:flex;flex-wrap:wrap;gap:10px 36px;margin-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,72px)}
+.socials a{display:flex;flex-direction:column;justify-content:center;min-height:44px;text-decoration:none;color:var(--on-dark)}
+.socials small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#BDB6A2;font-weight:600}
+.socials span{font-size:17px;font-weight:600;border-bottom:1.5px solid transparent;transition:border-color .25s}
+.socials a:hover span{border-color:var(--coral)}
+.foot{position:relative;border-top:1px solid rgba(239,230,210,.18);padding:22px 0 28px;font-size:14px;color:#BDB6A2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.foot span:empty{display:none}
+
+/* ---------- reveal ---------- */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:760px){
+  .hero-foot{grid-template-columns:minmax(0,1fr)}
+  .cap{text-align:left;justify-self:start;max-width:46ch}
+}
+@media (max-width:960px){
+  :root{--top:64px}
+  .nav,.top .btn-top{display:none}
+  .menu-btn{display:flex}
+  .tr-grid{grid-template-columns:1fr;gap:0}
+  .map-wrap{top:var(--top);z-index:5;height:auto;min-height:0;max-height:none;margin:0 calc(var(--gut) * -1);padding:10px var(--gut) 12px;background:var(--sand);box-shadow:0 1px 0 var(--line)}
+  .map-card{flex-direction:row;height:clamp(176px,30vh,230px)}
+  .map-svg{flex:0 0 46%}
+  .map-svg svg{inset:0}
+  .pin .pl,.m-txt,.m-isl-t,.m-sea,.m-deco{display:none}
+  .pin .o{r:13px;stroke-width:3.5}
+  .pin .c{r:5px}
+  .pin .ring{r:16px;stroke-width:4}
+  .r-done{stroke-width:7;stroke-dasharray:14 10}
+  .r-plan{stroke-width:3;stroke-dasharray:3 9}
+  .trav .d{r:11px;stroke-width:4}
+  .trav .h{r:24px}
+  .map-info{flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;border-top:0;border-left:1px solid var(--line-2);padding:14px 16px;flex:1;min-width:0}
+  .mi-n{font-size:13px;padding:0 0 6px;border-right:0;border-bottom:1px solid var(--line-2)}
+  .mi-t b{font-size:22px;white-space:normal}
+  .mi-k{margin-left:0;text-align:left}
+  .mi-k b{font-size:18px}
+  .pcs{padding:28px 0 8vh;gap:48px}
+  .svc-grid,.path-grid,.ab-grid{grid-template-columns:1fr}
+  .print{max-width:420px;width:100%}
+  .v-grid{grid-template-columns:1fr}
+  .q.big{grid-row:auto}
+  .c-cover::after{background:linear-gradient(180deg,rgba(var(--shade),.9) 0%,rgba(var(--shade),.8) 55%,rgba(var(--shade),.92) 100%)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:max(640px,100svh)}
+  .cover img{object-position:46% 30%}
+  .cover::before{background:linear-gradient(180deg,rgba(239,230,210,.66) 0%,rgba(239,230,210,.4) 30%,rgba(239,230,210,.3) 46%,rgba(239,230,210,0) 58%)}
+  .cover::after{background:linear-gradient(0deg,rgba(var(--shade),.92) 0%,rgba(var(--shade),.76) 34%,rgba(var(--shade),.2) 56%,rgba(var(--shade),0) 66%)}
+  .rh{font-size:12px;letter-spacing:.12em}
+  .rh span + span{display:none}
+  .hero h1{font-size:clamp(60px,25vw,120px);line-height:.88}
+  .hero-foot{padding-top:32px;gap:22px}
+  .tagline{font-size:clamp(28px,8.4vw,36px)}
+  .intro{font-size:16.5px;margin-top:12px}
+  .cta{gap:10px;margin-top:20px}
+  .cta .btn{flex:1 1 auto;padding-inline:16px;font-size:15px}
+  .cap{font-size:13.5px;gap:10px}
+  .cap .credit{display:none}
+  .vcap{display:block}
+  .sec-head .hint{display:none}
+  .pc{padding:10px;--rot:-.5deg}
+  .pc:nth-child(even){--rot:.5deg}
+  .pc-body{grid-template-columns:1fr;padding:18px 6px 6px}
+  .pc-msg{padding-right:0}
+  .pc-addr{padding-left:0;border-left:0;border-top:1.5px dashed var(--line-2);margin-top:18px;padding-top:8px}
+  .stamp{transform:scale(.85);transform-origin:top right}
+  .pm{width:96px;top:36px;right:40px}
+  .svc-list li{grid-template-columns:48px minmax(0,1fr);padding:22px 0;gap:6px 18px}
+  .svc-ic{width:48px;height:48px}
+  .svc-ic svg{width:22px;height:22px}
+  .svc-list h3{padding-top:8px}
+  .svc-meta{grid-column:2;padding-top:4px}
+  .facts{grid-template-columns:1fr;gap:12px}
+  .trail li{grid-template-columns:1fr;padding-left:34px}
+  .map-card{height:clamp(168px,24vh,200px)}
+  .map-svg{flex-basis:44%}
+  .map-info{padding:12px 14px}
+  .mi-t b{font-size:20px}
+  .contact h2{font-size:clamp(38px,11vw,56px)}
+  .c-act .btn{width:100%}
+  .socials{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;padding-bottom:40px}
+}
+@media (max-width:400px){
+  .mi-n{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .cover img{transform:none}
+  .pc,.pc:nth-child(even),.pc.on,.pc:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua tới nội dung</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#main" id="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#3F5B3A"/><circle cx="20.5" cy="12" r="4.5" fill="#E9785B"/><path d="M3.5 23.5l7-9 5.5 6 3.5-3.5 8.5 7.5A16 16 0 0 1 3.5 23.5z" fill="#EFE6D2"/></svg><span id="logo-t"></span></a>
+    <nav class="nav" id="nav" aria-label="Điều hướng chính"></nav>
+    <a class="btn btn-coral btn-top" href="#contact">Đặt chuyến đi</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Mở menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" aria-label="Menu"></div>
+
+<main id="main">
+  <section class="hero" id="hero" aria-labelledby="h1">
+    <div class="cover" id="cover"></div>
+    <div class="wrap hero-in">
+      <p class="rh"><span id="role"></span><span id="loc"></span></p>
+      <h1 id="h1"></h1>
+      <div class="hero-foot">
+        <div class="dek">
+          <p class="tagline" id="tagline"></p>
+          <p class="intro" id="intro"></p>
+          <div class="cta" id="cta"></div>
+        </div>
+        <div class="cap" id="cap"></div>
+      </div>
+    </div>
+    <p class="vcap" id="vcap" aria-hidden="true" hidden></p>
+  </section>
+
+  <section class="trips" id="trips" aria-labelledby="trips-h" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rv">
+          <p class="label" data-n>Hành trình</p>
+          <h2 class="h2" id="trips-h">Mỗi chuyến đi là một <em>tấm bưu thiếp</em>.</h2>
+        </div>
+        <p class="hint rv"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="none" stroke="#3F5B3A" stroke-opacity=".35"/><path d="M10 22c3-6 7-2 9-6s3-6 5-7" fill="none" stroke="#E9785B" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/><circle cx="24" cy="9" r="2.5" fill="#E9785B"/></svg>Cuộn để vẽ tiếp lộ trình</p>
+      </div>
+      <div class="tr-grid" id="tr-grid">
+        <div class="map-wrap" id="map-wrap">
+          <div class="map-card">
+            <div class="map-svg">
+              <svg id="map" viewBox="-6 -18 532 636" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+                <defs>
+                  <clipPath id="vnclip"><path d="M250 82C251.2 84.4 238 90.4 232 94C226 97.6 215.1 102.7 210 106C204.9 109.3 201 111.8 198 116C195 120.2 194.2 129.5 190 134C185.8 138.5 174.5 140.6 170 146C165.5 151.4 162 163.1 160 170C158 176.9 155 185.7 156.8 192C158.6 198.3 167.3 206 172 212C176.7 218 182.9 225.4 188 232C193.1 238.6 200.9 250 206 256C211.1 262 216.3 266.9 222 272C227.7 277.1 238.6 285.5 244 290C249.4 294.5 253.5 296.3 258 302C262.5 307.7 270 321.1 274 328C278 334.9 281.5 339.6 284.8 348C288.1 356.4 293.6 373.2 296 384C298.4 394.8 300.7 409.5 300.8 420C300.9 430.5 297.5 445 296.8 454C296.1 463 297.8 474.3 296 480C294.2 485.7 289.3 487.9 284.8 492C280.3 496.1 273.3 502.7 266 507.2C258.7 511.7 244.1 518.8 236 522C227.9 525.2 217.7 526.7 212 528.8C206.3 530.9 201.9 532.8 198 536C194.1 539.2 189.9 545.3 186 550C182.1 554.7 178 561.2 172 567.2C166 573.2 153.5 585.2 146 590C138.5 594.8 125.8 601.6 122 599.2C118.2 596.8 120.6 580.8 120.8 574C121 567.2 124.8 559.6 123.2 554C121.6 548.4 112.6 540.8 110 536.8C107.4 532.8 103.6 531.5 106 527.2C108.4 522.9 118.2 511.5 126 508C133.8 504.5 150.8 508.2 158 504C165.2 499.8 169.8 485.8 174 480C178.2 474.2 177.9 469.3 186 465.2C194.1 461.1 221.2 459 228 452.8C234.8 446.6 231.5 434.3 231.2 424C230.9 413.7 225.9 394.2 226 384C226.1 373.8 232.3 363.5 232 356C231.7 348.5 226.7 340.9 224 334C221.3 327.1 218.5 317.2 214 310C209.5 302.8 197.9 292.9 194 286C190.1 279.1 191.6 270.9 188 264C184.4 257.1 175.4 247.2 170 240C164.6 232.8 157.7 222.6 152 216C146.3 209.4 138.6 201.3 132 196C125.4 190.7 114.9 184.4 108 180.8C101.1 177.2 88.1 176.3 86 172C83.9 167.7 90.1 158.6 94 152C97.9 145.4 110.5 133.7 112 128C113.5 122.3 109.1 115.9 104 114C98.9 112.1 85.2 115.8 78 115.2C70.8 114.6 61.1 113.5 56 110C50.9 106.5 47.3 97.2 44 92C40.7 86.8 38.5 81.8 34 75.2C29.5 68.6 14.9 54.2 14 48C13.1 41.8 22.9 35.2 28 34C33.1 32.8 42 39.4 48 40C54 40.6 62 38.9 68 38C74 37.1 82.6 35 88 34C93.4 33 98 33.9 104 31.2C110 28.5 122.3 19.2 128 16C133.7 12.8 136.6 8.1 142 9.6C147.4 11.1 155.9 22.9 164 26C172.1 29.1 191.8 26.4 196 30C200.2 33.6 190.2 44.4 192 50C193.8 55.6 203.2 63 208 67.2C212.8 71.4 217.7 75.8 224 78C230.3 80.2 248.8 79.6 250 82Z"/></clipPath>
+                  <mask id="rmask" maskUnits="userSpaceOnUse" x="-20" y="-20" width="560" height="660"><path id="rmaskp" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/></mask>
+                </defs>
+                <g class="m-deco" fill="none" stroke="#7FB2CE" stroke-width="1.2" stroke-linecap="round" opacity=".6"><path d="M415.7 318q4 -3 8 0t8 0"/><path d="M355.6 540q4 -3 8 0t8 0"/><path d="M331.2 376.3q4 -3 8 0t8 0"/><path d="M496.2 186.4q4 -3 8 0t8 0"/><path d="M432.5 427.5q4 -3 8 0t8 0"/><path d="M337.6 320.6q4 -3 8 0t8 0"/><path d="M460.1 353.4q4 -3 8 0t8 0"/><path d="M464.1 220.7q4 -3 8 0t8 0"/><path d="M374 199.9q4 -3 8 0t8 0"/><path d="M423.7 565.7q4 -3 8 0t8 0"/><path d="M439.2 498.4q4 -3 8 0t8 0"/><path d="M401 485.7q4 -3 8 0t8 0"/><path d="M348.8 281q4 -3 8 0t8 0"/><path d="M454.7 476.6q4 -3 8 0t8 0"/><path d="M408 189.5q4 -3 8 0t8 0"/><path d="M379.3 244.5q4 -3 8 0t8 0"/><path d="M382 514.3q4 -3 8 0t8 0"/><path d="M366.9 548.9q4 -3 8 0t8 0"/><path d="M492.7 174.7q4 -3 8 0t8 0"/><path d="M400.1 371.3q4 -3 8 0t8 0"/><path d="M334.3 341.1q4 -3 8 0t8 0"/><path d="M497.7 200.4q4 -3 8 0t8 0"/><path d="M440.4 204.6q4 -3 8 0t8 0"/><path d="M437.1 552.9q4 -3 8 0t8 0"/><path d="M367.6 153.7q4 -3 8 0t8 0"/><path d="M345.4 392.9q4 -3 8 0t8 0"/><path d="M333.2 188.2q4 -3 8 0t8 0"/><path d="M421.9 564.4q4 -3 8 0t8 0"/><path d="M407.7 329.2q4 -3 8 0t8 0"/><path d="M448.2 192q4 -3 8 0t8 0"/><path d="M437.3 227.6q4 -3 8 0t8 0"/><path d="M442.6 581.2q4 -3 8 0t8 0"/><path d="M340 399.8q4 -3 8 0t8 0"/><path d="M442.2 217.2q4 -3 8 0t8 0"/><path d="M379.6 597.7q4 -3 8 0t8 0"/><path d="M514.6 204.6q4 -3 8 0t8 0"/><path d="M460.5 577.9q4 -3 8 0t8 0"/><path d="M373.8 425q4 -3 8 0t8 0"/><path d="M338 314.7q4 -3 8 0t8 0"/><path d="M454.7 415.6q4 -3 8 0t8 0"/><path d="M473.3 189q4 -3 8 0t8 0"/><path d="M394.2 538.8q4 -3 8 0t8 0"/><path d="M438.1 353.1q4 -3 8 0t8 0"/><path d="M404.4 593.7q4 -3 8 0t8 0"/><path d="M436.3 158.3q4 -3 8 0t8 0"/><path d="M477.9 297.9q4 -3 8 0t8 0"/><path d="M124.1 553.9q4 -3 8 0t8 0"/><path d="M126.6 561.1q4 -3 8 0t8 0"/><path d="M41.3 580.9q4 -3 8 0t8 0"/><path d="M44.7 591q4 -3 8 0t8 0"/><path d="M26.1 590.7q4 -3 8 0t8 0"/><path d="M213.8 572.3q4 -3 8 0t8 0"/><path d="M190.3 556.1q4 -3 8 0t8 0"/><path d="M197 567.6q4 -3 8 0t8 0"/><path d="M75.4 602.7q4 -3 8 0t8 0"/><path d="M116.2 564.2q4 -3 8 0t8 0"/><path d="M226.4 564q4 -3 8 0t8 0"/><path d="M180.2 551.1q4 -3 8 0t8 0"/><path d="M222.4 556.8q4 -3 8 0t8 0"/><path d="M32.1 603.4q4 -3 8 0t8 0"/></g>
+                <path class="m-nb" d="M106 527.2C108.4 522.9 118.2 511.5 126 508C133.8 504.5 150.8 508.2 158 504C165.2 499.8 169.8 485.8 174 480C178.2 474.2 177.9 469.3 186 465.2C194.1 461.1 221.2 459 228 452.8C234.8 446.6 231.5 434.3 231.2 424C230.9 413.7 225.9 394.2 226 384C226.1 373.8 232.3 363.5 232 356C231.7 348.5 226.7 340.9 224 334C221.3 327.1 218.5 317.2 214 310C209.5 302.8 197.9 292.9 194 286C190.1 279.1 191.6 270.9 188 264C184.4 257.1 175.4 247.2 170 240C164.6 232.8 157.7 222.6 152 216C146.3 209.4 138.6 201.3 132 196C125.4 190.7 114.9 184.4 108 180.8C101.1 177.2 88.1 176.3 86 172C83.9 167.7 90.1 158.6 94 152C97.9 145.4 110.5 133.7 112 128C113.5 122.3 109.1 115.9 104 114C98.9 112.1 85.2 115.8 78 115.2C70.8 114.6 61.1 113.5 56 110C50.9 106.5 47.3 97.2 44 92C40.7 86.8 38.5 81.8 34 75.2C29.5 68.6 14.9 54.2 14 48C13.1 41.8 22.9 35.2 28 34C33.1 32.8 42 39.4 48 40C54 40.6 62 38.9 68 38C74 37.1 82.6 35 88 34C93.4 33 98 33.9 104 31.2C110 28.5 122.3 19.2 128 16C133.7 12.8 136.6 8.1 142 9.6C147.4 11.1 155.9 22.9 164 26C172.1 29.1 191.8 26.4 196 30C200.2 33.6 190.2 44.4 192 50C193.8 55.6 203.2 63 208 67.2C212.8 71.4 217.7 75.8 224 78C230.3 80.2 248.8 79.6 250 82C253.3 81.3 262.7 77.6 272 77.6C281.3 77.6 305.1 78 312 82C318.9 86 314.7 96.5 318 104C321.3 111.5 329.5 129.6 334 132C338.5 134.4 345.3 126 348 120C350.7 114 345.4 98 352 92C358.6 86 380 83 392 80C404 77 420.6 75.6 432 72C443.4 68.4 457.8 59 468 56C478.2 53 489.2 55.6 500 52C510.8 48.4 534 35 540 32L900 32L900 -400L-400 -400L-400 452L-32 452C-24.2 452.6 8.9 452.4 20 456C31.1 459.6 37.2 469.1 42 476C46.8 482.9 47.8 495.1 52 502C56.2 508.9 64.3 518.4 70 522C75.7 525.6 84.6 525.2 90 526C95.4 526.8 103.6 527 106 527.2Z"/>
+                <path class="m-nb" d="M274 174C272.2 181.7 269.5 195 275.2 202C280.9 209 297.9 216 308 216C318.1 216 326 211.3 336 202C346 192.7 365 170.3 368 160C371 149.7 362.7 143 354 140C345.3 137 327.3 139.3 316 142C304.7 144.7 293 150.7 286 156C279 161.3 275.8 166.3 274 174Z"/>
+                <path class="m-vn" d="M250 82C251.2 84.4 238 90.4 232 94C226 97.6 215.1 102.7 210 106C204.9 109.3 201 111.8 198 116C195 120.2 194.2 129.5 190 134C185.8 138.5 174.5 140.6 170 146C165.5 151.4 162 163.1 160 170C158 176.9 155 185.7 156.8 192C158.6 198.3 167.3 206 172 212C176.7 218 182.9 225.4 188 232C193.1 238.6 200.9 250 206 256C211.1 262 216.3 266.9 222 272C227.7 277.1 238.6 285.5 244 290C249.4 294.5 253.5 296.3 258 302C262.5 307.7 270 321.1 274 328C278 334.9 281.5 339.6 284.8 348C288.1 356.4 293.6 373.2 296 384C298.4 394.8 300.7 409.5 300.8 420C300.9 430.5 297.5 445 296.8 454C296.1 463 297.8 474.3 296 480C294.2 485.7 289.3 487.9 284.8 492C280.3 496.1 273.3 502.7 266 507.2C258.7 511.7 244.1 518.8 236 522C227.9 525.2 217.7 526.7 212 528.8C206.3 530.9 201.9 532.8 198 536C194.1 539.2 189.9 545.3 186 550C182.1 554.7 178 561.2 172 567.2C166 573.2 153.5 585.2 146 590C138.5 594.8 125.8 601.6 122 599.2C118.2 596.8 120.6 580.8 120.8 574C121 567.2 124.8 559.6 123.2 554C121.6 548.4 112.6 540.8 110 536.8C107.4 532.8 103.6 531.5 106 527.2C108.4 522.9 118.2 511.5 126 508C133.8 504.5 150.8 508.2 158 504C165.2 499.8 169.8 485.8 174 480C178.2 474.2 177.9 469.3 186 465.2C194.1 461.1 221.2 459 228 452.8C234.8 446.6 231.5 434.3 231.2 424C230.9 413.7 225.9 394.2 226 384C226.1 373.8 232.3 363.5 232 356C231.7 348.5 226.7 340.9 224 334C221.3 327.1 218.5 317.2 214 310C209.5 302.8 197.9 292.9 194 286C190.1 279.1 191.6 270.9 188 264C184.4 257.1 175.4 247.2 170 240C164.6 232.8 157.7 222.6 152 216C146.3 209.4 138.6 201.3 132 196C125.4 190.7 114.9 184.4 108 180.8C101.1 177.2 88.1 176.3 86 172C83.9 167.7 90.1 158.6 94 152C97.9 145.4 110.5 133.7 112 128C113.5 122.3 109.1 115.9 104 114C98.9 112.1 85.2 115.8 78 115.2C70.8 114.6 61.1 113.5 56 110C50.9 106.5 47.3 97.2 44 92C40.7 86.8 38.5 81.8 34 75.2C29.5 68.6 14.9 54.2 14 48C13.1 41.8 22.9 35.2 28 34C33.1 32.8 42 39.4 48 40C54 40.6 62 38.9 68 38C74 37.1 82.6 35 88 34C93.4 33 98 33.9 104 31.2C110 28.5 122.3 19.2 128 16C133.7 12.8 136.6 8.1 142 9.6C147.4 11.1 155.9 22.9 164 26C172.1 29.1 191.8 26.4 196 30C200.2 33.6 190.2 44.4 192 50C193.8 55.6 203.2 63 208 67.2C212.8 71.4 217.7 75.8 224 78C230.3 80.2 248.8 79.6 250 82Z"/>
+                <g class="m-isl"><path d="M84.2 523.2c6 0 9 6 8 14s-6 12-9 10s-4-8-3-13s0-11 4-11z" /><ellipse cx="192" cy="596" rx="5.2" ry="4"/><ellipse cx="238" cy="104" rx="3.25" ry="2.5"/><ellipse cx="292" cy="464" rx="2.3400000000000003" ry="1.8"/><ellipse cx="300" cy="328" rx="2.3400000000000003" ry="1.8"/></g>
+                <g class="m-topo" clip-path="url(#vnclip)"><path d="M168.6 60C171.7 65.3 178.9 74.1 173.3 78.1C167.8 82.1 146.1 82.6 135.3 83.9C124.5 85.3 117.7 84.3 108.4 86.3C99 88.3 88.9 95.7 79 96.1C69.1 96.5 57.3 92.1 48.9 88.7C40.4 85.3 31.8 80.6 28.5 75.8C25.1 71 25.5 64.5 28.6 60C31.7 55.5 44 53.5 47.2 48.6C50.4 43.7 43 35.5 48 30.8C53 26 66.8 20.2 77.2 20C87.6 19.8 100.3 27.2 110.2 29.8C120 32.4 128.8 32.8 136.2 35.5C143.6 38.3 149.2 42.2 154.6 46.3C160 50.4 165.5 54.7 168.6 60Z"/><path d="M156.6 60C159.4 64.3 164.4 71.7 159.5 74.8C154.6 78 136.1 77.8 127.3 79C118.4 80.3 114 80.6 106.5 82.3C99 84 90.3 89.2 82.2 89.3C74.2 89.5 65.2 85.8 58 83.1C50.9 80.5 41.9 77.1 39.2 73.3C36.6 69.4 39.2 63.8 42.1 60C44.9 56.2 54 54.8 56.3 50.7C58.6 46.6 51.7 39.3 55.8 35.5C59.9 31.8 72.3 28.1 81 28C89.6 28 99.6 33.1 107.7 35.1C115.8 37 123.7 37.3 129.5 39.6C135.2 42 137.9 45.7 142.4 49.1C146.9 52.5 153.8 55.7 156.6 60Z"/><path d="M144.3 60C146.7 63.3 149.3 69.1 145.2 71.5C141.1 73.9 126.5 73.4 119.7 74.5C113 75.5 110.2 76.6 104.4 78C98.7 79.3 91.7 82.5 85.5 82.4C79.2 82.4 72.5 79.8 66.7 77.8C60.9 75.9 52.6 73.6 50.7 70.6C48.8 67.6 52.8 63 55.2 60C57.6 57 63.4 56 64.9 52.7C66.4 49.5 60.9 43.5 64.2 40.6C67.5 37.8 77.8 35.8 84.6 35.8C91.5 35.7 99 38.9 105.3 40.3C111.6 41.6 118 42.1 122.3 44C126.5 45.9 127.3 49.2 131 51.8C134.7 54.5 141.9 56.7 144.3 60Z"/><path d="M131.4 60C133.2 62.3 133.9 66.4 130.7 68.1C127.6 69.8 117.5 69.3 112.7 70.2C108 71 106.2 72.3 102.2 73.3C98.2 74.2 93.2 75.8 88.6 75.7C84.1 75.6 79.3 74.1 75.1 72.7C70.8 71.4 64.2 69.8 63 67.7C61.8 65.6 66.1 62.2 67.8 60C69.5 57.8 72.5 57 73.4 54.7C74.3 52.4 70.6 47.9 73 46C75.5 44.1 83.1 43.2 88.1 43.1C93 43 98.3 44.6 102.8 45.5C107.2 46.4 111.8 47.1 114.7 48.6C117.7 50 117.5 52.4 120.3 54.3C123.1 56.2 129.7 57.7 131.4 60Z"/><path d="M117.8 60C118.9 61.4 118.5 63.8 116.5 64.8C114.5 65.8 108.8 65.5 106 66.1C103.2 66.6 102.2 67.7 99.8 68.2C97.5 68.7 94.5 69.2 91.7 69.2C88.9 69.1 86 68.5 83.3 67.7C80.7 67 76.5 66 75.9 64.7C75.3 63.4 78.6 61.3 79.6 60C80.7 58.7 81.7 58.2 82.1 56.7C82.5 55.3 80.6 52.7 82.2 51.6C83.7 50.5 88.3 50.2 91.4 50.1C94.4 50 97.6 50.6 100.2 51.1C102.8 51.6 105.5 52.3 107.1 53.2C108.8 54.1 108.5 55.5 110.3 56.7C112.1 57.8 116.8 58.6 117.8 60Z"/><path d="M167.4 104C169.7 107.2 175.4 112.9 173.8 115.8C172.2 118.7 162.8 120.2 157.7 121.6C152.5 122.9 147.7 123.3 143 123.7C138.2 124.1 133.5 124.4 129 123.8C124.6 123.2 121.4 121.3 116.3 120C111.3 118.6 101.7 118.2 98.8 115.6C96 112.9 97.1 107.1 99.4 104C101.7 100.9 109.9 99.5 112.5 96.7C115.2 93.9 112.7 89.8 115.3 87.2C117.8 84.5 123 81.9 127.8 80.8C132.6 79.8 139 80.1 144.2 80.9C149.3 81.7 156.1 83 158.7 85.6C161.4 88.2 158.7 93.4 160.1 96.5C161.5 99.6 165.1 100.8 167.4 104Z"/><path d="M159.1 104C160.8 106.3 164 110.3 162.7 112.3C161.4 114.4 154.9 115.4 151.3 116.4C147.7 117.4 144.5 118.3 141.1 118.5C137.8 118.7 134.3 118.3 131.1 117.8C127.9 117.2 125.6 116.3 121.9 115.4C118.2 114.5 110.9 114.3 109 112.4C107.1 110.5 108.9 106.3 110.6 104C112.2 101.7 117.2 100.7 118.9 98.7C120.7 96.7 119.1 93.6 121 91.8C122.9 90 126.8 88.7 130.3 87.9C133.8 87.1 138.3 86.6 142 87.1C145.6 87.6 150.4 88.9 152.2 90.8C154 92.8 151.6 96.6 152.7 98.8C153.9 101 157.5 101.7 159.1 104Z"/><path d="M150.3 104C151.3 105.3 152.6 107.7 151.7 108.9C150.9 110.1 147.2 110.7 145.1 111.4C143 112.1 141.1 112.8 139.2 112.9C137.2 113 135.1 112.3 133.2 112C131.2 111.7 129.7 111.4 127.5 110.9C125.2 110.4 120.6 110.3 119.6 109.1C118.5 108 120.2 105.4 121.2 104C122.2 102.6 124.5 101.9 125.5 100.7C126.4 99.5 125.8 97.7 127 96.7C128.2 95.6 130.6 95.1 132.7 94.6C134.8 94 137.5 93.3 139.7 93.6C141.8 93.9 144.6 95 145.6 96.2C146.7 97.4 145 99.6 145.8 100.9C146.6 102.2 149.3 102.7 150.3 104Z"/><path d="M268.9 408C268.5 415.6 265.6 423.2 263.6 429.5C261.7 435.7 259.8 442.5 257.2 445.6C254.6 448.7 251.1 445.7 248 448.2C245 450.7 242.2 458.9 238.7 460.3C235.2 461.7 229.1 461.9 227 456.3C225 450.8 226.8 435.2 226.5 427.2C226.1 419.1 225.3 414.9 224.9 408C224.5 401.1 223.2 392.8 224 386.1C224.8 379.3 227.4 373.3 229.8 367.4C232.1 361.5 235.1 351.5 238.2 350.7C241.4 349.9 245.8 358.2 248.5 362.8C251.2 367.4 251.5 374.7 254.5 378.2C257.4 381.7 263.7 378.8 266.1 383.8C268.5 388.8 269.3 400.4 268.9 408Z"/><path d="M262.9 408C262.6 414 261.1 420.3 259.7 425.1C258.2 430 256.3 434.8 254.2 437C252.1 439.3 249.5 436.4 247.1 438.5C244.7 440.7 242.5 448.7 239.8 449.8C237.1 450.9 232.6 449.6 231 445.1C229.4 440.6 230.9 429 230.5 422.8C230.1 416.6 229 413.2 228.7 408C228.4 402.8 228.1 396.7 228.8 391.4C229.5 386.1 231.1 381 232.9 376.2C234.6 371.5 237 363.1 239.5 362.7C241.9 362.3 245.3 370.4 247.4 374C249.6 377.6 250 381.7 252.3 384.2C254.7 386.8 259.6 385.1 261.3 389C263.1 393 263.2 402 262.9 408Z"/><path d="M257.2 408C257.1 412.4 256.5 417.2 255.5 420.6C254.5 424 252.7 427 251.2 428.4C249.6 429.9 247.9 427.8 246.2 429.5C244.5 431.2 242.8 437.9 240.9 438.6C239 439.4 236 437.3 234.9 433.9C233.8 430.6 234.7 422.9 234.3 418.6C234 414.3 232.9 411.7 232.8 408C232.6 404.3 233 400.3 233.5 396.5C234 392.7 234.7 388.5 235.9 385C237.1 381.5 239 375.4 240.7 375.3C242.5 375.3 244.8 381.9 246.4 384.5C247.9 387 248.5 388.8 250.1 390.5C251.8 392.2 255.2 391.6 256.4 394.5C257.5 397.4 257.4 403.6 257.2 408Z"/><path d="M251.8 408C251.8 410.6 251.7 413.8 251.1 415.8C250.5 417.8 249.2 419.1 248.2 420C247.2 420.8 246.3 419.7 245.3 420.9C244.3 422 243.2 426.4 242.1 426.8C241 427.2 239.3 425.3 238.7 423.2C238 421.1 238.4 417 238.1 414.4C237.9 411.9 237.2 410.2 237.2 408C237.1 405.8 237.6 403.7 237.9 401.3C238.2 399 238.4 396.1 239.1 393.9C239.8 391.8 241 388.3 242 388.4C243.1 388.4 244.4 392.8 245.4 394.3C246.3 395.8 246.8 396.2 247.8 397.1C248.8 398.1 250.7 398.2 251.3 400C252 401.8 251.9 405.4 251.8 408Z"/><path d="M291.7 468C292.3 470.6 288.4 474.6 285.2 476.4C282 478.2 275.8 477.4 272.5 478.9C269.3 480.3 268.8 483.9 265.7 485.2C262.5 486.5 257.7 487.1 253.8 486.8C249.9 486.4 245.6 485 242.4 483.3C239.2 481.6 235.2 479 234.7 476.4C234.3 473.9 239.1 470.6 239.7 468C240.3 465.4 238.2 463.6 238.3 460.8C238.4 457.9 237.5 452.5 240.1 450.7C242.7 448.9 249.9 449.9 254.1 450.1C258.3 450.2 261.9 450.8 265.4 451.7C268.8 452.5 272.1 453.6 274.8 455.1C277.5 456.7 278.8 458.7 281.6 460.8C284.4 462.9 291.1 465.4 291.7 468Z"/><path d="M283 468C283.4 469.8 279.8 472.5 277.5 473.8C275.2 475.1 271.4 474.8 269.1 475.9C266.9 477 266.3 479.5 264.1 480.4C261.8 481.2 258.5 481.2 255.7 481C252.9 480.8 249.4 480.3 247.1 479.2C244.9 478 242.2 475.9 242 474C241.8 472.1 245.6 469.9 245.9 468C246.2 466.1 244 464.7 244 462.7C244 460.6 244 457 246 455.8C247.9 454.6 252.8 455.3 255.8 455.3C258.8 455.3 261.6 455.3 264 456C266.4 456.6 268.4 457.9 270.3 459.1C272.2 460.2 273.4 461.3 275.5 462.8C277.6 464.3 282.7 466.2 283 468Z"/><path d="M274 468C274.1 469.1 271.6 470.6 270.2 471.4C268.8 472.2 266.9 472.2 265.6 472.9C264.3 473.6 263.8 475 262.5 475.4C261.1 475.9 259.2 475.7 257.5 475.6C255.8 475.6 253.4 475.6 252.1 474.9C250.7 474.2 249.4 472.7 249.3 471.6C249.3 470.4 251.6 469.1 251.7 468C251.8 466.9 250.1 465.9 250.1 464.7C250.1 463.5 250.5 461.5 251.7 460.8C253 460.1 255.7 460.4 257.5 460.4C259.3 460.4 261 460.2 262.4 460.6C263.9 461 264.8 462.1 266 462.8C267.1 463.5 268.1 464 269.4 464.9C270.7 465.7 273.8 466.9 274 468Z"/><path d="M214.2 280C213.6 283 215.3 285.2 214.9 288C214.6 290.8 213.9 294.7 212.1 296.9C210.3 299 207 300 204.3 300.8C201.5 301.6 197.8 302.9 195.6 301.6C193.3 300.3 192.2 295.4 190.7 293C189.1 290.6 188.4 289.5 186.3 287.3C184.2 285.2 178.8 282.8 178.2 280C177.6 277.2 180.6 273 182.5 270.6C184.4 268.2 187.4 267.1 189.7 265.6C191.9 264.1 193.9 262.3 196.3 261.8C198.6 261.3 200.8 262.6 203.6 262.6C206.4 262.6 210.6 260.5 213.1 261.7C215.6 263 218.5 266.9 218.7 270C218.9 273 214.8 277 214.2 280Z"/><path d="M208.5 280C208.2 281.8 209.4 283.3 209.2 284.9C208.9 286.5 208.2 288.5 207.1 289.8C206 291.1 204.2 292.1 202.6 292.7C201 293.2 198.6 293.9 197.3 293.1C196 292.2 195.5 289 194.6 287.5C193.6 286.1 192.8 285.8 191.5 284.5C190.2 283.3 187.3 281.7 186.9 280C186.6 278.3 188.6 276 189.7 274.5C190.8 273 192.2 271.9 193.6 271.1C194.9 270.2 196.4 269.5 197.8 269.3C199.2 269 200.4 269.8 202.1 269.7C203.8 269.6 206.6 268 208.1 268.8C209.5 269.5 210.9 272.3 211 274.1C211.1 276 208.9 278.2 208.5 280Z"/></g>
+                <g class="m-arch"><circle cx="394.6" cy="289.1" r="1.6"/><circle cx="407.7" cy="291.2" r="1.3"/><circle cx="386.5" cy="296.5" r="1.5"/><circle cx="394.4" cy="300.5" r="1.8"/><circle cx="416.1" cy="287.4" r="2"/><circle cx="391.4" cy="291.4" r="2.2"/><circle cx="404.8" cy="294.1" r="2"/><circle cx="388.3" cy="294.5" r="1.9"/><circle cx="396.8" cy="276.2" r="2.2"/><circle cx="478.1" cy="554.4" r="2.3"/><circle cx="494.6" cy="564" r="1.7"/><circle cx="500.5" cy="541.4" r="2.3"/><circle cx="505.8" cy="524.8" r="1.4"/><circle cx="460.8" cy="566.2" r="1.7"/><circle cx="488.6" cy="534.5" r="1.8"/><circle cx="472.2" cy="536.9" r="1.9"/><circle cx="485.7" cy="563.2" r="2"/><circle cx="509.2" cy="561" r="2.4"/><circle cx="491.6" cy="528" r="2.2"/><circle cx="511.6" cy="563.3" r="1.9"/><circle cx="494.5" cy="530.2" r="2.2"/><circle cx="485" cy="533.8" r="1.3"/><circle cx="504.1" cy="567.3" r="1.3"/></g>
+                <text class="m-txt" x="78" y="196" text-anchor="middle">LÀO</text>
+                <text class="m-txt" x="96" y="420" text-anchor="middle">CAMPUCHIA</text>
+                <text class="m-txt" x="372" y="40" text-anchor="middle">TRUNG QUỐC</text>
+                <text class="m-sea" x="360" y="400" text-anchor="middle">BIỂN ĐÔNG</text>
+                <text class="m-isl-t" x="404" y="322" text-anchor="middle">QĐ. Hoàng Sa</text>
+                <text class="m-isl-t" x="466" y="502" text-anchor="middle">QĐ. Trường Sa</text>
+                <g class="m-deco" transform="translate(44 566)"><circle r="17" fill="none" stroke="#3F5B3A" stroke-opacity=".4"/><path d="M0-22L5 0L0 22L-5 0Z" fill="#3F5B3A" opacity=".8"/><path d="M0-22L5 0H-5Z" fill="#E9785B"/><text y="-27" text-anchor="middle" class="m-isl-t" fill="#3F5B3A" style="fill:#3F5B3A">B</text></g>
+                <g class="m-deco" transform="translate(396 600)"><path d="M0 0H72" stroke="#1E2A22" stroke-width="2"/><path d="M0-4V4M36-3V3M72-4V4" stroke="#1E2A22" stroke-width="1.5"/><text x="36" y="-8" text-anchor="middle" class="m-isl-t" style="fill:#38443B">200 km</text></g>
+                <path class="r-plan" id="r-plan"/>
+                <path class="r-done" id="r-done" mask="url(#rmask)"/>
+                <g id="pins"></g>
+                <g class="trav" id="trav"><circle class="h" r="13"/><circle class="d" r="6"/></g>
+              </svg>
+            </div>
+            <div class="map-info" id="map-info" aria-live="polite">
+              <span class="mi-n" id="mi-n"></span>
+              <span class="mi-t"><small id="mi-s"></small><b id="mi-p"></b></span>
+              <span class="mi-k" id="mi-k"></span>
+            </div>
+          </div>
+        </div>
+        <div class="pcs" id="pcs"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="services" aria-labelledby="svc-h" hidden>
+    <div class="wrap svc-grid">
+      <div class="rv">
+        <p class="label" data-n>Đi cùng nhau</p>
+        <h2 class="h2" id="svc-h">Ba cách để <em>lên đường</em> cùng mình.</h2>
+      </div>
+      <ul class="svc-list" id="svc-list"></ul>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="ab-h">
+    <div class="wrap ab-grid">
+      <figure class="print rv" id="print"></figure>
+      <div class="rv" style="--d:120ms">
+        <p class="label" data-n>Về mình</p>
+        <h2 class="h2" id="ab-h"></h2>
+        <div class="bio" id="bio"></div>
+        <div class="facts" id="facts" hidden></div>
+        <p class="partners" id="partners" hidden></p>
+        <div class="skills" id="skills" hidden><h3>Hành trang</h3><p id="kit"></p></div>
+        <div class="ab-act" id="ab-act"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="path" id="path" aria-labelledby="path-h" hidden>
+    <div class="wrap path-grid">
+      <div class="rv">
+        <p class="label" data-n>Chặng đường</p>
+        <h2 class="h2" id="path-h">Từ bản vẽ kỹ thuật đến <em>balo 40 lít</em>.</h2>
+        <div class="awards" id="awards" hidden><h3>Giải thưởng</h3><ul id="aw-list"></ul></div>
+      </div>
+      <ol class="trail rv" id="trail" style="--d:120ms"></ol>
+    </div>
+  </section>
+
+  <section class="voices" id="voices" aria-labelledby="v-h" hidden>
+    <div class="wrap">
+      <div class="rv">
+        <p class="label" data-n>Lời khách</p>
+        <h2 class="h2" id="v-h">Người đã đi cùng <em>nói gì</em>.</h2>
+      </div>
+      <div class="v-grid" id="v-grid"></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="c-h">
+    <div class="c-cover" id="c-cover" hidden></div>
+    <div class="wrap c-in">
+      <p class="label">Liên hệ</p>
+      <h2 id="c-h"></h2>
+      <p class="avail" id="avail" hidden></p>
+      <div class="c-act" id="c-act"></div>
+      <p class="copy-ok" id="copy-ok" aria-live="polite"></p>
+      <div class="socials" id="socials"></div>
+    </div>
+    <div class="wrap"><footer class="foot"><span id="copy"></span><span id="c-cap"></span><span>Bản đồ vẽ tay, không theo tỉ lệ.</span></footer></div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var D = window.PORTFOLIO || {};
+  var doc = document.documentElement;
+  doc.classList.add("js");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function $(s, r){ return (r || document).querySelector(s); }
+  function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function has(v){ return v != null && String(v).trim() !== ""; }
+  function arr(v){ return Array.isArray(v) ? v.filter(function(x){ return x != null && x !== ""; }) : []; }
+  function emph(s){ return esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  function plain(s){ return String(s == null ? "" : s).replace(/\*/g, ""); }
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function num(v){ return v !== null && v !== "" && v !== undefined && isFinite(+v); }
+  function src(o){ return o && typeof o === "object" ? (has(o.src) ? o.src : "") : (has(o) ? o : ""); }
+  var I = {
+    arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    tent: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 20h19M12 4.5 4 20M12 4.5 20 20M12 13l-3.2 7M12 13l3.2 7M10.5 4.5 12 3l1.5 1.5"/></svg>',
+    camera: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.6"/><path d="M8 7l1.6-3h4.8L16 7M18 10h.01"/></svg>',
+    compass: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg>',
+    map: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5l6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5zM9 4v13.5M15 6.5V20"/></svg>'
+  };
+
+  var P = D.profile || {}, C = D.contact || {}, M = D.meta || {};
+  var name = has(P.name) ? P.name : "";
+  var short = has(P.shortName) ? P.shortName : (name ? name.split(" ").pop() : "");
+
+  /* ---------- meta ---------- */
+  if (has(M.lang)) doc.lang = M.lang;
+  document.title = has(M.title) ? M.title : ([name, P.role].filter(has).join(" · ") || "Portfolio");
+  if (has(M.description)) $('meta[name="description"]').setAttribute("content", M.description);
+  $("#logo-t").textContent = name || short;
+
+  /* ---------- hero: editorial cover ---------- */
+  var hero = $("#hero"), cov = P.cover || {}, covSrc = src(cov);
+  if (covSrc) {
+    var cv = $("#cover"), im = new Image();
+    im.alt = has(cov.alt) ? cov.alt : ("Phong cảnh " + (has(cov.place) ? cov.place : "nơi " + (name || "mình") + " từng đi qua"));
+    im.decoding = "async"; im.width = 1600; im.height = 1200;
+    im.setAttribute("fetchpriority", "high");
+    im.onload = function(){ cv.classList.add("ok"); };
+    im.onerror = function(){ cv.removeChild(im); hero.classList.add("flat"); $("#logo-t").classList.remove("cov"); $("#vcap").hidden = true; var cr = $("#cap .credit"); if (cr) cr.remove(); if (!$("#cap").children.length) $("#cap").hidden = true; };
+    im.src = covSrc;
+    cv.appendChild(im);
+    if (im.complete && im.naturalWidth) cv.classList.add("ok");
+    $("#logo-t").classList.add("cov");
+  } else hero.classList.add("flat");
+  $("#role").textContent = has(P.role) ? P.role : "";
+  $("#loc").textContent = [P.location, P.coords].filter(has).join(" · ");
+  if (!has(P.role) && !has(P.location) && !has(P.coords)) $(".rh").hidden = true;
+  $("#h1").textContent = name || plain(P.tagline) || "Portfolio";
+  var tg = $("#tagline");
+  if (has(P.tagline) && name) tg.innerHTML = emph(P.tagline); else tg.hidden = true;
+  var intro = $("#intro");
+  if (has(P.intro)) intro.textContent = P.intro; else intro.hidden = true;
+  var projects = arr(D.projects);
+  $("#cta").innerHTML =
+    (projects.length ? '<a class="btn btn-coral" href="#trips">Xem hành trình ' + I.arrow + "</a>" : "") +
+    '<a class="btn btn-light" href="#contact">Liên hệ hợp tác</a>';
+  var capH = "", nt = P.nextTrip;
+  if (nt && has(nt.place)) capH += '<p class="next"><small>Chuyến tới</small><b>' + esc(nt.place) + "</b>" + (has(nt.date) ? ", " + esc(nt.date) : "") + (has(nt.note) ? " · " + esc(nt.note) : "") + "</p>";
+  if (covSrc && (has(cov.place) || has(cov.date))) capH += '<p class="credit"><small>Ảnh bìa</small>' + esc([cov.place, cov.date].filter(has).join(", ")) + "</p>";
+  if (covSrc && (has(cov.place) || has(cov.date))) { var vc = $("#vcap"); vc.textContent = [cov.place, cov.date].filter(has).join(", "); vc.hidden = false; }
+  if (capH) $("#cap").innerHTML = capH; else $("#cap").hidden = true;
+
+  /* ---------- trips ---------- */
+  var pins = [];
+  if (projects.length) {
+    $("#trips").hidden = false;
+    $("#pcs").innerHTML = projects.map(function(p, i){
+      var cover = src(p.cover);
+      var place = has(p.place) ? p.place : "";
+      var label = place || p.title || "";
+      var rows = [["Loại hình", p.category], ["Thời gian", p.days], ["Đoàn", p.group], ["Năm", p.year], ["Vai trò", p.role]].filter(function(r){ return has(r[1]); });
+      var r = p.result && has(p.result.value) ? p.result : null;
+      var tags = arr(p.tags).slice(0, 3);
+      var ring = label.toUpperCase() + (has(p.year) ? "  ·  " + p.year : "") + "  ·  ";
+      var co = num(p.lat) && num(p.lon) ? (+p.lat).toFixed(2) + "°B · " + (+p.lon).toFixed(2) + "°Đ" : (has(p.year) ? p.year : "");
+      var alt = has(p.alt) ? p.alt : (p.cover && has(p.cover.alt) ? p.cover.alt : "Ảnh chuyến đi " + label);
+      return '<article class="pc" data-i="' + i + '" aria-labelledby="pc-' + i + '">' +
+        '<div class="pc-img">' +
+          (cover ? '<img src="' + esc(cover) + '" alt="' + esc(alt) + '" width="1400" height="875" decoding="async" loading="' + (i < 1 ? "eager" : "lazy") + '">'
+                 : '<div class="pc-ph" aria-hidden="true"><b>' + esc(label) + "</b>" + (co ? "<small>" + esc(co) + "</small>" : "") + "</div>") +
+          '<span class="stamp" aria-hidden="true"><i' + (cover ? ' style="background-image:url(&quot;' + esc(cover) + '&quot;)"' : "") + '></i><b>' + pad(i + 1) + "</b></span>" +
+          '<svg class="pm" viewBox="0 0 130 80" aria-hidden="true"><defs><path id="pmc' + i + '" d="M88 40m-25 0a25 25 0 1 1 50 0a25 25 0 1 1-50 0"/></defs>' +
+            '<g fill="none" stroke="currentColor"><circle cx="88" cy="40" r="33" stroke-width="2"/><circle cx="88" cy="40" r="18" stroke-width="1"/>' +
+            '<path d="M2 22q9-6 18 0t18 0t18 0M2 40q9-6 18 0t18 0t18 0M2 58q9-6 18 0t18 0t18 0" stroke-width="2.2" stroke-linecap="round"/></g>' +
+            '<text font-size="7.2" letter-spacing="1"><textPath href="#pmc' + i + '">' + esc(ring.slice(0, 34)) + "</textPath></text>" +
+            '<text x="88" y="44" text-anchor="middle" font-size="11">' + esc(has(p.year) ? p.year : pad(i + 1)) + "</text></svg>" +
+        "</div>" +
+        '<div class="pc-body' + (rows.length || r || has(p.link) ? "" : " solo") + '">' +
+          '<div class="pc-msg">' +
+            (place ? '<p class="pc-place">Gửi từ ' + esc(place) + "</p>" : "") +
+            '<h3 id="pc-' + i + '">' + esc(p.title || place || "Chuyến đi " + pad(i + 1)) + "</h3>" +
+            (has(p.summary) ? '<p class="pc-sum">' + esc(p.summary) + "</p>" : "") +
+            (tags.length ? '<p class="tags">' + tags.map(esc).join(" · ") + "</p>" : "") +
+          "</div>" +
+          (rows.length || r || has(p.link) ? '<div class="pc-addr">' +
+            (rows.length ? "<dl>" + rows.map(function(r){ return "<div><dt>" + r[0] + "</dt><dd>" + esc(r[1]) + "</dd></div>"; }).join("") + "</dl>" : "") +
+            (r ? '<p class="res"><b>' + esc(r.value) + "</b>" + (has(r.label) ? "<span>" + esc(r.label) + "</span>" : "") + "</p>" : "") +
+            (has(p.link) ? '<a class="pc-link" href="' + esc(p.link) + '"><span>Xem chuyến đi</span>' + I.arrow + "</a>" : "") +
+          "</div>" : "") +
+        "</div>" +
+      "</article>";
+    }).join("");
+    $("#pcs").addEventListener("error", function(e){
+      var t = e.target; if (!t || t.tagName !== "IMG" || !t.closest(".pc-img")) return;
+      var card = t.closest(".pc"), p = projects[+card.dataset.i] || {}, lb = p.place || p.title || "";
+      var ph = document.createElement("div"); ph.className = "pc-ph"; ph.setAttribute("aria-hidden", "true");
+      ph.innerHTML = "<b>" + esc(lb) + "</b>" + (has(p.year) ? "<small>" + esc(p.year) + "</small>" : "");
+      t.replaceWith(ph); var st = $(".stamp i", card); if (st) st.style.backgroundImage = "none";
+    }, true);
+    projects.forEach(function(p, i){ if (num(p.lat) && num(p.lon)) pins.push({ i: i, lat: +p.lat, lon: +p.lon, x: (+p.lon - 101.8) * 40, y: (23.6 - +p.lat) * 40, name: has(p.place) ? p.place : (p.title || "") }); });
+    if (!pins.length) { $("#map-wrap").remove(); $("#tr-grid").classList.add("nomap"); $(".sec-head .hint").remove(); }
+  }
+
+  /* ---------- services ---------- */
+  var svcs = arr(D.services).filter(function(s){ return has(s.title); }).slice(0, 4);
+  if (svcs.length) {
+    $("#services").hidden = false;
+    var ico = ["tent", "camera", "compass", "map"];
+    $("#svc-list").innerHTML = svcs.map(function(s, i){
+      return '<li class="rv" style="--d:' + i * 90 + 'ms"><span class="svc-ic">' + (I[s.icon] || I[ico[i % 4]]) + "</span>" +
+        "<div><h3>" + esc(s.title) + "</h3>" + (has(s.text) ? "<p>" + esc(s.text) + "</p>" : "") + "</div>" +
+        (has(s.meta) ? '<span class="svc-meta">' + esc(s.meta) + "</span>" : "") + "</li>";
+    }).join("");
+    if (svcs.length !== 3) $("#svc-h").innerHTML = "Những cách để <em>lên đường</em> cùng mình.";
+  }
+
+  /* ---------- about ---------- */
+  $("#ab-h").innerHTML = has(P.aboutTitle) ? emph(P.aboutTitle) : "Đôi dòng về <em>" + esc(short || name || "mình") + "</em>.";
+  $("#bio").innerHTML = arr(P.bio).slice(0, 3).map(function(b){ return "<p>" + esc(b) + "</p>"; }).join("");
+  var pr = $("#print"), ph = src(P.photo) || src(P.avatar);
+  var ini = (name || short || "·").trim().split(/\s+/).map(function(w){ return w.charAt(0); }).slice(-2).join("");
+  var pcap = has(P.photoCaption) ? P.photoCaption : [P.location, P.coords].filter(has).join(" · ");
+  pr.innerHTML = '<div class="print-img">' +
+      (ph ? '<img src="' + esc(ph) + '" alt="' + esc(has(P.photoAlt) ? P.photoAlt : "Ảnh chân dung " + name) + '" width="800" height="1000" loading="lazy" decoding="async">'
+          : '<span class="print-ini" aria-hidden="true">' + esc(ini) + "</span>") +
+    "</div>" +
+    "<figcaption><b>" + esc(name || short) + "</b>" + (pcap ? "<span>" + esc(pcap) + "</span>" : "") + "</figcaption>";
+  var prImg = $("img", pr);
+  if (prImg) prImg.addEventListener("error", function(){ prImg.parentNode.innerHTML = '<span class="print-ini" aria-hidden="true">' + esc(ini) + "</span>"; });
+  var facts = arr(D.stats).filter(function(s){ return s && has(s.value); }).slice(0, 2);
+  if (facts.length) {
+    var fe = $("#facts");
+    fe.innerHTML = facts.map(function(s){ var l = has(s.label) ? " " + esc(s.label) : ""; return "<p><b>" + esc(s.value) + "</b>" + l + (/[.!?]$/.test(l) ? "" : ".") + "</p>"; }).join("");
+    if (facts.length === 1) fe.classList.add("n1");
+    fe.hidden = false;
+  }
+  var partners = arr(D.partners);
+  if (partners.length) { var pt = $("#partners"); pt.innerHTML = "<small>Đã đồng hành cùng</small>" + partners.map(esc).join(", ") + "."; pt.hidden = false; }
+  var kit = [];
+  arr(D.skills).forEach(function(g){ arr(g && g.items).forEach(function(x){ kit.push(x); }); });
+  kit = kit.slice(0, 9);
+  if (kit.length) { $("#kit").textContent = kit.join(" · "); $("#skills").hidden = false; }
+  $("#ab-act").innerHTML = (has(P.cv) ? '<a class="btn btn-line" href="' + esc(P.cv) + '">Tải hồ sơ</a>' : "");
+
+  /* ---------- path ---------- */
+  var exp = arr(D.experience).slice(0, 4), awards = arr(D.awards).filter(function(a){ return has(a.title); }).slice(0, 3);
+  if (exp.length || awards.length) {
+    $("#path").hidden = false;
+    $("#trail").innerHTML = exp.map(function(e){
+      return "<li>" + '<span class="per">' + esc(e.period || "") + "</span><div><h3>" + esc(e.role || e.company || "") + (has(e.company) && has(e.role) ? " <span>· " + esc(e.company) + "</span>" : "") + "</h3>" + (has(e.summary) ? "<p>" + esc(e.summary) + "</p>" : "") + "</div></li>";
+    }).join("");
+    if (!exp.length) { $("#trail").remove(); $(".path-grid").style.gridTemplateColumns = "1fr"; }
+    if (awards.length) {
+      $("#aw-list").innerHTML = awards.map(function(a){ return "<li><span>" + esc(a.year || "") + "</span><div><b>" + esc(a.title) + "</b>" + (has(a.issuer) ? "<small>" + esc(a.issuer) + "</small>" : "") + "</div></li>"; }).join("");
+      $("#awards").hidden = false;
+    }
+  }
+
+  /* ---------- voices ---------- */
+  var ts = arr(D.testimonials).filter(function(t){ return has(t.quote); }).slice(0, 3);
+  if (ts.length) {
+    $("#voices").hidden = false;
+    var vg = $("#v-grid");
+    vg.classList.add("n" + ts.length);
+    vg.innerHTML = ts.map(function(t, i){
+      var who = [has(t.name) ? "<b>" + esc(t.name) + "</b>" : "", esc(t.role || "")].filter(has).join(", ");
+      return '<figure class="q rv' + (i === 0 ? " big" : "") + '" style="--d:' + i * 100 + 'ms"><blockquote>' + esc(t.quote) + "</blockquote>" +
+        (who ? "<figcaption>" + who + "</figcaption>" : "") + "</figure>";
+    }).join("");
+  }
+
+  /* ---------- contact ---------- */
+  var cc = C.cover || {}, ccSrc = src(cc);
+  if (ccSrc) {
+    var ce = $("#c-cover");
+    ce.innerHTML = '<img src="' + esc(ccSrc) + '" alt="' + esc(has(cc.alt) ? cc.alt : "") + '" width="1600" height="900" loading="lazy" decoding="async">';
+    ce.hidden = false;
+    $("img", ce).addEventListener("error", function(){ ce.hidden = true; });
+    if (has(cc.place) || has(cc.date)) $("#c-cap").textContent = "Ảnh nền: " + [cc.place, cc.date].filter(has).join(", ");
+  }
+  $("#c-h").innerHTML = has(C.message) ? emph(C.message) : "Cùng <em>lên đường</em> nhé?";
+  if (has(P.availability)) { var av = $("#avail"); av.textContent = P.availability; av.hidden = false; }
+  $("#c-act").innerHTML =
+    (has(C.email) ? '<a class="btn btn-coral" href="mailto:' + esc(C.email) + '">' + esc(C.email) + " " + I.arrow + '</a><button class="btn btn-light" type="button" id="copy-btn">Chép email</button>' : "") +
+    (has(C.phone) ? '<a class="btn btn-light" href="tel:' + esc(String(C.phone).replace(/\s+/g, "")) + '">' + esc(C.phone) + "</a>" : "");
+  var cb = $("#copy-btn");
+  if (cb) cb.addEventListener("click", function(){
+    var ok = function(){ $("#copy-ok").textContent = "Đã chép " + C.email; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(C.email).then(ok, function(){ $("#copy-ok").textContent = C.email; });
+    else $("#copy-ok").textContent = C.email;
+  });
+  var links = arr(C.links).filter(function(l){ return has(l.label) && has(l.url); });
+  $("#socials").innerHTML = links.map(function(l){ return '<a href="' + esc(l.url) + '"><small>' + esc(l.label) + "</small><span>" + esc(has(l.handle) ? l.handle : l.label) + "</span></a>"; }).join("");
+  if (!links.length) $("#socials").style.paddingBottom = "40px";
+  $("#copy").textContent = "© " + new Date().getFullYear() + (name ? " " + name : "");
+
+  /* ---------- section numbers + nav ---------- */
+  var n = 0;
+  $$("main section:not([hidden]) .label[data-n]").forEach(function(l){ n++; l.insertAdjacentHTML("afterbegin", "<span>" + pad(n) + "</span>"); });
+  var navItems = [["trips", "Hành trình"], ["services", "Dịch vụ"], ["about", "Về mình"], ["voices", "Lời khách"]].filter(function(x){ var s = document.getElementById(x[0]); return s && !s.hidden; });
+  $("#nav").innerHTML = navItems.map(function(x){ return '<a href="#' + x[0] + '">' + x[1] + "</a>"; }).join("");
+  var dr = $("#drawer"), mb = $("#menu-btn");
+  dr.innerHTML = navItems.map(function(x){ return '<a href="#' + x[0] + '">' + x[1] + "</a>"; }).join("") + '<a class="btn btn-coral" href="#contact">Đặt chuyến đi</a>';
+  function menu(on){ dr.classList.toggle("on", on); mb.setAttribute("aria-expanded", on); mb.setAttribute("aria-label", on ? "Đóng menu" : "Mở menu"); mb.innerHTML = on ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>'; doc.style.overflow = on ? "hidden" : ""; }
+  mb.addEventListener("click", function(){ menu(!dr.classList.contains("on")); });
+  dr.addEventListener("click", function(e){ if (e.target.closest("a")) menu(false); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && dr.classList.contains("on")) { menu(false); mb.focus(); } });
+
+  /* ---------- reveal ---------- */
+  var rvs = $$(".rv");
+  function showAll(){ rvs.forEach(function(el){ el.classList.add("in"); }); }
+  if (reduce || !("IntersectionObserver" in window)) showAll();
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+    rvs.forEach(function(el){ io.observe(el); });
+    setTimeout(showAll, 2600);
+  }
+
+  /* ---------- route map (signature) ---------- */
+  var NS = "http://www.w3.org/2000/svg";
+  var cards = $$(".pc");
+  var route = null, Ls = [0], total = 0, kms = [0], maskp = $("#rmaskp"), trav = $("#trav");
+  function crPath(pts){
+    var d = "M" + pts[0].x.toFixed(1) + " " + pts[0].y.toFixed(1);
+    for (var i = 0; i < pts.length - 1; i++) {
+      var p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+      d += "C" + (p1.x + (p2.x - p0.x) / 6).toFixed(1) + " " + (p1.y + (p2.y - p0.y) / 6).toFixed(1) + " " +
+        (p2.x - (p3.x - p1.x) / 6).toFixed(1) + " " + (p2.y - (p3.y - p1.y) / 6).toFixed(1) + " " + p2.x.toFixed(1) + " " + p2.y.toFixed(1);
+    }
+    return d;
+  }
+  function hav(a, b){
+    var R = 6371, r = Math.PI / 180, dl = (b.lat - a.lat) * r, dn = (b.lon - a.lon) * r;
+    var h = Math.sin(dl / 2) * Math.sin(dl / 2) + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dn / 2) * Math.sin(dn / 2);
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+  if (pins.length) {
+    var map = $("#map"), pg = $("#pins");
+    for (var k = 1; k < pins.length; k++) kms.push(kms[k - 1] + hav(pins[k - 1], pins[k]));
+    if (pins.length > 1) {
+      var d = crPath(pins);
+      $("#r-plan").setAttribute("d", d);
+      $("#r-done").setAttribute("d", d);
+      maskp.setAttribute("d", d);
+      route = $("#r-done");
+      total = route.getTotalLength();
+      var tmp = document.createElementNS(NS, "path");
+      tmp.setAttribute("fill", "none");
+      map.appendChild(tmp);
+      for (var j = 1; j < pins.length; j++) { tmp.setAttribute("d", crPath(pins.slice(0, j + 1))); Ls.push(tmp.getTotalLength()); }
+      map.removeChild(tmp);
+      maskp.style.strokeDasharray = total + " " + total;
+      maskp.style.strokeDashoffset = total;
+    } else { trav.style.display = "none"; }
+    pg.innerHTML = pins.map(function(p, k){
+      var w = Math.round(p.name.length * 6.4 + 16);
+      return '<g class="pin" data-k="' + k + '" transform="translate(' + p.x.toFixed(1) + " " + p.y.toFixed(1) + ')">' +
+        '<circle class="ring" r="9"/><circle class="o" r="7.5"/><circle class="c" r="2.6"/>' +
+        '<g class="pl" transform="translate(12 -10)"><rect width="' + w + '" height="20" rx="10"/><text x="8" y="14">' + esc(p.name) + "</text></g></g>";
+    }).join("");
+    var pinEls = $$(".pin", pg);
+    var flip = pins.map(function(){ return false; });
+    pins.forEach(function(p, k){ var q = pins[k - 1]; if (q && !flip[k - 1] && Math.abs(p.y - q.y) < 26 && Math.abs(p.x - q.x) < 90 && p.x > 60) flip[k] = true; });
+    function fitLabels(){ pinEls.forEach(function(g, k){ var t = $("text", g), r = $("rect", g); try { var L = t.getComputedTextLength(); if (L > 0) { r.setAttribute("width", Math.round(L + 16)); if (flip[k]) $(".pl", g).setAttribute("transform", "translate(" + (-Math.round(L + 16) - 12) + " -10)"); } } catch (e) {} }); }
+    fitLabels();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLabels);
+    pg.addEventListener("click", function(e){ var g = e.target.closest(".pin"); if (!g) return; var c = cards[pins[+g.dataset.k].i]; if (c) c.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); });
+
+    var active = -1, mob = window.matchMedia("(max-width:960px)");
+    var fmt = function(v){ return Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
+    function setInfo(ci){
+      var p = projects[ci] || {};
+      var pk = -1; pins.forEach(function(q, k){ if (q.i === ci) pk = k; });
+      $("#mi-n").textContent = pad(ci + 1) + "/" + pad(projects.length);
+      $("#mi-s").textContent = "Chặng " + pad(ci + 1) + (has(p.year) ? " · " + p.year : "");
+      $("#mi-p").textContent = has(p.place) ? p.place : (p.title || "");
+      $("#mi-k").innerHTML = pk > 0 ? "<b>≈ " + fmt(kms[pk]) + " km</b>từ " + esc(pins[0].name) : (pk === 0 ? "<b>Điểm xuất phát</b>" + (pins.length > 1 ? "tổng ≈ " + fmt(kms[kms.length - 1]) + " km" : "") : "");
+    }
+    function update(){
+      var vh = window.innerHeight;
+      var anchor = mob.matches ? (vh + $("#map-wrap").getBoundingClientRect().bottom) / 2 : vh * .5;
+      var cs = cards.map(function(c){ var r = c.getBoundingClientRect(); return r.top + r.height / 2; });
+      // active card = nearest centre
+      var best = 0, bd = Infinity;
+      cs.forEach(function(c, i){ var dd = Math.abs(c - anchor); if (dd < bd) { bd = dd; best = i; } });
+      if (best !== active) {
+        active = best;
+        cards.forEach(function(c, i){ c.classList.toggle("on", i === best); });
+        setInfo(best);
+      }
+      var cur = 0;
+      if (route) {
+        var pc = pins.map(function(p){ return cs[p.i]; });
+        if (anchor <= pc[0]) cur = 0;
+        else if (anchor >= pc[pc.length - 1]) cur = total;
+        else for (var k = 0; k < pc.length - 1; k++) {
+          if (anchor >= pc[k] && anchor < pc[k + 1]) {
+            var t = (anchor - pc[k]) / (pc[k + 1] - pc[k]);
+            t = t * t * (3 - 2 * t);
+            cur = Ls[k] + t * (Ls[k + 1] - Ls[k]);
+            break;
+          }
+        }
+        if (reduce) cur = total;
+        maskp.style.strokeDashoffset = (total - cur).toFixed(1);
+        var pt = route.getPointAtLength(Math.min(cur, total));
+        if (reduce) { var ap = pins.filter(function(p){ return p.i === best; })[0]; if (ap) pt = ap; }
+        trav.setAttribute("transform", "translate(" + pt.x.toFixed(1) + " " + pt.y.toFixed(1) + ")");
+      } else if (pins[0]) trav.setAttribute("transform", "translate(" + pins[0].x + " " + pins[0].y + ")");
+      pinEls.forEach(function(g, k){
+        g.classList.toggle("done", route ? Ls[k] <= cur + 1 : true);
+        g.classList.toggle("on", pins[k].i === best);
+      });
+    }
+    var queued = false;
+    function onScroll(){ if (!queued) { queued = true; requestAnimationFrame(function(){ queued = false; update(); }); } }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    update();
+  } else if (cards.length) {
+    // no map: still highlight nothing, cards just reveal
+  }
+
+  /* ---------- header + current section ---------- */
+  var top = $("#top");
+  var secs = navItems.map(function(x){ return document.getElementById(x[0]); });
+  function onTop(){
+    top.classList.toggle("solid", window.scrollY > 24);
+    var y = window.innerHeight * .35, cur = null;
+    secs.forEach(function(s){ if (s.getBoundingClientRect().top < y) cur = s.id; });
+    $$("#nav a").forEach(function(a){ a.setAttribute("aria-current", a.getAttribute("href") === "#" + cur ? "true" : "false"); });
+  }
+  window.addEventListener("scroll", onTop, { passive: true });
+  onTop();
+})();
+</script>
+</body>
+</html>

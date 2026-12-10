@@ -1,0 +1,28 @@
+{
+  "name": "concierge",
+  "collection": "soft",
+  "scroll": "stack",
+  "title": "Quầy lễ tân",
+  "persona": "Lễ tân, guest relations",
+  "tags": [
+    "business"
+  ],
+  "description": "Kem, xanh đá phiến và đào: chuông quầy bấm ra lời chào nhiều thứ tiếng, thẻ phòng lật được, thẻ treo cửa và các tấm thẻ xếp chồng khi cuộn.",
+  "palette": [
+    "#FBF6F0",
+    "#2E4057",
+    "#E8B4A0",
+    "#F7E1A1"
+  ],
+  "fonts": [
+    "Fahkwang",
+    "Open Sans",
+    "Oooh Baby"
+  ],
+  "features": [
+    "Chuông quầy bấm ra lời chào",
+    "Thẻ phòng lật hai mặt",
+    "Lịch ca đánh dấu hôm nay",
+    "Tường phiếu góp ý của khách"
+  ]
+}

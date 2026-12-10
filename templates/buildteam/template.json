@@ -1,0 +1,28 @@
+{
+  "name": "buildteam",
+  "title": "Đội sửa nhà",
+  "persona": "Đội thiết kế, thi công nhỏ",
+  "tags": [
+    "business",
+    "design"
+  ],
+  "collection": "web",
+  "description": "Lưới bản vẽ trắng trên nền gần đen, chữ NHÀ MỘC khổng lồ màu đen trên khối gạch, con dấu tròn đè lên dải ảnh xưởng mộc đen trắng, chân dung thật của năm người và thanh kéo trước/sau bằng ảnh thật có chú thích.",
+  "palette": [
+    "#141414",
+    "#B5482F",
+    "#F2EFE8",
+    "#E0775C"
+  ],
+  "fonts": [
+    "Darker Grotesque",
+    "Asap Condensed"
+  ],
+  "features": [
+    "Dải ảnh panorama dưới chữ NHÀ MỘC",
+    "Chân dung thật đen trắng, phủ màu gạch khi rê chuột",
+    "Thanh kéo trước và sau bằng ảnh thật, có chú thích",
+    "Quy trình như thước dây",
+    "Phiếu báo giá gửi email"
+  ]
+}

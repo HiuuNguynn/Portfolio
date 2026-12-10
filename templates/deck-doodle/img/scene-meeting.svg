@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Minh hoạ đen trắng: buổi họp nhóm, người quản lý dự án đứng chỉ vào biểu đồ trên màn hình">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9d2c8"/><stop offset="1" stop-color="#a59c92"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a8178"/><stop offset="1" stop-color="#4a433e"/>
+    </linearGradient>
+    <linearGradient id="tbl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a524c"/><stop offset=".55" stop-color="#2e2724"/><stop offset="1" stop-color="#1b1614"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e2dbd1"/>
+    </linearGradient>
+    <radialGradient id="vig" cx=".45" cy=".42" r=".75">
+      <stop offset=".55" stop-color="#15110f" stop-opacity="0"/><stop offset="1" stop-color="#15110f" stop-opacity=".55"/>
+    </radialGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <filter id="soft2"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="3" cy="3" r="1.2" fill="#15110f"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect y="420" width="800" height="180" fill="url(#floor)"/>
+
+  <!-- window with city -->
+  <rect x="34" y="40" width="280" height="330" fill="url(#sky)"/>
+  <g fill="#cfc7bc" filter="url(#soft2)">
+    <rect x="48" y="200" width="40" height="170"/><rect x="96" y="150" width="54" height="220"/>
+    <rect x="158" y="230" width="34" height="140"/><rect x="200" y="176" width="46" height="194"/>
+    <rect x="252" y="240" width="52" height="130"/>
+  </g>
+  <g fill="#e9e3da" opacity=".9" filter="url(#soft2)">
+    <rect x="104" y="164" width="8" height="10"/><rect x="120" y="164" width="8" height="10"/><rect x="136" y="164" width="8" height="10"/>
+    <rect x="104" y="186" width="8" height="10"/><rect x="120" y="186" width="8" height="10"/><rect x="136" y="186" width="8" height="10"/>
+    <rect x="208" y="190" width="8" height="10"/><rect x="224" y="190" width="8" height="10"/><rect x="208" y="212" width="8" height="10"/><rect x="224" y="212" width="8" height="10"/>
+  </g>
+  <g fill="#2e2724">
+    <rect x="28" y="34" width="292" height="10"/><rect x="28" y="366" width="292" height="12"/>
+    <rect x="28" y="34" width="10" height="344"/><rect x="310" y="34" width="10" height="344"/>
+    <rect x="120" y="40" width="6" height="330"/><rect x="214" y="40" width="6" height="330"/>
+    <rect x="34" y="150" width="280" height="5"/>
+  </g>
+
+  <!-- light beams -->
+  <g fill="#fffaf2" opacity=".16">
+    <polygon points="38,378 120,378 330,600 150,600"/>
+    <polygon points="126,378 214,378 470,600 330,600"/>
+    <polygon points="220,378 310,378 640,600 490,600"/>
+  </g>
+
+  <!-- wall screen -->
+  <rect x="452" y="96" width="250" height="150" rx="4" fill="#1b1614"/>
+  <rect x="460" y="104" width="234" height="134" fill="#2e2724"/>
+  <g fill="#e9e3da">
+    <rect x="480" y="196" width="18" height="30" opacity=".5"/><rect x="508" y="182" width="18" height="44" opacity=".65"/>
+    <rect x="536" y="188" width="18" height="38" opacity=".5"/><rect x="564" y="164" width="18" height="62" opacity=".8"/>
+    <rect x="592" y="150" width="18" height="76"/>
+  </g>
+  <path d="M480 176 L516 160 L546 168 L574 142 L606 128 L676 118" fill="none" stroke="#f7f3ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="676" cy="118" r="5" fill="#f7f3ec"/>
+  <rect x="624" y="186" width="54" height="6" fill="#7d756e"/><rect x="624" y="200" width="40" height="6" fill="#7d756e"/>
+  <rect x="566" y="246" width="22" height="16" fill="#3d3632"/>
+
+  <!-- far person (facing viewer) -->
+  <g>
+    <path d="M394 300 C398 288 414 282 432 282 C452 282 466 290 470 304 L476 350 L388 350Z" fill="#8e857c"/>
+    <path d="M422 280 L442 280 L440 292 L424 292Z" fill="#c4baae"/>
+    <ellipse cx="432" cy="262" rx="15" ry="19" fill="#d0c7bb"/>
+    <path d="M415 262 C412 238 450 234 450 260 C452 272 448 284 446 290 L442 262 C436 252 424 252 420 264 L418 290 C414 282 414 272 415 262Z" fill="#2a2420"/>
+  </g>
+  <!-- left person (profile) -->
+  <g>
+    <path d="M198 330 C204 312 226 304 248 306 C270 310 280 324 282 344 L286 380 L196 380Z" fill="#2a2420"/>
+    <ellipse cx="244" cy="284" rx="16" ry="19" fill="#c9bfb3"/>
+    <path d="M226 284 C222 262 256 254 262 276 C252 270 240 272 234 282 L236 300 C228 298 226 292 226 284Z" fill="#15110f"/>
+    <path d="M226 280 C216 284 214 300 222 306 C230 304 232 292 226 280Z" fill="#15110f"/>
+  </g>
+
+  <!-- table -->
+  <polygon points="30,474 352,336 660,352 420,566" fill="url(#tbl)"/>
+  <polygon points="30,474 420,566 420,584 30,492" fill="#15110f"/>
+  <polygon points="420,566 660,352 660,366 420,584" fill="#26201c"/>
+  <polygon points="140,440 352,350 420,352 230,452" fill="#fffaf2" opacity=".08"/>
+
+  <!-- table props -->
+  <g>
+    <polygon points="380,350 436,344 440,302 384,306" fill="#bdb4aa"/>
+    <polygon points="376,352 444,344 452,350 384,358" fill="#8e857c"/>
+    <circle cx="411" cy="326" r="4" fill="#e9e3da"/>
+    <polygon points="250,392 300,380 318,392 268,404" fill="#f4efe6"/>
+    <polygon points="258,386 304,375 312,382 266,393" fill="#e2dbd1"/>
+    <polygon points="474,388 520,382 540,398 494,404" fill="#f4efe6"/>
+    <rect x="320" y="408" width="14" height="18" rx="3" fill="#f7f3ec"/><ellipse cx="327" cy="408" rx="7" ry="2.5" fill="#d6cfc4"/>
+    <rect x="540" y="372" width="12" height="16" rx="3" fill="#f7f3ec"/><ellipse cx="546" cy="372" rx="6" ry="2.2" fill="#d6cfc4"/>
+    <polygon points="140,470 210,450 238,470 168,492" fill="#bdb4aa"/>
+    <polygon points="146,468 204,452 214,436 156,452" fill="#d6cfc4"/>
+  </g>
+
+  <!-- presenter: the persona, standing by the screen -->
+  <g>
+    <path d="M706 396 L742 396 L744 520 L728 520 L726 430 L722 520 L706 520Z" fill="#8b827a"/>
+    <path d="M704 518 L724 518 L726 528 L700 528Z M726 518 L746 518 L750 528 L724 528Z" fill="#15110f"/>
+    <path d="M700 290 C708 282 740 282 748 290 L752 400 L698 400Z" fill="#15110f"/>
+    <path d="M716 288 L732 288 L724 314Z" fill="#f7f3ec"/>
+    <!-- pointing arm to screen -->
+    <path d="M704 296 C690 286 676 268 664 248 L654 232 L666 226 C680 246 694 264 712 280Z" fill="#15110f"/>
+    <path d="M656 234 C650 226 646 218 640 212 L646 206 C652 212 658 220 664 228Z" fill="#d0c7bb"/>
+    <path d="M746 298 L756 360 L748 362 L740 304Z" fill="#15110f"/>
+    <path d="M718 268 L730 268 L730 286 L718 286Z" fill="#c4baae"/>
+    <ellipse cx="724" cy="252" rx="14" ry="18" fill="#d0c7bb"/>
+    <path d="M708 254 C704 230 742 226 742 250 C744 262 744 274 738 278 L736 250 C730 242 718 242 714 254 L712 278 C706 272 706 262 708 254Z" fill="#15110f"/>
+  </g>
+
+  <!-- foreground person, back view, out of focus -->
+  <g filter="url(#soft)">
+    <path d="M40 600 C44 548 80 518 140 512 C200 508 246 532 258 600Z" fill="#2a2420"/>
+    <path d="M118 512 L162 512 L158 530 L122 530Z" fill="#b3aaa0"/>
+    <ellipse cx="142" cy="474" rx="38" ry="44" fill="#15110f"/>
+  </g>
+  <g filter="url(#soft)" opacity=".9">
+    <path d="M640 600 C646 560 676 540 716 538 C760 538 790 560 800 600Z" fill="#7d756e"/>
+    <ellipse cx="716" cy="506" rx="30" ry="36" fill="#2a2420"/>
+  </g>
+
+  <rect x="0" y="0" width="800" height="600" fill="url(#ht)" opacity=".05"/>
+  <rect width="800" height="600" fill="url(#vig)"/>
+  <rect width="800" height="600" filter="url(#grain)" opacity=".2"/>
+</svg>

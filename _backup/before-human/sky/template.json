@@ -1,0 +1,35 @@
+{
+  "name": "sky",
+  "title": "Bầu trời mộng mơ",
+  "persona": "Sinh viên, Marketing, Truyền thông",
+  "tags": [
+    "marketing",
+    "student"
+  ],
+  "description": "Nền trời gradient, mây trôi, ảnh chân dung tách nền trên khối blob, polaroid, thẻ staff pass đung đưa và thẻ dự án có vòng điểm.",
+  "palette": [
+    "#f4faff",
+    "#9fd1ff",
+    "#2a74c8",
+    "#123662"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "Quicksand",
+    "Dancing Script"
+  ],
+  "features": [
+    "Ảnh tách nền trên blob",
+    "Bento kinh nghiệm",
+    "Staff pass đung đưa",
+    "Song ngữ VI/EN"
+  ],
+  "persona_long": "",
+  "features_long": [
+    "Ảnh tách nền trên blob có quỹ đạo",
+    "Bento kinh nghiệm tương tác",
+    "Staff pass & album dán băng keo",
+    "Vòng điểm & dải chữ chạy",
+    "Song ngữ VI/EN"
+  ]
+}

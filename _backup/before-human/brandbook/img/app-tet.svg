@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Phim ngắn và bài đăng mạng xã hội chiến dịch Tết ở nhà">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E2424"/><stop offset="1" stop-color="#6E1A1E"/></linearGradient>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D9A8"/><stop offset="1" stop-color="#EEC17E"/></linearGradient>
+    <clipPath id="scr"><rect x="458" y="128" width="284" height="608" rx="30"/></clipPath>
+    <g id="blos"><circle r="7"/><circle cx="9" cy="-6" r="7"/><circle cx="12" cy="5" r="7"/><circle cx="3" cy="12" r="7"/><circle cx="-6" cy="5" r="7"/></g>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <!-- blossom branch -->
+  <path d="M0 140C120 150 200 110 300 60M160 128C190 170 230 190 280 196M60 140C70 100 90 80 120 70" stroke="#4A1416" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <g fill="#F2C14E"><use href="#blos" x="300" y="60"/><use href="#blos" x="280" y="196"/><use href="#blos" x="120" y="70"/><use href="#blos" x="220" y="96"/><use href="#blos" x="200" y="170"/></g>
+  <g fill="#C94A2E"><circle cx="300" cy="63" r="4"/><circle cx="280" cy="199" r="4"/><circle cx="120" cy="73" r="4"/><circle cx="220" cy="99" r="4"/><circle cx="200" cy="173" r="4"/></g>
+  <path d="M1200 760C1080 770 1010 820 940 900M1100 768C1090 820 1060 850 1020 880" stroke="#4A1416" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <g fill="#F2C14E"><use href="#blos" x="1020" y="880"/><use href="#blos" x="1100" y="790"/><use href="#blos" x="980" y="840"/></g>
+  <!-- left post tiles -->
+  <g transform="translate(120 300) rotate(-6)">
+    <rect width="250" height="250" rx="14" fill="#F4F1EC"/>
+    <rect x="16" y="16" width="218" height="150" rx="8" fill="#EEC17E"/>
+    <circle cx="125" cy="92" r="40" fill="#F4F1EC"/>
+    <path d="M105 92h40v28c0 8-6 12-12 12h-16c-6 0-12-4-12-12z" fill="#B6DA9C"/>
+    <path d="M110 76c4-8 4-14 0-20M125 76c4-8 4-14 0-20M140 76c4-8 4-14 0-20" stroke="#F4F1EC" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="16" y="184" width="150" height="12" rx="6" fill="#8E2424"/>
+    <rect x="16" y="206" width="110" height="10" rx="5" fill="#8E2424" opacity=".35"/>
+    <path d="M206 212c0-8 10-8 10 0c0-8 10-8 10 0c0 8-10 14-10 14s-10-6-10-14z" fill="#C94A2E"/>
+  </g>
+  <g transform="translate(860 230) rotate(5)">
+    <rect width="230" height="290" rx="14" fill="#F2C14E"/>
+    <text x="115" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-style="italic" fill="#6E1A1E">Mùng Một</text>
+    <text x="115" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-style="italic" fill="#6E1A1E">ở nhà</text>
+    <rect x="65" y="176" width="100" height="3" fill="#6E1A1E"/>
+    <rect x="40" y="214" width="150" height="10" rx="5" fill="#6E1A1E" opacity=".35"/>
+    <rect x="60" y="236" width="110" height="10" rx="5" fill="#6E1A1E" opacity=".35"/>
+  </g>
+  <!-- phone -->
+  <ellipse cx="600" cy="790" rx="190" ry="18" fill="#3A0C0E" opacity=".45"/>
+  <rect x="440" y="110" width="320" height="644" rx="46" fill="#1C1416"/>
+  <g clip-path="url(#scr)">
+    <rect x="458" y="128" width="284" height="608" fill="url(#room)"/>
+    <!-- window -->
+    <rect x="500" y="190" width="200" height="150" rx="8" fill="#FBEBD0"/>
+    <path d="M600 190v150M500 265h200" stroke="#E2AA62" stroke-width="5"/>
+    <g fill="#F2C14E" opacity=".9"><use href="#blos" x="530" y="226" transform="scale(.8) translate(132 56)"/></g>
+    <!-- table -->
+    <rect x="458" y="520" width="284" height="216" fill="#A65A2E"/>
+    <rect x="458" y="520" width="284" height="14" fill="#8A4824"/>
+    <!-- mother -->
+    <circle cx="560" cy="380" r="34" fill="#E9B99A"/>
+    <path d="M524 372c0-36 72-36 72 0c-10-10-26-14-36-12c-14 2-26 6-36 12z" fill="#2E1A27"/>
+    <path d="M500 520c0-60 30-100 60-100s60 40 60 100z" fill="#C94A2E"/>
+    <!-- glass of milk -->
+    <path d="M640 452h36l-4 64h-28z" fill="#FBF3EA"/>
+    <path d="M642 468h32l-3 48h-26z" fill="#E9D7A8"/>
+    <path d="M650 444c4-8 4-14 0-20M664 444c4-8 4-14 0-20" stroke="#FBF3EA" stroke-width="3" fill="none" stroke-linecap="round" opacity=".9"/>
+    <!-- bowl -->
+    <ellipse cx="540" cy="556" rx="40" ry="10" fill="#F4F1EC"/>
+    <!-- subtitle -->
+    <rect x="490" y="640" width="220" height="34" rx="6" fill="#1C1416" opacity=".55"/>
+    <text x="600" y="663" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#FFFFFF">Mẹ để phần con đây</text>
+    <!-- progress -->
+    <rect x="478" y="700" width="244" height="5" rx="2.5" fill="#FFFFFF" opacity=".4"/>
+    <rect x="478" y="700" width="140" height="5" rx="2.5" fill="#FFFFFF"/>
+  </g>
+  <rect x="560" y="138" width="80" height="20" rx="10" fill="#1C1416"/>
+  <!-- play -->
+  <circle cx="600" cy="420" r="0" fill="#FFF"/>
+</svg>

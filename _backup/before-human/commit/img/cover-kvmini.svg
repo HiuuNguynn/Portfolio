@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">
+  <rect width="800" height="500" fill="#F5F7F2"/>
+  <g stroke="#121A12" stroke-opacity=".06">
+    <path d="M0 50h800M0 100h800M0 150h800M0 200h800M0 250h800M0 300h800M0 350h800M0 400h800M0 450h800"/>
+    <path d="M50 0v500M100 0v500M150 0v500M200 0v500M250 0v500M300 0v500M350 0v500M400 0v500M450 0v500M500 0v500M550 0v500M600 0v500M650 0v500M700 0v500M750 0v500"/>
+  </g>
+  <!-- links -->
+  <g stroke="#2BB673" stroke-width="3" stroke-dasharray="8 7" fill="none">
+    <path d="M260 210L140 120M260 210L120 300M260 210L300 380M260 210L400 110"/>
+  </g>
+  <path d="M400 110L140 120M120 300L300 380" stroke="#121A12" stroke-opacity=".15" stroke-width="2" fill="none"/>
+  <!-- leader -->
+  <circle cx="260" cy="210" r="62" fill="#2BB673" opacity=".16"/>
+  <circle cx="260" cy="210" r="44" fill="#2BB673"/>
+  <text x="260" y="206" text-anchor="middle" fill="#121A12" font-size="16" font-weight="700">n1</text>
+  <text x="260" y="226" text-anchor="middle" fill="#121A12" font-size="12">leader</text>
+  <!-- followers -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <circle cx="140" cy="120" r="30" fill="#FFFFFF" stroke="#121A12" stroke-width="3"/><text x="140" y="125" fill="#121A12">n2</text>
+    <circle cx="120" cy="300" r="30" fill="#FFFFFF" stroke="#121A12" stroke-width="3"/><text x="120" y="305" fill="#121A12">n3</text>
+    <circle cx="300" cy="380" r="30" fill="#FFFFFF" stroke="#121A12" stroke-width="3"/><text x="300" y="385" fill="#121A12">n4</text>
+    <circle cx="400" cy="110" r="30" fill="#FFFFFF" stroke="#FF8A3D" stroke-width="3" stroke-dasharray="6 5"/><text x="400" y="115" fill="#A84B14">n5</text>
+  </g>
+  <!-- message dot -->
+  <circle cx="200" cy="165" r="7" fill="#FF8A3D"/>
+  <circle cx="190" cy="255" r="7" fill="#FF8A3D"/>
+  <!-- log panel -->
+  <g transform="translate(470 60)">
+    <rect width="290" height="200" rx="14" fill="#FFFFFF" stroke="#121A12" stroke-opacity=".12" stroke-width="2"/>
+    <text x="20" y="34" fill="#5E685E" font-size="13">log · term 7</text>
+    <g font-size="12" fill="#121A12">
+      <rect x="20" y="52" width="250" height="26" rx="6" fill="#E6F2EA"/><text x="30" y="70">41  SET user:42 "Bách"</text>
+      <rect x="20" y="84" width="250" height="26" rx="6" fill="#E6F2EA"/><text x="30" y="102">42  SET bus:05 "4m"</text>
+      <rect x="20" y="116" width="250" height="26" rx="6" fill="#E6F2EA"/><text x="30" y="134">43  DEL cache:tmp</text>
+      <rect x="20" y="148" width="250" height="26" rx="6" fill="#FFF1E6" stroke="#FF8A3D" stroke-width="1.5"/><text x="30" y="166">44  SET exam:CS401 …</text>
+    </g>
+  </g>
+  <!-- terminal -->
+  <g transform="translate(470 286)">
+    <rect width="290" height="160" rx="14" fill="#121A12"/>
+    <circle cx="22" cy="22" r="5" fill="#FF8A3D"/><circle cx="38" cy="22" r="5" fill="#F5F7F2" opacity=".35"/><circle cx="54" cy="22" r="5" fill="#F5F7F2" opacity=".35"/>
+    <g font-size="13">
+      <text x="20" y="58" fill="#2BB673">$ <tspan fill="#F5F7F2">kvmini bench -c 64</tspan></text>
+      <text x="20" y="84" fill="#9FB3A6">ops/s     <tspan fill="#F5F7F2">18 420</tspan></text>
+      <text x="20" y="106" fill="#9FB3A6">p99       <tspan fill="#F5F7F2">3.1 ms</tspan></text>
+      <text x="20" y="128" fill="#9FB3A6">failover  <tspan fill="#2BB673">0.9 s ✓</tspan></text>
+    </g>
+  </g>
+  <text x="40" y="460" fill="#5E685E" font-size="13">5 node · Raft · Go</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "name": "lens",
+  "title": "Trình chiếu giờ vàng",
+  "persona": "Nhiếp ảnh gia, nhà làm phim",
+  "tags": [
+    "media",
+    "creative"
+  ],
+  "description": "Buổi trình chiếu ảnh giờ vàng: mỗi phần một khung toàn màn hình, dự án là cuộn phim khoanh bút sáp, bấm xem ảnh kèm thông số.",
+  "palette": [
+    "#FCEBDC",
+    "#E1D2EA",
+    "#E8731C",
+    "#1F1814"
+  ],
+  "fonts": [
+    "Fraunces",
+    "Nunito",
+    "Sriracha",
+    "Saira Condensed"
+  ],
+  "features": [
+    "Trình chiếu từng khung",
+    "Chuyển khung lá chắn sáng",
+    "Cuộn phim khoanh ảnh chọn",
+    "Xem ảnh kèm thông số"
+  ],
+  "persona_long": "Nhiếp ảnh gia cưới, nhiếp ảnh thương mại, nhà làm phim tài liệu hoặc videographer muốn khách xem ảnh như một buổi trình chiếu chậm rãi",
+  "features_long": [
+    "Mỗi phần là một khung toàn màn hình, có bộ đếm 'Khung 04 / 08', dải lỗ phim điều hướng và thanh tiến độ",
+    "Nhảy khung bằng phím mũi tên, lá chắn sáng lục giác đóng rồi mở; ảnh trong khung trôi chậm kiểu Ken Burns",
+    "Trang đầu là khung ngắm máy ảnh có điểm lấy nét và thông số phơi sáng, kèm chân dung và bong bóng",
+    "Mỗi series là một cuộn phim tối có lỗ răng cưa, số khung, vòng bút sáp quanh ảnh chọn và lời khen làm phụ đề",
+    "Trình xem toàn màn hình với thông số EXIF, dải ảnh nhỏ, phím ← → và vuốt trên điện thoại"
+  ],
+  "scroll": "slides"
+}

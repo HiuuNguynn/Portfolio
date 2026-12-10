@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Trích đoạn phán quyết trọng tài đã che thông tin">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1E262D" flood-opacity=".28"/>
+    </filter>
+    <filter id="ink">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.4 0 0 0 1.9" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#46525C"/>
+  <!-- page underneath -->
+  <rect x="150" y="36" width="520" height="600" fill="#DCDAD4" transform="rotate(2.2 410 330)"/>
+  <!-- main page -->
+  <g filter="url(#sh)">
+    <rect x="130" y="28" width="520" height="600" fill="#F3F2EE"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#26303A">
+    <text x="390" y="78" text-anchor="middle" font-size="13" letter-spacing="2">PHÁN QUYẾT TRỌNG TÀI</text>
+    <text x="390" y="100" text-anchor="middle" font-size="11" fill="#66707A">Vụ tranh chấp số</text>
+    <rect x="440" y="90" width="58" height="13" fill="#1F262C"/>
+    <line x1="290" y1="116" x2="490" y2="116" stroke="#B5B9BC"/>
+  </g>
+  <!-- numbered paragraphs -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#66707A">
+    <text x="166" y="150">111.</text>
+    <text x="166" y="246">112.</text>
+    <text x="166" y="380">113.</text>
+    <text x="166" y="488">114.</text>
+  </g>
+  <g fill="#BFC3C6">
+    <rect x="200" y="142" width="410" height="7"/>
+    <rect x="200" y="158" width="396" height="7"/>
+    <rect x="200" y="174" width="410" height="7"/>
+    <rect x="200" y="190" width="250" height="7"/>
+    <rect x="200" y="238" width="410" height="7"/>
+    <rect x="200" y="254" width="380" height="7"/>
+    <rect x="200" y="372" width="410" height="7"/>
+    <rect x="200" y="388" width="402" height="7"/>
+    <rect x="200" y="404" width="410" height="7"/>
+    <rect x="200" y="420" width="300" height="7"/>
+    <rect x="200" y="480" width="410" height="7"/>
+    <rect x="200" y="496" width="360" height="7"/>
+  </g>
+  <!-- redactions -->
+  <g fill="#1F262C">
+    <rect x="324" y="156" width="118" height="11"/>
+    <rect x="200" y="252" width="92" height="11"/>
+    <rect x="452" y="402" width="96" height="11"/>
+    <rect x="368" y="494" width="140" height="11"/>
+  </g>
+  <!-- highlighted holding -->
+  <rect x="192" y="274" width="426" height="74" fill="#D9C38F" opacity=".55"/>
+  <g fill="#3B4650">
+    <rect x="200" y="282" width="410" height="7"/>
+    <rect x="200" y="298" width="404" height="7"/>
+    <rect x="200" y="314" width="410" height="7"/>
+    <rect x="200" y="330" width="220" height="7"/>
+  </g>
+  <line x1="182" y1="276" x2="182" y2="346" stroke="#7A1F2B" stroke-width="3"/>
+  <!-- margin note -->
+  <g transform="translate(626 270)">
+    <path d="M0 14 L12 8 L12 0 L118 0 L118 66 L12 66 L12 20 Z" fill="#7A1F2B"/>
+    <text x="22" y="22" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#F3F2EE">Chấp nhận</text>
+    <text x="22" y="38" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#F3F2EE">toàn bộ yêu</text>
+    <text x="22" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#F3F2EE">cầu bồi thường</text>
+  </g>
+  <!-- signatures -->
+  <g stroke="#2B3540" stroke-width="1.6" fill="none" stroke-linecap="round">
+    <path d="M206 556 C216 536 226 566 236 546 C244 532 250 560 262 548 C270 540 276 552 290 544"/>
+    <path d="M346 552 C358 532 362 566 378 544 C388 530 396 562 410 546 C418 538 424 548 436 542"/>
+    <path d="M488 556 C496 540 508 540 512 552 C518 566 530 534 540 546 C548 556 560 538 574 548"/>
+  </g>
+  <g stroke="#9AA3AA">
+    <line x1="196" y1="566" x2="300" y2="566"/>
+    <line x1="338" y1="566" x2="442" y2="566"/>
+    <line x1="480" y1="566" x2="584" y2="566"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#66707A" text-anchor="middle">
+    <text x="248" y="582">Chủ tịch HĐTT</text>
+    <text x="390" y="582">Trọng tài viên</text>
+    <text x="532" y="582">Trọng tài viên</text>
+  </g>
+  <!-- red seal -->
+  <g transform="translate(586 528) rotate(-12)" filter="url(#ink)" opacity=".85">
+    <circle r="44" fill="none" stroke="#9E2433" stroke-width="4"/>
+    <circle r="37" fill="none" stroke="#9E2433" stroke-width="1.5"/>
+    <circle r="20" fill="none" stroke="#9E2433" stroke-width="1.5"/>
+    <path d="M0 -12 L3.5 -3.5 L12 -3.5 L5 2 L7.5 11 L0 5.5 L-7.5 11 L-5 2 L-12 -3.5 L-3.5 -3.5 Z" fill="#9E2433"/>
+    <g stroke="#9E2433" stroke-width="3" stroke-dasharray="5 4"><circle r="29" fill="none"/></g>
+  </g>
+</svg>

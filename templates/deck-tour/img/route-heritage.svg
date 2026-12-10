@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760">
+<defs>
+  <pattern id="wv" width="60" height="34" patternUnits="userSpaceOnUse"><path d="M6,20 q8,-8 16,0 t16,0" fill="none" stroke="#FFFDF6" stroke-width="2.2" stroke-linecap="round" opacity=".45"/></pattern>
+  <pattern id="gr" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80,0 V80 H0" fill="none" stroke="#1D2B2F" stroke-width="1" opacity=".08"/></pattern>
+</defs>
+<rect width="1000" height="760" fill="#0F6E8C"/>
+<rect width="1000" height="760" fill="url(#wv)"/>
+<!-- land -->
+<path d="M0,0 H430 C470,60 500,120 560,170 C610,210 640,250 650,300 C664,360 720,400 760,450 C800,500 840,540 880,600 C910,650 940,700 960,760 H0 Z" fill="#F4ECD8"/>
+<path d="M0,0 H430 C470,60 500,120 560,170 C610,210 640,250 650,300 C664,360 720,400 760,450 C800,500 840,540 880,600 C910,650 940,700 960,760" fill="none" stroke="#FFFDF6" stroke-width="10" stroke-linecap="round"/>
+<rect width="1000" height="760" fill="url(#gr)"/>
+<!-- lagoon -->
+<path d="M300,90 C340,110 380,150 420,160 C400,180 350,170 320,140 C300,120 290,100 300,90 Z" fill="#7FB8C8"/>
+<!-- contours (Hai Van) -->
+<g fill="none" stroke="#C9B98E" stroke-width="2.4">
+  <path d="M380,330 C430,280 540,290 590,340 C630,380 600,450 520,460 C440,470 350,400 380,330 Z"/>
+  <path d="M410,340 C450,305 530,312 565,350 C592,380 570,430 512,436 C452,442 390,392 410,340 Z"/>
+  <path d="M440,352 C470,330 520,336 540,360 C556,382 540,410 505,412 C468,414 428,382 440,352 Z"/>
+  <path d="M468,364 C488,352 512,356 520,370 C526,384 514,396 496,396 C476,396 460,380 468,364 Z" fill="#E6D6AE"/>
+  <path d="M120,520 C170,480 260,490 290,540 C316,586 260,630 200,624 C130,618 80,560 120,520 Z"/>
+  <path d="M150,532 C185,506 245,514 264,546 C280,574 244,602 202,598 C156,594 124,556 150,532 Z"/>
+</g>
+<!-- rivers -->
+<g fill="none" stroke="#7FB8C8" stroke-width="5" stroke-linecap="round"><path d="M60,250 C140,240 200,200 260,180 C300,166 330,150 350,130"/><path d="M500,760 C560,700 640,660 760,640 C820,630 850,620 870,600"/></g>
+<!-- route -->
+<path d="M250,190 C330,230 380,300 430,330 C500,372 560,360 620,420 C680,480 690,560 740,620" fill="none" stroke="#1D2B2F" stroke-width="7" stroke-dasharray="0.5 18" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" text-anchor="middle">
+  <g transform="translate(250 190)"><path d="M0,0 C-24,-30 -30,-44 -30,-58 a30,30 0 0 1 60,0 C30,-44 24,-30 0,0 Z" fill="#FFC93C" stroke="#1D2B2F" stroke-width="4"/><text x="0" y="-47" fill="#1D2B2F">1</text></g>
+  <g transform="translate(500 372)"><path d="M0,0 C-24,-30 -30,-44 -30,-58 a30,30 0 0 1 60,0 C30,-44 24,-30 0,0 Z" fill="#FFC93C" stroke="#1D2B2F" stroke-width="4"/><text x="0" y="-47" fill="#1D2B2F">2</text></g>
+  <g transform="translate(740 620)"><path d="M0,0 C-24,-30 -30,-44 -30,-58 a30,30 0 0 1 60,0 C30,-44 24,-30 0,0 Z" fill="#1D2B2F" stroke="#FFFDF6" stroke-width="4"/><text x="0" y="-47" fill="#FFC93C">3</text></g>
+</g>
+<!-- compass -->
+<g transform="translate(880 120)">
+  <circle r="58" fill="none" stroke="#FFFDF6" stroke-width="2.5" opacity=".7"/>
+  <path d="M0,-70 L12,0 L0,70 L-12,0 Z" fill="#FFFDF6"/><path d="M0,-70 L12,0 L-12,0 Z" fill="#FFC93C"/>
+  <path d="M-70,0 L0,10 L70,0 L0,-10 Z" fill="#FFFDF6" opacity=".7"/>
+  <text y="-82" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FFFDF6" text-anchor="middle">N</text>
+</g>
+<!-- scale bar -->
+<g transform="translate(60 700)"><rect width="200" height="14" fill="#FFFDF6" stroke="#1D2B2F" stroke-width="3"/><rect width="50" height="14" fill="#1D2B2F"/><rect x="100" width="50" height="14" fill="#1D2B2F"/></g>
+</svg>

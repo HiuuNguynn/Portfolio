@@ -1,0 +1,16 @@
+{
+  "name": "marble",
+  "collection": "web",
+  "title": "Vòm cửa cẩm thạch",
+  "persona": "Thiết kế nội thất, decor",
+  "tags": ["design"],
+  "description": "Nền vân đá cẩm thạch, xanh xô thơm và be greige: phòng vẽ tay trong những ô cửa vòm, thanh kéo trước/sau và dải mẫu vật liệu.",
+  "palette": ["#F6F4F1", "#161514", "#8A9A7B", "#D8CFC4"],
+  "fonts": ["Cormorant Garamond", "Manrope"],
+  "features": [
+    "Phòng vẽ trong cửa vòm",
+    "Thanh kéo trước và sau",
+    "Dải mẫu vật liệu kéo ngang",
+    "Thị sai chậm, nhẹ nhàng"
+  ]
+}

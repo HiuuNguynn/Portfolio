@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Lớp tiếng Anh hè ngoài trời, minh hoạ hư cấu -->
+  <rect width="800" height="500" fill="#DDEFE4"/>
+  <circle cx="650" cy="96" r="50" fill="#F9D867"/>
+  <path d="M650 30v-14M650 176v14M584 96h-14M716 96h14M604 50l-10-10M696 142l10 10M696 50l10-10M604 142l-10 10" stroke="#F2C230" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0 300l120-110 90 70 110-120 140 130 90-60 250 120v170H0z" fill="#A9D5BA"/>
+  <path d="M0 330l160-70 140 60 160-50 180 60 160-30v200H0z" fill="#8CC6A2"/>
+  <rect y="380" width="800" height="120" fill="#E8CFA6"/>
+  <!-- tree -->
+  <rect x="96" y="250" width="26" height="140" rx="6" fill="#8A5A32"/>
+  <circle cx="110" cy="230" r="70" fill="#4E9E6D"/><circle cx="60" cy="260" r="42" fill="#5BAA79"/><circle cx="160" cy="262" r="44" fill="#5BAA79"/>
+  <!-- easel board -->
+  <path d="M370 410l40-220M470 410l-40-220M420 200v210" stroke="#8A5A32" stroke-width="10" stroke-linecap="round"/>
+  <rect x="330" y="190" width="180" height="128" rx="10" fill="#B07A47"/>
+  <rect x="340" y="200" width="160" height="108" rx="6" fill="#2F5B49"/>
+  <text x="420" y="246" text-anchor="middle" font-family="Comic Sans MS, Arial, sans-serif" font-size="34" font-weight="700" fill="#F4F2E8">ABC</text>
+  <path d="M372 270c30-8 66-8 96 0" stroke="#F9D867" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M470 222l5 9 10 1-7 7 2 10-10-5-9 5 2-10-7-7 10-1z" fill="none" stroke="#F4F2E8" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- kids sitting -->
+  <g>
+    <ellipse cx="230" cy="430" rx="40" ry="10" fill="#000" opacity=".08"/>
+    <path d="M198 432c0-34 14-50 32-50s32 16 32 50z" fill="#D9473A"/>
+    <circle cx="230" cy="364" r="22" fill="#F6CBA6"/><path d="M208 362c0-16 10-26 22-26s22 10 22 24c-12-2-24-8-30-14-4 8-8 14-14 16z" fill="#2A1D1A"/>
+    <rect x="212" y="404" width="40" height="28" rx="3" fill="#FFFFFF" transform="rotate(-8 232 418)"/>
+  </g>
+  <g>
+    <ellipse cx="580" cy="436" rx="40" ry="10" fill="#000" opacity=".08"/>
+    <path d="M548 438c0-34 14-50 32-50s32 16 32 50z" fill="#6FA3D8"/>
+    <circle cx="580" cy="370" r="22" fill="#E9B98F"/><path d="M558 372c-4-20 6-32 22-32s26 12 22 32c-4-8-10-12-22-14-8 4-14 8-22 14z" fill="#24181A"/>
+    <path d="M600 360c10-2 12 8 6 14" stroke="#24181A" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <rect x="560" y="410" width="40" height="28" rx="3" fill="#FFF1B8" transform="rotate(8 580 424)"/>
+  </g>
+  <g>
+    <ellipse cx="680" cy="446" rx="34" ry="9" fill="#000" opacity=".08"/>
+    <path d="M654 448c0-28 12-42 26-42s26 14 26 42z" fill="#F2C230"/>
+    <circle cx="680" cy="392" r="18" fill="#F6CBA6"/><path d="M662 390c0-14 8-22 18-22s18 8 18 20c-10-2-20-6-24-12-4 6-8 12-12 14z" fill="#2A1D1A"/>
+  </g>
+  <!-- bunting -->
+  <path d="M180 120c140 40 300 40 440 0" stroke="#56695F" stroke-width="2" fill="none"/>
+  <g>
+    <path d="M220 130l14 30 14-26z" fill="#D9473A"/><path d="M290 144l12 30 16-26z" fill="#F2C230"/><path d="M360 150l14 30 14-30z" fill="#6FA3D8"/>
+    <path d="M430 150l14 30 14-30z" fill="#F5A9BA"/><path d="M500 144l14 28 14-30z" fill="#7FC29B"/><path d="M566 130l14 28 12-32z" fill="#D9473A"/>
+  </g>
+</svg>

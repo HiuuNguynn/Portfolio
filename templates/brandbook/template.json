@@ -1,0 +1,26 @@
+{
+  "name": "brandbook",
+  "title": "Sổ tay thương hiệu",
+  "persona": "Quản lý thương hiệu, marketing",
+  "tags": [
+    "marketing"
+  ],
+  "collection": "web",
+  "description": "Một cuốn brand book thật: bìa cà tím có ảnh chân dung thật dán góc, mục lục chấm dẫn, bảng màu chép HEX, thang chữ chứa kỹ năng, logo nên và không nên, và các ứng dụng chụp ảnh thật từ bao bì, ấn phẩm đến áp phích ngoài phố.",
+  "palette": [
+    "#F4F1EC",
+    "#3B1F3F",
+    "#F7B7A3",
+    "#D99A2B"
+  ],
+  "fonts": [
+    "Ysabeau",
+    "Andada Pro"
+  ],
+  "features": [
+    "Bìa có ảnh chân dung dán góc",
+    "Bảng màu chép mã HEX",
+    "Thang chữ là kỹ năng",
+    "Ứng dụng bằng ảnh thật"
+  ]
+}

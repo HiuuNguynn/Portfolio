@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="cag" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" seed="35" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+  <feComponentTransfer><feFuncA type="table" tableValues="0 0.24"/></feComponentTransfer>
+</filter>
+<radialGradient id="cav" cx=".5" cy=".48" r=".75">
+  <stop offset=".55" stop-color="#20140e" stop-opacity="0"/><stop offset="1" stop-color="#20140e" stop-opacity="0.42"/>
+</radialGradient>
+<filter id="cab4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="cab10" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="cab22" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="cab2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<linearGradient id="cawall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ead7bd"/><stop offset="1" stop-color="#d2b996"/></linearGradient>
+<linearGradient id="cain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e231d"/><stop offset="1" stop-color="#5c483a"/></linearGradient>
+<linearGradient id="cafloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6ad8d"/><stop offset="1" stop-color="#9c8264"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#cawall)"/>
+<rect y="640" width="1200" height="160" fill="url(#cafloor)"/>
+<rect y="150" width="1200" height="20" fill="#f3e4cc"/><rect y="170" width="1200" height="8" fill="#b9997a"/>
+<path d="M0 178 L1200 178 L1200 200 L0 196Z" fill="#7a5638" opacity=".25" filter="url(#cab4)"/>
+<path d="M60 640 L60 330 Q60 220 145 220 Q230 220 230 330 L230 640Z" fill="url(#cain)"/><path d="M230 330 Q230 230 155 222 Q210 240 216 330 L216 640 L230 640Z" fill="#000" opacity=".25"/><path d="M290 640 L290 330 Q290 220 375 220 Q460 220 460 330 L460 640Z" fill="url(#cain)"/><path d="M460 330 Q460 230 385 222 Q440 240 446 330 L446 640 L460 640Z" fill="#000" opacity=".25"/><path d="M520 640 L520 330 Q520 220 605 220 Q690 220 690 330 L690 640Z" fill="url(#cain)"/><path d="M690 330 Q690 230 615 222 Q670 240 676 330 L676 640 L690 640Z" fill="#000" opacity=".25"/><path d="M750 640 L750 330 Q750 220 835 220 Q920 220 920 330 L920 640Z" fill="url(#cain)"/><path d="M920 330 Q920 230 845 222 Q900 240 906 330 L906 640 L920 640Z" fill="#000" opacity=".25"/><path d="M980 640 L980 330 Q980 220 1065 220 Q1150 220 1150 330 L1150 640Z" fill="url(#cain)"/><path d="M1150 330 Q1150 230 1075 222 Q1130 240 1136 330 L1136 640 L1150 640Z" fill="#000" opacity=".25"/>
+<g filter="url(#cab10)"><path d="M90 640 L210 640 L320 800 L150 800Z" fill="#fff1d8" opacity=".35"/><path d="M100 480 L180 480 L210 640 L120 640Z" fill="#c9a77d" opacity=".5"/><path d="M320 640 L440 640 L550 800 L380 800Z" fill="#fff1d8" opacity=".35"/><path d="M330 480 L410 480 L440 640 L350 640Z" fill="#c9a77d" opacity=".5"/><path d="M550 640 L670 640 L780 800 L610 800Z" fill="#fff1d8" opacity=".35"/><path d="M560 480 L640 480 L670 640 L580 640Z" fill="#c9a77d" opacity=".5"/><path d="M780 640 L900 640 L1010 800 L840 800Z" fill="#fff1d8" opacity=".35"/><path d="M790 480 L870 480 L900 640 L810 640Z" fill="#c9a77d" opacity=".5"/><path d="M1010 640 L1130 640 L1240 800 L1070 800Z" fill="#fff1d8" opacity=".35"/><path d="M1020 480 L1100 480 L1130 640 L1040 640Z" fill="#c9a77d" opacity=".5"/></g>
+<!-- tiny figure walking in third arch -->
+<g transform="translate(590 520) scale(.32)">
+<ellipse cx="0" cy="370" rx="60" ry="8" fill="#000" opacity=".3"/>
+<path d="M-28 40 L28 40 L36 220 L-36 220Z" fill="#efe5d4"/>
+<path d="M-26 220 L-6 220 L-2 368 L-22 368Z M6 220 L26 220 L34 362 L14 366Z" fill="#e6dbc8"/>
+<circle cx="0" cy="12" r="20" fill="#d6a384"/><path d="M-21 8 Q0 -26 21 8 L22 40 L-22 40Z" fill="#2a1c16"/>
+<rect x="-14" y="6" width="28" height="7" rx="3" fill="#111"/>
+</g>
+<rect y="0" width="1200" height="150" fill="#dcc4a3" opacity=".6"/>
+<rect width="1200" height="800" fill="url(#cav)"/>
+<rect width="1200" height="800" filter="url(#cag)" style="mix-blend-mode:overlay"/>
+</svg>

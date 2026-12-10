@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bìa sách Bà ngoại trồng mây: bà tưới những chậu mây nhỏ">
+  <rect width="300" height="400" fill="#fff"/>
+  <g class="tint" fill="#00B8F0" stroke="none"><path d="M172,292 l3,-8 l3,8 a3,3 0 1 1 -6,0z M186,304 l3,-8 l3,8 a3,3 0 1 1 -6,0z M170,316 l3,-8 l3,8 a3,3 0 1 1 -6,0z"/>
+        <path d="M222,236 c-10,0 -12,-14 -2,-16 c0,-12 18,-16 24,-6 c6,-8 22,-4 22,8 c10,2 8,14 -2,14 z" opacity=".35"/>
+        <path d="M56,320 L120,320 L126,346 L50,346 Z" opacity=".9"/></g>
+  <g class="ink" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22,380 H286"/>
+        <circle cx="94" cy="224" r="22" fill="#fff"/>
+        <circle cx="80" cy="200" r="11" fill="#fff"/>
+        <path d="M74,218 C80,206 102,204 114,216"/>
+        <circle cx="88" cy="230" r="6"/><circle cx="104" cy="230" r="6"/><path d="M94,230 h4"/>
+        <path d="M90,240 q6,4 12,0"/>
+        <path d="M80,248 C70,262 62,300 50,346 H126 C120,300 114,262 108,248"/>
+        <path d="M62,300 C70,304 80,306 90,306"/>
+        <path d="M60,346 L58,370 H72 L74,346 M102,346 L104,370 H118 L116,346"/>
+        <path d="M54,370 H76 M100,370 H122"/>
+        <path d="M108,262 C122,270 132,272 142,270"/>
+        <path d="M142,262 H176 L172,292 H146 Z" fill="#fff"/>
+        <path d="M176,268 L198,252 M142,268 C130,268 130,284 144,284"/>
+        <path d="M188,380 L192,346 H230 L234,380 Z"/>
+        <path d="M244,380 L246,356 H276 L278,380 Z"/>
+        <path d="M206,346 V300 M210,322 c8,-2 12,-8 12,-14 c-8,0 -12,6 -12,14 M262,356 V318"/>
+        <path d="M184,298 c-12,0 -14,-16 -2,-18 c0,-14 20,-18 26,-6 c6,-10 26,-6 26,8 c12,2 10,16 -2,16 z" fill="#fff"/>
+        <path d="M244,324 c-10,0 -12,-14 -2,-16 c0,-12 18,-16 24,-6 c6,-8 22,-4 22,8 c10,2 8,14 -2,14 z" fill="#fff"/>
+        <path d="M218,232 c-10,0 -12,-14 -2,-16 c0,-12 18,-16 24,-6 c6,-8 22,-4 22,8 c10,2 8,14 -2,14 z"/>
+        <path d="M236,236 v24 M224,236 l-4,18 M250,236 l4,16" stroke-dasharray="2 8"/>
+        <path d="M150,150 v12 M144,156 h12 M262,150 v10 M257,155 h10"/></g>
+  <g class="type" fill="#111" font-family="'Shantell Sans','Comic Sans MS','Segoe Print',cursive" font-weight="600"><text x="34" y="58" font-size="32">Bà ngoại</text><text x="34" y="92" font-size="26">trồng mây</text><text x="35" y="116" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="11" letter-spacing=".06em" fill="#555">ĐOM ĐÓM BOOKS · 2025</text></g>
+  <path d="M14,0 V400" stroke="#111" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Lộ trình gia hạn ba năm">
+  <rect width="640" height="400" fill="#1B2559"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <text x="48" y="70" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FFF1C9" opacity=".6">LỘ TRÌNH GIA HẠN</text>
+  <g font-size="12" fill="#FFF1C9" opacity=".75">
+    <text x="196" y="112">2024</text><text x="340" y="112">2025</text><text x="484" y="112">2026</text>
+  </g>
+  <g stroke="#FFF1C9" stroke-opacity=".12"><path d="M186 124v236M330 124v236M474 124v236M618 124v236"/></g>
+  <g font-size="13" fill="#FFF1C9">
+    <text x="48" y="158">Vận hành kho</text>
+    <text x="48" y="210">Điều phối xe</text>
+    <text x="48" y="262">Hoá đơn điện tử</text>
+    <text x="48" y="314">SLA 99,9%</text>
+  </g>
+  <rect x="190" y="142" width="420" height="24" rx="12" fill="#FFC93C"/>
+  <rect x="190" y="194" width="300" height="24" rx="12" fill="#FFC93C" opacity=".75"/>
+  <rect x="262" y="246" width="348" height="24" rx="12" fill="#FFF1C9"/>
+  <rect x="190" y="298" width="420" height="24" rx="12" fill="none" stroke="#FFC93C" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <!-- truck -->
+  <g transform="translate(450 186)">
+    <rect x="0" y="0" width="0" height="0"/>
+  </g>
+  <g transform="translate(540 40)">
+    <rect x="0" y="6" width="46" height="28" rx="4" fill="#FFF1C9"/>
+    <path d="M46 14h14l10 10v10H46z" fill="#FFC93C"/>
+    <circle cx="14" cy="38" r="7" fill="#1B2559" stroke="#FFF1C9" stroke-width="3"/>
+    <circle cx="58" cy="38" r="7" fill="#1B2559" stroke="#FFF1C9" stroke-width="3"/>
+  </g>
+  <g transform="translate(330 352)">
+    <circle r="8" fill="#FFC93C"/>
+  </g>
+  </g>
+</svg>

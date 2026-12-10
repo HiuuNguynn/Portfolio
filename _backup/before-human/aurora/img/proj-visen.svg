@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx=".7" cy=".1" r="1">
+      <stop offset="0" stop-color="#3B1D4A"/>
+      <stop offset=".55" stop-color="#16132A"/>
+      <stop offset="1" stop-color="#0E0D18"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#C0398A"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".08"/>
+    </pattern>
+    <clipPath id="s1"><rect x="166" y="78" width="212" height="436" rx="28"/></clipPath>
+    <clipPath id="s2"><rect x="430" y="40" width="212" height="436" rx="28"/></clipPath>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#dots)"/>
+
+  <!-- phone 1: home -->
+  <rect x="158" y="70" width="228" height="452" rx="36" fill="#0A0912" stroke="#34304A" stroke-width="2"/>
+  <g clip-path="url(#s1)">
+    <rect x="166" y="78" width="212" height="436" fill="#FBF7FC"/>
+    <rect x="240" y="86" width="64" height="16" rx="8" fill="#0A0912"/>
+    <circle cx="190" cy="128" r="12" fill="#F9D3E6"/>
+    <path d="M184 130c3-7 9-7 12 0-3 4-9 4-12 0z" fill="#E05599"/>
+    <rect x="210" y="120" width="70" height="7" rx="3.5" fill="#B7AFC4"/>
+    <text x="210" y="142" font-size="12" font-weight="700" fill="#211B2E">Chào cô Hạnh</text>
+    <rect x="178" y="158" width="188" height="104" rx="18" fill="url(#card)"/>
+    <circle cx="340" cy="180" r="44" fill="#fff" opacity=".1"/>
+    <text x="192" y="184" font-size="10" fill="#FFE6F2">Số dư ví</text>
+    <text x="192" y="214" font-size="22" font-weight="700" fill="#fff">12.450.000đ</text>
+    <rect x="192" y="232" width="62" height="18" rx="9" fill="#fff" opacity=".25"/>
+    <rect x="262" y="232" width="62" height="18" rx="9" fill="#fff"/>
+    <text x="276" y="245" font-size="9.5" font-weight="700" fill="#C0398A">Nạp tiền</text>
+    <text x="200" y="245" font-size="9.5" font-weight="700" fill="#fff">Rút tiền</text>
+    <g>
+      <rect x="182" y="280" width="40" height="40" rx="12" fill="#F3E8FA"/>
+      <rect x="230" y="280" width="40" height="40" rx="12" fill="#E5F8FC"/>
+      <rect x="278" y="280" width="40" height="40" rx="12" fill="#FDECF4"/>
+      <rect x="326" y="280" width="40" height="40" rx="12" fill="#F1F0F5"/>
+      <path d="M192 290h8v8h-8zM204 290h8v8h-8zM192 302h8v8h-8zM206 304h4v4h-4z" fill="#8B5CF6"/>
+      <path d="M240 300h20M250 290v20" stroke="#0FA6C0" stroke-width="3" stroke-linecap="round"/>
+      <path d="M288 296h20l-5-5M308 304h-20l5 5" stroke="#E05599" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="340" cy="300" r="2.5" fill="#6B6480"/><circle cx="346" cy="300" r="2.5" fill="#6B6480"/><circle cx="352" cy="300" r="2.5" fill="#6B6480"/>
+    </g>
+    <text x="182" y="348" font-size="11" font-weight="700" fill="#211B2E">Hôm nay</text>
+    <g>
+      <rect x="178" y="358" width="188" height="44" rx="12" fill="#fff" stroke="#EEE8F2"/>
+      <circle cx="198" cy="380" r="11" fill="#E5F8FC"/>
+      <rect x="216" y="372" width="70" height="7" rx="3.5" fill="#3A3346"/>
+      <rect x="216" y="384" width="44" height="6" rx="3" fill="#C8C1D3"/>
+      <text x="356" y="384" font-size="11" font-weight="700" fill="#0E9F6E" text-anchor="end">+85.000</text>
+      <rect x="178" y="408" width="188" height="44" rx="12" fill="#fff" stroke="#EEE8F2"/>
+      <circle cx="198" cy="430" r="11" fill="#FDECF4"/>
+      <rect x="216" y="422" width="60" height="7" rx="3.5" fill="#3A3346"/>
+      <rect x="216" y="434" width="50" height="6" rx="3" fill="#C8C1D3"/>
+      <text x="356" y="434" font-size="11" font-weight="700" fill="#211B2E" text-anchor="end">−42.000</text>
+      <rect x="178" y="458" width="188" height="44" rx="12" fill="#fff" stroke="#EEE8F2"/>
+      <circle cx="198" cy="480" r="11" fill="#F3E8FA"/>
+      <rect x="216" y="472" width="76" height="7" rx="3.5" fill="#3A3346"/>
+      <rect x="216" y="484" width="40" height="6" rx="3" fill="#C8C1D3"/>
+      <text x="356" y="484" font-size="11" font-weight="700" fill="#0E9F6E" text-anchor="end">+120.000</text>
+    </g>
+  </g>
+
+  <!-- phone 2: eKYC step -->
+  <rect x="422" y="32" width="228" height="452" rx="36" fill="#0A0912" stroke="#34304A" stroke-width="2"/>
+  <g clip-path="url(#s2)">
+    <rect x="430" y="40" width="212" height="436" fill="#FBF7FC"/>
+    <rect x="504" y="48" width="64" height="16" rx="8" fill="#0A0912"/>
+    <path d="M452 94l-8 8 8 8" stroke="#211B2E" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="536" y="106" font-size="11" fill="#6B6480" text-anchor="middle">Bước 2/4</text>
+    <rect x="446" y="122" width="40" height="5" rx="2.5" fill="#E05599"/>
+    <rect x="490" y="122" width="40" height="5" rx="2.5" fill="#E05599"/>
+    <rect x="534" y="122" width="40" height="5" rx="2.5" fill="#EADFEF"/>
+    <rect x="578" y="122" width="40" height="5" rx="2.5" fill="#EADFEF"/>
+    <text x="446" y="160" font-size="16" font-weight="700" fill="#211B2E">Chụp mặt trước CCCD</text>
+    <rect x="446" y="172" width="150" height="7" rx="3.5" fill="#C8C1D3"/>
+    <rect x="446" y="200" width="180" height="120" rx="14" fill="#1C1828"/>
+    <rect x="466" y="220" width="140" height="80" rx="8" fill="#2D2840"/>
+    <rect x="476" y="232" width="34" height="44" rx="4" fill="#4A4362"/>
+    <rect x="520" y="236" width="70" height="6" rx="3" fill="#5C5574"/>
+    <rect x="520" y="250" width="54" height="6" rx="3" fill="#5C5574"/>
+    <rect x="520" y="264" width="62" height="6" rx="3" fill="#5C5574"/>
+    <g stroke="#22D3EE" stroke-width="3.5" fill="none" stroke-linecap="round">
+      <path d="M458 226v-16h16"/><path d="M598 210h16v16"/><path d="M614 294v16h-16"/><path d="M474 310h-16v-16"/>
+    </g>
+    <rect x="446" y="336" width="180" height="40" rx="12" fill="#EFFBF5"/>
+    <circle cx="466" cy="356" r="9" fill="#0E9F6E"/>
+    <path d="M462 356l3 3 6-6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="484" y="360" font-size="11" fill="#0B6B4A">Đủ sáng, không loá</text>
+    <rect x="446" y="420" width="180" height="42" rx="21" fill="#211B2E"/>
+    <text x="536" y="446" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Chụp ảnh</text>
+  </g>
+
+  <!-- design annotation -->
+  <g>
+    <rect x="618" y="400" width="140" height="64" rx="14" fill="#16132A" stroke="#F472B6" stroke-opacity=".6"/>
+    <text x="634" y="426" font-size="12" fill="#F9C6E0" font-family="Menlo, Consolas, monospace">luồng mở ví</text>
+    <text x="634" y="450" font-size="18" font-weight="700" fill="#fff">9 → 4 bước</text>
+    <path d="M618 432c-30 0-40-20-60-40" stroke="#F472B6" stroke-width="1.5" stroke-dasharray="4 4" fill="none" opacity=".7"/>
+  </g>
+</svg>

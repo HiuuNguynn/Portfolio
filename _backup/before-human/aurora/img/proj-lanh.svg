@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx=".25" cy=".15" r="1">
+      <stop offset="0" stop-color="#0F3A44"/>
+      <stop offset=".55" stop-color="#11192A"/>
+      <stop offset="1" stop-color="#0D0D17"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".08"/>
+    </pattern>
+    <clipPath id="s"><rect x="286" y="60" width="228" height="468" rx="30"/></clipPath>
+    <linearGradient id="doc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A7F3E4"/><stop offset="1" stop-color="#5ED0C0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#dots)"/>
+
+  <!-- left: flow thumbnails (before) -->
+  <g opacity=".9">
+    <text x="64" y="138" font-size="12" fill="#7FA9B3" font-family="Menlo, Consolas, monospace">trước: 3 biểu mẫu</text>
+    <g fill="#1B2638" stroke="#2C3B52">
+      <rect x="64" y="154" width="150" height="70" rx="10"/>
+      <rect x="64" y="234" width="150" height="70" rx="10"/>
+      <rect x="64" y="314" width="150" height="70" rx="10"/>
+    </g>
+    <g fill="#3A4C66">
+      <rect x="78" y="168" width="80" height="6" rx="3"/><rect x="78" y="182" width="120" height="14" rx="4"/><rect x="78" y="202" width="120" height="10" rx="4"/>
+      <rect x="78" y="248" width="66" height="6" rx="3"/><rect x="78" y="262" width="120" height="14" rx="4"/><rect x="78" y="282" width="120" height="10" rx="4"/>
+      <rect x="78" y="328" width="90" height="6" rx="3"/><rect x="78" y="342" width="120" height="14" rx="4"/><rect x="78" y="362" width="120" height="10" rx="4"/>
+    </g>
+    <path d="M214 270c30 0 40 0 62 0" stroke="#22D3EE" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+    <path d="M268 264l8 6-8 6" stroke="#22D3EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- phone -->
+  <rect x="278" y="52" width="244" height="484" rx="38" fill="#070A10" stroke="#2C3B52" stroke-width="2"/>
+  <g clip-path="url(#s)">
+    <rect x="286" y="60" width="228" height="468" fill="#F4FBF9"/>
+    <rect x="368" y="68" width="64" height="16" rx="8" fill="#070A10"/>
+    <text x="302" y="116" font-size="15" font-weight="700" fill="#0F2A2E">Đặt lịch khám</text>
+    <!-- doctor -->
+    <rect x="300" y="130" width="200" height="72" rx="16" fill="#fff" stroke="#DCEFEA"/>
+    <circle cx="334" cy="166" r="22" fill="url(#doc)"/>
+    <path d="M320 184c4-10 24-10 28 0" fill="#0F6B63"/>
+    <circle cx="334" cy="160" r="9" fill="#F2C7A5"/>
+    <path d="M325 158c0-8 18-8 18 0-4-3-14-3-18 0z" fill="#2A2036"/>
+    <rect x="364" y="152" width="96" height="8" rx="4" fill="#0F2A2E"/>
+    <rect x="364" y="166" width="70" height="6" rx="3" fill="#9DB7B3"/>
+    <text x="364" y="190" font-size="10" fill="#0E8F7E" font-weight="700">★ 4,9 · Nhi khoa</text>
+    <!-- dates -->
+    <g font-size="10" text-anchor="middle">
+      <rect x="300" y="216" width="42" height="52" rx="12" fill="#fff" stroke="#DCEFEA"/>
+      <text x="321" y="236" fill="#6C8A86">T3</text><text x="321" y="256" fill="#0F2A2E" font-size="14" font-weight="700">12</text>
+      <rect x="350" y="216" width="42" height="52" rx="12" fill="#0F2A2E"/>
+      <text x="371" y="236" fill="#9FE7DA">T4</text><text x="371" y="256" fill="#fff" font-size="14" font-weight="700">13</text>
+      <rect x="400" y="216" width="42" height="52" rx="12" fill="#fff" stroke="#DCEFEA"/>
+      <text x="421" y="236" fill="#6C8A86">T5</text><text x="421" y="256" fill="#0F2A2E" font-size="14" font-weight="700">14</text>
+      <rect x="450" y="216" width="42" height="52" rx="12" fill="#fff" stroke="#DCEFEA"/>
+      <text x="471" y="236" fill="#6C8A86">T6</text><text x="471" y="256" fill="#0F2A2E" font-size="14" font-weight="700">15</text>
+    </g>
+    <!-- time slots -->
+    <g font-size="11" text-anchor="middle" font-weight="700">
+      <rect x="300" y="284" width="62" height="32" rx="10" fill="#E6F4F1"/><text x="331" y="304" fill="#3F6D67">08:00</text>
+      <rect x="369" y="284" width="62" height="32" rx="10" fill="#E6F4F1"/><text x="400" y="304" fill="#3F6D67">08:30</text>
+      <rect x="438" y="284" width="62" height="32" rx="10" fill="#E6F4F1" opacity=".5"/><text x="469" y="304" fill="#9DB7B3" text-decoration="line-through">09:00</text>
+      <rect x="300" y="324" width="62" height="32" rx="10" fill="#22D3EE"/><text x="331" y="344" fill="#062A30">09:30</text>
+      <rect x="369" y="324" width="62" height="32" rx="10" fill="#E6F4F1"/><text x="400" y="344" fill="#3F6D67">10:00</text>
+      <rect x="438" y="324" width="62" height="32" rx="10" fill="#E6F4F1"/><text x="469" y="344" fill="#3F6D67">10:30</text>
+    </g>
+    <!-- insurance toggle -->
+    <rect x="300" y="374" width="200" height="50" rx="14" fill="#fff" stroke="#DCEFEA"/>
+    <text x="316" y="404" font-size="12" fill="#0F2A2E">Dùng BHYT</text>
+    <rect x="448" y="388" width="38" height="22" rx="11" fill="#0E8F7E"/>
+    <circle cx="475" cy="399" r="8" fill="#fff"/>
+    <rect x="300" y="470" width="200" height="44" rx="22" fill="#0F2A2E"/>
+    <text x="400" y="497" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Đặt lịch 09:30</text>
+  </g>
+
+  <!-- confirmation card -->
+  <g>
+    <rect x="552" y="168" width="196" height="110" rx="18" fill="#F4FBF9"/>
+    <circle cx="584" cy="200" r="16" fill="#0E8F7E"/>
+    <path d="M577 200l5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="610" y="198" font-size="13" font-weight="700" fill="#0F2A2E">Đã đặt lịch</text>
+    <text x="610" y="214" font-size="10" fill="#6C8A86">Nhắc trước 2 giờ</text>
+    <rect x="568" y="232" width="164" height="32" rx="10" fill="#E6F4F1"/>
+    <text x="582" y="252" font-size="11" fill="#0F2A2E" font-weight="700">T4 13/01 · 09:30</text>
+  </g>
+  <g>
+    <rect x="552" y="300" width="196" height="64" rx="16" fill="#11192A" stroke="#22D3EE" stroke-opacity=".55"/>
+    <text x="568" y="326" font-size="12" fill="#9FE7DA" font-family="Menlo, Consolas, monospace">thời gian đặt</text>
+    <text x="568" y="350" font-size="18" font-weight="700" fill="#fff">4 phút → 58 giây</text>
+  </g>
+</svg>

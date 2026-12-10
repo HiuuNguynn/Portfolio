@@ -1,0 +1,34 @@
+{
+  "name": "deco",
+  "collection": "night",
+  "title": "Sảnh Art Deco",
+  "persona": "Quản lý khách sạn, resort",
+  "tags": [
+    "business"
+  ],
+  "description": "Khách sạn Art Deco về đêm bằng ảnh thật: chân dung trước sảnh khách sạn Hà Nội chiếm 60% màn hình, bảng tên đồng viền kép bên phải; mặt số thang máy dẫn đường qua từng tầng.",
+  "palette": [
+    "#0B2B26",
+    "#EFE8DF",
+    "#F4C2C2",
+    "#154640"
+  ],
+  "fonts": [
+    "Imbue",
+    "Raleway"
+  ],
+  "features": [
+    "Ảnh chân dung thật chia đôi 60/40",
+    "Bảng tên Art Deco viền kép",
+    "Mặt số thang máy làm menu",
+    "Ảnh công trình mở như cửa thang máy"
+  ],
+  "persona_long": "Tổng quản lý, giám đốc khối phòng, quản lý F&B hay chuyên gia tiền khai trương khách sạn và khu nghỉ dưỡng muốn một trang sang trọng, ít chữ, đậm chất sảnh khách sạn",
+  "features_long": [
+    "Sảnh chia đôi: ảnh chân dung thật trước một khách sạn ở Hà Nội chiếm 60% bên trái, khung đồng mảnh và chú thích nơi chụp; tên đặt lớn như bảng tên đồng bên phải",
+    "Mặt số thang máy Art Deco treo dưới thanh điều hướng: kim chỉ tầng xoay theo vị trí cuộn, bấm số để lên tầng; trên điện thoại thu gọn thành nút chọn tầng",
+    "Ảnh thật từ khách sạn và resort Việt Nam cho từng công trình, mở ra từ đường giữa như hai cánh cửa thang máy (tắt khi bật giảm chuyển động)",
+    "Tầng Giới thiệu có ảnh chi tiết quầy lễ tân, hai con số viết thành câu và danh mục kỹ năng kẻ chỉ; kinh nghiệm trình bày như bảng danh bạ tầng ở sảnh",
+    "Tầng lời khách nền ngọc trai; tầng liên hệ đặt ảnh khung cửa nhìn ra biển trong vòm cửa, kèm nút email, điện thoại và giờ hẹn"
+  ]
+}

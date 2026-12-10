@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550">
+  <!-- Màn hình khoá IELTS online, minh hoạ hư cấu -->
+  <rect width="800" height="550" fill="#FFF3C4"/>
+  <circle cx="90" cy="460" r="70" fill="#FFE68F"/><circle cx="720" cy="90" r="54" fill="#FFE68F"/>
+  <!-- laptop -->
+  <rect x="120" y="54" width="560" height="372" rx="22" fill="#24372F"/>
+  <rect x="138" y="72" width="524" height="336" rx="8" fill="#FBFCF6"/>
+  <path d="M70 426h660l-30 40H100z" fill="#C9D3CC"/>
+  <rect x="340" y="426" width="120" height="10" rx="5" fill="#AEB9B2"/>
+  <!-- top bar -->
+  <rect x="138" y="72" width="524" height="30" rx="8" fill="#EAF1EC"/>
+  <circle cx="158" cy="87" r="5" fill="#D9473A"/><circle cx="174" cy="87" r="5" fill="#F2C230"/><circle cx="190" cy="87" r="5" fill="#7FC29B"/>
+  <rect x="300" y="80" width="200" height="14" rx="7" fill="#FFFFFF"/>
+  <!-- video area -->
+  <rect x="152" y="114" width="320" height="190" rx="12" fill="#2F5B49"/>
+  <text x="172" y="150" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#F4F2E8">Writing Task 2</text>
+  <path d="M172 170h120M172 190h96M172 210h110" stroke="#F4F2E8" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M172 236h44" stroke="#F9D867" stroke-width="5" stroke-linecap="round"/>
+  <!-- presenter -->
+  <path d="M352 304c0-46 16-64 46-70h28c30 6 46 24 46 70z" fill="#F2C230"/>
+  <path d="M402 236h20l-10 28z" fill="#fff"/>
+  <path d="M378 196c-2-36 16-56 34-56 22 0 38 18 36 54 0 22 6 36 12 46h-92c8-12 10-26 10-44z" fill="#2A1D1A"/>
+  <ellipse cx="412" cy="200" rx="26" ry="30" fill="#F6CBA6"/>
+  <path d="M386 196c0-24 12-38 30-38 14 0 24 10 24 26-14-2-30-10-36-20-4 14-10 26-18 32z" fill="#2A1D1A"/>
+  <g fill="none" stroke="#2F5B49" stroke-width="2"><circle cx="402" cy="202" r="8"/><circle cx="422" cy="202" r="8"/></g>
+  <path d="M404 218c5 4 11 4 16 0" stroke="#B5533F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- play controls -->
+  <rect x="152" y="292" width="320" height="12" fill="#24493A"/>
+  <rect x="152" y="292" width="190" height="12" fill="#F2C230"/>
+  <!-- sidebar lessons -->
+  <g font-family="Arial, sans-serif" font-size="12" fill="#24372F">
+    <rect x="488" y="114" width="160" height="190" rx="12" fill="#FFFFFF" stroke="#E2E8E4" stroke-width="2"/>
+    <g>
+      <circle cx="508" cy="140" r="9" fill="#7FC29B"/><path d="M503 140l4 4 7-8" stroke="#fff" stroke-width="2.4" fill="none"/>
+      <rect x="524" y="134" width="104" height="10" rx="5" fill="#DCE4DF"/>
+      <circle cx="508" cy="174" r="9" fill="#7FC29B"/><path d="M503 174l4 4 7-8" stroke="#fff" stroke-width="2.4" fill="none"/>
+      <rect x="524" y="168" width="90" height="10" rx="5" fill="#DCE4DF"/>
+      <rect x="496" y="194" width="144" height="32" rx="8" fill="#FFF3C4"/>
+      <circle cx="508" cy="210" r="9" fill="#F2C230"/><path d="M505 205l7 5-7 5z" fill="#fff"/>
+      <rect x="524" y="204" width="100" height="10" rx="5" fill="#E9CF7A"/>
+      <circle cx="508" cy="246" r="9" fill="none" stroke="#C9D3CC" stroke-width="2.4"/>
+      <rect x="524" y="240" width="96" height="10" rx="5" fill="#E7ECE9"/>
+      <circle cx="508" cy="280" r="9" fill="none" stroke="#C9D3CC" stroke-width="2.4"/>
+      <rect x="524" y="274" width="80" height="10" rx="5" fill="#E7ECE9"/>
+    </g>
+  </g>
+  <!-- band chart -->
+  <rect x="152" y="316" width="320" height="80" rx="12" fill="#FFFFFF" stroke="#E2E8E4" stroke-width="2"/>
+  <path d="M172 382h280" stroke="#DCE4DF" stroke-width="2"/>
+  <polyline points="180,376 240,364 300,350 360,336 420,330 448,326" fill="none" stroke="#D9473A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#D9473A"><circle cx="180" cy="376" r="5"/><circle cx="300" cy="350" r="5"/><circle cx="448" cy="326" r="6"/></g>
+  <text x="174" y="362" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#56695F">5.5</text>
+  <text x="430" y="346" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#D9473A">7.0</text>
+  <!-- essay card -->
+  <rect x="488" y="316" width="160" height="80" rx="12" fill="#FFFFFF" stroke="#E2E8E4" stroke-width="2"/>
+  <path d="M502 334h110M502 350h126M502 366h96M502 382h118" stroke="#DCE4DF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M500 346c40 10 90 10 130 0" stroke="#D9473A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="610" cy="366" rx="22" ry="12" fill="none" stroke="#D9473A" stroke-width="2.5"/>
+  <!-- sticky -->
+  <rect x="640" y="380" width="94" height="84" fill="#FFC9D3" transform="rotate(8 687 422)"/>
+  <path d="M656 404h56M656 420h44M656 436h50" stroke="#D9849A" stroke-width="5" stroke-linecap="round" transform="rotate(8 687 422)"/>
+</svg>

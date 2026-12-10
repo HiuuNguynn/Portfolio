@@ -1,0 +1,32 @@
+{
+  "name": "journey",
+  "title": "Hành trình cất cánh",
+  "persona": "Sales, kinh doanh, du lịch",
+  "description": "Sự nghiệp được kể như một lịch trình bay: bảng khởi hành lật chữ, bản đồ có máy bay bay theo thao tác cuộn, thẻ lên máy bay cho từng công ty và hộ chiếu đóng dấu kỹ năng.",
+  "palette": [
+    "#13294B",
+    "#FF5B1F",
+    "#E8E2D2",
+    "#E9AE35"
+  ],
+  "fonts": [
+    "Barlow Condensed",
+    "IBM Plex Mono",
+    "Be Vietnam Pro",
+    "Patrick Hand"
+  ],
+  "features": [
+    "Bảng giờ bay lật chữ",
+    "Máy bay bay theo cuộn",
+    "Boarding pass cho mỗi công ty",
+    "Dấu hộ chiếu kỹ năng"
+  ],
+  "persona_long": "Người làm sales, phát triển kinh doanh, du lịch, khách sạn, hàng không hoặc bất kỳ ai từng làm việc ở nhiều thành phố và muốn kể sự nghiệp như một chuyến đi",
+  "features_long": [
+    "Bảng khởi hành lật chữ ra tên và chức danh khi tải trang",
+    "Bản đồ lộ trình: máy bay bay theo thao tác cuộn qua từng thành phố",
+    "Mỗi công ty là một thẻ lên máy bay có cuống vé ghi kết quả nổi bật",
+    "Kỹ năng thành con dấu hộ chiếu, giải thưởng thành thị thực",
+    "Dự án là bưu thiếp lật hai mặt, lời giới thiệu là thẻ hành lý"
+  ]
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="belt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B463E"/><stop offset="1" stop-color="#2A322C"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#1A221C"/>
+  <!-- conveyor -->
+  <rect x="0" y="300" width="800" height="120" fill="url(#belt)"/>
+  <g stroke="#4A574D" stroke-width="2">
+    <path d="M40 300v120M120 300v120M200 300v120M280 300v120M360 300v120M440 300v120M520 300v120M600 300v120M680 300v120M760 300v120"/>
+  </g>
+  <rect x="0" y="420" width="800" height="80" fill="#121A12"/>
+  <!-- bottle -->
+  <g transform="translate(150 196)">
+    <rect x="22" y="0" width="22" height="18" rx="4" fill="#2BB673"/>
+    <path d="M18 18h30c6 10 14 18 14 34v110c0 8-6 14-14 14H18c-8 0-14-6-14-14V52c0-16 8-24 14-34z" fill="#BFE3F2" opacity=".85"/>
+    <rect x="4" y="80" width="58" height="40" fill="#FFFFFF" opacity=".8"/>
+    <path d="M14 30v120" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+  </g>
+  <!-- can -->
+  <g transform="translate(360 240)">
+    <ellipse cx="36" cy="8" rx="36" ry="10" fill="#C9CFC9"/>
+    <path d="M0 8h72v110c0 6-16 12-36 12S0 124 0 118z" fill="#D9DED8"/>
+    <rect x="0" y="40" width="72" height="44" fill="#FF8A3D"/>
+    <path d="M12 16v100" stroke="#FFFFFF" stroke-width="5" opacity=".55" stroke-linecap="round"/>
+  </g>
+  <!-- leaf / organic -->
+  <g transform="translate(560 280)">
+    <ellipse cx="50" cy="40" rx="56" ry="22" fill="#6B4A2E"/>
+    <path d="M20 30c10-30 50-40 70-20-20 0-40 10-50 30z" fill="#5FAF4E"/>
+    <path d="M50 34c20-26 50-24 60-6-20-4-36 2-48 14z" fill="#3E8E3A"/>
+    <circle cx="40" cy="44" r="10" fill="#E8C27A"/>
+  </g>
+  <!-- detection boxes -->
+  <g fill="none" stroke-width="3">
+    <rect x="140" y="184" width="88" height="200" rx="4" stroke="#2BB673"/>
+    <rect x="348" y="226" width="96" height="156" rx="4" stroke="#FF8A3D"/>
+    <rect x="560" y="260" width="130" height="100" rx="4" stroke="#F5F7F2"/>
+  </g>
+  <g font-size="14" font-weight="700">
+    <rect x="140" y="160" width="118" height="24" fill="#2BB673"/><text x="148" y="177" fill="#121A12">nhựa 0.94</text>
+    <rect x="348" y="202" width="148" height="24" fill="#FF8A3D"/><text x="356" y="219" fill="#121A12">kim loại 0.88</text>
+    <rect x="560" y="236" width="128" height="24" fill="#F5F7F2"/><text x="568" y="253" fill="#121A12">hữu cơ 0.91</text>
+  </g>
+  <!-- viewfinder corners -->
+  <g stroke="#F5F7F2" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8">
+    <path d="M40 80V40h40M760 80V40h-40M40 420v40h40M760 420v40h-40"/>
+  </g>
+  <!-- HUD -->
+  <circle cx="72" cy="66" r="7" fill="#FF5A4E"/>
+  <text x="88" y="71" fill="#F5F7F2" font-size="15">REC · cam_0 · 24 fps</text>
+  <text x="728" y="71" fill="#9FB3A6" font-size="15" text-anchor="end">pi4 · 61°C</text>
+  <!-- counter -->
+  <g transform="translate(560 120)">
+    <rect width="190" height="70" rx="10" fill="#121A12" opacity=".85"/>
+    <text x="16" y="28" fill="#9FB3A6" font-size="13">đã phân loại</text>
+    <text x="16" y="56" fill="#F5F7F2" font-size="24" font-weight="700">1 284</text>
+    <rect x="116" y="38" width="10" height="20" fill="#2BB673"/><rect x="132" y="30" width="10" height="28" fill="#FF8A3D"/><rect x="148" y="44" width="10" height="14" fill="#F5F7F2"/>
+  </g>
+</svg>

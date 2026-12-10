@@ -1,0 +1,25 @@
+{
+  "name": "pharmacy",
+  "title": "Tủ thuốc tím lilac",
+  "persona": "Dược sĩ, trình dược viên",
+  "tags": ["health"],
+  "collection": "soft",
+  "scroll": "horizontal-chapter",
+  "description": "Tông tím lilac và bạc hà: chân dung trong viên nang, nhãn đơn thuốc trên lọ, hộp thuốc tuần mở nắp và tờ hướng dẫn gấp mở ngang khi cuộn.",
+  "palette": ["#F3EEFB", "#7A4FD1", "#2A1F44", "#BFE8D6"],
+  "fonts": ["Petrona", "Varela Round", "Playwrite VN"],
+  "features": [
+    "Chân dung trong viên nang",
+    "Hộp thuốc tuần mở nắp",
+    "Tờ hướng dẫn gấp mở ngang",
+    "Nhãn đơn thuốc vui nhộn"
+  ],
+  "persona_long": "Dược sĩ lâm sàng, dược sĩ nhà thuốc, trình dược viên hay chuyên viên cảnh giác dược muốn người bệnh và đồng nghiệp thấy mình cẩn thận mà dễ gần",
+  "features_long": [
+    "Chân dung đứng trong viên nang hai màu tím và bạc hà, ba bong bóng huy hiệu bay nhẹ, viên thuốc trôi chậm phía sau",
+    "Bốn con số nằm trong vỉ thuốc, phần giới thiệu là nhãn đơn thuốc dán trên lọ thuỷ tinh",
+    "Hộp thuốc bảy ngăn T2 đến CN: bấm từng nắp bật lên để thấy kỹ năng, có nút mở cả tuần",
+    "Dự án là tờ hướng dẫn gấp: phần này ghim lại, cuộn xuống thì tờ trượt ngang và từng nếp mở phẳng",
+    "Thẻ cảm ơn hình túi giấy nhà thuốc có nút chép email; tắt chuyển động thì cuộn thường, tờ gấp lướt ngang"
+  ]
+}

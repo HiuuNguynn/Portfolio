@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Hợp đồng mở rộng đã ký">
+  <rect width="640" height="400" fill="#FFF1C9"/>
+  <path d="M0 400L640 120V400Z" fill="#FFC93C" opacity=".5"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <g transform="rotate(5 330 210)">
+    <rect x="200" y="36" width="270" height="340" rx="10" fill="#fff" stroke="#1B2559" stroke-opacity=".12"/>
+    <g fill="#1B2559" opacity=".14"><rect x="226" y="80" width="200" height="8" rx="4"/><rect x="226" y="100" width="170" height="8" rx="4"/><rect x="226" y="120" width="210" height="8" rx="4"/></g>
+  </g>
+  <g transform="rotate(-4 300 210)">
+    <rect x="170" y="30" width="290" height="350" rx="10" fill="#fff" stroke="#1B2559" stroke-opacity=".14"/>
+    <rect x="170" y="30" width="290" height="8" rx="4" fill="#1B2559"/>
+    <text x="315" y="82" text-anchor="middle" font-size="18" font-weight="800" letter-spacing="2" fill="#1B2559">HỢP ĐỒNG</text>
+    <text x="315" y="102" text-anchor="middle" font-size="11" fill="#1B2559" opacity=".6">Phụ lục mở rộng · ERP &amp; Tài chính</text>
+    <g fill="#1B2559" opacity=".16">
+      <rect x="196" y="126" width="236" height="7" rx="3.5"/><rect x="196" y="142" width="210" height="7" rx="3.5"/><rect x="196" y="158" width="226" height="7" rx="3.5"/>
+      <rect x="196" y="182" width="180" height="7" rx="3.5"/><rect x="196" y="198" width="236" height="7" rx="3.5"/><rect x="196" y="214" width="150" height="7" rx="3.5"/>
+    </g>
+    <rect x="196" y="236" width="236" height="34" rx="8" fill="#FFF1C9"/>
+    <text x="208" y="258" font-size="12" fill="#1B2559" opacity=".7">Giá trị tăng thêm</text>
+    <text x="420" y="259" text-anchor="end" font-size="16" font-weight="800" fill="#1B2559">+60%</text>
+    <path d="M200 330c14-20 22 6 34-10s14 8 28-4" stroke="#1B2559" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M330 330c10-18 20 8 30-8 8-12 16 10 34-6" stroke="#1B2559" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M196 342h90M326 342h96" stroke="#1B2559" stroke-opacity=".3" stroke-width="1.5"/>
+  </g>
+  <!-- gold seal -->
+  <g transform="translate(470 290) rotate(-12)">
+    <circle r="54" fill="none" stroke="#E0A100" stroke-width="5"/>
+    <circle r="44" fill="none" stroke="#E0A100" stroke-width="2" stroke-dasharray="3 4"/>
+    <circle r="32" fill="#FFC93C" opacity=".9"/>
+    <path d="M-14 1l9 9 19-20" stroke="#1B2559" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

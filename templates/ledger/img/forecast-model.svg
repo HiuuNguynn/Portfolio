@@ -1,0 +1,170 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 640' font-family='Segoe UI,Roboto,Helvetica,Arial,sans-serif'>
+<rect width='960' height='640' fill='#fff'/>
+<rect width='960' height='40' fill='#2F6B4F'/><text x='20' y='26' fill='#fff' font-size='13' font-weight='600'>Revenue_Driver_Model_v12.xlsx</text>
+<rect y='40' width='960' height='34' fill='#F4F8F2'/><rect x='12' y='47' width='60' height='20' rx='3' fill='#fff' stroke='#D0E2CC'/><text x='42' y='61' font-size='11' text-anchor='middle' fill='#1F3A30'>F14</text>
+<text x='86' y='62' font-size='12' fill='#4A6155' font-style='italic'>fx</text><text x='108' y='62' font-size='12' fill='#1F3A30' font-family='Consolas,monospace'>=Outlets*Freq*AvgOrder*Season_Idx</text>
+<rect y='74' width='960' height='24' fill='#EEF2EE'/>
+<text x='20.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'></text>
+<text x='145.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>A</text>
+<text x='285.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>B</text>
+<text x='355.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>C</text>
+<text x='425.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>D</text>
+<text x='495.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>E</text>
+<text x='565.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>F</text>
+<text x='635.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>G</text>
+<text x='705.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>H</text>
+<text x='775.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>I</text>
+<text x='845.0' y='90' font-size='11' text-anchor='middle' fill='#4A6155'>J</text>
+<rect y='98' width='40' height='26' fill='#EEF2EE'/><text x='20' y='115' font-size='11' text-anchor='middle' fill='#4A6155'>1</text>
+<line x1='40' x2='960' y1='124' y2='124' stroke='#E6EFE3'/>
+<rect y='124' width='40' height='26' fill='#EEF2EE'/><text x='20' y='141' font-size='11' text-anchor='middle' fill='#4A6155'>2</text>
+<line x1='40' x2='960' y1='150' y2='150' stroke='#E6EFE3'/>
+<rect y='150' width='40' height='26' fill='#EEF2EE'/><text x='20' y='167' font-size='11' text-anchor='middle' fill='#4A6155'>3</text>
+<line x1='40' x2='960' y1='176' y2='176' stroke='#E6EFE3'/>
+<rect y='176' width='40' height='26' fill='#EEF2EE'/><text x='20' y='193' font-size='11' text-anchor='middle' fill='#4A6155'>4</text>
+<line x1='40' x2='960' y1='202' y2='202' stroke='#E6EFE3'/>
+<rect y='202' width='40' height='26' fill='#EEF2EE'/><text x='20' y='219' font-size='11' text-anchor='middle' fill='#4A6155'>5</text>
+<line x1='40' x2='960' y1='228' y2='228' stroke='#E6EFE3'/>
+<rect y='228' width='40' height='26' fill='#EEF2EE'/><text x='20' y='245' font-size='11' text-anchor='middle' fill='#4A6155'>6</text>
+<line x1='40' x2='960' y1='254' y2='254' stroke='#E6EFE3'/>
+<rect y='254' width='40' height='26' fill='#EEF2EE'/><text x='20' y='271' font-size='11' text-anchor='middle' fill='#4A6155'>7</text>
+<line x1='40' x2='960' y1='280' y2='280' stroke='#E6EFE3'/>
+<rect y='280' width='40' height='26' fill='#EEF2EE'/><text x='20' y='297' font-size='11' text-anchor='middle' fill='#4A6155'>8</text>
+<line x1='40' x2='960' y1='306' y2='306' stroke='#E6EFE3'/>
+<rect y='306' width='40' height='26' fill='#EEF2EE'/><text x='20' y='323' font-size='11' text-anchor='middle' fill='#4A6155'>9</text>
+<line x1='40' x2='960' y1='332' y2='332' stroke='#E6EFE3'/>
+<rect y='332' width='40' height='26' fill='#EEF2EE'/><text x='20' y='349' font-size='11' text-anchor='middle' fill='#4A6155'>10</text>
+<line x1='40' x2='960' y1='358' y2='358' stroke='#E6EFE3'/>
+<rect y='358' width='40' height='26' fill='#EEF2EE'/><text x='20' y='375' font-size='11' text-anchor='middle' fill='#4A6155'>11</text>
+<line x1='40' x2='960' y1='384' y2='384' stroke='#E6EFE3'/>
+<rect y='384' width='40' height='26' fill='#EEF2EE'/><text x='20' y='401' font-size='11' text-anchor='middle' fill='#4A6155'>12</text>
+<line x1='40' x2='960' y1='410' y2='410' stroke='#E6EFE3'/>
+<rect y='410' width='40' height='26' fill='#EEF2EE'/><text x='20' y='427' font-size='11' text-anchor='middle' fill='#4A6155'>13</text>
+<line x1='40' x2='960' y1='436' y2='436' stroke='#E6EFE3'/>
+<rect y='436' width='40' height='26' fill='#EEF2EE'/><text x='20' y='453' font-size='11' text-anchor='middle' fill='#4A6155'>14</text>
+<line x1='40' x2='960' y1='462' y2='462' stroke='#E6EFE3'/>
+<rect y='462' width='40' height='26' fill='#EEF2EE'/><text x='20' y='479' font-size='11' text-anchor='middle' fill='#4A6155'>15</text>
+<line x1='40' x2='960' y1='488' y2='488' stroke='#E6EFE3'/>
+<rect y='488' width='40' height='26' fill='#EEF2EE'/><text x='20' y='505' font-size='11' text-anchor='middle' fill='#4A6155'>16</text>
+<line x1='40' x2='960' y1='514' y2='514' stroke='#E6EFE3'/>
+<rect y='514' width='40' height='26' fill='#EEF2EE'/><text x='20' y='531' font-size='11' text-anchor='middle' fill='#4A6155'>17</text>
+<line x1='40' x2='960' y1='540' y2='540' stroke='#E6EFE3'/>
+<rect y='540' width='40' height='26' fill='#EEF2EE'/><text x='20' y='557' font-size='11' text-anchor='middle' fill='#4A6155'>18</text>
+<line x1='40' x2='960' y1='566' y2='566' stroke='#E6EFE3'/>
+<rect y='566' width='40' height='26' fill='#EEF2EE'/><text x='20' y='583' font-size='11' text-anchor='middle' fill='#4A6155'>19</text>
+<line x1='40' x2='960' y1='592' y2='592' stroke='#E6EFE3'/>
+<line x1='40' x2='40' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='250' x2='250' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='320' x2='320' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='390' x2='390' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='460' x2='460' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='530' x2='530' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='600' x2='600' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='670' x2='670' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='740' x2='740' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='810' x2='810' y1='74' y2='592' stroke='#E6EFE3'/>
+<line x1='880' x2='880' y1='74' y2='592' stroke='#E6EFE3'/>
+<rect x='41' y='99' width='208' height='24' fill='#E6EFE3'/>
+<text x='48' y='115' font-size='12' text-anchor='start' fill='#1F3A30' font-weight="600">Driver</text>
+<rect x='251' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='312' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Jan</text>
+<rect x='321' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='382' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Feb</text>
+<rect x='391' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='452' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Mar</text>
+<rect x='461' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='522' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Apr</text>
+<rect x='531' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='592' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">May</text>
+<rect x='601' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='662' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Jun</text>
+<rect x='671' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='732' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Jul</text>
+<rect x='741' y='99' width='68' height='24' fill='#E6EFE3'/>
+<text x='802' y='115' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">Aug</text>
+<text x='48' y='141' font-size='12' text-anchor='start' fill='#1F3A30' >Active outlets ('000)</text>
+<text x='48' y='167' font-size='12' text-anchor='start' fill='#1F3A30' >Order frequency / mo</text>
+<text x='48' y='193' font-size='12' text-anchor='start' fill='#1F3A30' >Avg order value (m)</text>
+<text x='48' y='219' font-size='12' text-anchor='start' fill='#1F3A30' >Season index</text>
+<text x='48' y='245' font-size='12' text-anchor='start' fill='#1F3A30' >Forecast revenue (bn)</text>
+<text x='48' y='271' font-size='12' text-anchor='start' fill='#1F3A30' >Actual revenue (bn)</text>
+<text x='48' y='297' font-size='12' text-anchor='start' fill='#1F3A30' >Variance %</text>
+<text x='312' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >41.2</text>
+<text x='312' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.10</text>
+<text x='312' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.05</text>
+<text x='312' y='219' font-size='12' text-anchor='end' fill='#80611F' >0.96</text>
+<rect x='251' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='312' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">172</text>
+<text x='312' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >182</text>
+<text x='312' y='297' font-size='12' text-anchor='end' fill='#B0503F' >-5.5%</text>
+<text x='382' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >41.5</text>
+<text x='382' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.14</text>
+<text x='382' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.06</text>
+<text x='382' y='219' font-size='12' text-anchor='end' fill='#80611F' >0.84</text>
+<rect x='321' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='382' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">168</text>
+<text x='382' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >160</text>
+<text x='382' y='297' font-size='12' text-anchor='end' fill='#2F6B4F' >+5.0%</text>
+<text x='452' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >41.8</text>
+<text x='452' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.15</text>
+<text x='452' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.07</text>
+<text x='452' y='219' font-size='12' text-anchor='end' fill='#80611F' >1.02</text>
+<rect x='391' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='452' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">196</text>
+<text x='452' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >205</text>
+<text x='452' y='297' font-size='12' text-anchor='end' fill='#2F6B4F' >-4.4%</text>
+<text x='522' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >42.1</text>
+<text x='522' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.11</text>
+<text x='522' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.08</text>
+<text x='522' y='219' font-size='12' text-anchor='end' fill='#80611F' >1.00</text>
+<rect x='461' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='522' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">208</text>
+<text x='522' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >198</text>
+<text x='522' y='297' font-size='12' text-anchor='end' fill='#B0503F' >+5.1%</text>
+<text x='592' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >42.4</text>
+<text x='592' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.06</text>
+<text x='592' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.09</text>
+<text x='592' y='219' font-size='12' text-anchor='end' fill='#80611F' >1.03</text>
+<text x='592' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">203</text>
+<text x='592' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >214</text>
+<text x='592' y='297' font-size='12' text-anchor='end' fill='#B0503F' >-5.1%</text>
+<text x='662' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >42.7</text>
+<text x='662' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.05</text>
+<text x='662' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.10</text>
+<text x='662' y='219' font-size='12' text-anchor='end' fill='#80611F' >1.08</text>
+<rect x='601' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='662' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">236</text>
+<text x='662' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >226</text>
+<text x='662' y='297' font-size='12' text-anchor='end' fill='#2F6B4F' >+4.4%</text>
+<text x='732' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >43.0</text>
+<text x='732' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.09</text>
+<text x='732' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.11</text>
+<text x='732' y='219' font-size='12' text-anchor='end' fill='#80611F' >1.02</text>
+<rect x='671' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='732' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">210</text>
+<text x='732' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >219</text>
+<text x='732' y='297' font-size='12' text-anchor='end' fill='#2F6B4F' >-4.1%</text>
+<text x='802' y='141' font-size='12' text-anchor='end' fill='#1F3A30' >43.3</text>
+<text x='802' y='167' font-size='12' text-anchor='end' fill='#1F3A30' >2.13</text>
+<text x='802' y='193' font-size='12' text-anchor='end' fill='#1F3A30' >2.12</text>
+<text x='802' y='219' font-size='12' text-anchor='end' fill='#80611F' >1.06</text>
+<rect x='741' y='229' width='68' height='24' fill='#F3F9F1'/>
+<text x='802' y='245' font-size='12' text-anchor='end' fill='#1F3A30' font-weight="600">242</text>
+<text x='802' y='271' font-size='12' text-anchor='end' fill='#1F3A30' >231</text>
+<text x='802' y='297' font-size='12' text-anchor='end' fill='#2F6B4F' >+4.8%</text>
+<text x='48' y='349' font-size='12' text-anchor='start' fill='#1F3A30' font-weight="600">MAPE · new model</text>
+<rect x='251' y='333' width='68' height='24' fill='#E6EFE3'/>
+<text x='312' y='349' font-size='12' text-anchor='end' fill='#2F6B4F' font-weight="600">4.8%</text>
+<text x='48' y='375' font-size='12' text-anchor='start' fill='#1F3A30' >MAPE · old method</text>
+<text x='312' y='375' font-size='12' text-anchor='end' fill='#B0503F' >14.2%</text>
+<rect x='530' y='228' width='70' height='26' fill='none' stroke='#2F6B4F' stroke-width='2.5'/>
+<rect x='330' y='392' width='420' height='180' rx='4' fill='#fff' stroke='#D0E2CC'/>
+<polyline points='350,501 405,536 460,464 515,475 570,450 625,430 680,442 735,422' fill='none' stroke='#143D2E' stroke-width='2.5' />
+<polyline points='350,517 405,523 460,478 515,459 570,467 625,414 680,456 735,405' fill='none' stroke='#4F9A72' stroke-width='2.5' stroke-dasharray='6 4'/>
+<rect y='592' width='960' height='48' fill='#F4F8F2'/>
+<rect x='50' y='600' width='98' height='26' rx='3' fill='#E6EFE3' stroke='#D0E2CC'/><text x='99' y='618' font-size='12' text-anchor='middle' fill='#4A6155'>Inputs</text>
+<rect x='154' y='600' width='98' height='26' rx='3' fill='#E6EFE3' stroke='#D0E2CC'/><text x='203' y='618' font-size='12' text-anchor='middle' fill='#4A6155'>Drivers</text>
+<rect x='258' y='600' width='98' height='26' rx='3' fill='#fff' stroke='#D0E2CC'/><text x='307' y='618' font-size='12' text-anchor='middle' fill='#2F6B4F'>Forecast</text>
+<rect x='362' y='600' width='98' height='26' rx='3' fill='#E6EFE3' stroke='#D0E2CC'/><text x='411' y='618' font-size='12' text-anchor='middle' fill='#4A6155'>Variance</text>
+<rect x='466' y='600' width='98' height='26' rx='3' fill='#E6EFE3' stroke='#D0E2CC'/><text x='515' y='618' font-size='12' text-anchor='middle' fill='#4A6155'>S&amp;OP</text>
+</svg>

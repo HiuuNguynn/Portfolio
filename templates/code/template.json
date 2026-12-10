@@ -1,0 +1,30 @@
+{
+  "name": "code",
+  "title": "Cửa Sổ Code Sơn Mài",
+  "persona": "Lập trình viên, DevOps",
+  "description": "Cả trang là một cửa sổ code editor tông sơn mài: mở file để xem dự án, gõ lệnh trong terminal và nhảy nhanh bằng bảng lệnh Ctrl K.",
+  "palette": [
+    "#2b1a20",
+    "#e2ae55",
+    "#9bd2bf",
+    "#ef7c5d"
+  ],
+  "fonts": [
+    "Bricolage Grotesque",
+    "JetBrains Mono"
+  ],
+  "features": [
+    "Giao diện trình soạn code",
+    "Terminal gõ lệnh được",
+    "Bảng lệnh Ctrl+K",
+    "Dự án dạng Markdown"
+  ],
+  "persona_long": "Backend, fullstack hoặc DevOps developer muốn khách hàng và nhà tuyển dụng thấy ngay mình làm việc thế nào trong editor",
+  "features_long": [
+    "README.md làm phần giới thiệu, có badge thống kê và avatar pixel",
+    "Explorer, tab và syntax highlight: kinh nghiệm thành JSON, giới thiệu thành TypeScript",
+    "Dự án dạng Markdown, xem mã, xem trước hoặc chia đôi kèm ảnh minh họa",
+    "Terminal tự gõ lời chào, nhận lệnh help, projects, open, contact",
+    "Bảng lệnh Ctrl/⌘ K và drawer gọn gàng trên điện thoại"
+  ]
+}

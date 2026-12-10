@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Ba ly đồ uống chữ ký cắt dán: cold brew đá, cà phê muối, espresso tonic"><title>Ba ly đồ uống chữ ký</title>
+<defs><pattern id="d" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.6" fill="#1A1714"/></pattern></defs>
+<g fill="#F7F3EA" stroke="#F7F3EA" stroke-width="22" stroke-linejoin="round">
+<path d="M40,96 L190,96 L176,396 L54,396 Z"/><path d="M140,40 L162,40 L150,110 L128,110 Z"/>
+<path d="M236,214 L404,214 C404,320 372,372 320,372 C268,372 236,320 236,214 Z"/><path d="M400,236 C446,232 446,300 398,296"/><path d="M214,380 C250,402 390,402 426,380 Z"/>
+<path d="M466,130 L604,130 L590,396 L480,396 Z"/>
+</g>
+<g transform="translate(4 3)" fill="none" stroke="#1A1714" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M40,96 L190,96 L176,396 L54,396 Z"/><path d="M146,40 L130,170"/>
+<path d="M236,214 L404,214 C404,320 372,372 320,372 C268,372 236,320 236,214 Z"/><path d="M400,236 C446,232 446,300 398,296" stroke-width="9"/><path d="M214,380 C250,402 390,402 426,380"/>
+<path d="M466,130 L604,130 L590,396 L480,396 Z"/>
+<path d="M280,190 q-10,-20 0,-38 q10,-18 0,-36 M320,186 q-10,-20 0,-38 q10,-18 0,-36 M360,190 q-10,-20 0,-38 q10,-18 0,-36" stroke="#9A9286"/>
+</g>
+<path d="M46,150 L184,150 L176,396 L54,396 Z" fill="#2B211A"/>
+<path d="M44,110 L186,110 L184,150 L46,150 Z" fill="#E9DFC9"/>
+<g fill="#F7F3EA" stroke="#1A1714" stroke-width="4" stroke-linejoin="round"><path d="M64,170 l40,-6 l6,40 l-40,6 Z"/><path d="M118,200 l38,4 l-4,38 l-38,-4 Z"/><path d="M70,250 l36,-8 l8,36 l-36,8 Z" opacity=".9"/></g>
+<path d="M140,40 L162,40 L150,170 L128,170 Z" fill="#00A95C"/><path d="M140,40 L162,40 L150,170 L128,170 Z" fill="none" stroke="#1A1714" stroke-width="3"/>
+<path d="M60,300 L170,300 L168,340 L58,340 Z" fill="#00A95C"/><text x="114" y="327" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="20" fill="#1A1714">CAM SẢ</text>
+<path d="M236,214 L404,214 C404,320 372,372 320,372 C268,372 236,320 236,214 Z" fill="#F7F3EA"/>
+<path d="M240,262 C270,276 370,276 400,262 L394,288 C364,300 276,300 246,288 Z" fill="#00A95C"/>
+<path d="M236,214 C236,198 404,198 404,214 C404,232 236,232 236,214 Z" fill="#EFE3CF" stroke="#1A1714" stroke-width="4"/>
+<g fill="#8B5E34"><circle cx="290" cy="212" r="4"/><circle cx="330" cy="208" r="3"/><circle cx="356" cy="216" r="4"/><circle cx="312" cy="220" r="2.5"/></g>
+<path d="M214,380 C250,402 390,402 426,380 C410,370 230,370 214,380 Z" fill="#F7F3EA" stroke="#1A1714" stroke-width="4"/>
+<path d="M472,150 L598,150 L590,396 L480,396 Z" fill="#F7F3EA"/>
+<path d="M472,150 L598,150 L596,214 L474,214 Z" fill="#2B211A"/>
+<path d="M474,214 L596,214 L594,250 L476,250 Z" fill="#8B5E34" opacity=".6"/>
+<path d="M480,260 L592,260 L590,396 L480,396 Z" fill="url(#d)" opacity=".18"/>
+<g fill="#F7F3EA" stroke="#1A1714" stroke-width="3.5"><circle cx="510" cy="300" r="7"/><circle cx="560" cy="330" r="5"/><circle cx="530" cy="360" r="6"/></g>
+<path d="M560,110 C600,96 626,120 612,150 C596,150 572,140 560,110 Z" fill="#00A95C" stroke="#1A1714" stroke-width="4" stroke-linejoin="round"/>
+<path d="M466,130 L604,130 L590,396 L480,396 Z" fill="none" stroke="#1A1714" stroke-width="5"/>
+</svg>

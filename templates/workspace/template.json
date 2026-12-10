@@ -1,0 +1,35 @@
+{
+  "name": "workspace",
+  "collection": "web",
+  "title": "Tài liệu làm việc",
+  "persona": "HR, tuyển dụng, vận hành",
+  "tags": [
+    "business"
+  ],
+  "description": "Trang hồ sơ như một tài liệu làm việc: ảnh bìa chụp ngày hội việc làm, chân dung thật tròn đè mép bìa, cây trang, khối toggle, thẻ màu và bảng chương trình đổi được ba kiểu xem.",
+  "palette": [
+    "#FFFFFF",
+    "#37352F",
+    "#F1F1EF",
+    "#D3E5EF"
+  ],
+  "fonts": [
+    "Inter",
+    "Source Serif 4"
+  ],
+  "features": [
+    "Ảnh bìa và chân dung thật như trang tài liệu",
+    "Bảng, Kanban, Thư viện ảnh chuyển tức thì",
+    "Khung xem nhanh từng chương trình",
+    "Cây trang bám theo vị trí cuộn"
+  ],
+  "persona_long": "Chuyên viên nhân sự, tuyển dụng, vận hành hay quản lý dự án quen làm việc trong tài liệu, muốn hồ sơ trông ngăn nắp, rõ số liệu và dễ đọc lướt",
+  "features_long": [
+    "Ảnh bìa thật (ngày hội việc làm) có chú thích nơi chụp, chân dung tròn đè lên mép bìa như biểu tượng trang, tiêu đề chữ có chân",
+    "Bảng thuộc tính đầu trang: vai trò, khu vực, chuyên môn dạng thẻ màu, hai số liệu dạng thuộc tính số và email; không dùng emoji, biểu tượng đều là SVG",
+    "Phần Giới thiệu có hai ảnh làm việc thật kèm chú thích, như khối ảnh hai cột trong tài liệu",
+    "Cơ sở dữ liệu chương trình đổi giữa Bảng, Kanban theo trạng thái và Thư viện ảnh bìa thật, nhớ lựa chọn của người xem",
+    "Bấm một dòng để mở khung xem nhanh bên phải: ảnh bìa, bối cảnh, cách làm, danh sách việc đã xong và kết quả",
+    "Cây trang bên trái bám theo vị trí cuộn, thu gọn được trên máy tính và thành ngăn kéo trên điện thoại"
+  ]
+}

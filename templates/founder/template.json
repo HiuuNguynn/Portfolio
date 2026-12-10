@@ -1,0 +1,35 @@
+{
+  "name": "founder",
+  "collection": "night",
+  "title": "Bảng ô khởi nghiệp",
+  "persona": "Founder, CEO khởi nghiệp",
+  "tags": [
+    "business"
+  ],
+  "description": "Bảng ô tối kiểu ảnh ghép: ảnh chân dung thật, ảnh đội ngũ thật cạnh các ô đang chạy (đồng hồ giờ địa phương, sản phẩm đang xây, số người học, báo chí); viền ô sáng theo con trỏ.",
+  "palette": [
+    "#141414",
+    "#FFFFFF",
+    "#7CF5C8",
+    "#222222"
+  ],
+  "fonts": [
+    "Bai Jamjuree",
+    "Reddit Mono"
+  ],
+  "features": [
+    "Ô chân dung và ô đội ngũ bằng ảnh thật",
+    "Viền ô sáng theo con trỏ",
+    "Đồng hồ giờ làm việc sống",
+    "Log sản phẩm tự gõ",
+    "Dòng thời gian cột mốc"
+  ],
+  "persona_long": "Nhà sáng lập, CEO hay đồng sáng lập startup muốn nhà đầu tư, báo chí và ứng viên thấy ngay công ty đang sống: sản phẩm đang xây gì, đội bao nhiêu người, đã đi qua những cột mốc nào",
+  "features_long": [
+    "Đầu trang là một bảng ô tối kín màn hình: giới thiệu với tên chữ lớn và một cụm từ gạch chân tay, ô chân dung là ảnh thật có chú thích nơi chụp, đồng hồ giờ địa phương chạy từng giây kèm thanh 24 giờ và trạng thái đang làm hay đang nghỉ",
+    "Ô đội ngũ là ảnh thật của cả đội phủ kín ô, kèm số người và số vị trí đang tuyển; thiếu ảnh thì tự đổi sang vòng chữ cái đầu",
+    "Ô sản phẩm có thanh tiến độ và dòng log tự gõ lần lượt các tính năng đang làm; ô số liệu sống nhảy số kèm đường sparkline; ô báo chí xoay vòng trích dẫn; dải nhà đầu tư bên dưới",
+    "Viền mọi ô sáng màu bạc hà về phía con trỏ; trên điện thoại ánh sáng tự trôi chậm qua các ô",
+    "Dòng thời gian cột mốc vẽ dần, cột mốc hiện tại nhấp nháy; thẻ sản phẩm có ảnh bìa thật kèm chú thích và một kết quả; phần về mình chỉ giữ hai con số có ngữ cảnh; khối liên hệ có nút chép email"
+  ]
+}

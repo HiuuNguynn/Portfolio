@@ -1,0 +1,16 @@
+{
+  "name": "clay",
+  "title": "Xưởng nặn đất sét",
+  "persona": "3D artist, motion designer",
+  "tags": ["creative"],
+  "collection": "web",
+  "description": "Claymorphism mềm như kẹo dẻo: nhân vật đất sét trên bàn xoay, khối nặn kéo được rồi bật về, thẻ dự án lún xuống khi bấm.",
+  "palette": ["#FFF7F0", "#2D2440", "#FFB4A2", "#9EE6CF"],
+  "fonts": ["Baloo 2", "Readex Pro"],
+  "features": [
+    "Khối đất sét kéo thả bật lại",
+    "Nhân vật đất sét trên bàn xoay",
+    "Thẻ dự án lún khi bấm",
+    "Hộp chi tiết dự án"
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Sơ đồ chu trình mua hàng với các điểm kiểm soát">
+  <rect width="640" height="400" fill="#EFEDE5"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#1C1C1C"/></marker>
+  </defs>
+  <g font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" style="font-variant-numeric:tabular-nums" font-size="12" fill="#1C1C1C">
+    <rect x="28" y="28" width="584" height="344" rx="16" fill="#FFFFFF" stroke="#1C1C1C" stroke-opacity=".14"/>
+    <text x="52" y="60" font-size="10.5" letter-spacing=".1em" fill="#5B5A55">CHU TRÌNH MUA HÀNG → THANH TOÁN</text>
+    <!-- lanes -->
+    <g stroke="#1C1C1C" stroke-opacity=".08"><path d="M28 80h584M28 220h584"/></g>
+    <g font-size="9.5" fill="#8A887F" letter-spacing=".08em"><text x="52" y="100">BỘ PHẬN</text><text x="52" y="240">KẾ TOÁN</text></g>
+    <!-- connectors -->
+    <g fill="none" stroke="#1C1C1C" stroke-width="1.6" marker-end="url(#ar)">
+      <path d="M170 148h40"/><path d="M330 148h40"/><path d="M490 148h36v138h-44"/>
+      <path d="M360 286h-30"/><path d="M210 286h-30"/>
+    </g>
+    <!-- boxes top -->
+    <g>
+      <rect x="52" y="122" width="118" height="52" rx="10" fill="#F4F2EB" stroke="#1C1C1C" stroke-opacity=".3"/>
+      <text x="111" y="153" text-anchor="middle">Đề nghị mua</text>
+      <rect x="212" y="122" width="118" height="52" rx="10" fill="#F4F2EB" stroke="#1C1C1C" stroke-opacity=".3"/>
+      <text x="271" y="153" text-anchor="middle">Phê duyệt</text>
+      <rect x="372" y="122" width="118" height="52" rx="10" fill="#F4F2EB" stroke="#1C1C1C" stroke-opacity=".3"/>
+      <text x="431" y="153" text-anchor="middle">Nhận hàng</text>
+      <rect x="362" y="260" width="118" height="52" rx="10" fill="#F4F2EB" stroke="#1C1C1C" stroke-opacity=".3"/>
+      <text x="421" y="291" text-anchor="middle">Hoá đơn</text>
+      <rect x="212" y="260" width="118" height="52" rx="10" fill="#F4F2EB" stroke="#1C1C1C" stroke-opacity=".3"/>
+      <text x="271" y="291" text-anchor="middle">Đối chiếu 3 bên</text>
+      <rect x="52" y="260" width="126" height="52" rx="10" fill="#1C1C1C"/>
+      <text x="115" y="291" text-anchor="middle" fill="#FFFFFF">Thanh toán</text>
+    </g>
+    <!-- control points -->
+    <g font-size="10" font-weight="700" text-anchor="middle" fill="#FFFFFF">
+      <path d="M271 96l14 24h-28z" fill="#D7263D"/><text x="271" y="116">1</text>
+      <path d="M431 96l14 24h-28z" fill="#D7263D"/><text x="431" y="116">2</text>
+      <path d="M421 234l14 24h-28z" fill="#D7263D"/><text x="421" y="254">3</text>
+      <path d="M271 234l14 24h-28z" fill="#D7263D"/><text x="271" y="254">4</text>
+    </g>
+    <path d="M330 270l4 5 8-11" fill="none" stroke="#1F8A4C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(-12 22)"/>
+    <!-- legend -->
+    <g font-size="10.5" fill="#5B5A55">
+      <path d="M52 338l9 15H43z" fill="#D7263D" transform="translate(9 0)"/>
+      <text x="76" y="351">điểm kiểm soát mới</text>
+      <path d="M232 344l4 5 8-11" fill="none" stroke="#1F8A4C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="252" y="351">đã kiểm thử</text>
+      <text x="588" y="351" text-anchor="end" fill="#1C1C1C" font-weight="700">14 điểm KS</text>
+    </g>
+  </g>
+</svg>

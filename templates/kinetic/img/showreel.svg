@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Ảnh poster showreel: MC đứng giữa sân khấu dưới ánh đèn">
+  <defs>
+    <radialGradient id="wash" cx=".5" cy=".42" r=".7">
+      <stop offset="0" stop-color="#1E2A80"/>
+      <stop offset=".55" stop-color="#0E1233"/>
+      <stop offset="1" stop-color="#05060C"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D2FF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3D5AFE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#AAB8FF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3D5AFE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15183A"/>
+      <stop offset="1" stop-color="#07080F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wash)"/>
+  <!-- LED wall grid -->
+  <g opacity=".18" stroke="#8C9EFF" stroke-width="1">
+    <path d="M300 90h1000M300 170h1000M300 250h1000M300 330h1000M300 410h1000"/>
+    <path d="M300 90v320M400 90v320M500 90v320M600 90v320M700 90v320M800 90v320M900 90v320M1000 90v320M1100 90v320M1200 90v320M1300 90v320"/>
+  </g>
+  <rect x="300" y="90" width="1000" height="320" fill="none" stroke="#3D5AFE" stroke-width="3" opacity=".6"/>
+  <!-- truss -->
+  <path d="M120 40h1360" stroke="#2A2F55" stroke-width="16"/>
+  <path d="M120 32l20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16" stroke="#3B4170" stroke-width="2" fill="none"/>
+  <!-- beams -->
+  <path d="M480 48L330 760h360z" fill="url(#beam)"/>
+  <path d="M800 48L640 760h320z" fill="url(#beam)" opacity="1.2"/>
+  <path d="M1120 48L910 760h360z" fill="url(#beam)"/>
+  <g fill="#C9D2FF"><rect x="466" y="40" width="28" height="22" rx="4"/><rect x="786" y="40" width="28" height="22" rx="4"/><rect x="1106" y="40" width="28" height="22" rx="4"/></g>
+  <!-- stage floor -->
+  <path d="M0 650h1600v250H0z" fill="url(#floor)"/>
+  <path d="M160 650h1280" stroke="#3D5AFE" stroke-width="3"/>
+  <ellipse cx="800" cy="690" rx="260" ry="40" fill="url(#pool)"/>
+  <!-- MC silhouette -->
+  <g fill="#05060C">
+    <circle cx="800" cy="452" r="34"/>
+    <path d="M748 520c4-24 24-34 52-34s48 10 52 34l10 168h-36l-14-120-12 120h-36l-12-120-14 120h-36z"/>
+    <path d="M850 520c18 6 28 22 26 42l-30 8z"/>
+  </g>
+  <path d="M868 540l28-40" stroke="#05060C" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="900" cy="494" r="11" fill="#3D5AFE"/>
+  <!-- audience heads -->
+  <g fill="#020308">
+    <path d="M0 900V800c40-30 90-30 120 0 30-34 90-34 120 0 30-30 90-30 120 0 30-34 90-34 120 0 30-30 90-30 120 0 30-34 90-34 120 0 30-30 90-30 120 0 30-34 90-34 120 0 30-30 90-30 120 0 30-34 90-34 120 0 30-30 90-30 120 0 30-34 90-34 120 0 30-30 70-30 100-8V900z"/>
+    <circle cx="60" cy="790" r="36"/><circle cx="180" cy="784" r="38"/><circle cx="300" cy="792" r="34"/><circle cx="420" cy="782" r="38"/><circle cx="540" cy="790" r="36"/><circle cx="660" cy="782" r="38"/><circle cx="780" cy="792" r="34"/><circle cx="900" cy="782" r="38"/><circle cx="1020" cy="790" r="36"/><circle cx="1140" cy="782" r="38"/><circle cx="1260" cy="792" r="34"/><circle cx="1380" cy="782" r="38"/><circle cx="1500" cy="790" r="36"/>
+  </g>
+  <!-- raised hands / phones -->
+  <g fill="#020308"><path d="M350 760l12-70 14 4-8 70z"/><path d="M1210 760l-6-80 14-2 8 80z"/></g>
+  <rect x="352" y="672" width="20" height="32" rx="3" fill="#8C9EFF" opacity=".85"/>
+  <rect x="1198" y="660" width="20" height="32" rx="3" fill="#8C9EFF" opacity=".85"/>
+</svg>

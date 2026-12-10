@@ -1,0 +1,25 @@
+{
+  "name": "smile",
+  "title": "Nụ cười rạng rỡ",
+  "persona": "Nha sĩ, chỉnh nha",
+  "tags": ["health"],
+  "collection": "soft",
+  "scroll": "pinned-story",
+  "description": "Tông xanh dừa cạn và nắng vàng: chân dung trên vầng mặt trời cùng răng mascot vẫy tay, hàm răng vào hàng khi cuộn, thanh kéo trước/sau và phiếu hẹn.",
+  "palette": ["#F6F8FF", "#4B5FD6", "#FFD45C", "#1C2340"],
+  "fonts": ["Gelasio", "Comfortaa", "Playpen Sans"],
+  "features": [
+    "Răng mascot vẫy tay",
+    "Hàm răng vào hàng khi cuộn",
+    "Thanh kéo so sánh trước/sau",
+    "Phiếu hẹn chọn giờ, gửi email"
+  ],
+  "persona_long": "Nha sĩ thẩm mỹ, bác sĩ chỉnh nha hay nha sĩ trẻ em muốn khách thấy mình nhẹ nhàng, tận tâm và có kết quả rõ ràng",
+  "features_long": [
+    "Chân dung đứng trên vầng mặt trời vàng, chiếc răng mascot vẫy tay và ba bong bóng huy hiệu bay nhẹ, bọt và lấp lánh trôi chậm phía sau",
+    "Bốn con số nằm trong bốn chiếc răng xếp theo đường cong nụ cười, kỹ năng in thành 'thành phần' trên tuýp kem đánh răng",
+    "Kinh nghiệm là ba khay niềng đánh số, hàm răng trong khay thẳng dần từ khay 01 đến khay 03",
+    "Hành trình khám, lấy dấu, niềng, tháo niềng: mô hình hàm ghim lại, cuộn tới đâu răng đi vào hàng tới đó, có mắc cài và dây cung",
+    "Ca trước/sau với thanh kéo so sánh, phiếu hẹn chọn giờ rồi mở email soạn sẵn; tắt chuyển động thì cuộn thường, bấm từng bước"
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Trang mở của bộ brand voice Giọng Gác">
+  <rect width="800" height="450" fill="#FFE2A0"/>
+  <circle cx="700" cy="70" r="46" fill="none" stroke="#C99A55" stroke-width="7" opacity=".35"/>
+  <circle cx="700" cy="70" r="40" fill="none" stroke="#C99A55" stroke-width="2" opacity=".3"/>
+  <g transform="rotate(-2 400 240)">
+    <rect x="72" y="62" width="660" height="340" rx="8" fill="#5E3B2A"/>
+    <rect x="84" y="70" width="316" height="322" fill="#FFFBF2"/>
+    <rect x="404" y="70" width="316" height="322" fill="#FFFDF7"/>
+    <rect x="388" y="70" width="28" height="322" fill="#000" opacity=".06"/>
+    <text x="112" y="116" font-family="Arial, sans-serif" font-size="11" fill="#9A7B5F">Cà phê Gác  |  Brand voice 2025</text>
+    <text x="112" y="176" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#3A2418">Giọng Gác</text>
+    <text x="114" y="210" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#8A5A3C">thân, thật, thong thả</text>
+    <g><rect x="114" y="248" width="48" height="48" rx="6" fill="#3A2418"/><rect x="170" y="248" width="48" height="48" rx="6" fill="#C9875A"/><rect x="226" y="248" width="48" height="48" rx="6" fill="#E9D3B4"/><rect x="282" y="248" width="48" height="48" rx="6" fill="#7E9C7A"/></g>
+    <text x="114" y="330" font-family="Arial, sans-serif" font-size="11" fill="#9A7B5F">Trang 12 / 48</text>
+    <text x="432" y="114" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#3A2418">Lời chào buổi sáng</text>
+    <circle cx="442" cy="146" r="10" fill="#7E9C7A"/><path d="M437 146l4 4 7-8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="460" y="143" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#3E5A3B">Nên</text>
+    <text x="432" y="172" font-family="Georgia, serif" font-size="14" fill="#3A2418">"Gác mở cửa từ 6 giờ rồi,</text>
+    <text x="432" y="192" font-family="Georgia, serif" font-size="14" fill="#3A2418">ghé ngồi một chút nhé."</text>
+    <circle cx="442" cy="232" r="10" fill="#C9564F"/><path d="M438 228l8 8M446 228l-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="460" y="236" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9A3A34">Không nên</text>
+    <text x="432" y="264" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9A7B5F" text-decoration="line-through">"QUÁN MỞ CỬA LÚC 6H!!!"</text>
+    <rect x="432" y="296" width="260" height="8" rx="4" fill="#EFE3D0"/><rect x="432" y="314" width="220" height="8" rx="4" fill="#EFE3D0"/><rect x="432" y="332" width="240" height="8" rx="4" fill="#EFE3D0"/>
+  </g>
+</svg>

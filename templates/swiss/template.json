@@ -1,0 +1,29 @@
+{
+  "name": "swiss",
+  "title": "Áp phích Thuỵ Sĩ",
+  "persona": "Kiến trúc sư, UX/Product designer",
+  "description": "Portfolio dựng trên lưới 12 cột lộ rõ, tên riêng in cỡ khổng lồ, hai mảng màu lam coban và vàng nắng tự sắp xếp lại khi cuộn trang.",
+  "palette": [
+    "#E6E8EC",
+    "#1F3BDB",
+    "#FFC627",
+    "#0D1333"
+  ],
+  "fonts": [
+    "Archivo"
+  ],
+  "features": [
+    "Chữ cỡ áp phích",
+    "Lưới 12 cột lộ rõ",
+    "Ảnh bám theo con trỏ",
+    "Hồ sơ dự án toàn màn hình"
+  ],
+  "persona_long": "Kiến trúc sư, designer sản phẩm, designer đồ hoạ hoặc người làm thương hiệu muốn hồ sơ trông như một tấm áp phích có kỷ luật",
+  "features_long": [
+    "Tên in cỡ áp phích, hình tròn ở đầu trang xoay và biến thành góc phần tư khi cuộn",
+    "Danh mục dự án dạng bảng chữ lớn: rê chuột hiện ảnh theo con trỏ, trên điện thoại mở dạng xếp gấp",
+    "Hồ sơ dự án toàn màn hình: ảnh bìa, bộ ba vấn đề / ý tưởng / kết quả với con số lớn, quy trình từng bước",
+    "Kinh nghiệm là bảng thời gian có trục năm và thanh khoảng thời gian chính xác",
+    "Email in cỡ lớn ở cuối trang, bấm để chép, có nút bật lưới cột"
+  ]
+}

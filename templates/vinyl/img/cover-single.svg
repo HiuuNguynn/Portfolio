@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#F5EBDD"/>
+  <!-- paper grain lines -->
+  <g stroke="#5B3A47" stroke-opacity=".05" stroke-width="1">
+    <path d="M0 80 H600 M0 160 H600 M0 240 H600"/>
+  </g>
+  <!-- moon -->
+  <circle cx="396" cy="208" r="122" fill="#FF7A9C"/>
+  <circle cx="396" cy="208" r="150" fill="none" stroke="#FF7A9C" stroke-opacity=".35" stroke-width="2"/>
+  <!-- rooftops -->
+  <path d="M0 380 L90 330 L180 380 L180 600 L0 600 Z" fill="#5B3A47"/>
+  <path d="M150 420 L300 340 L450 420 L450 600 L150 600 Z" fill="#1A0F14"/>
+  <path d="M420 400 L520 352 L600 392 L600 600 L420 600 Z" fill="#5B3A47"/>
+  <!-- attic window, lit -->
+  <rect x="272" y="410" width="56" height="70" rx="28" fill="#FF7A9C"/>
+  <path d="M300 410 V480 M272 448 H328" stroke="#1A0F14" stroke-width="5"/>
+  <!-- chimney -->
+  <rect x="380" y="352" width="26" height="54" fill="#1A0F14"/>
+  <!-- cat on ridge -->
+  <g fill="#1A0F14" transform="translate(206 326)">
+    <ellipse cx="24" cy="30" rx="22" ry="16" transform="rotate(-22 24 30)"/>
+    <circle cx="44" cy="10" r="12"/>
+    <path d="M36 2 L38 -12 L46 0 Z M48 0 L56 -11 L56 4 Z"/>
+    <path d="M4 38 C-14 44 -18 24 -6 18" fill="none" stroke="#1A0F14" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- stars -->
+  <g fill="#5B3A47">
+    <path d="M110 120 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+    <circle cx="190" cy="210" r="3"/><circle cx="70" cy="250" r="2.5"/><circle cx="230" cy="90" r="2.5"/>
+  </g>
+  <text x="44" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="8" fill="#1A0F14">GÁC MÁI</text>
+</svg>

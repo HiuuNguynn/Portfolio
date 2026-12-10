@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" role="img" aria-label="Các mốc tiêm chủng từ sơ sinh đến 24 tháng">
+  <defs>
+    <g id="syr">
+      <rect x="-7" y="-30" width="14" height="40" rx="3" fill="#FFFFFF" stroke="currentColor" stroke-width="3"/>
+      <rect x="-5" y="-12" width="10" height="20" rx="1.5" fill="currentColor" opacity=".45"/>
+      <path d="M-11 -30 h22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0 -30 v-10" stroke="currentColor" stroke-width="3"/>
+      <path d="M-8 -40 h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0 10 v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="560" height="340" rx="28" fill="#F1F9F6"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+  <!-- age bands -->
+  <rect x="40" y="196" width="250" height="16" rx="8" fill="#D6EFE6"/>
+  <rect x="290" y="196" width="230" height="16" rx="8" fill="#FFE1DA"/>
+  <rect x="40" y="200" width="480" height="8" rx="4" fill="#9FD8C6"/>
+  <!-- markers -->
+  <g color="#1A7F74">
+    <use href="#syr" x="70" y="130"/>
+    <use href="#syr" x="140" y="110"/>
+    <use href="#syr" x="200" y="130"/>
+    <use href="#syr" x="260" y="110"/>
+  </g>
+  <g color="#D2513D">
+    <use href="#syr" x="330" y="130"/>
+    <use href="#syr" x="390" y="110"/>
+    <use href="#syr" x="450" y="130"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="4">
+    <circle cx="70" cy="204" r="11" fill="#1A7F74"/>
+    <circle cx="140" cy="204" r="11" fill="#1A7F74"/>
+    <circle cx="200" cy="204" r="11" fill="#1A7F74"/>
+    <circle cx="260" cy="204" r="11" fill="#1A7F74"/>
+    <circle cx="330" cy="204" r="11" fill="#FF7A63"/>
+    <circle cx="390" cy="204" r="11" fill="#FF7A63"/>
+    <circle cx="450" cy="204" r="11" fill="#FF7A63"/>
+  </g>
+  <circle cx="510" cy="204" r="9" fill="#FFFFFF" stroke="#7E979D" stroke-width="3"/>
+  <g font-size="19" text-anchor="middle" fill="#163238">
+    <text x="70" y="244">0</text><text x="140" y="244">2</text><text x="200" y="244">3</text><text x="260" y="244">4</text>
+    <text x="330" y="244">9</text><text x="390" y="244">12</text><text x="450" y="244">18</text><text x="510" y="244" fill="#7E979D">24</text>
+  </g>
+  <text x="40" y="290" font-size="15" fill="#5A7478">Tháng tuổi</text>
+  <text x="40" y="66" font-size="15" fill="#5A7478">Mốc tiêm 0 – 24 tháng</text>
+  <!-- shield -->
+  <g transform="translate(500 66)">
+    <path d="M0 -30 L24 -20 V2 C24 18 12 28 0 34 C-12 28 -24 18 -24 2 V-20 Z" fill="#1A7F74"/>
+    <path d="M-10 2 l7 7 13 -15" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bìa sách Đèn lồng của Thỏ: chú thỏ cầm đèn ông sao dưới trăng tròn">
+  <rect width="300" height="400" fill="#fff"/>
+  <g class="tint" fill="#00B8F0" stroke="none"><path d="M206,250 l8,17 l19,2 l-14,13 l4,19 l-17,-10 l-17,10 l4,-19 l-14,-13 l19,-2 z" transform="translate(3,3)"/>
+        <circle cx="229" cy="169" r="30" opacity=".18"/></g>
+  <g class="ink" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="226" cy="166" r="36"/>
+        <path d="M208,156 c6,-2 10,2 8,8 M236,176 c6,0 8,6 4,10 M228,146 h6"/>
+        <path d="M22,380 H286"/>
+        <path d="M30,380 c10,-30 30,-40 50,-34 M270,380 c-8,-24 -24,-34 -40,-30"/>
+        <path d="M96,378 C70,370 66,320 92,300 C108,288 140,290 150,312 C160,336 150,372 126,378 Z" fill="#fff"/>
+        <circle cx="112" cy="270" r="26" fill="#fff"/>
+        <path d="M100,248 C90,214 92,192 102,190 C112,190 112,220 108,246" fill="#fff"/>
+        <path d="M118,246 C122,212 132,194 142,198 C150,204 138,230 126,250" fill="#fff"/>
+        <path d="M100,222 C100,210 102,202 104,200 M126,230 C130,216 134,208 138,206"/>
+        <path d="M100,270 q4,4 8,0 M118,270 q4,4 8,0 M110,280 l3,3 l3,-3"/>
+        <path d="M96,378 c-10,0 -12,-12 -2,-14"/>
+        <path d="M134,330 C150,320 170,306 186,290"/>
+        <path d="M186,290 L210,264"/>
+        <path d="M210,250 l8,17 l19,2 l-14,13 l4,19 l-17,-10 l-17,10 l4,-19 l-14,-13 l19,-2 z" fill="#fff"/>
+        <path d="M210,250 L210,288 M196,269 L210,288 L224,269"/>
+        <path d="M201,302 l-4,12 M219,302 l4,12 M210,300 v14"/>
+        <path d="M60,170 v10 M55,175 h10 M150,150 v8 M146,154 h8 M268,220 v8 M264,224 h8"/></g>
+  <g class="type" fill="#111" font-family="'Shantell Sans','Comic Sans MS','Segoe Print',cursive" font-weight="600"><text x="34" y="58" font-size="32">Đèn lồng</text><text x="34" y="92" font-size="26">của Thỏ</text><text x="35" y="116" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="11" letter-spacing=".06em" fill="#555">STUDIO GIÓ NAM · SONG NGỮ</text></g>
+  <path d="M14,0 V400" stroke="#111" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>

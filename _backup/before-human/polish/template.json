@@ -1,0 +1,26 @@
+{
+  "name": "polish",
+  "title": "Tiệm móng anh đào",
+  "persona": "Thợ nail, nail artist",
+  "tags": ["fashion", "creative"],
+  "collection": "soft",
+  "scroll": "pinned-story",
+  "description": "Tông kem, đỏ cherry và xanh pistachio: chân dung trong khung hình móng, lọ sơn làm con số và bàn tay minh hoạ đổi mẫu móng theo từng dự án.",
+  "palette": ["#FBF4EA", "#D7263D", "#CFE3C4", "#3B2321"],
+  "fonts": ["Brygada 1918", "Kodchasan", "Charmonman"],
+  "features": [
+    "Bàn tay đổi mẫu móng",
+    "Lọ sơn làm con số",
+    "Bánh xe màu kỹ năng",
+    "Bảng giá dịch vụ"
+  ],
+  "persona_long": "Thợ nail, nail artist, chủ tiệm móng nhỏ hay người dạy vẽ móng muốn khách thấy tay nghề, gu màu và bảng giá rõ ràng ngay trên một trang",
+  "features_long": [
+    "Phần đầu là chân dung minh hoạ đứng trong một chiếc móng khổng lồ màu pistachio, ba bong bóng huy hiệu bay nhẹ và giọt sơn trôi chậm phía sau",
+    "Bốn con số nằm trên nhãn của bốn lọ sơn xếp trên kệ, sơn trong lọ dâng lên khi cuộn tới",
+    "Kỹ năng là bánh xe mẫu màu kiểu tiệm nail: bấm một ô thì bánh xe xoay ô đó lên đỉnh và hiện ghi chú",
+    "Kinh nghiệm là ba tấm thiệp tiệm cũ đặt nghiêng trên khăn trải bàn, rê chuột thì thẳng lại",
+    "Dự án kể kiểu ghim: bàn tay minh hoạ đứng yên bên trái, cuộn hoặc chạm vào tay thì móng được sơn lại theo mẫu của từng dự án",
+    "Bảng giá in trên tấm menu viền răng cưa, kèm lời khen dán băng keo; cuối trang là phiếu hẹn có nút chép email. Tắt chuyển động thì cuộn thường, không ghim"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "bloom",
+  "title": "Tiệm hoa theo mùa",
+  "persona": "Florist, cắm hoa nghệ thuật",
+  "tags": [
+    "creative"
+  ],
+  "collection": "web",
+  "description": "Nền kem, xanh lá và hồng mẫu đơn: bìa ảnh thật xe hoa phố cổ Hà Nội với tên đặt lớn, ngay sau là khung tự bó một bó có giá, rồi lịch mùa hoa và ảnh tác phẩm cắm hoa.",
+  "palette": [
+    "#FFF8F0",
+    "#3E7B4F",
+    "#F4A6B8",
+    "#2A2420"
+  ],
+  "fonts": [
+    "Faustina",
+    "Lexend Deca"
+  ],
+  "features": [
+    "Bìa ảnh tràn màn hình kiểu tạp chí",
+    "Tự bó hoa, cộng giá, gửi đơn qua email",
+    "Lịch mùa hoa theo tháng",
+    "Ảnh tác phẩm kèm bảng màu và bảng giá dịch vụ"
+  ]
+}

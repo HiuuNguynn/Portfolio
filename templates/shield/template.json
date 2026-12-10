@@ -1,0 +1,37 @@
+{
+  "name": "shield",
+  "title": "Chiếc ô gia đình",
+  "persona": "Tư vấn tài chính gia đình",
+  "tags": [
+    "finance",
+    "business"
+  ],
+  "collection": "soft",
+  "scroll": "horizontal-chapter",
+  "description": "Nền xanh rừng đậm, hero xanh rừng và nút mật ong (phối bổ túc): ảnh chân dung thật màu dịu chiếm nửa trang, tờ A4 viết tay sau buổi tư vấn, bốn chặng đời trượt ngang dưới ô.",
+  "palette": [
+    "#1F3A2D",
+    "#2F6B4F",
+    "#E8A93B",
+    "#FFF8EC"
+  ],
+  "fonts": [
+    "Alegreya",
+    "Livvic",
+    "Pangolin"
+  ],
+  "features": [
+    "Hero ảnh thật tràn mép",
+    "Tờ A4 tư vấn viết tay",
+    "Chặng đời trượt ngang dưới ô",
+    "Kẹp hồ sơ chia tab"
+  ],
+  "persona_long": "Tư vấn tài chính cá nhân, đại lý bảo hiểm, chuyên viên ngân hàng hay người hoạch định hưu trí muốn khách thấy một con người thật, minh bạch và không hứa hẹn quá đà",
+  "features_long": [
+    "Hero chia đôi bất đối xứng: tên lớn bằng Alegreya bên trái, ảnh chân dung thật tràn mép phải với chú thích ảnh và một nét gạch chân vẽ tay duy nhất",
+    "Phần Về mình kể chuyện bằng ngôi thứ nhất, một con số lớn đặt trong câu văn, cạnh tờ A4 đục lỗ ghi số liệu viết tay sau buổi tư vấn đầu",
+    "Chương Các chặng ghim lại và trượt ngang: chiếc ô mở dần khi tới nơi, mỗi chặng cưới, sinh con, mua nhà, nghỉ hưu có ảnh gia đình thật và một ca tư vấn cụ thể",
+    "Kinh nghiệm đặt trong kẹp hồ sơ giấy kraft có tab theo năm, điều khiển được bằng phím mũi tên",
+    "Ảnh giữ màu thật, chỉ chỉnh dịu nhẹ bằng CSS nên ảnh của khách thay vào vẫn tự nhiên trên nền xanh rừng; tắt chuyển động thì thành dòng thời gian dọc"
+  ]
+}

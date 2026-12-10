@@ -1,0 +1,26 @@
+{
+  "name": "verde",
+  "title": "Cánh đồng nắng gió",
+  "persona": "Kỹ sư điện sạch",
+  "tags": [
+    "business"
+  ],
+  "collection": "web",
+  "description": "Tên lớn đè lên dải ảnh toàn cảnh trụ gió trên đồi: bộ đếm kWh và CO₂ chạy trực tiếp ngay dưới ảnh, thẻ nhà máy kèm ảnh công trình và công suất, biểu đồ đường mặt trời kéo được.",
+  "palette": [
+    "#D6ECD9",
+    "#2F855A",
+    "#F6C343",
+    "#12261C"
+  ],
+  "fonts": [
+    "Prompt",
+    "Krub"
+  ],
+  "features": [
+    "Dải ảnh toàn cảnh trang trại gió",
+    "Bộ đếm kWh, CO₂ trực tiếp",
+    "Thẻ nhà máy có ảnh và công suất",
+    "Biểu đồ đường mặt trời"
+  ]
+}

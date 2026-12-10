@@ -1,0 +1,16 @@
+{
+  "name": "mediakit",
+  "title": "Media kit creator",
+  "persona": "TikTok creator, KOL, influencer",
+  "tags": ["media", "marketing"],
+  "collection": "web",
+  "description": "Media kit hồng tím cho creator: khung điện thoại chạy clip giả, số follower lăn như đồng hồ, biểu đồ khán giả tự vẽ và bảng giá ba gói.",
+  "palette": ["#FFF6FB", "#1A1033", "#6D28D9", "#FF8FD8"],
+  "fonts": ["Unbounded", "Onest"],
+  "features": [
+    "Khung điện thoại chạy clip",
+    "Số follower lăn kiểu đồng hồ",
+    "Biểu đồ khán giả tự vẽ",
+    "Bảng giá ba gói hợp tác"
+  ]
+}

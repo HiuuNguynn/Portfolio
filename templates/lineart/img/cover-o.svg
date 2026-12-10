@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bìa sách Chiếc ô của Bin: cậu bé nhỏ dưới chiếc ô khổng lồ giữa trời mưa">
+  <rect width="300" height="400" fill="#fff"/>
+  <g class="tint" fill="#00B8F0" stroke="none"><path d="M44,226 C56,150 244,150 256,226 C246,216 232,216 222,226 C212,216 196,216 186,226 C176,216 160,216 150,226 C140,216 124,216 114,226 C104,216 88,216 78,226 C68,216 54,216 44,226 Z" transform="translate(4,4)"/>
+        <ellipse cx="150" cy="378" rx="70" ry="9" opacity=".35"/></g>
+  <g class="ink" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M40,222 C52,146 248,146 260,222 C250,212 236,212 226,222 C216,212 200,212 190,222 C180,212 164,212 154,222 C144,212 128,212 118,222 C108,212 92,212 82,222 C72,212 58,212 40,222 Z" fill="#fff"/>
+        <path d="M150,152 C130,170 120,196 118,222 M150,152 C170,170 180,196 182,222 M150,152 C110,160 86,190 82,222 M150,152 C190,160 214,190 226,222"/>
+        <path d="M150,152 V140 M150,222 V330 C150,342 166,342 166,330"/>
+        <circle cx="134" cy="276" r="15" fill="#fff"/>
+        <path d="M120,272 C124,256 146,256 150,270"/>
+        <path d="M128,280 q3,3 6,0 M140,280 q3,3 6,0"/>
+        <path d="M134,291 L110,350 H158 L142,291"/>
+        <path d="M146,304 L152,300"/>
+        <path d="M120,350 V368 H132 V350 M138,350 V368 H150 V350"/>
+        <path d="M84,372 C110,384 190,384 216,372"/>
+        <path d="M32,250 l-6,16 M60,270 l-6,16 M248,252 l-6,16 M272,282 l-6,16 M40,310 l-6,16 M262,322 l-6,16 M250,150 l-6,16 M30,186 l-5,13 M274,196 l-5,13" stroke-width="2"/></g>
+  <g class="type" fill="#111" font-family="'Shantell Sans','Comic Sans MS','Segoe Print',cursive" font-weight="600"><text x="34" y="58" font-size="32">Chiếc ô</text><text x="34" y="92" font-size="26">của Bin</text><text x="35" y="116" font-family="'Familjen Grotesk','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="11" letter-spacing=".06em" fill="#555">NXB CẦU VỒNG NHỎ · 2024</text></g>
+  <path d="M14,0 V400" stroke="#111" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>

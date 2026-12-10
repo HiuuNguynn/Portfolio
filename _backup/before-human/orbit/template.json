@@ -1,0 +1,24 @@
+{
+  "name": "orbit",
+  "collection": "night",
+  "title": "Quỹ đạo game",
+  "persona": "Lập trình viên game Unity",
+  "tags": ["dev", "creative"],
+  "description": "Trời sao trôi theo nhịp cuộn, mỗi phần là một hành tinh; tên lửa bay theo quỹ đạo cong làm thanh tiến trình, đầu trang có tàu nhỏ để lái.",
+  "palette": ["#120A2E", "#FF4FD8", "#6EF3C5", "#F4F1FF"],
+  "fonts": ["Tektur", "Lexend"],
+  "features": [
+    "Tên lửa bay theo tiến trình",
+    "Tàu nhỏ lái bằng phím",
+    "Thẻ game kèm ảnh màn hình",
+    "Mỗi phần là một hành tinh"
+  ],
+  "persona_long": "Lập trình viên game Unity, gameplay programmer hay indie dev muốn khoe game đã phát hành, con số lượt tải và mời studio hợp tác trong một trang",
+  "features_long": [
+    "Trời sao ba lớp vẽ bằng canvas trôi lệch tốc độ khi cuộn, thỉnh thoảng có sao băng",
+    "Tên lửa bay dọc quỹ đạo cong bên phải làm thanh tiến trình; mỗi hành tinh trên quỹ đạo là một mục, bấm để nhảy tới; trên điện thoại quỹ đạo nằm ngang dưới thanh menu",
+    "Chân dung minh hoạ đứng sau hành tinh có vành đai, tàu nhỏ bay quanh quỹ đạo; bấm vào hoặc nhấn Lái thử để lái bằng phím mũi tên hay chạm, nhặt sao",
+    "Game nổi bật kèm ảnh màn hình lớn, các game khác thành thẻ có thể loại, nền tảng, năm, con số kết quả và công nghệ",
+    "Nhật ký bay cho kinh nghiệm, huy chương giải thưởng, tín hiệu từ đồng đội và phần liên hệ hạ cánh trên chân trời hành tinh"
+  ]
+}

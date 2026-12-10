@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Giao diện hộp thư Hẻm Chat">
+  <defs>
+    <style>
+      .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .k{fill:#2a2420}.mu{fill:#8a7f76}
+    </style>
+  </defs>
+  <rect width="1200" height="750" fill="#fbf7f4"/>
+  <!-- rail -->
+  <rect width="76" height="750" fill="#2a2420"/>
+  <rect x="18" y="24" width="40" height="40" rx="12" fill="#f07d3a"/>
+  <path d="M30 38h16M30 46h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="24" y="110" width="28" height="28" rx="8" fill="#4a403a"/><rect x="24" y="166" width="28" height="28" rx="8" fill="#4a403a"/><rect x="24" y="222" width="28" height="28" rx="8" fill="#4a403a"/>
+
+  <!-- list -->
+  <rect x="76" width="320" height="750" fill="#fff"/>
+  <path d="M396 0V750" stroke="#efe6df"/>
+  <text x="104" y="62" class="s k" font-size="22" font-weight="700">Hộp thư</text>
+  <rect x="104" y="84" width="264" height="38" rx="10" fill="#f6efe9"/>
+  <text x="120" y="109" class="s mu" font-size="14">Tìm khách hàng</text>
+  <g class="s">
+    <rect x="90" y="140" width="292" height="78" rx="12" fill="#fff1e7"/>
+    <circle cx="130" cy="179" r="22" fill="#f6b98a"/><text x="122" y="185" font-size="16" font-weight="700" fill="#7a3a12">L</text>
+    <text x="164" y="173" class="k" font-size="16" font-weight="600">Lan Anh</text><text x="164" y="196" class="mu" font-size="14">Đơn #4821 giao chưa ạ?</text>
+    <text x="348" y="173" class="mu" font-size="12">1p</text>
+    <circle cx="130" cy="257" r="22" fill="#cfe3d8"/><text x="122" y="263" font-size="16" font-weight="700" fill="#2d5a44">T</text>
+    <text x="164" y="251" class="k" font-size="16" font-weight="600">Tuấn Kiệt</text><text x="164" y="274" class="mu" font-size="14">Cho mình đổi size áo</text>
+    <circle cx="358" cy="268" r="10" fill="#f07d3a"/><text x="354" y="273" font-size="12" fill="#fff" font-weight="700">2</text>
+    <circle cx="130" cy="335" r="22" fill="#d9d4f2"/><text x="121" y="341" font-size="16" font-weight="700" fill="#463d8a">M</text>
+    <text x="164" y="329" class="k" font-size="16" font-weight="600">Minh Thư</text><text x="164" y="352" class="mu" font-size="14">Cảm ơn shop nhiều</text>
+    <circle cx="130" cy="413" r="22" fill="#f3dcc0"/><text x="122" y="419" font-size="16" font-weight="700" fill="#7a5520">Q</text>
+    <text x="164" y="407" class="k" font-size="16" font-weight="600">Quang Huy</text><text x="164" y="430" class="mu" font-size="14">Có xuất hóa đơn không?</text>
+  </g>
+
+  <!-- conversation -->
+  <text x="430" y="58" class="s k" font-size="20" font-weight="700">Lan Anh</text>
+  <circle cx="516" cy="51" r="5" fill="#3fbf7f"/><text x="528" y="57" class="s mu" font-size="14">đang xem trang thanh toán</text>
+  <text x="1010" y="57" class="s mu" font-size="14">Ca sáng · Ngọc</text>
+  <path d="M396 84H1200" stroke="#efe6df"/>
+
+  <g class="s" font-size="16">
+    <rect x="430" y="120" width="380" height="64" rx="18" fill="#fff" stroke="#efe6df"/>
+    <text x="452" y="158" class="k">Shop ơi đơn #4821 giao chưa ạ? Mình đặt hôm qua</text>
+    <rect x="740" y="210" width="420" height="92" rx="18" fill="#f07d3a"/>
+    <text x="762" y="246" fill="#fff">Chào chị Lan Anh, đơn đã rời kho Q.7 lúc 9:12</text>
+    <text x="762" y="274" fill="#fff">và dự kiến giao trước 15:00 hôm nay ạ.</text>
+    <rect x="430" y="328" width="300" height="148" rx="18" fill="#fff" stroke="#efe6df"/>
+    <rect x="446" y="344" width="268" height="72" rx="10" fill="#fff1e7"/>
+    <text x="462" y="374" class="k" font-weight="600">Đơn #4821</text><text x="462" y="398" class="mu" font-size="14">Đang giao · 2 sản phẩm</text>
+    <text x="452" y="452" class="k">Dạ cảm ơn shop nha</text>
+    <text x="1070" y="330" class="mu" font-size="12">Đã xem 9:15</text>
+  </g>
+  <!-- typing -->
+  <rect x="430" y="500" width="86" height="40" rx="20" fill="#fff" stroke="#efe6df"/>
+  <circle cx="456" cy="520" r="5" fill="#c9bdb3"/><circle cx="473" cy="520" r="5" fill="#c9bdb3"/><circle cx="490" cy="520" r="5" fill="#c9bdb3"/>
+
+  <!-- composer -->
+  <rect x="430" y="650" width="730" height="64" rx="16" fill="#fff" stroke="#e5d9cf"/>
+  <text x="456" y="688" class="s mu" font-size="16">Nhập tin nhắn, gõ / để chèn mẫu trả lời</text>
+  <rect x="1092" y="662" width="56" height="40" rx="12" fill="#f07d3a"/>
+  <path d="M1110 682h20m-7-7l7 7-7 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- metrics chip -->
+  <rect x="900" y="560" width="260" height="62" rx="12" fill="#2a2420"/>
+  <text x="920" y="588" class="s" font-size="13" fill="#c9bdb3">kết nối đang mở</text>
+  <text x="920" y="610" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="17" fill="#ffb27f">9.842 / 3 node</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" role="img" aria-label="Minh hoạ huấn luyện viên cầm bát ăn">
+  <defs>
+    <linearGradient id="hair2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A3B2C"/>
+      <stop offset="1" stop-color="#3B271E"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EFC3A0"/>
+      <stop offset="1" stop-color="#E3AC86"/>
+    </linearGradient>
+    <linearGradient id="glaze2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E9DAC3"/>
+      <stop offset=".45" stop-color="#FFFAF2"/>
+      <stop offset="1" stop-color="#E2CFB3"/>
+    </linearGradient>
+    <linearGradient id="top2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D19686"/>
+      <stop offset="1" stop-color="#B9786A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- bun -->
+  <circle cx="210" cy="70" r="38" fill="url(#hair2)"/>
+  <path d="M182 60c10-16 46-16 56 0M186 80c12 8 36 8 48 0" stroke="#6E4A38" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M176 92c20 8 48 8 68 0" stroke="#7A7A4A" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M240 90c16 6 22 20 18 34-10-6-16-18-18-34z" fill="#7A7A4A"/>
+  <!-- back hair (short, behind ears) -->
+  <path d="M138 200c-8-70 28-108 72-108s80 38 72 108c-2 30 4 50-4 66H142c-8-16-2-36-4-66z" fill="url(#hair2)"/>
+
+  <!-- shoulders -->
+  <path d="M58 500c2-82 50-128 114-144l14-4h48l14 4c64 16 112 62 114 144z" fill="url(#skin2)"/>
+  <path d="M186 252v84c10 18 38 18 48 0v-84z" fill="#E4AE88"/>
+  <path d="M186 278c14 22 34 22 48 0v22c-14 16-34 16-48 0z" fill="#D69B76" opacity=".8"/>
+  <!-- clay wrap top -->
+  <path d="M58 500c4-80 50-124 112-140l40 64 40-64c62 16 108 60 112 140z" fill="url(#top2)"/>
+  <path d="M170 360l40 64 40-64" stroke="#9A5444" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M210 424l-26 76M120 420c10 30 14 56 14 80M300 420c-10 30-14 56-14 80" stroke="#A9695A" stroke-width="2" fill="none" opacity=".7"/>
+
+  <!-- ears + earrings -->
+  <ellipse cx="150" cy="200" rx="11" ry="17" fill="#E4AE88"/>
+  <ellipse cx="270" cy="200" rx="11" ry="17" fill="#E4AE88"/>
+  <path d="M150 216l-4 18 8 0zM270 216l-4 18 8 0z" fill="#D9A55B"/>
+
+  <!-- face -->
+  <path d="M152 180c0-48 26-68 58-68s58 20 58 68c0 54-24 92-58 94-34-2-58-40-58-94z" fill="url(#skin2)"/>
+  <ellipse cx="178" cy="224" rx="15" ry="10" fill="#E3917C" opacity=".4"/>
+  <ellipse cx="242" cy="224" rx="15" ry="10" fill="#E3917C" opacity=".4"/>
+  <g fill="#B97A5C" opacity=".6"><circle cx="186" cy="214" r="1.4"/><circle cx="192" cy="219" r="1.2"/><circle cx="234" cy="214" r="1.4"/><circle cx="228" cy="219" r="1.2"/></g>
+  <path d="M174 172c8-7 18-8 26-4M220 168c8-4 18-3 26 4" stroke="#5A3B2C" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+  <!-- happy eyes -->
+  <path d="M177 200c7-9 18-9 25 0M218 200c7-9 18-9 25 0" stroke="#3A2F28" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M211 204c-4 12-6 18 0 21" stroke="#C98B6E" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- open laugh -->
+  <path d="M190 234c6 18 34 18 40 0z" fill="#9A5444"/>
+  <path d="M196 236h28c-2 5-26 5-28 0z" fill="#FFFAF2"/>
+
+  <!-- front hair, swept back with soft wisps -->
+  <path d="M146 176c0-56 30-84 64-84s64 28 64 84c-14-34-36-52-64-54-28 2-50 20-64 54z" fill="url(#hair2)"/>
+  <path d="M150 170c-6 22-6 44 2 64M270 170c6 22 6 44-2 64" stroke="#4A3227" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M210 96c-24 6-40 22-50 46M210 96c24 6 40 22 50 46" stroke="#6E4A38" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".8"/>
+
+  <!-- the bowl -->
+  <g>
+    <!-- food mound -->
+    <ellipse cx="210" cy="404" rx="112" ry="24" fill="#EBDDC8"/>
+    <path d="M110 404c10-34 46-50 100-52 54 2 90 18 100 52z" fill="#8E9A57"/>
+    <path d="M118 400c14-22 36-32 62-34-10 14-14 26-14 38z" fill="#EADBC0"/>
+    <g fill="#FFFAF0"><ellipse cx="136" cy="394" rx="4" ry="2" transform="rotate(20 136 394)"/><ellipse cx="148" cy="386" rx="4" ry="2" transform="rotate(-30 148 386)"/><ellipse cx="158" cy="396" rx="4" ry="2"/><ellipse cx="146" cy="400" rx="4" ry="2" transform="rotate(40 146 400)"/></g>
+    <path d="M186 372c10-12 30-12 40 0-6 10-34 10-40 0z" fill="#A3AF67"/>
+    <path d="M232 378c8-16 28-18 40-6-10 12-28 14-40 6z" fill="#95A35A"/>
+    <g><circle cx="240" cy="396" r="11" fill="#EBA97F" stroke="#CF7C52" stroke-width="1.6"/><circle cx="240" cy="396" r="3" fill="#F3C29F"/><circle cx="262" cy="392" r="10" fill="#EBA97F" stroke="#CF7C52" stroke-width="1.6"/><circle cx="262" cy="392" r="3" fill="#F3C29F"/></g>
+    <g><ellipse cx="200" cy="392" rx="16" ry="12" fill="#FFFAF2"/><circle cx="202" cy="392" r="7" fill="#EEC468"/></g>
+    <g fill="#F3DEC2" stroke="#C99A6E" stroke-width="1.2"><rect x="168" y="384" width="13" height="13" rx="3"/><rect x="280" y="388" width="13" height="13" rx="3" transform="rotate(12 286 394)"/></g>
+    <g fill="#3A2F28"><circle cx="214" cy="380" r="1.3"/><circle cx="224" cy="384" r="1.3"/><circle cx="188" cy="380" r="1.3"/></g>
+    <!-- bowl body -->
+    <path d="M96 404c4 60 54 96 114 96s110-36 114-96z" fill="url(#glaze2)"/>
+    <path d="M96 404h228" stroke="#C98B7B" stroke-width="6" stroke-linecap="round"/>
+    <path d="M110 440c60 16 140 16 200 0" stroke="#7A7A4A" stroke-width="7" fill="none" opacity=".75"/>
+    <g fill="#C98B7B" opacity=".55"><circle cx="150" cy="466" r="2"/><circle cx="190" cy="476" r="2"/><circle cx="232" cy="478" r="2"/><circle cx="270" cy="466" r="2"/><circle cx="210" cy="462" r="2"/></g>
+  </g>
+  <!-- hands cradling the bowl -->
+  <g fill="#E8B590" stroke="#D69B76" stroke-width="1.4">
+    <path d="M82 500c-6-30 0-62 16-78 10-8 22-4 24 8 2 14-4 30-2 46 2 10 6 18 6 24z"/>
+    <rect x="96" y="428" width="30" height="13" rx="6.5" transform="rotate(-8 111 434)"/>
+    <rect x="96" y="446" width="32" height="13" rx="6.5" transform="rotate(-4 112 452)"/>
+    <rect x="98" y="464" width="30" height="13" rx="6.5"/>
+    <path d="M338 500c6-30 0-62-16-78-10-8-22-4-24 8-2 14 4 30 2 46-2 10-6 18-6 24z"/>
+    <rect x="294" y="428" width="30" height="13" rx="6.5" transform="rotate(8 309 434)"/>
+    <rect x="292" y="446" width="32" height="13" rx="6.5" transform="rotate(4 308 452)"/>
+    <rect x="292" y="464" width="30" height="13" rx="6.5"/>
+  </g>
+</svg>

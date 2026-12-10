@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1100" width="400" height="1100" role="img" aria-label="Cốc hứng bột">
+<defs>
+<linearGradient id="st" x1="0" x2="1" y1="0" y2="0">
+ <stop offset="0" stop-color="#2E343A"/><stop offset=".14" stop-color="#7C8690"/><stop offset=".34" stop-color="#E8ECEF"/>
+ <stop offset=".5" stop-color="#B4BCC3"/><stop offset=".78" stop-color="#4E575F"/><stop offset=".93" stop-color="#2A2F35"/><stop offset="1" stop-color="#6B4038"/>
+</linearGradient>
+<linearGradient id="gr" x1="0" x2="1" y1="0" y2="0">
+ <stop offset="0" stop-color="#16191C"/><stop offset=".22" stop-color="#3A4249"/><stop offset=".38" stop-color="#5D6770"/>
+ <stop offset=".55" stop-color="#323940"/><stop offset=".86" stop-color="#191C20"/><stop offset="1" stop-color="#4A2A24"/>
+</linearGradient>
+<linearGradient id="grv" x1="0" x2="0" y1="0" y2="1">
+ <stop offset="0" stop-color="#6A747D"/><stop offset=".45" stop-color="#343B42"/><stop offset="1" stop-color="#15181B"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" x2="1" y1="0" y2="0">
+ <stop offset=".7" stop-color="#FF4D2E" stop-opacity="0"/><stop offset="1" stop-color="#FF4D2E" stop-opacity=".42"/>
+</linearGradient>
+<linearGradient id="top" x1="0" x2="0" y1="0" y2="1">
+ <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<pattern id="knurl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+ <path d="M0 0V9" stroke="#E8ECEF" stroke-opacity=".16" stroke-width="1.2"/>
+</pattern>
+<pattern id="knurl2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+ <path d="M0 0V9" stroke="#000" stroke-opacity=".35" stroke-width="1.2"/>
+</pattern>
+</defs>
+<path d="M140 662H260V760a12 12 0 0 1-12 12H152a12 12 0 0 1-12-12Z" fill="url(#st)"/><path d="M140 662H260V760a12 12 0 0 1-12 12H152a12 12 0 0 1-12-12Z" fill="url(#rim)"/><path d="M142 665 H258" stroke="#0F1113" stroke-opacity=".5" stroke-width="1.1"/><path d="M142 668 H258" stroke="#0F1113" stroke-opacity=".5" stroke-width="1.1"/><path d="M142 671 H258" stroke="#0F1113" stroke-opacity=".5" stroke-width="1.1"/><path d="M142 674 H258" stroke="#0F1113" stroke-opacity=".5" stroke-width="1.1"/><path d="M142 677 H258" stroke="#0F1113" stroke-opacity=".5" stroke-width="1.1"/><path d="M140 680H260" stroke="#0F1113" stroke-opacity=".6" stroke-width="1.6"/><path d="M158 692V752" stroke="#fff" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/><path d="M140 770H260" stroke="#000" stroke-opacity=".3" stroke-width="1"/><path d="M259.5 684 V758" stroke="#FF4D2E" stroke-width="5.2" opacity=".9" filter="url(#glow)"/><path d="M259.5 684 V758" stroke="#FF6A4D" stroke-width="1.32" stroke-linecap="round"/>
+</svg>

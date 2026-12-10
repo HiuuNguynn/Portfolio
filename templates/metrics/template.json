@@ -1,0 +1,36 @@
+{
+  "name": "metrics",
+  "collection": "web",
+  "title": "Dashboard phân tích",
+  "persona": "Data analyst, BI, phân tích",
+  "tags": [
+    "business",
+    "finance"
+  ],
+  "description": "Portfolio như một ứng dụng phân tích có khung màu graphite và điểm nhấn cam: thẻ hồ sơ với ảnh chân dung thật, biểu đồ SVG tự vẽ, ô ảnh hiện trường cửa hàng và thẻ KPI có sparkline.",
+  "palette": [
+    "#1E2230",
+    "#F1F5F9",
+    "#F59E0B",
+    "#0EA5A4"
+  ],
+  "fonts": [
+    "Manrope",
+    "JetBrains Mono"
+  ],
+  "features": [
+    "Ảnh chân dung thật trong thẻ hồ sơ",
+    "Ô ảnh hiện trường ngay trong dashboard",
+    "Bìa dự án ghép ảnh cửa hàng với biểu đồ",
+    "Biểu đồ đổi được chỉ số, lọc dự án theo công cụ"
+  ],
+  "persona_long": "Chuyên viên phân tích dữ liệu, BI developer, data analyst bán lẻ, thương mại điện tử hay tài chính muốn hồ sơ trông như chính chiếc dashboard họ xây mỗi ngày",
+  "features_long": [
+    "Cả trang là một ứng dụng phân tích: thanh bên và thanh trên màu graphite tối, điểm nhấn cam, dải màu chạy sau hàng thẻ đầu trang; thanh bên tự sáng theo phần đang đọc, thu gọn thành biểu tượng trên máy tính bảng và thành ngăn kéo trên điện thoại",
+    "Đầu trang là một dashboard: thẻ hồ sơ mở đầu bằng ảnh chân dung thật có chú thích nơi chụp, biểu đồ đường lớn theo quý có ghi chú mốc (rê chuột hoặc dùng phím mũi tên để xem từng điểm, nút chuyển giữa ba chỉ số), một ô ảnh hiện trường cửa hàng và cột ba thẻ KPI có sparkline",
+    "Ảnh thật màu tươi, ánh sáng ban ngày: quầy cá siêu thị, kệ rau, tủ mát cửa hàng tiện lợi; thiếu ảnh thì tự chuyển sang chữ viết tắt hoặc chỉ hiện biểu đồ",
+    "Vòng donut một tuần làm việc, thanh mức độ thành thạo và Gantt kinh nghiệm kèm học vấn",
+    "Bìa dự án ghép ảnh bối cảnh thật với chính biểu đồ của dự án, lọc theo SQL, Python, Power BI với chuyển động FLIP, bấm vào mở ngăn chi tiết",
+    "Nút giao diện tối ghi nhớ lựa chọn, khối liên hệ có nút chép email và một dòng về lịch nhận việc"
+  ]
+}

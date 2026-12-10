@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" role="img" aria-label="Chân dung minh hoạ Võ Thanh Tâm">
+  <defs>
+    <pattern id="g" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#13294B" opacity=".07"/></pattern>
+  </defs>
+  <rect width="300" height="380" fill="#D9DEE2"/>
+  <rect width="300" height="380" fill="url(#g)"/>
+  <!-- hair back -->
+  <path d="M78 170c-6-70 30-112 74-112s82 40 74 112c-3 34 6 70 14 96H66c8-28 15-62 12-96z" fill="#1F1A1E"/>
+  <!-- shoulders / blazer -->
+  <path d="M28 380c4-60 40-92 92-104l30 22 30-22c52 12 88 44 92 104z" fill="#13294B"/>
+  <path d="M120 276l30 52 30-52-30 22z" fill="#F4F1EA"/>
+  <path d="M120 276l-14 10 26 60 18-18zM180 276l14 10-26 60-18-18z" fill="#0D1E38"/>
+  <circle cx="206" cy="318" r="5" fill="#FF5B1F"/>
+  <!-- neck -->
+  <path d="M132 232h36v48l-18 16-18-16z" fill="#D9A27E"/>
+  <path d="M132 250c10 8 26 8 36 0v-14h-36z" fill="#C88E6B"/>
+  <!-- face -->
+  <ellipse cx="150" cy="176" rx="50" ry="62" fill="#E7B898"/>
+  <ellipse cx="100" cy="182" rx="9" ry="14" fill="#DDAA88"/>
+  <ellipse cx="200" cy="182" rx="9" ry="14" fill="#DDAA88"/>
+  <!-- hair front -->
+  <path d="M98 160c0-46 26-74 56-74 34 0 52 26 50 62-22-4-52-16-66-38-6 24-22 42-40 50z" fill="#1F1A1E"/>
+  <!-- brows, eyes -->
+  <path d="M120 160q10-6 20 0M160 160q10-6 20 0" stroke="#1F1A1E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <ellipse cx="130" cy="176" rx="4.5" ry="5" fill="#1F1A1E"/>
+  <ellipse cx="170" cy="176" rx="4.5" ry="5" fill="#1F1A1E"/>
+  <path d="M150 182q-4 14 2 18" stroke="#C88E6B" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M136 210q14 10 28 0" stroke="#9E4B3B" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <ellipse cx="118" cy="198" rx="9" ry="5" fill="#E89A86" opacity=".45"/>
+  <ellipse cx="182" cy="198" rx="9" ry="5" fill="#E89A86" opacity=".45"/>
+</svg>

@@ -1,0 +1,25 @@
+# Photo credits (reel)
+
+Demo photos from Unsplash (free Unsplash licence). Clients' own photos replace these at the same paths.
+Several files are crops of one photo, used as a shot sequence. Logos, phone numbers and on-screen footage were cropped out or blurred.
+
+- img/photo/p1-1.jpg: https://unsplash.com/photos/two-people-in-a-small-boat-on-a-river-CpKJ7JAjR30 (two people in a small boat on a river)
+- img/photo/p1-2.jpg: https://unsplash.com/photos/two-people-in-a-small-boat-on-a-river-CpKJ7JAjR30 (two people in a small boat on a river)
+- img/photo/p1-3.jpg: https://unsplash.com/photos/two-people-in-a-small-boat-on-a-river-CpKJ7JAjR30 (two people in a small boat on a river)
+- img/photo/p2-1.jpg: https://unsplash.com/photos/group-of-people-sitting-outside-a-building-at-night-bhsWEc-5Hkk (Group of people sitting outside a building at night)
+- img/photo/p2-2.jpg: https://unsplash.com/photos/group-of-people-sitting-outside-a-building-at-night-bhsWEc-5Hkk (Group of people sitting outside a building at night)
+- img/photo/p2-3.jpg: https://unsplash.com/photos/group-of-people-sitting-outside-a-building-at-night-bhsWEc-5Hkk (Group of people sitting outside a building at night)
+- img/photo/p2-4.jpg: https://unsplash.com/photos/group-of-people-sitting-outside-a-building-at-night-bhsWEc-5Hkk (Group of people sitting outside a building at night)
+- img/photo/p3-1.jpg: https://unsplash.com/photos/man-in-gray-dress-shirt-beside-black-desk-fan-24lSJNnkGhA (man in gray dress shirt beside black desk fan)
+- img/photo/p3-2.jpg: https://unsplash.com/photos/man-in-gray-dress-shirt-beside-black-desk-fan-24lSJNnkGhA (man in gray dress shirt beside black desk fan)
+- img/photo/p3-3.jpg: https://unsplash.com/photos/man-in-gray-dress-shirt-beside-black-desk-fan-24lSJNnkGhA (man in gray dress shirt beside black desk fan)
+- img/photo/p4-1.jpg: https://unsplash.com/photos/green-cart-in-rice-field-KWXWGX994kQ (A green cart in a rice field near tall bamboo under low sun)
+- img/photo/p4-2.jpg: https://unsplash.com/photos/green-cart-in-rice-field-KWXWGX994kQ (A green cart in a rice field near tall bamboo under low sun)
+- img/photo/p4-3.jpg: https://unsplash.com/photos/green-cart-in-rice-field-KWXWGX994kQ (A green cart in a rice field near tall bamboo under low sun)
+- img/photo/p5-1.jpg: https://unsplash.com/photos/a-group-of-people-standing-around-each-other-in-front-of-a-building-dIiSEXUmJi0 (a group of people standing around each other in front of a building)
+- img/photo/p5-2.jpg: https://unsplash.com/photos/a-group-of-people-standing-around-each-other-in-front-of-a-building-dIiSEXUmJi0 (a group of people standing around each other in front of a building)
+- img/photo/p5-3.jpg: https://unsplash.com/photos/a-group-of-people-standing-around-each-other-in-front-of-a-building-dIiSEXUmJi0 (a group of people standing around each other in front of a building)
+- img/photo/p5-4.jpg: https://unsplash.com/photos/a-group-of-people-standing-around-each-other-in-front-of-a-building-dIiSEXUmJi0 (a group of people standing around each other in front of a building)
+- img/photo/grade.jpg: https://unsplash.com/photos/a-man-on-a-boat-looks-toward-the-water-wM-jkWuOVXI (A man on a boat looks toward the water)
+- img/photo/portrait.jpg: https://unsplash.com/photos/a-man-sitting-in-front-of-a-computer-with-headphones-on-1XwEmRKIzig (a man sitting in front of a computer with headphones on)
+- img/photo/set-night.jpg: https://unsplash.com/photos/a-group-of-people-standing-around-a-camera-in-the-dark-LP24lfRFKis (a group of people standing around a camera in the dark)

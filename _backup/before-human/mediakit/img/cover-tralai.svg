@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" role="img" aria-label="Bìa: trà sữa hoa lài"><title>Bìa: trà sữa hoa lài</title>
+<rect width="360" height="640" fill="#FFF1D6"/>
+<rect y="460" width="360" height="180" fill="#F2D9B0"/>
+<circle cx="180" cy="300" r="140" fill="#FFE6B8"/>
+<path d="M116 220 L244 220 L228 470 C226 484 134 484 132 470Z" fill="#fff" opacity=".9"/>
+<path d="M120 290 L240 290 L229 466 C227 478 133 478 131 466Z" fill="#E9D2B6"/>
+<g fill="#1A1033"><circle cx="152" cy="446" r="9"/><circle cx="174" cy="454" r="9"/><circle cx="198" cy="450" r="9"/><circle cx="216" cy="440" r="8"/><circle cx="164" cy="428" r="8"/><circle cx="192" cy="430" r="8"/></g>
+<rect x="108" y="206" width="144" height="18" rx="9" fill="#6D28D9"/>
+<rect x="190" y="110" width="16" height="110" rx="6" fill="#FF8FD8" transform="rotate(12 198 165)"/>
+<rect x="128" y="240" width="10" height="210" rx="5" fill="#fff" opacity=".6"/>
+<g transform="translate(70 170)"><g fill="#fff"><ellipse cx="0" cy="-14" rx="8" ry="14"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(72)"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(144)"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(216)"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(288)"/></g><circle r="5" fill="#FFD36B"/></g>
+<g transform="translate(296 400) scale(.8)"><g fill="#fff"><ellipse cx="0" cy="-14" rx="8" ry="14"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(72)"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(144)"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(216)"/><ellipse cx="0" cy="-14" rx="8" ry="14" transform="rotate(288)"/></g><circle r="5" fill="#FFD36B"/></g>
+<path d="M60 560 L300 560" stroke="#E5C595" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/></svg>

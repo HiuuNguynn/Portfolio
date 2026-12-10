@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B2A2E"/>
+      <stop offset=".7" stop-color="#0A1D22"/>
+      <stop offset="1" stop-color="#061214"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#D9FFF0" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#D9FFF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E8FF8A" stop-opacity=".9"/>
+      <stop offset=".25" stop-color="#C8F25A" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#C8F25A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE59A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFE59A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4FA07A"/>
+      <stop offset="1" stop-color="#1F4E40"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="500" cy="80" r="120" fill="url(#moon)"/>
+  <circle cx="500" cy="80" r="30" fill="#DFFFF2" opacity=".85"/>
+  <!-- far trees -->
+  <g fill="#123A3C">
+    <path d="M0 400 V250 C30 200 50 180 60 120 C72 180 96 210 110 260 V400Z"/>
+    <path d="M140 400 V230 C160 190 176 150 184 90 C194 150 214 200 236 240 V400Z"/>
+    <path d="M300 400 V260 C320 220 336 190 344 140 C354 190 372 220 390 262 V400Z"/>
+    <path d="M520 400 V240 C540 200 556 160 566 110 C576 160 596 200 620 240 V400Z"/>
+  </g>
+  <!-- mid trunks -->
+  <g fill="#0C2628">
+    <rect x="70" y="0" width="34" height="400"/>
+    <rect x="410" y="0" width="44" height="400"/>
+    <rect x="590" y="0" width="30" height="400"/>
+    <path d="M104 120 C130 110 150 96 160 70 L164 74 C156 104 136 122 104 134Z"/>
+    <path d="M410 180 C380 172 360 156 352 130 L348 134 C354 162 376 182 410 194Z"/>
+  </g>
+  <!-- light cone from lantern -->
+  <path d="M222 262 L120 400 L340 400 Z" fill="#FFE59A" opacity=".07"/>
+  <circle cx="222" cy="262" r="110" fill="url(#lamp)"/>
+  <!-- platforms -->
+  <g>
+    <path d="M0 330 H330 V400 H0Z" fill="#163B33"/>
+    <path d="M0 330 C40 320 90 324 140 322 C200 320 260 326 330 330 L330 344 L0 344Z" fill="url(#moss)"/>
+    <path d="M400 270 H560 V296 C540 306 420 306 400 296Z" fill="#163B33"/>
+    <path d="M400 270 C440 262 520 262 560 270 L560 280 L400 280Z" fill="url(#moss)"/>
+    <path d="M470 180 H600 V200 C580 208 490 208 470 200Z" fill="#163B33" opacity=".85"/>
+    <path d="M470 180 C500 174 570 174 600 180 L600 188 L470 188Z" fill="url(#moss)" opacity=".85"/>
+    <!-- grass blades -->
+    <g stroke="#6CC99A" stroke-width="2" stroke-linecap="round">
+      <path d="M30 330 l-3 -10 M36 330 l2 -12 M260 330 l-2 -9 M266 330 l3 -12 M300 332 l1 -10 M430 270 l-2 -9 M436 270 l2 -11 M540 270 l1 -10"/>
+    </g>
+    <!-- glowing mushrooms -->
+    <g>
+      <rect x="292" y="314" width="4" height="16" fill="#CFEFE0"/>
+      <ellipse cx="294" cy="314" rx="10" ry="6" fill="#6EF3C5"/>
+      <rect x="310" y="320" width="3" height="10" fill="#CFEFE0"/>
+      <ellipse cx="311.5" cy="320" rx="7" ry="4" fill="#6EF3C5"/>
+    </g>
+  </g>
+  <!-- character with lantern -->
+  <g transform="translate(200 284)">
+    <ellipse cx="0" cy="46" rx="22" ry="4" fill="#000" opacity=".35"/>
+    <path d="M-14 44 L-12 18 C-12 8 12 8 12 18 L14 44 Z" fill="#E86A4A"/>
+    <circle cx="0" cy="2" r="14" fill="#F4D7B4"/>
+    <path d="M-16 0 C-16 -16 16 -16 16 0 C10 -6 -10 -6 -16 0 Z" fill="#2A1E3F"/>
+    <path d="M-18 -2 C-10 -24 10 -24 18 -2 L22 4 C10 -10 -10 -10 -22 4 Z" fill="#E86A4A"/>
+    <circle cx="-4" cy="4" r="1.8" fill="#1D1438"/><circle cx="5" cy="4" r="1.8" fill="#1D1438"/>
+    <path d="M12 24 L22 -20" stroke="#6B4A2B" stroke-width="3" stroke-linecap="round"/>
+    <path d="M22 -20 L26 -20 L26 -14" stroke="#6B4A2B" stroke-width="2" fill="none"/>
+    <rect x="20" y="-14" width="12" height="16" rx="3" fill="#FFE59A"/>
+    <rect x="20" y="-14" width="12" height="16" rx="3" fill="none" stroke="#6B4A2B" stroke-width="2"/>
+  </g>
+  <!-- fireflies -->
+  <g>
+    <circle cx="300" cy="200" r="22" fill="url(#glow)"/><circle cx="300" cy="200" r="3" fill="#F4FFB8"/>
+    <circle cx="350" cy="160" r="18" fill="url(#glow)"/><circle cx="350" cy="160" r="2.6" fill="#F4FFB8"/>
+    <circle cx="390" cy="220" r="20" fill="url(#glow)"/><circle cx="390" cy="220" r="2.8" fill="#F4FFB8"/>
+    <circle cx="270" cy="150" r="16" fill="url(#glow)"/><circle cx="270" cy="150" r="2.4" fill="#F4FFB8"/>
+    <circle cx="520" cy="140" r="20" fill="url(#glow)"/><circle cx="520" cy="140" r="2.8" fill="#F4FFB8"/>
+    <circle cx="150" cy="210" r="14" fill="url(#glow)"/><circle cx="150" cy="210" r="2.2" fill="#F4FFB8"/>
+    <circle cx="560" cy="230" r="14" fill="url(#glow)"/><circle cx="560" cy="230" r="2.2" fill="#F4FFB8"/>
+  </g>
+  <!-- path of light dots guiding -->
+  <path d="M300 200 C330 180 340 170 350 160 C370 180 380 200 390 220" stroke="#E8FF8A" stroke-width="1.5" stroke-dasharray="2 6" fill="none" opacity=".6" stroke-linecap="round"/>
+  <!-- foreground leaves -->
+  <g fill="#04100F">
+    <path d="M0 0 H120 C90 20 60 22 40 50 C20 40 10 20 0 30Z"/>
+    <path d="M640 0 V90 C620 60 590 50 560 40 C590 30 610 14 600 0Z"/>
+    <path d="M640 400 H520 C540 370 570 360 600 350 C610 370 630 372 640 360Z"/>
+  </g>
+  <!-- HUD -->
+  <g>
+    <rect x="22" y="352" width="120" height="30" rx="15" fill="#04100F" opacity=".7"/>
+    <circle cx="42" cy="367" r="9" fill="url(#glow)"/><circle cx="42" cy="367" r="3" fill="#F4FFB8"/>
+    <text x="58" y="373" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#E8FFD0">7 / 12</text>
+  </g>
+</svg>

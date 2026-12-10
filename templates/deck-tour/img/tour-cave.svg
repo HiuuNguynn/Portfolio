@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+<defs>
+  <radialGradient id="mouth" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#FFF1C2"/><stop offset=".45" stop-color="#9CD1DE"/><stop offset="1" stop-color="#0F6E8C"/></radialGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC93C" stop-opacity=".75"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/></linearGradient>
+  <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F6E8C"/><stop offset="1" stop-color="#082F3C"/></linearGradient>
+</defs>
+<rect width="600" height="800" fill="#1D2B2F"/>
+<path d="M90,560 C90,300 190,150 300,150 C410,150 510,300 510,560 Z" fill="url(#mouth)"/>
+<path d="M150,560 C170,470 230,430 300,430 C380,430 440,480 460,560 Z" fill="#2E8299" opacity=".55"/>
+<path d="M210,560 C230,500 270,480 320,486 C370,492 400,520 410,560 Z" fill="#1E6F86" opacity=".7"/>
+<path d="M300,150 L230,560 L380,560 Z" fill="url(#beam)" opacity=".8"/>
+<!-- rock frame -->
+<path d="M0,0 H600 V800 H0 Z M90,560 C90,300 190,150 300,150 C410,150 510,300 510,560 Z" fill="#1D2B2F" fill-rule="evenodd"/>
+<path d="M60,600 C50,360 150,110 300,104 C450,110 560,360 540,600" fill="none" stroke="#33474D" stroke-width="16" stroke-linecap="round" opacity=".7"/>
+<g fill="#1D2B2F">
+  <path d="M160,250 l12,70 l12,-60 Z"/><path d="M220,180 l10,90 l12,-80 Z"/><path d="M270,152 l8,54 l9,-50 Z"/><path d="M330,152 l9,74 l8,-70 Z"/><path d="M392,186 l10,58 l12,-52 Z"/><path d="M440,250 l10,84 l14,-76 Z"/>
+</g>
+<g fill="#33474D"><path d="M0,520 C60,500 80,560 100,600 L0,640 Z"/><path d="M600,520 C540,500 520,560 500,600 L600,640 Z"/></g>
+<!-- water -->
+<rect x="0" y="560" width="600" height="240" fill="url(#wat)"/>
+<path d="M230,560 L380,560 L420,800 L190,800 Z" fill="#FFC93C" opacity=".12"/>
+<g stroke="#9CD1DE" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M120,600 h70 M250,590 h100 M420,604 h60 M80,660 h110 M300,650 h80 M440,680 h90 M150,730 h120 M360,744 h100"/></g>
+<!-- boat with lantern -->
+<path d="M200,676 C250,694 360,694 412,674 L420,664 C424,676 418,688 406,694 C350,712 250,712 194,694 Z" fill="#0B1417"/>
+<path d="M300,672 v-70" stroke="#0B1417" stroke-width="5"/>
+<path d="M300,602 q30,-4 34,18" stroke="#0B1417" stroke-width="3" fill="none"/>
+<circle cx="334" cy="632" r="13" fill="#FFC93C"/>
+<circle cx="334" cy="632" r="30" fill="#FFC93C" opacity=".18"/>
+<circle cx="250" cy="662" r="10" fill="#0B1417"/><path d="M240,676 q10,-16 20,0" fill="#0B1417"/>
+<circle cx="370" cy="662" r="10" fill="#0B1417"/><path d="M360,676 q10,-16 20,0" fill="#0B1417"/>
+<path d="M30,90 C110,60 160,120 240,96" fill="none" stroke="#FFC93C" stroke-width="4" stroke-dasharray="0.5 12" stroke-linecap="round"/>
+<circle cx="240" cy="96" r="9" fill="#FFC93C"/><circle cx="240" cy="96" r="3.5" fill="#1D2B2F"/>
+</svg>

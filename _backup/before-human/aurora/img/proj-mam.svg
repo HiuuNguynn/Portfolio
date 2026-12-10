@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx=".85" cy=".9" r="1">
+      <stop offset="0" stop-color="#23402F"/>
+      <stop offset=".55" stop-color="#141722"/>
+      <stop offset="1" stop-color="#0D0D16"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#dots)"/>
+
+  <!-- frame label -->
+  <text x="64" y="58" font-size="12" fill="#8C93A8" font-family="Menlo, Consolas, monospace">Mầm UI / Foundations</text>
+
+  <!-- sheet -->
+  <rect x="64" y="70" width="672" height="440" rx="18" fill="#F7F5EE"/>
+
+  <!-- colour tokens -->
+  <text x="92" y="108" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">color</text>
+  <g>
+    <rect x="92" y="120" width="64" height="64" rx="14" fill="#2F9E6A"/>
+    <rect x="164" y="120" width="64" height="64" rx="14" fill="#7CCB8F"/>
+    <rect x="236" y="120" width="64" height="64" rx="14" fill="#DDF2DF"/>
+    <rect x="308" y="120" width="64" height="64" rx="14" fill="#FFC94A"/>
+    <rect x="380" y="120" width="64" height="64" rx="14" fill="#1E2A22"/>
+  </g>
+  <g font-size="9" fill="#6F7366" font-family="Menlo, Consolas, monospace">
+    <text x="92" y="200">mam-500</text><text x="164" y="200">mam-300</text><text x="236" y="200">mam-50</text><text x="308" y="200">nang-400</text><text x="380" y="200">dat-900</text>
+  </g>
+
+  <!-- type scale -->
+  <text x="484" y="108" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">type</text>
+  <text x="484" y="170" font-size="64" font-weight="700" fill="#1E2A22">Aa</text>
+  <g fill="#1E2A22">
+    <rect x="580" y="128" width="120" height="12" rx="4"/>
+    <rect x="580" y="150" width="96" height="9" rx="3" opacity=".75"/>
+    <rect x="580" y="168" width="110" height="7" rx="3" opacity=".5"/>
+    <rect x="580" y="184" width="80" height="6" rx="3" opacity=".35"/>
+  </g>
+
+  <path d="M92 224h616" stroke="#E2DED2"/>
+
+  <!-- buttons -->
+  <text x="92" y="256" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">button</text>
+  <rect x="92" y="268" width="132" height="44" rx="22" fill="#2F9E6A"/>
+  <text x="158" y="295" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Bắt đầu học</text>
+  <rect x="236" y="268" width="104" height="44" rx="22" fill="none" stroke="#1E2A22" stroke-width="2"/>
+  <text x="288" y="295" font-size="13" font-weight="700" fill="#1E2A22" text-anchor="middle">Xem lại</text>
+  <rect x="352" y="268" width="44" height="44" rx="22" fill="#FFC94A"/>
+  <path d="M366 290h16M374 282v16" stroke="#1E2A22" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- toggles + checkbox -->
+  <text x="484" y="256" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">control</text>
+  <rect x="484" y="274" width="52" height="30" rx="15" fill="#2F9E6A"/><circle cx="521" cy="289" r="11" fill="#fff"/>
+  <rect x="548" y="274" width="52" height="30" rx="15" fill="#D6D2C4"/><circle cx="563" cy="289" r="11" fill="#fff"/>
+  <rect x="616" y="276" width="26" height="26" rx="8" fill="#2F9E6A"/>
+  <path d="M622 289l5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="652" y="276" width="26" height="26" rx="8" fill="none" stroke="#B8B3A2" stroke-width="2"/>
+
+  <!-- input -->
+  <text x="92" y="350" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">input</text>
+  <rect x="92" y="362" width="304" height="48" rx="14" fill="#fff" stroke="#2F9E6A" stroke-width="2"/>
+  <text x="110" y="391" font-size="13" fill="#1E2A22">Lớp 6A · Toán</text>
+  <rect x="200" y="378" width="2" height="18" fill="#2F9E6A"/>
+  <rect x="92" y="420" width="140" height="7" rx="3.5" fill="#B8B3A2"/>
+
+  <!-- chips + card -->
+  <text x="484" y="350" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">card</text>
+  <rect x="484" y="362" width="224" height="120" rx="18" fill="#fff" stroke="#E2DED2"/>
+  <rect x="500" y="378" width="40" height="40" rx="12" fill="#DDF2DF"/>
+  <path d="M520 408c0-10 0-14-8-18 8 0 8 4 8 8 0-6 2-10 10-10-6 4-10 8-10 20z" fill="#2F9E6A"/>
+  <rect x="552" y="384" width="100" height="9" rx="4" fill="#1E2A22"/>
+  <rect x="552" y="402" width="70" height="7" rx="3.5" fill="#B8B3A2"/>
+  <rect x="500" y="432" width="192" height="8" rx="4" fill="#ECE8DC"/>
+  <rect x="500" y="432" width="126" height="8" rx="4" fill="#2F9E6A"/>
+  <rect x="500" y="452" width="60" height="20" rx="10" fill="#FFF1CC"/>
+  <text x="530" y="466" font-size="9.5" fill="#8A6510" text-anchor="middle" font-weight="700">+12 sao</text>
+
+  <!-- spacing token -->
+  <g transform="translate(92 452)">
+    <text x="0" y="12" font-size="11" fill="#6F7366" font-family="Menlo, Consolas, monospace">space</text>
+    <rect x="52" y="2" width="8" height="12" fill="#F472B6" opacity=".55"/>
+    <rect x="68" y="2" width="16" height="12" fill="#F472B6" opacity=".55"/>
+    <rect x="92" y="2" width="24" height="12" fill="#F472B6" opacity=".55"/>
+    <rect x="124" y="2" width="32" height="12" fill="#F472B6" opacity=".55"/>
+    <rect x="164" y="2" width="48" height="12" fill="#F472B6" opacity=".55"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "rays",
+  "title": "Tia sáng nơ-ron",
+  "persona": "Kỹ sư AI/ML",
+  "tags": [
+    "dev"
+  ],
+  "collection": "night",
+  "description": "Nền xanh đêm, tia sáng rọi xuống tiêu đề serif; mạng nơ-ron kỹ năng sáng dần từng lớp khi cuộn, dự án là model card có chỉ số.",
+  "palette": [
+    "#070B1F",
+    "#E6EBFF",
+    "#FFFFFF",
+    "#6C8CFF"
+  ],
+  "fonts": [
+    "Literata",
+    "Onest",
+    "Chivo Mono"
+  ],
+  "features": [
+    "Tia sáng chiếu chậm ở hero",
+    "Mạng nơ-ron sáng theo cuộn",
+    "Dự án dạng model card",
+    "Đường loss trên từng thẻ"
+  ]
+}

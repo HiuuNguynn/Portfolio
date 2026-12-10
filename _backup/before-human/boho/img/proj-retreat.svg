@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" role="img" aria-label="Minh hoạ retreat yoga trên đồi thông">
+  <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFC0AE"/><stop offset=".6" stop-color="#F7E3D8"/><stop offset="1" stop-color="#FBF1E6"/></linearGradient>
+  </defs>
+  <rect width="440" height="320" fill="url(#sk)"/>
+  <!-- sun with rings -->
+  <circle cx="220" cy="172" r="96" fill="#F3DDD3" opacity=".7"/>
+  <circle cx="220" cy="172" r="70" fill="#E9B4A0"/>
+  <circle cx="220" cy="172" r="48" fill="#C98B7B"/>
+  <!-- birds -->
+  <path d="M96 70q8-8 14 0q6-8 14 0M128 92q6-6 11 0q5-6 11 0M326 60q7-7 12 0q5-7 12 0" stroke="#7B6C60" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- far hills -->
+  <path d="M0 196c60-30 110-40 170-24s110 18 160-6 80-20 110-8v162H0z" fill="#C9C9A3"/>
+  <!-- pines -->
+  <g fill="#5C5D33">
+    <path d="M48 190l14-44 14 44z"/><path d="M68 196l12-36 12 36z"/>
+    <path d="M352 178l14-46 14 46z"/><path d="M376 184l12-38 12 38z"/><path d="M398 180l10-30 10 30z"/>
+  </g>
+  <!-- mid hill -->
+  <path d="M0 236c80-34 150-40 230-22s150 6 210-18v124H0z" fill="#A9A970"/>
+  <!-- tents -->
+  <g>
+    <path d="M300 222l26-42 26 42z" fill="#FBF3E9" stroke="#C9A882" stroke-width="2"/>
+    <path d="M326 180l-8 42h16z" fill="#C98B7B"/>
+    <path d="M354 226l20-32 20 32z" fill="#F3DDD3" stroke="#C9A882" stroke-width="2"/>
+    <path d="M374 194l-6 32h12z" fill="#9A5444"/>
+  </g>
+  <!-- front meadow -->
+  <path d="M0 262c90-20 170-22 250-10s130 10 190-6v74H0z" fill="#7A7A4A"/>
+  <!-- yoga mats with tiny figures in tree pose -->
+  <g>
+    <rect x="70" y="276" width="56" height="10" rx="3" fill="#C98B7B"/>
+    <rect x="150" y="280" width="56" height="10" rx="3" fill="#E4D2BC"/>
+    <rect x="230" y="276" width="56" height="10" rx="3" fill="#EBCBBE"/>
+    <g stroke-linecap="round" fill="none">
+      <path d="M98 276v-26M98 262l-8 8M98 254c-6-8-6-16 0-22 6 6 6 14 0 22" stroke="#3A2F28" stroke-width="3"/>
+      <path d="M178 280v-26M178 266l-8 8M178 258c-6-8-6-16 0-22 6 6 6 14 0 22" stroke="#3A2F28" stroke-width="3"/>
+      <path d="M258 276v-26M258 262l-8 8M258 254c-6-8-6-16 0-22 6 6 6 14 0 22" stroke="#3A2F28" stroke-width="3"/>
+    </g>
+    <g fill="#3A2F28"><circle cx="98" cy="244" r="4.5"/><circle cx="178" cy="248" r="4.5"/><circle cx="258" cy="244" r="4.5"/></g>
+  </g>
+  <!-- grasses -->
+  <path d="M20 320c2-20 6-32 14-44M30 320c0-18 2-28 -4-40M410 320c-2-20-6-32-14-44M420 320c0-18-2-28 4-40" stroke="#C9A882" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <g fill="#E4D2BC"><ellipse cx="34" cy="274" rx="4" ry="9" transform="rotate(30 34 274)"/><ellipse cx="25" cy="279" rx="3.5" ry="8" transform="rotate(-20 25 279)"/><ellipse cx="396" cy="274" rx="4" ry="9" transform="rotate(-30 396 274)"/><ellipse cx="424" cy="279" rx="3.5" ry="8" transform="rotate(20 424 279)"/></g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "lineart",
+  "title": "Nét mực sách tranh",
+  "persona": "Hoạ sĩ minh hoạ sách",
+  "tags": [
+    "creative",
+    "design"
+  ],
+  "collection": "web",
+  "description": "Trang trắng, nét mực đen, một màu xanh bút dạ: tên lớn mở đầu, ảnh thật ở bàn vẽ như một bản in dán băng keo, cạnh đó là tranh nét tự vẽ ghi rõ tên và năm. Bìa sách vẽ lại khi cuộn, một trang sách đi từ bút chì đến file in.",
+  "palette": [
+    "#FFFFFF",
+    "#111111",
+    "#00B8F0",
+    "#F3F3F0"
+  ],
+  "fonts": [
+    "Familjen Grotesk",
+    "Shantell Sans"
+  ],
+  "features": [
+    "Hero chữ lớn với ảnh thật ở bàn vẽ",
+    "Tranh nét tự vẽ, ghi chú như tác phẩm",
+    "Trang sách vẽ theo bước khi cuộn",
+    "Ảnh sổ phác và bạn đọc nhỏ"
+  ]
+}

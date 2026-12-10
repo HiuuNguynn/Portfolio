@@ -1,0 +1,37 @@
+{
+  "name": "nurse",
+  "title": "Ca trực bơ kem",
+  "persona": "Điều dưỡng, nữ hộ sinh",
+  "tags": [
+    "health"
+  ],
+  "collection": "soft",
+  "scroll": "mask-reveal",
+  "description": "Ảnh chân dung thật tràn nửa trang, tên in serif cỡ lớn, dải giấy điện tim tự vẽ và hồ sơ cải tiến chăm sóc kèm ảnh khoa phòng.",
+  "palette": [
+    "#FBEAE7",
+    "#F5D7D2",
+    "#E5484D",
+    "#23324A",
+    "#9BC1A3"
+  ],
+  "fonts": [
+    "Merriweather",
+    "Merriweather Sans",
+    "Fuzzy Bubbles"
+  ],
+  "features": [
+    "Chân dung thật, bố cục lệch",
+    "Dải điện tim tự vẽ",
+    "Phiếu kế hoạch chăm sóc",
+    "Thư người nhà nền rạng sáng"
+  ],
+  "persona_long": "Điều dưỡng hồi sức, điều dưỡng cấp cứu, nữ hộ sinh hay điều dưỡng trưởng muốn ê-kíp, người bệnh và người nhà thấy mình vững tay mà ấm áp",
+  "features_long": [
+    "Phần đầu chia lệch: tên in serif cỡ lớn cùng dòng hồ sơ khoa, ca trực, nơi làm bên trái; ảnh chân dung thật tràn sát mép phải với chú thích in như nhãn ảnh",
+    "Không có hàng con số: một câu chữ lớn chứa tối đa hai con số, gạch chân tay một cụm, nằm trên dải giấy điện tim vẽ từ trái sang phải",
+    "Giới thiệu ghép một ảnh khoa phòng lớn với một ảnh chi tiết nhỏ, rồi tờ kế hoạch chăm sóc in như biểu mẫu thật có chữ ký; kinh nghiệm là sổ bàn giao kẻ dòng có con dấu",
+    "Dự án là hồ sơ cải tiến xen kẽ ảnh và chữ, dự án không có ảnh hiện con số kết quả trên giấy ô li; lời cảm ơn nằm trên nền xanh xô thơm nhạt như ánh rạng sáng cuối ca đêm",
+    "Mỗi khối hiện ra bằng một vệt quét như màn hình theo dõi; tắt chuyển động thì cuộn thường, mọi thứ hiện ngay"
+  ]
+}

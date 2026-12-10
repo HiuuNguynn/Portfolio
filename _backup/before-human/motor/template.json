@@ -1,0 +1,26 @@
+{
+  "name": "motor",
+  "title": "Showroom ô tô",
+  "persona": "Tư vấn bán ô tô",
+  "tags": [
+    "business"
+  ],
+  "collection": "night",
+  "description": "Showroom nửa đêm, đèn rọi xe tự vẽ đổi màu sơn, thẻ xe có bộ lọc, máy tính trả góp ước tính và form đăng ký lái thử.",
+  "palette": [
+    "#0B1220",
+    "#E10600",
+    "#C9CED6",
+    "#F5F7FA"
+  ],
+  "fonts": [
+    "Exo 2",
+    "Roboto Condensed"
+  ],
+  "features": [
+    "Bấm đổi màu sơn xe",
+    "Lọc thẻ xe theo dòng",
+    "Máy tính trả góp ước tính",
+    "Form đăng ký lái thử"
+  ]
+}

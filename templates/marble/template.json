@@ -1,0 +1,27 @@
+{
+  "name": "marble",
+  "collection": "web",
+  "title": "Vòm cửa cẩm thạch",
+  "persona": "Thiết kế nội thất, decor",
+  "tags": [
+    "design"
+  ],
+  "description": "Trang nền than ấm, hero là một trường xanh xô thơm lớn với dải ảnh nội thất thật chạy ngang, tên lớn đặt trên mép ảnh và chân dung nhỏ trong khung vòm. Phối màu đơn sắc xô thơm, ảnh ánh sáng ban ngày dịu, thanh kéo trước/sau và bảng mẫu vật liệu cắt cận từ ảnh công trình.",
+  "palette": [
+    "#1F1E1C",
+    "#8A9A7B",
+    "#F1F4EC",
+    "#182014"
+  ],
+  "fonts": [
+    "Cormorant Garamond",
+    "Manrope"
+  ],
+  "features": [
+    "Hero dải ảnh toàn cảnh, tên chạm mép ảnh",
+    "Chân dung thật trong khung vòm",
+    "Dự án xen khung vòm và khung ngang",
+    "Thanh kéo trước/sau trên ảnh thật",
+    "Mẫu vật liệu cắt cận từ ảnh công trình"
+  ]
+}

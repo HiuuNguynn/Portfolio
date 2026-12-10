@@ -1,0 +1,24 @@
+{
+  "name": "pantheon",
+  "collection": "night",
+  "title": "Đền vàng về đêm",
+  "persona": "Creative Director, Brand Strategist",
+  "tags": ["marketing", "design"],
+  "description": "Tượng bán thân cẩm thạch dưới mái vòm, tiêu đề ánh vàng; mỗi chiến dịch là hiện vật khung mạ vàng, màn nhung kéo lên khi cuộn tới.",
+  "palette": ["#0C0B09", "#F3EBDD", "#C9A45C", "#3A352E"],
+  "fonts": ["Prata", "Josefin Sans"],
+  "features": [
+    "Tượng bán thân dưới mái vòm",
+    "Màn nhung mở từng hiện vật",
+    "Ba trụ cột kỹ năng",
+    "Biên niên kèm vòng nguyệt quế"
+  ],
+  "persona_long": "Giám đốc sáng tạo, chiến lược gia thương hiệu hay trưởng nhóm agency muốn trình bày chiến dịch như hiện vật bảo tàng, sang trọng và ít chữ",
+  "features_long": [
+    "Tượng bán thân cẩm thạch vẽ SVG đứng trên bệ khắc tên, sau lưng là mái vòm ô trần kiểu Pantheon với giếng trời rọi sáng",
+    "Tiêu đề ánh vàng chuyển động nhẹ, dải hàng cột ngăn các phần và đánh số La Mã",
+    "Mỗi chiến dịch là một hiện vật trong khung mạ vàng có đèn rọi theo chuột; màn nhung kéo lên khi cuộn tới, kèm thẻ chú thích chất liệu, vai trò và kết quả",
+    "Kỹ năng dựng thành ba cây cột có đầu cột xoắn ốc, biên niên công việc và giải thưởng trong vòng nguyệt quế",
+    "Sổ lưu bút lời khen dưới mái tam giác, phần liên hệ với mặt tiền đền vẽ nét vàng"
+  ]
+}

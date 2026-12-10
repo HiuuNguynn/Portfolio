@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<title>Nước mắm Cửa Biển: làm mới nhãn di sản</title>
+<defs>
+  <radialGradient id="bg" cx=".5" cy=".4" r=".8">
+    <stop offset="0" stop-color="#9A2E24"/><stop offset=".7" stop-color="#6E1C16"/><stop offset="1" stop-color="#4A120E"/>
+  </radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3A1A08"/><stop offset=".2" stop-color="#B9661E"/><stop offset=".32" stop-color="#E9A548"/><stop offset=".5" stop-color="#A3561A"/><stop offset=".85" stop-color="#5A2A0C"/><stop offset="1" stop-color="#2A1206"/>
+  </linearGradient>
+  <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7A5A22"/><stop offset=".35" stop-color="#F1D58E"/><stop offset=".6" stop-color="#C9A45C"/><stop offset="1" stop-color="#5E4418"/>
+  </linearGradient>
+  <linearGradient id="label" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#D8C9A6"/><stop offset=".3" stop-color="#F6EEDB"/><stop offset=".75" stop-color="#E6D9BA"/><stop offset="1" stop-color="#B5A47E"/>
+  </linearGradient>
+  <pattern id="waves" width="40" height="20" patternUnits="userSpaceOnUse">
+    <path d="M0 20A20 20 0 0 1 40 20M6 20A14 14 0 0 1 34 20M12 20A8 8 0 0 1 28 20" fill="none" stroke="#E7C27A" stroke-width="1.1"/>
+    <path d="M-20 10A20 20 0 0 1 20 10M20 10A20 20 0 0 1 60 10" fill="none" stroke="#E7C27A" stroke-width="1.1"/>
+  </pattern>
+  <filter id="sh"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="9"/>
+    <feColorMatrix values="0 0 0 0 .2  0 0 0 0 .05  0 0 0 0 .03  0 0 0 .8 -.42"/>
+  </filter>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" filter="url(#paper)" opacity=".5"/>
+<!-- waves band -->
+<rect x="0" y="388" width="400" height="112" fill="url(#waves)" opacity=".55"/>
+<rect x="0" y="384" width="400" height="2" fill="#E7C27A" opacity=".7"/>
+
+<!-- sun disc -->
+<circle cx="200" cy="200" r="120" fill="#B53B2C" opacity=".6"/>
+<circle cx="200" cy="200" r="120" fill="none" stroke="#E7C27A" stroke-width="1" opacity=".6"/>
+
+<!-- arc title -->
+<path id="arc" d="M90 160A112 112 0 0 1 310 160" fill="none"/>
+<text font-family="Georgia, 'DejaVu Serif', serif" font-size="22" fill="#F6EEDB" letter-spacing="6"><textPath href="#arc" startOffset="50%" text-anchor="middle">CỬA BIỂN</textPath></text>
+
+<!-- bottle -->
+<ellipse cx="204" cy="444" rx="58" ry="9" fill="#1e0705" opacity=".8" filter="url(#sh)"/>
+<path d="M186 120L186 160C186 178 160 190 156 214L156 430C156 440 166 446 178 446L222 446C234 446 244 440 244 430L244 214C240 190 214 178 214 160L214 120Z" fill="url(#glass)"/>
+<rect x="182" y="96" width="36" height="28" rx="3" fill="url(#cap)"/>
+<g stroke="#5E4418" stroke-width=".8" opacity=".6"><path d="M188 98v24M194 98v24M200 98v24M206 98v24M212 98v24"/></g>
+<path d="M168 220C168 206 176 198 182 194" stroke="#FFE2A6" stroke-width="3" opacity=".5" fill="none" stroke-linecap="round"/>
+<path d="M166 240L166 420" stroke="#FFE2A6" stroke-width="3" opacity=".35" fill="none" stroke-linecap="round"/>
+
+<!-- label -->
+<rect x="150" y="262" width="100" height="128" fill="url(#label)"/>
+<rect x="155" y="267" width="90" height="118" fill="none" stroke="#8E2A20" stroke-width="1"/>
+<text x="200" y="286" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="9" fill="#8E2A20" letter-spacing="2">TỪ 1952</text>
+<!-- fish -->
+<g transform="translate(200 322)">
+  <path d="M-30 0C-18 -14 10 -16 26 -2L36 -10L34 0L36 10L26 2C10 16 -18 14 -30 0Z" fill="#1F3D5C"/>
+  <circle cx="-20" cy="-2" r="2" fill="#F6EEDB"/>
+  <path d="M-8 -8C-4 -2 -4 2 -8 8M2 -9C6 -3 6 3 2 9M12 -7C15 -2 15 2 12 7" fill="none" stroke="#F6EEDB" stroke-width=".8" opacity=".7"/>
+</g>
+<text x="200" y="360" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="9.5" fill="#1F1A14">Nước mắm cá cơm</text>
+<text x="200" y="375" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="5.8" fill="#8E2A20" letter-spacing=".8">40 ĐỘ ĐẠM · PHAN THIẾT</text>
+
+<!-- tagline -->
+<text x="200" y="30" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="8" fill="#E7C27A" letter-spacing="3">BẢY MƯƠI NĂM, MỘT CON CÁ</text>
+<text x="370" y="484" text-anchor="end" font-family="Georgia, 'DejaVu Serif', serif" font-size="15" font-style="italic" fill="#F6EEDB">Mặn mà từ biển.</text>
+</svg>

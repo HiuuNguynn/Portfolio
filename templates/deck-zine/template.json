@@ -1,0 +1,25 @@
+{
+  "name": "deck-zine",
+  "title": "Zine cà phê cắt dán",
+  "persona": "Barista, pha chế, trainer",
+  "tags": ["food", "creative"],
+  "collection": "deck",
+  "scroll": "slides",
+  "description": "Bộ slide như một cuốn zine tự làm: chữ cắt dán, băng dính, chấm in lưới, giấy kraft và mực xanh riso cho người pha chế.",
+  "palette": ["#F7F3EA", "#D8C3A0", "#1A1714", "#00A95C"],
+  "fonts": ["Dela Gothic One", "Alfa Slab One", "Chivo Mono"],
+  "features": [
+    "Chữ cắt dán kiểu tạp chí",
+    "Slide thực đơn đồ uống",
+    "Lật trang như zine dập ghim",
+    "Năm dáng barista tách nền"
+  ],
+  "persona_long": "Barista, head barista, trainer pha chế, chủ quán cà phê nhỏ hay người làm đồ uống muốn hồ sơ trông như một cuốn zine cắt dán cá tính",
+  "features_long": [
+    "Mười slide 16:9: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Menu, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm, chấm điều hướng và đường dẫn #menu",
+    "Bìa chữ PORTFOLIO cắt dán từng ký tự trên giấy kraft, đen và xanh riso, barista bưng tách cà phê đứng lọt giữa chữ",
+    "Slide Menu đồ uống chữ ký với giá, mô tả ngắn và minh hoạ ly; dự án trình bày như ảnh dán băng keo",
+    "Hoạ tiết vòng cà phê, sticker tròn, chấm in lưới và lệch màu riso lặp lại qua các trang",
+    "Điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+  ]
+}
