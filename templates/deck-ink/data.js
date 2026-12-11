@@ -1,17 +1,28 @@
 /* =========================================================
    deck-ink · data.js
    Toàn bộ nội dung nằm ở đây. index.html chỉ đọc window.PORTFOLIO.
-   Nhân vật demo là hư cấu.
+   Nhân vật demo là hư cấu. Ảnh demo lấy từ Unsplash (nguồn: img/photo/CREDITS.md); ảnh thật của khách thay vào đây.
 
    Trường RIÊNG của mẫu deck-ink (đều không bắt buộc, thiếu thì mẫu tự ẩn hoặc dùng giá trị thay thế):
    profile.coverWord   chữ khổng lồ ở trang bìa. Thiếu: "PORTFOLIO".
    profile.coverDate   dòng tháng/năm ở góc bìa, ví dụ "12 / 2026". Thiếu: tháng/năm hiện tại.
-   profile.figures     hình cắt nền cho từng trang: { cover, about, skills, best, contact }.
-                       Thiếu trang nào thì dùng profile.avatar; không có cả hai thì trang đó không có hình.
+   profile.photo       ảnh chính: PNG người thật đã tách nền (nền trong suốt; tách bằng scripts/cutout.py).
+                       Thiếu: dùng profile.avatar; không có cả hai thì trang bìa chỉ còn chữ khổng lồ.
+   profile.figures     ảnh tách nền cho từng trang: { cover, skills, about, contact, best }.
+                       Mỗi mục là đường dẫn, hoặc { src, alt } để có mô tả ảnh riêng.
+                       Nên là nhiều dáng của CÙNG một người, cùng trang phục.
+                       cover, skills thiếu thì dùng profile.photo; about, contact chỉ dùng khi không có prints;
+                       best chỉ hiện khi khai báo.
+   profile.prints      ảnh thường in khung (viền trắng, dán băng dính): { about, education, contact },
+                       mỗi mục { src, alt, caption }. Thiếu mục nào thì trang đó không có ảnh in.
+   Mọi ảnh hiện đen trắng pha mực đỏ bằng CSS, nên ảnh màu của khách vẫn ăn theo tông của mẫu.
+   stats               tối đa 2 con số, hiện như một chú thích có ngữ cảnh dưới đoạn giới thiệu.
    skills[].items      mỗi mục là chuỗi "SEO" hoặc { name, note } (note là một dòng mô tả ngắn,
                        chỉ hiện ở nhóm đầu tiên).
    projects[].featured true để chọn dự án hiện ở trang "Dự án tiêu biểu". Thiếu: dự án đầu tiên.
+   projects[].coverAlt mô tả ảnh bìa dự án. Thiếu: dùng tên dự án.
    contact.links       phần tử có label "Website" hiện ở dòng Website; các phần tử còn lại là mạng xã hội.
+   profile.availability hiện như một dòng chữ thường ở trang Liên hệ.
    ========================================================= */
 window.PORTFOLIO = {
   meta: {
@@ -32,24 +43,25 @@ window.PORTFOLIO = {
     ],
     location: "Hà Nội",
     availability: "Nhận dự án freelance từ 01/2027",
-    avatar: "img/fig-pen.svg",
+    photo: "img/photo/fig-writing.png",
+    avatar: "img/photo/fig-writing.png",
     cv: "#",
     coverWord: "PORTFOLIO",
     coverDate: "12 / 2026",
     figures: {
-      cover: "img/fig-pen.svg",
-      about: "img/fig-lean.svg",
-      skills: "img/fig-laptop.svg",
-      best: "img/fig-shades.svg",
-      contact: "img/fig-wave.svg"
+      cover: { src: "img/photo/fig-writing.png", alt: "Lý Bảo Ngân cúi xuống viết vào sổ tay, tay cầm bút" },
+      skills: { src: "img/photo/fig-laptop.png", alt: "Lý Bảo Ngân ngồi gõ bản nháp trên laptop" }
+    },
+    prints: {
+      about: { src: "img/photo/desk-ngan.jpg", alt: "Ngân ngồi gõ bài ở bàn làm việc, sau lưng là bảng giấy nhớ", caption: "Bàn viết · Hà Nội, 2026" },
+      education: { src: "img/photo/desk-pen.jpg", alt: "Cây bút máy đặt trên cuốn sổ gáy lò xo kẻ dòng", caption: "Sổ ghi chép năm cuối" },
+      contact: { src: "img/photo/desk-notes.jpg", alt: "Cuốn sổ viết tay mở trên bàn gỗ cạnh cây bút", caption: "Bản nháp đầu tiên luôn viết tay" }
     }
   },
 
   stats: [
-    { value: "4+", label: "năm viết cho thương hiệu" },
-    { value: "120+", label: "bài SEO vào top 10" },
-    { value: "35", label: "landing page đã viết" },
-    { value: "14", label: "khách hàng tự do" }
+    { value: "41 trên 64 bài", label: "blog du học viết lại năm 2024 đã vào top 10 Google" },
+    { value: "9 trên 14 khách", label: "tự do ký tiếp sau dự án đầu tiên" }
   ],
 
   skills: [
@@ -129,7 +141,8 @@ window.PORTFOLIO = {
       summary: "Viết lại landing page cho trung tâm Brightway English theo đúng nỗi lo của phụ huynh và học viên.",
       result: { value: "+46%", label: "đăng ký học thử" },
       tags: ["Copywriting", "CRO"],
-      cover: "img/landing.svg",
+      cover: "img/photo/proj-landing.jpg",
+      coverAlt: "Hai bàn tay gõ trên máy đánh chữ, tờ giấy trắng đã nạp sẵn",
       link: "#"
     },
     {
@@ -148,7 +161,8 @@ window.PORTFOLIO = {
         "Theo dõi Search Console hằng tuần, sửa tiêu đề cho 18 bài tụt hạng"
       ],
       tags: ["SEO", "Content cluster", "Ahrefs"],
-      cover: "img/seo-blog.svg",
+      cover: "img/photo/proj-seo.jpg",
+      coverAlt: "Máy đánh chữ cũ trên bàn gỗ cạnh chồng sách và chiếc đèn bàn",
       link: "#"
     },
     {
@@ -160,7 +174,8 @@ window.PORTFOLIO = {
       summary: "30 kịch bản video ngắn mở bằng một câu hook ba giây và giữ người xem tới câu kêu gọi cuối.",
       result: { value: "4,2 tr", label: "lượt xem" },
       tags: ["Scriptwriting", "TikTok"],
-      cover: "img/tiktok.svg",
+      cover: "img/photo/proj-tiktok.jpg",
+      coverAlt: "Bàn tay gõ máy đánh chữ ở một bàn nhỏ ven phố",
       link: "#"
     },
     {
@@ -172,7 +187,8 @@ window.PORTFOLIO = {
       summary: "Cuốn sổ giọng văn 36 trang để cả đội viết cùng một giọng cho chuỗi cà phê.",
       result: { value: "36", label: "trang hướng dẫn" },
       tags: ["Brand voice", "Storytelling"],
-      cover: "img/brand-voice.svg",
+      cover: "img/photo/proj-voice.jpg",
+      coverAlt: "Cuốn sổ kẻ dòng mở trên bàn với bút và bút chì",
       link: "#"
     }
   ],

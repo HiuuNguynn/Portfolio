@@ -8,12 +8,12 @@
   ],
   "collection": "deck",
   "scroll": "slides",
-  "description": "Bộ slide ngà, đất nung, xanh xô thơm: chuyển trang như thiệp cưới mở gấp, hoa ép, ruy băng, lịch trình ngày cưới và sơ đồ bàn tiệc bấm được.",
+  "description": "Bộ slide xanh xô thơm nhạt xen xô thơm đậm, điểm đất nung: chuyển trang như thiệp cưới mở gấp, người thật tách nền đứng lọt giữa chữ PORTFOLIO, ảnh tiệc cưới thật đóng khung giấy, lịch trình ngày cưới và sơ đồ bàn tiệc bấm được.",
   "palette": [
-    "#FAF6EF",
+    "#DCE5D3",
+    "#5E6F56",
     "#C97C5D",
-    "#9AAE8C",
-    "#3A2E2A"
+    "#CBD8C0"
   ],
   "fonts": [
     "Yeseva One",
@@ -22,16 +22,17 @@
   ],
   "features": [
     "Thiệp mở gấp chuyển slide",
+    "Người thật tách nền trên bìa",
     "Lịch trình ngày cưới từng giờ",
-    "Sơ đồ bàn tiệc bấm xem",
-    "Bốn dáng người tách nền"
+    "Sơ đồ bàn tiệc bấm xem"
   ],
   "persona_long": "Wedding planner, điều phối tiệc cưới, người tổ chức sự kiện doanh nghiệp hay chủ studio cưới trọn gói muốn hồ sơ trông như một bộ thiệp mời tinh tế, chỉn chu đến từng phút",
   "features_long": [
-    "Mười slide 16:9: Bìa, Xin chào, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Lịch trình, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm 07 / 10, thanh tiến độ, chấm điều hướng, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #schedule",
-    "Chuyển slide như thiệp cưới mở gấp: hai cánh giấy ngà gập lại có bóng mềm, con dấu sáp in chữ lồng nảy lên giữa dải ruy băng rồi hai cánh mở ra trang mới; chữ khổng lồ mở ra từng ký tự",
-    "Bìa chữ PORTFOLIO serif đậm khổng lồ, người tách nền cầm bìa kẹp hồ sơ, đeo tai nghe bộ đàm, đứng lọt giữa chữ trước tấm thiệp gấp ba màu xô thơm buộc nơ",
-    "Kỹ năng là thực đơn tiệc cưới, kinh nghiệm buộc dọc một dải ruy băng có nơ, lịch trình ngày cưới từ 06:00 đến 21:30, slide Tâm đắc có sơ đồ 12 bàn tròn bấm từng bàn để xem nhóm khách",
-    "Bốn dáng người viền sticker: cầm bìa kẹp, ôm bó hoa, cầm bộ đàm, giơ phong thư dấu sáp; liên hệ là thiệp R.S.V.P; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+    "Mười slide 16:9: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Lịch trình, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm 07 / 10, thanh tiến độ, chấm điều hướng, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #schedule",
+    "Chuyển slide như thiệp cưới mở gấp: hai cánh giấy gập lại có bóng mềm, con dấu sáp in chữ lồng nảy lên giữa dải ruy băng rồi hai cánh mở ra trang mới; chữ khổng lồ mở ra từng ký tự",
+    "Bìa chữ PORTFOLIO serif đậm khổng lồ, người thật tách nền đứng lọt giữa chữ trước tấm thiệp gấp ba màu xô thơm buộc nơ đất nung",
+    "Phối màu tương đồng dịu: slide xô thơm nhạt #DCE5D3 xen #CBD8C0, vài slide xô thơm đậm #5E6F56, đất nung #C97C5D chỉ ở ruy băng, nơ, dấu sáp",
+    "Dự án là bốn ảnh tiệc cưới thật đóng khung giấy, slide Về mình, Kỹ năng và Liên hệ có ảnh thật dán băng keo kèm chú thích; khách có nhiều dáng tách nền thì thay vào từng slide",
+    "Kỹ năng là thực đơn tiệc cưới, kinh nghiệm buộc dọc một dải ruy băng có nơ, lịch trình ngày cưới từ 06:00 đến 21:30, slide Tâm đắc có sơ đồ 12 bàn tròn bấm từng bàn để xem nhóm khách; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
   ]
 }

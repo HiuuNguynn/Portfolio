@@ -8,12 +8,12 @@
   ],
   "collection": "deck",
   "scroll": "slides",
-  "description": "Bộ slide trắng ngà, xanh cobalt và đào: blob mềm biến hình giữa các trang, bong bóng thoại và lời chào Xin chào · Hello · Bonjour viết tay.",
+  "description": "Bộ slide pastel đào nhạt xen dừa cạn nhạt, chữ chàm: blob mềm biến hình giữa các trang, người thật tách nền đứng lọt giữa chữ PORTFOLIO, lời chào Xin chào · Hello · Bonjour viết tay.",
   "palette": [
-    "#F5F3EE",
+    "#FFE6D6",
+    "#E4E3FB",
     "#4338CA",
-    "#FFB38A",
-    "#1E1B3A"
+    "#FFC6A3"
   ],
   "fonts": [
     "Paytone One",
@@ -21,17 +21,17 @@
     "Borel"
   ],
   "features": [
-    "Blob biến hình khi chuyển slide",
+    "Blob pastel biến hình khi chuyển slide",
     "Slide ngôn ngữ có bong bóng",
-    "Năm dáng người tách nền",
+    "Năm dáng người thật tách nền",
     "Chữ khổng lồ nảy từng chữ"
   ],
   "persona_long": "Phiên dịch hội nghị, biên dịch viên, giáo viên ngoại ngữ hay hướng dẫn viên song ngữ muốn hồ sơ trông như một bộ slide thân thiện, nói được nhiều thứ tiếng",
   "features_long": [
     "Mười slide 16:9 toàn màn hình: Bìa, Về mình, Ngôn ngữ, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Dự án tiêu biểu, Liên hệ, Cảm ơn; có bộ đếm 03 / 10, thanh tiến độ, chấm điều hướng và đường dẫn #languages",
-    "Chuyển slide bằng blob SVG biến hình: ba khối màu mềm phồng lên, trôi và đổi màu sang bố cục trang mới, nền đổi tông, chữ khổng lồ nảy từng ký tự như bong bóng",
-    "Bìa chữ PORTFOLIO khổng lồ, người đeo tai nghe phiên dịch đứng lọt giữa chữ, lời chào Xin chào · Hello · Bonjour viết tay và thẻ tên hình bong bóng thoại",
+    "Chuyển slide bằng blob SVG biến hình: ba khối pastel đào và tím nhạt phồng lên, trôi và đổi màu sang bố cục trang mới, nền đổi tông, chữ khổng lồ nảy từng ký tự như bong bóng",
+    "Bìa chữ PORTFOLIO khổng lồ màu chàm, ảnh người thật tách nền đứng lọt giữa chữ, lời chào Xin chào · Hello · Bonjour viết tay và thẻ tên hình bong bóng thoại",
     "Slide Ngôn ngữ riêng: mỗi thứ tiếng là một blob có mã VI / EN / FR, trình độ, thang năm chấm và bong bóng lời chào",
-    "Năm dáng người tách nền viền sticker: đeo tai nghe, ghi chép, vẫy tay, cầm micro, ôm từ điển; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+    "Năm dáng của cùng một người, ảnh thật tách nền: cầm sách, đọc sách, đội sách lên đầu; ảnh dự án là ảnh thật; thiếu ảnh thì ẩn hình người; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
   ]
 }

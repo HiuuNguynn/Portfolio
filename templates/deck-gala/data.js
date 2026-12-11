@@ -8,8 +8,15 @@
    profile.coverDate    dòng tháng/năm ở góc bìa, ví dụ "12 / 2026". Thiếu: tháng/năm hiện tại.
    profile.scriptWord   chữ viết tay (Ephesis) ở bìa và trang Cảm ơn. Thiếu: shortName.
    profile.monogram     2 chữ cái trên con dấu sáp khi chuyển slide, ví dụ "MD". Thiếu: lấy chữ cái đầu của 2 từ cuối trong tên.
-   profile.figures      hình người cắt nền cho từng slide: { cover, about, skills, contact }.
-                        Thiếu slide nào thì dùng profile.avatar; không có cả hai thì slide đó không có hình.
+   profile.photo        ảnh chính của người: PNG đã tách nền (nền trong suốt). Tách nền bằng scripts/cutout.py.
+                        Thiếu: dùng profile.avatar; không có cả hai thì bìa chỉ còn chữ khổng lồ, không có hình người.
+   profile.figures      ảnh tách nền riêng cho từng slide: { cover, about, skills, contact }.
+                        Nên là nhiều dáng của CÙNG một người, cùng trang phục. Thiếu slide nào thì xem profile.scenes.
+   profile.scenes       ảnh thật đóng khung giấy cho slide không có ảnh tách nền riêng: { about, skills, contact },
+                        mỗi mục là đường dẫn hoặc { src, alt, caption }. Thiếu: dùng profile.photo.
+                        Ảnh demo nằm trong img/photo/ (nguồn: img/photo/CREDITS.md); ảnh thật của khách thay vào đây.
+   stats                tối đa 2 con số, hiện thành một dòng chú thích dưới đoạn giới thiệu.
+   projects[].coverAlt  mô tả ảnh bìa dự án (alt). Thiếu: dùng tên dự án.
    projects[].featured  true để chọn dự án hiện ở slide "Tâm đắc". Thiếu: dự án đầu tiên.
    runOfShow            lịch trình một ngày cưới (slide "Lịch trình"). Thiếu: ẩn slide.
                         { title, couple?, date?, venue?, items: [{ time, title, note? }] }  (tối đa 7 mốc)
@@ -37,24 +44,24 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh · Đà Lạt",
     availability: "Nhận lịch cưới mùa xuân 2027",
-    avatar: "img/fig-cover.svg",
+    photo: "img/photo/fig-smile.png",
     coverWord: "PORTFOLIO",
     coverDate: "12 / 2026",
     scriptWord: "Mỹ Duyên",
     monogram: "MD",
     figures: {
-      cover: "img/fig-cover.svg",
-      about: "img/fig-about.svg",
-      skills: "img/fig-skills.svg",
-      contact: "img/fig-contact.svg"
+      cover: "img/photo/fig-smile.png"
+    },
+    scenes: {
+      about: { src: "img/photo/scene-planner.jpg", alt: "Bàn tay ghi lịch hẹn vào sổ kế hoạch đặt cạnh bàn phím", caption: "Sổ lịch tuần cưới, tháng 11/2025" },
+      skills: { src: "img/photo/scene-flowers.jpg", alt: "Bình hoa hồng phấn và lá bạch đàn cao trên bàn tiệc trong lều trắng", caption: "Bình hoa bàn tiệc, Vườn Hoa Sứ" },
+      contact: { src: "img/photo/scene-diary.jpg", alt: "Sổ lịch bìa da mở trang tháng, cây bút đặt trên tấm lót bần", caption: "Còn vài ngày trống mùa xuân 2027" }
     }
   },
 
   stats: [
-    { value: "9", label: "năm trong nghề" },
-    { value: "120+", label: "đám cưới trọn gói" },
-    { value: "40", label: "sự kiện doanh nghiệp" },
-    { value: "4.9", label: "điểm từ các cặp đôi" }
+    { value: "126", label: "đám cưới trọn gói từ 2021" },
+    { value: "0", label: "lễ cưới trễ giờ trong năm 2025" }
   ],
 
   education: [
@@ -77,7 +84,7 @@ window.PORTFOLIO = {
       location: "TP. Hồ Chí Minh",
       summary: "Studio cưới trọn gói do mình sáng lập.",
       highlights: [
-        "120+ đám cưới trọn gói, ngân sách từ 80 triệu đến 1,2 tỉ",
+        "126 đám cưới trọn gói, ngân sách từ 80 triệu đến 1,2 tỉ",
         "Đội 8 planner và 30 cộng tác viên ngày cưới",
         "4.9/5 điểm đánh giá từ các cặp đôi"
       ]
@@ -122,17 +129,19 @@ window.PORTFOLIO = {
         "Sơ đồ 12 bàn tròn xếp theo từng nhóm khách",
         "Tổng duyệt 2 lần, kịch bản dự phòng khi mưa"
       ],
-      cover: "img/proj-garden.svg",
+      cover: "img/photo/proj-garden.jpg",
+      coverAlt: "Bàn tiệc ngoài trời trải khăn trắng, đĩa lót vàng, khăn ăn xanh xô thơm trên bãi cỏ",
       link: "#"
     },
     {
-      title: "Lễ gia tiên nhà họ Kha",
-      slug: "kha-gia-tien",
-      category: "Nghi lễ truyền thống",
+      title: "Kha & Ngân · Cổng hoa đất nung",
+      slug: "kha-ngan",
+      category: "Lễ thành hôn ngoài trời",
       year: "2025",
-      role: "Điều phối nghi lễ",
-      summary: "Lễ rước dâu chín mâm quả, bàn thờ phủ lụa đất nung và hoa sen trắng.",
-      cover: "img/proj-giatien.svg",
+      role: "Planner & thiết kế",
+      summary: "Cổng vòm hoa cam cháy và thảm thổ cẩm giữa đồi chè Bảo Lộc, 90 khách.",
+      cover: "img/photo/proj-arch.jpg",
+      coverAlt: "Cổng vòm kết hoa cam cháy và lá khô, dưới chân là tấm thảm hoa văn xanh",
       link: "#"
     },
     {
@@ -142,7 +151,8 @@ window.PORTFOLIO = {
       year: "2024",
       role: "Planner chính",
       summary: "Đêm tri ân 400 khách với bàn tiệc dài, nến và sân khấu ruy băng.",
-      cover: "img/proj-gala.svg",
+      cover: "img/photo/proj-gala.jpg",
+      coverAlt: "Sảnh tiệc dưới dây đèn bóng tròn, chân nến vàng và số bàn trên khăn trắng",
       link: "#"
     },
     {
@@ -152,7 +162,8 @@ window.PORTFOLIO = {
       year: "2024",
       role: "Planner & thiết kế",
       summary: "Lễ cưới 60 khách lúc hoàng hôn, cổng gỗ phủ voan và đèn lồng trên cát.",
-      cover: "img/proj-beach.svg",
+      cover: "img/photo/proj-beach.jpg",
+      coverAlt: "Cổng gỗ kết hoa hồng trắng đỏ cạnh cây dừa, lối đi rải cánh hoa",
       link: "#"
     }
   ],

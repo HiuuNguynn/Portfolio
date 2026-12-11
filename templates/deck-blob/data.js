@@ -8,8 +8,13 @@
    profile.coverDate   dòng tháng/năm ở góc bìa, ví dụ "12 / 2026". Thiếu: tháng/năm hiện tại.
    profile.greeting    dòng chữ viết tay chạy qua các slide, ví dụ "Xin chào · Hello · Bonjour".
                        Thiếu: ghép từ languages[].hello; không có cả hai thì ẩn.
-   profile.figures     hình cắt nền cho từng trang: { cover, about, languages, best, contact }.
-                       Thiếu trang nào thì dùng profile.avatar; không có cả hai thì trang đó không có hình.
+   profile.photo       ảnh chính của người: PNG đã tách nền (nền trong suốt), dùng cho mọi trang thiếu hình riêng.
+                       Tách nền: scripts/cutout.py. Thiếu: dùng profile.avatar; không có cả hai thì ẩn hình người.
+   profile.figures     ảnh tách nền cho từng trang: { cover, about, languages, best, contact }.
+                       Nên là nhiều dáng của CÙNG một người, cùng trang phục. Thiếu trang nào thì dùng profile.photo.
+                       Ảnh demo trong img/photo/ (nguồn: img/photo/CREDITS.md); ảnh thật của khách thay vào đây.
+   stats               tối đa 2 con số, hiện như chú thích dưới đoạn giới thiệu.
+   projects[].coverAlt mô tả ảnh bìa dự án (alt). Thiếu: dùng tên dự án.
    languages           slide NGÔN NGỮ (tối đa 3 mục, quan trọng với phiên dịch viên):
                        [{ code: "EN", name: "Tiếng Anh", level: "C2 · IELTS 8.5", score: 95, hello: "Hello" }]
                        score 0–100 vẽ thanh mức độ (thiếu thì ẩn thanh), hello hiện trong bong bóng thoại.
@@ -36,24 +41,23 @@ window.PORTFOLIO = {
     ],
     location: "Hà Nội",
     availability: "Nhận lịch cabin & dự án dịch từ 01/2027",
-    avatar: "img/fig-headset.svg",
+    photo: "img/photo/fig-book.png",
     cv: "#",
     coverWord: "PORTFOLIO",
     coverDate: "12 / 2026",
     greeting: "Xin chào · Hello · Bonjour",
     figures: {
-      cover: "img/fig-headset.svg",
-      about: "img/fig-notes.svg",
-      languages: "img/fig-wave.svg",
-      best: "img/fig-mic.svg",
-      contact: "img/fig-books.svg"
+      cover: "img/photo/fig-book.png",
+      about: "img/photo/fig-glance.png",
+      languages: "img/photo/fig-smile.png",
+      best: "img/photo/fig-reading.png",
+      contact: "img/photo/fig-book-hat.png"
     }
   },
 
   stats: [
-    { value: "7+", label: "năm phiên dịch & biên dịch" },
-    { value: "320", label: "buổi phiên dịch hội nghị" },
-    { value: "1,2 tr", label: "chữ đã biên dịch" }
+    { value: "320", label: "buổi cabin và nối tiếp từ 2019 đến nay" },
+    { value: "1,2 triệu", label: "chữ đã biên dịch, phần lớn là hồ sơ giáo dục" }
   ],
 
   languages: [
@@ -82,7 +86,7 @@ window.PORTFOLIO = {
       location: "Hà Nội · từ xa",
       summary: "Phiên dịch cabin, nối tiếp và biên dịch cho trường học, doanh nghiệp, tổ chức quốc tế.",
       highlights: [
-        "Cabin cho 90+ hội nghị song phương Pháp – Việt, Anh – Việt",
+        "Cabin cho 92 hội nghị song phương Pháp – Việt, Anh – Việt",
         "Dịch khoảng 400.000 chữ hồ sơ du học và hợp đồng mỗi năm",
         "Xây termbase 6.000 thuật ngữ giáo dục và năng lượng"
       ]
@@ -94,7 +98,7 @@ window.PORTFOLIO = {
       location: "Hà Nội",
       summary: "Phụ trách mảng tiếng Pháp, rà soát bản dịch của nhóm sáu người.",
       highlights: [
-        "Rà soát 2.000+ trang tài liệu pháp lý, đào tạo",
+        "Rà soát hơn 2.000 trang tài liệu pháp lý, đào tạo",
         "Lập quy trình QA hai vòng, giảm 60% lỗi khách báo lại",
         "Phiên dịch nối tiếp cho 40 buổi đàm phán đối tác"
       ]
@@ -126,7 +130,8 @@ window.PORTFOLIO = {
         "Chia ca 20 phút với hai đồng nghiệp, không ngắt phiên nào",
         "Bàn giao biên bản tóm tắt song ngữ sau 48 giờ"
       ],
-      cover: "img/proj-forum.svg",
+      cover: "img/photo/proj-cabin.jpg",
+      coverAlt: "Các phiên dịch viên đeo tai nghe ngồi trong phòng điều phối hội nghị",
       featured: true,
       link: "#"
     },
@@ -137,7 +142,8 @@ window.PORTFOLIO = {
       year: "2025",
       summary: "Bảng điểm, học bạ, thư giới thiệu cho một trung tâm tư vấn du học.",
       result: { value: "120", label: "bộ hồ sơ" },
-      cover: "img/proj-dossier.svg"
+      cover: "img/photo/proj-dossier.jpg",
+      coverAlt: "Một người cầm cuốn sách che mặt giữa những chồng sách cao"
     },
     {
       title: "Phụ đề phim tài liệu “Gió Sông Hàn”",
@@ -146,7 +152,8 @@ window.PORTFOLIO = {
       year: "2025",
       summary: "Tám tập phim tài liệu, phụ đề tiếng Anh và tiếng Pháp.",
       result: { value: "8", label: "tập phim" },
-      cover: "img/proj-subtitle.svg"
+      cover: "img/photo/proj-film.jpg",
+      coverAlt: "Cô gái cầm máy quay chống rung giữa một con phố đông xe máy"
     },
     {
       title: "Sổ tay thuật ngữ Năng lượng xanh",
@@ -155,7 +162,8 @@ window.PORTFOLIO = {
       year: "2024",
       summary: "Bộ thuật ngữ Anh – Pháp – Việt cho một dự án hợp tác năng lượng.",
       result: { value: "6.000", label: "thuật ngữ" },
-      cover: "img/proj-termbase.svg"
+      cover: "img/photo/proj-termbase.jpg",
+      coverAlt: "Người đeo tai nghe gõ máy tính bên cửa sổ nhìn ra thành phố"
     }
   ],
 

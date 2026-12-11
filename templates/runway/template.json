@@ -1,23 +1,24 @@
 {
   "name": "runway",
-  "title": "Bìa tạp chí mốt",
+  "title": "Contact sheet hậu trường",
   "persona": "Stylist, makeup artist, người mẫu",
   "tags": ["fashion", "creative"],
-  "description": "Portfolio mở đầu bằng một trang bìa tạp chí mang tên bạn, tiếp theo là các trang bộ ảnh và một lookbook trượt ngang có bảng màu cho từng look.",
-  "palette": ["#FDEFEC", "#F3CCC6", "#7B2453", "#C9C8CE"],
+  "description": "Portfolio mở đầu bằng một tờ contact sheet hậu trường trên nền mận đậm: các khung ảnh makeup và look thật được khoanh bút sáp, chân dung phóng to đặt đè lên. Tiếp theo là các trang bộ ảnh và một lookbook ảnh thật trượt ngang.",
+  "palette": ["#6E1F48", "#FDEFEC", "#FF4F8B", "#2A0A1B"],
   "fonts": ["Noto Serif Display", "Lexend", "Great Vibes"],
   "features": [
-    "Bìa tạp chí mang tên bạn",
-    "Lookbook ghim, trượt ngang",
-    "Thẻ treo đồ kinh nghiệm",
-    "Phỏng vấn hỏi đáp"
+    "Contact sheet hậu trường bằng ảnh thật",
+    "Khoanh chọn bằng bút sáp, kính lúp soi khung",
+    "Lookbook ảnh thật, ghim và trượt ngang",
+    "Thẻ treo đồ kinh nghiệm, phỏng vấn hỏi đáp"
   ],
-  "persona_long": "Stylist thời trang, makeup artist, người mẫu, nhà thiết kế áo cưới hoặc chuyên gia làm đẹp muốn hồ sơ trông như một số tạp chí riêng",
+  "persona_long": "Stylist thời trang, makeup artist, người mẫu, nhà thiết kế áo cưới hoặc chuyên gia làm đẹp muốn hồ sơ trông như bàn làm việc hậu trường của chính mình",
   "features_long": [
-    "Trang đầu là bìa tạp chí: tên in làm măng-sét, hình người tách nền đè lên chữ, dòng tít bong bóng, nhãn giá và mã vạch",
-    "Góc bìa lật được để sang trang tiếp, minh hoạ đung đưa nhẹ như vải trong gió",
-    "Kinh nghiệm là ba thẻ treo trên giá đồ, giải thưởng gọn trong một hàng nhỏ",
-    "Mỗi bộ ảnh là một trang tạp chí: ảnh chính kèm polaroid, một câu trích, con số kết quả, các bước 'Mình đã làm' và dòng ghi công",
-    "Lookbook được ghim và trượt ngang theo cú cuộn với thanh tiến độ; điện thoại vuốt ngang, giảm chuyển động thì thành danh sách"
+    "Hero là một tờ contact sheet trên nền mận đậm: tối đa 12 khung ảnh thật xếp trên các dải phim, khung chọn được khoanh, khung loại bị gạch bằng bút sáp hồng tự vẽ ra khi mở trang",
+    "Chân dung thật của bạn in như một tấm ảnh phóng to kẹp lên tờ contact sheet; di chuột trên máy tính có kính lúp phóng to từng khung",
+    "Tên đặt lớn bằng serif hẹp, kèm hai con số viết thành một câu thay cho hàng thống kê",
+    "Kinh nghiệm là ba thẻ treo trên giá đồ, giải thưởng gọn trong một hàng có đường kẻ mảnh",
+    "Mỗi bộ ảnh là một trang tạp chí màu hồng phấn: ảnh chính bóng, ảnh chi tiết in rời, câu trích, con số kết quả, các bước 'Mình đã làm' và dòng ghi công",
+    "Lookbook ảnh thật được ghim và trượt ngang theo cú cuộn với thanh tiến độ; điện thoại vuốt ngang, giảm chuyển động thì thành danh sách"
   ]
 }

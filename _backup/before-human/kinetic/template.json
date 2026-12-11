@@ -1,0 +1,16 @@
+{
+  "name": "kinetic",
+  "title": "Chữ chuyển động",
+  "persona": "MC, diễn giả, người dẫn",
+  "tags": ["media", "education"],
+  "collection": "bold",
+  "description": "Nền đen, chữ khổng lồ luân phiên MC, diễn giả, người kể chuyện; chữ giãn theo chuột, xoay và trượt theo cuộn, sự kiện là danh sách chữ lớn.",
+  "palette": ["#0A0A0A", "#FFFFFF", "#3D5AFE", "#8C9EFF"],
+  "fonts": ["Kanit", "Mitr"],
+  "features": [
+    "Chữ hero luân phiên vừa khung",
+    "Chữ giãn theo con trỏ",
+    "Showreel phụ đề chữ lớn",
+    "Form đặt lịch mở email"
+  ]
+}

@@ -2,24 +2,38 @@
   "name": "ledger",
   "title": "Báo cáo thường niên",
   "persona": "Tài chính, kế toán, ngân hàng",
-  "tags": ["finance", "business"],
-  "description": "Portfolio như một bản báo cáo thường niên dịu nhẹ: số liệu chính tự đếm, các chương sự nghiệp trên thước năm và biểu đồ dự án vẽ lại khi cuộn.",
-  "palette": ["#E6EFE3", "#C29A45", "#4F9A72", "#143D2E"],
-  "fonts": ["Newsreader", "M PLUS Rounded 1c", "Charm", "IBM Plex Sans"],
+  "tags": [
+    "finance",
+    "business"
+  ],
+  "description": "Portfolio như một bản báo cáo thường niên in thật: bìa xanh thẫm với năm in thật to và chân dung thật, bảng số liệu chính tự đếm, các chương sự nghiệp có ảnh văn phòng Hà Nội và biểu đồ dự án vẽ lại khi cuộn.",
+  "palette": [
+    "#F1E3BF",
+    "#143D2E",
+    "#C29A45",
+    "#4F9A72"
+  ],
+  "fonts": [
+    "Newsreader",
+    "M PLUS Rounded 1c",
+    "Charm",
+    "IBM Plex Sans"
+  ],
   "features": [
-    "Bìa báo cáo, hoa văn đồng",
-    "Số liệu chính tự đếm",
-    "Biểu đồ ghim, vẽ lại",
-    "Thư ngỏ có con dấu"
+    "Bìa báo cáo có chân dung thật",
+    "Bảng số liệu chính tự đếm",
+    "Chương nghề có ảnh bối cảnh",
+    "Biểu đồ ghim, vẽ lại"
   ],
   "scroll": "pinned-story",
   "persona_long": "Chuyên viên phân tích tài chính, kế toán, kiểm toán viên, nhân viên ngân hàng hay đầu tư muốn hồ sơ đọc như một bản báo cáo đẹp và dễ hiểu",
   "features_long": [
-    "Phần đầu là bìa báo cáo: chân dung trên vòng hoa văn guilloche tự vẽ, bong bóng chứng chỉ và dải chỉ số chạy chậm",
-    "Bốn số liệu chính đếm lên chính xác theo định dạng số Việt Nam",
-    "Thư ngỏ có chữ ký, vòng phân bổ năng lực bấm được",
-    "Kinh nghiệm thành các chương trên một thước năm, thanh thời gian tự vẽ",
-    "Dự án kể theo kiểu ghim: biểu đồ thác nước, cột, đường vẽ lại và con số chênh lệch đếm lên cho từng chương",
-    "Thẻ cảm ơn kiểu ý kiến kết luận, có con dấu đỏ và nút chép email"
+    "Phần đầu là bìa báo cáo: nền xanh thẫm có hoa văn guilloche bằng đồng, năm báo cáo in thật to, tên, chức danh, hai số liệu nổi bật và chân dung thật cắt dọc",
+    "Dải chỉ số chạy chậm như băng giá in, dừng được bằng nút hoặc khi rê chuột",
+    "Bảng \"Số liệu chính\" như trang điểm nổi bật tài chính: mỗi dòng một con số, đếm lên chính xác theo định dạng số Việt Nam, có chênh lệch so với kỳ trước",
+    "Thư ngỏ trên giấy có chữ ký, vòng phân bổ năng lực bấm được",
+    "Kinh nghiệm mở bằng ảnh toàn khổ phố văn phòng Hà Nội, mỗi chương có ảnh bối cảnh riêng trên một thước năm",
+    "Dự án kể theo kiểu ghim: ảnh phóng to được, biểu đồ thác nước, cột, đường vẽ lại và con số chênh lệch đếm lên",
+    "Trang cuối trên dải xanh thẫm, có con dấu đồng, chữ ký và nút chép email"
   ]
 }

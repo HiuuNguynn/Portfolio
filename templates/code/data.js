@@ -2,6 +2,18 @@
    Nội dung portfolio. Template "code" đọc toàn bộ dữ liệu từ đây.
    Sửa file này + thay ảnh trong img/ là xong, không cần đụng index.html.
    Mỗi project trở thành một file projects/<slug>.md trong explorer.
+
+   Ảnh thật (img/photo/, nguồn ghi trong img/photo/CREDITS.md). Ảnh của khách
+   thay thẳng vào đúng các đường dẫn này; template tự phủ duotone sơn mài.
+   Trường tùy chọn mới:
+     profile.photo          ảnh chân dung, khung dọc 4:5 (không có thì hiện chữ cái đầu)
+     profile.photoAlt       mô tả ảnh cho trình đọc màn hình
+     profile.photoCaption   chú thích nhỏ dưới ảnh (nơi chốn, năm)
+     profile.photoPosition  điểm lấy nét khi cắt ảnh, ví dụ "62% 40%"
+     projects[].cover       ảnh ngang 16:10
+     projects[].coverAlt    mô tả ảnh dự án
+     projects[].coverCaption chú thích dưới ảnh dự án
+   stats: README chỉ dùng 2 con số đầu, viết thành một câu.
 ------------------------------------------------------------------- */
 window.PORTFOLIO = {
   meta: {
@@ -21,14 +33,15 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận dự án freelance và vị trí full-time từ 01/2027",
-    avatar: "img/avatar.svg"
+    photo: "img/photo/khoa.jpg",
+    photoAlt: "Khoa ngồi trước màn hình code trong văn phòng mở, nhìn từ phía sau",
+    photoCaption: "SenPay, Quận 1, tháng 9/2025",
+    photoPosition: "62% 40%"
   },
 
   stats: [
-    { value: "3+", label: "năm kinh nghiệm" },
-    { value: "40+", label: "API đang chạy production" },
-    { value: "1.4k", label: "sao GitHub cho envguard" },
-    { value: "99,95%", label: "uptime hệ thống thanh toán" }
+    { value: "40", label: "API mình viết đang chạy production ở SenPay" },
+    { value: "99,95%", label: "uptime của cổng thanh toán trong năm 2026" }
   ],
 
   skills: [
@@ -107,7 +120,9 @@ window.PORTFOLIO = {
         "Viết adapter cho từng nhà cung cấp, kèm bộ test hợp đồng",
         "Chạy song song với hệ thống cũ 4 tuần rồi chuyển hẳn"
       ],
-      cover: "img/proj-api.svg",
+      cover: "img/photo/sen-gateway.jpg",
+      coverAlt: "Tủ rack với các module quang và dây cáp quang màu vàng cắm kín",
+      coverCaption: "Phòng máy nơi ba node Sen Gateway chạy song song",
       link: "#",
       repo: "#"
     },
@@ -127,7 +142,9 @@ window.PORTFOLIO = {
         "Dựng dashboard Next.js với biểu đồ tồn kho theo chi nhánh",
         "Viết job báo cáo hằng ngày và tích hợp gửi tin Zalo OA"
       ],
-      cover: "img/proj-dashboard.svg",
+      cover: "img/photo/kho-lanh.jpg",
+      coverAlt: "Bàn làm việc với hai màn hình, một bên là code, một bên là giao diện dashboard",
+      coverCaption: "Bàn làm việc những tuần dựng bản đầu của Kho Lanh",
       link: "#"
     },
     {
@@ -146,7 +163,9 @@ window.PORTFOLIO = {
         "Thêm GitHub Action chính thức và bản phát hành đa nền tảng",
         "Viết tài liệu tiếng Việt và tiếng Anh, nhận PR từ cộng đồng"
       ],
-      cover: "img/proj-cli.svg",
+      cover: "img/photo/envguard.jpg",
+      coverAlt: "Laptop mở trình soạn code cạnh bóng đèn sợi đốt bên cửa sổ lúc chiều tối",
+      coverCaption: "Bản envguard đầu tiên được viết trong một cuối tuần",
       repo: "#"
     },
     {
@@ -165,7 +184,9 @@ window.PORTFOLIO = {
         "Mở rộng ngang bằng Redis adapter, test tải với k6",
         "Thêm phân chia cuộc trò chuyện theo ca làm việc"
       ],
-      cover: "img/proj-chat.svg",
+      cover: "img/photo/hem-chat.jpg",
+      coverAlt: "Hai tay gõ bàn phím trước màn hình đầy cửa sổ terminal và log hệ thống",
+      coverCaption: "Test tải 10.000 kết nối, theo dõi bằng htop và log",
       link: "#",
       repo: "#"
     }

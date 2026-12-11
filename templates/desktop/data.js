@@ -1,6 +1,13 @@
 /* =========================================================
    NỘI DUNG PORTFOLIO — chỉ cần sửa file này.
    Toàn bộ là dữ liệu giả lập cho bản demo (nhân vật hư cấu).
+   Trường tuỳ chọn mới:
+   - profile.photo: ảnh chân dung thật (ưu tiên), rồi tới profile.avatar,
+     không có thì hiện chữ cái đầu tên.
+   - desktop.wallpaper / desktop.wallpaperCaption: ảnh hình nền desktop
+     và chú thích nhỏ. Không có ảnh thì desktop là nền xanh trơn.
+   Ảnh trong img/photo/ lấy từ Unsplash (xem img/photo/CREDITS.md);
+   khi giao cho khách, thay bằng ảnh của chính họ.
    ========================================================= */
 window.PORTFOLIO = {
   meta: {
@@ -21,13 +28,12 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận dự án freelance từ 01/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/portrait.jpg",
     cv: "#"
   },
 
   stats: [
-    { value: "7+", label: "năm làm chuyển động" },
-    { value: "46", label: "dự án đã lên sóng" },
+    { value: "46", label: "dự án đã lên sóng từ 2018" },
     { value: "9", label: "giải thưởng sáng tạo" }
   ],
 
@@ -101,8 +107,8 @@ window.PORTFOLIO = {
         "Thêm chế độ \"chụp khoảnh khắc\" để người xem lưu ảnh và chia sẻ",
         "Tối ưu cho điện thoại: giảm độ phân giải lưới khi pin yếu"
       ],
-      cover: "img/song-ngam.svg",
-      images: ["img/song-ngam-2.svg"],
+      cover: "img/photo/song-ngam.jpg",
+      images: ["img/photo/song-ngam-2.jpg"],
       link: "#"
     },
     {
@@ -122,8 +128,8 @@ window.PORTFOLIO = {
         "Đồng bộ lựa chọn với giỏ hàng và giá theo thời gian thực",
         "Thêm chế độ chụp ảnh xe để khách gửi cho bạn bè"
       ],
-      cover: "img/veo-bikes.svg",
-      images: ["img/veo-bikes-2.svg"],
+      cover: "img/photo/veo-bikes.jpg",
+      images: ["img/photo/veo-bikes-2.jpg"],
       link: "#"
     },
     {
@@ -142,8 +148,7 @@ window.PORTFOLIO = {
         "Xây thuật toán flow field điều khiển bởi lưu lượng và độ đục",
         "In giclée khổ A2 và trưng bày tại một không gian nghệ thuật ở Cần Thơ"
       ],
-      cover: "img/phu-sa.svg",
-      images: ["img/phu-sa-2.svg"],
+      cover: "img/photo/phu-sa.jpg",
       link: "#"
     },
     {
@@ -163,8 +168,8 @@ window.PORTFOLIO = {
         "Kết nối mã ưu đãi với hệ thống của cửa hàng",
         "Thử nghiệm với 30 người dùng ở nhiều điều kiện ánh sáng"
       ],
-      cover: "img/lan-may.svg",
-      images: ["img/lan-may-2.svg"],
+      cover: "img/photo/lan-may.jpg",
+      images: ["img/photo/lan-may-2.jpg"],
       link: "#"
     },
     {
@@ -184,8 +189,8 @@ window.PORTFOLIO = {
         "Soạn 3 bảng âm thanh theo giờ trong đêm",
         "Vận hành, theo dõi và bảo trì suốt 5 đêm lễ hội"
       ],
-      cover: "img/rung-am-thanh.svg",
-      images: ["img/rung-am-thanh-2.svg"],
+      cover: "img/photo/rung-am-thanh.jpg",
+      images: ["img/photo/rung-am-thanh-2.jpg"],
       link: "#"
     }
   ],
@@ -217,6 +222,8 @@ window.PORTFOLIO = {
   /* ---- Tuỳ chọn riêng của mẫu "desktop" (có thể xoá) ---- */
   desktop: {
     osName: "NamOS 98",
+    wallpaper: "img/photo/wallpaper.jpg",
+    wallpaperCaption: "Giờ tan tầm ở Quận 1, Sài Gòn",
     bootLines: [
       "Đang nạp keyframe...",
       "Đang làm mềm đường cong easing...",

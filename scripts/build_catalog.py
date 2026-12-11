@@ -96,10 +96,30 @@ def main():
         for k in ("desktop", "mobile"):
             if (d / f"thumb-{k}.png").exists():
                 meta[f"thumb_{k}"] = f"templates/{d.name}/thumb-{k}.png"
+        # lighter WebP copies for the catalog grid (the PNGs stay for the preview panel)
+        for k, key, width in (("desktop", "thumb_small", 720), ("mobile", "thumb_mobile_small", 300)):
+            src, dst = d / f"thumb-{k}.png", d / f"thumb-{k}-sm.webp"
+            if src.exists() and make_small(src, dst, width):
+                meta[key] = f"templates/{d.name}/thumb-{k}-sm.webp"
         items.append(meta)
     items.sort(key=lambda m: (ORDER.index(m["name"]) if m["name"] in ORDER else 99, m["name"]))
     (ROOT / "catalog.js").write_text("window.CATALOG = " + json.dumps(items, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
     print(f"catalog.js: {len(items)} templates")
+
+
+def make_small(src, dst, width):
+    """Write a resized WebP copy of src when it's missing or older than src. Returns True if dst exists."""
+    if dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime:
+        return True
+    try:
+        from PIL import Image
+    except ImportError:
+        return False
+    im = Image.open(src).convert("RGB")
+    if im.width > width:
+        im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+    im.save(dst, "WEBP", quality=78, method=6)
+    return True
 
 
 if __name__ == "__main__":

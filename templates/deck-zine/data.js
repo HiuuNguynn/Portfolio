@@ -2,17 +2,24 @@
    deck-zine · data.js
    Toàn bộ nội dung nằm ở đây. index.html chỉ đọc window.PORTFOLIO.
    Nhân vật, quán, thương hiệu và liên hệ trong bản demo đều là hư cấu.
+   Ảnh demo là ảnh thật từ Unsplash (xem img/photo/CREDITS.md). Ảnh của khách thay vào cùng chỗ;
+   mẫu tự in mọi ảnh kiểu photocopy (đen trắng ngả nâu, chấm lưới) nên ảnh màu cũng ăn theo tông.
 
    Trường RIÊNG của mẫu deck-zine (đều không bắt buộc, thiếu thì mẫu tự ẩn hoặc dùng giá trị thay thế):
    profile.coverWord   chữ cắt dán khổng lồ ở trang bìa. Thiếu: "PORTFOLIO".
    profile.zineNo      nhãn dập chữ ở góc bìa, ví dụ "ZINE SỐ 01". Thiếu: "ZINE SỐ 01".
    profile.coverDate   tháng/năm ở góc bìa, ví dụ "12 / 2026". Thiếu: tháng/năm hiện tại.
-   profile.figures     hình cắt nền cho từng trang: { cover, about, skills, best, contact }.
-                       Thiếu trang nào thì dùng profile.avatar; không có cả hai thì trang đó không có hình.
+   profile.photo       ảnh người tách nền (PNG trong suốt) đứng lọt giữa chữ ở bìa.
+                       Dự phòng: profile.figures.cover, rồi profile.avatar; không có thì bìa chỉ có chữ.
+   profile.figures     hình người tách nền (PNG trong suốt) cho từng trang: { cover?, about?, skills?, best?, contact? }.
+                       Trang nào thiếu thì không có hình người (riêng bìa dùng profile.photo).
+   profile.photos      ảnh khung dán băng keo cho trang: { about?, skills?, contact? }, mỗi ảnh { src, alt, caption? }.
+                       Có ảnh khung thì ảnh khung thay cho hình tách nền của trang đó.
    drinks              trang "Menu đồ uống chữ ký": [{ name, note?, price?, tag? }], tối đa 6 món.
                        Thiếu hoặc rỗng: trang Menu bị ẩn.
-   menu                { title?, note?, image? }: tiêu đề, dòng chú thích và hình minh hoạ cạnh tờ menu.
-                       Thiếu: "Đồ uống chữ ký", không chú thích, không hình.
+   menu                { title?, note?, image?, imageAlt?, caption? }: tiêu đề, dòng chú thích và ảnh dán cạnh tờ menu.
+                       Thiếu: "Đồ uống chữ ký", không chú thích, không ảnh.
+   projects[].coverAlt mô tả ảnh bìa dự án cho trình đọc màn hình. Thiếu: tên dự án.
    projects[].featured true để chọn dự án hiện ở trang "Dự án tâm đắc". Thiếu: dự án đầu tiên.
    contact.links       phần tử có label "Website" hiện ở dòng Website; phần tử đầu tiên còn lại là mạng xã hội.
    ========================================================= */
@@ -30,30 +37,26 @@ window.PORTFOLIO = {
     tagline: "Mình pha cà phê mỗi sáng và dạy người khác pha ngon hơn mình, từ ly espresso đầu ca đến quầy bar chạy trơn tru giờ cao điểm.",
     bio: [
       "Tám năm đứng quầy, bắt đầu từ một quán hẻm nhỏ ở Sài Gòn rồi lên Đà Lạt học rang và nếm.",
-      "Giờ mình phụ trách quầy bar và đào tạo cho một chuỗi rang xay sáu chi nhánh.",
+      "Giờ mình phụ trách quầy bar và đào tạo cho một chuỗi rang xay sáu chi nhánh, riêng năm 2025 đã kèm 120 barista mới.",
       "Mình tin một ly ngon phải lặp lại được, nên mọi công thức đều có số đo và có người dạy lại."
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận dạy workshop và tư vấn menu từ 01/2027",
-    avatar: "img/fig-cup.svg",
+    photo: "img/photo/fig-cup.png",
     cv: "#",
     coverWord: "PORTFOLIO",
     zineNo: "ZINE SỐ 01",
     coverDate: "12 / 2026",
     figures: {
-      cover: "img/fig-cup.svg",
-      about: "img/fig-pour.svg",
-      skills: "img/fig-kettle.svg",
-      best: "img/fig-taste.svg",
-      contact: "img/fig-wave.svg"
+      cover: "img/photo/fig-cup.png",
+      best: "img/photo/fig-cup-ban.png"
+    },
+    photos: {
+      about: { src: "img/photo/about-rot.jpg", alt: "Tay barista nghiêng ca sữa inox rót latte art vào tách cà phê", caption: "Rót rosetta đầu ca sáng · Q.3, 2026" },
+      skills: { src: "img/photo/skills-v60.jpg", alt: "Rót nước nóng từ ấm cổ ngỗng qua phễu pour-over xuống bình thủy tinh", caption: "Pour-over Cầu Đất, nước 92°C" },
+      contact: { src: "img/photo/contact-ly.jpg", alt: "Hai bàn tay đưa ra một tách cappuccino có hình chiếc lá", caption: "Ly này mình mời" }
     }
   },
-
-  stats: [
-    { value: "8+", label: "năm đứng quầy" },
-    { value: "300+", label: "học viên đã dạy" },
-    { value: "12", label: "món chữ ký" }
-  ],
 
   education: [
     { school: "Học viện Cà phê Lâm Viên", degree: "Chứng chỉ Barista chuyên nghiệp", period: "2017", note: "Tốt nghiệp loại giỏi" },
@@ -122,7 +125,8 @@ window.PORTFOLIO = {
         "Kèm 1–1 trong ca đông khách ở tuần cuối"
       ],
       tags: ["Đào tạo", "Quy trình", "Espresso"],
-      cover: "img/p-training.svg",
+      cover: "img/photo/proj-dao-tao.jpg",
+      coverAlt: "Nhìn từ trên xuống quầy bar một quán cà phê, barista đang pha giữa máy xay và kệ ly",
       link: "#",
       featured: true
     },
@@ -134,18 +138,20 @@ window.PORTFOLIO = {
       summary: "Menu mùa đông sáu món lấy cảm hứng từ gió đồi Đà Lạt.",
       result: { value: "+18%", label: "doanh thu đồ uống mùa đông" },
       tags: ["Menu", "R&D", "Giá vốn"],
-      cover: "img/p-menu.svg",
+      cover: "img/photo/proj-menu.jpg",
+      coverAlt: "Tách latte hình lá đặt cạnh tay cầm pha espresso trên tấm lót quầy",
       link: "#"
     },
     {
-      title: "Cold brew Sương",
-      slug: "cold-brew-suong",
-      category: "Sản phẩm",
+      title: "Mẻ rang nhà Cầu Đất",
+      slug: "me-rang-cau-dat",
+      category: "Rang xay",
       year: "2023",
-      summary: "Dòng cold brew đóng chai ủ 18 giờ, bán mang đi và giao tận nơi.",
-      result: { value: "1.200", label: "chai mỗi tháng" },
-      tags: ["Cold brew", "Đóng chai"],
-      cover: "img/p-coldbrew.svg",
+      summary: "Cùng thợ rang dựng hồ sơ rang sáng cho arabica Cầu Đất, dùng chung cho espresso và pour-over của cả chuỗi.",
+      result: { value: "14", label: "mẻ thử trước khi chốt hồ sơ" },
+      tags: ["Rang", "Cupping", "Arabica"],
+      cover: "img/photo/proj-rang.jpg",
+      coverAlt: "Hạt cà phê vừa rang đổ từ lồng máy rang xuống khay làm nguội",
       link: "#"
     },
     {
@@ -156,7 +162,8 @@ window.PORTFOLIO = {
       summary: "Lớp hai giờ cho khách lẻ: đánh sữa, rót tim, rót rosetta.",
       result: { value: "36", label: "lớp đã mở" },
       tags: ["Workshop", "Latte art"],
-      cover: "img/p-latte.svg",
+      cover: "img/photo/proj-latte.jpg",
+      coverAlt: "Ca sữa rót vào tách tạo hình lá rosetta trên mặt cà phê",
       link: "#"
     }
   ],
@@ -164,7 +171,9 @@ window.PORTFOLIO = {
   menu: {
     title: "Đồ uống chữ ký",
     note: "Quầy của Khải · mùa đông 2026",
-    image: "img/menu-drinks.svg"
+    image: "img/photo/menu-ly.jpg",
+    imageAlt: "Bàn tay cầm tách cappuccino có latte art hình lá ở quầy bar",
+    caption: "Cappuccino nhà, sữa đánh 60°C"
   },
 
   drinks: [

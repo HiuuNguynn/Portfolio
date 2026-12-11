@@ -2,11 +2,11 @@
   "name": "journey",
   "title": "Hành trình cất cánh",
   "persona": "Sales, kinh doanh, du lịch",
-  "description": "Sự nghiệp được kể như một lịch trình bay: bảng khởi hành lật chữ, bản đồ có máy bay bay theo thao tác cuộn, thẻ lên máy bay cho từng công ty và hộ chiếu đóng dấu kỹ năng.",
+  "description": "Sự nghiệp kể như một lịch trình bay: bảng khởi hành lật chữ đặt trên ảnh biển Đà Nẵng phủ toàn khung, chân dung thật kẹp trên thẻ lên máy bay, bản đồ có máy bay bay theo cuộn và hộ chiếu đóng dấu kỹ năng.",
   "palette": [
+    "#E9D8B6",
     "#13294B",
     "#FF5B1F",
-    "#E8E2D2",
     "#E9AE35"
   ],
   "fonts": [
@@ -16,17 +16,18 @@
     "Patrick Hand"
   ],
   "features": [
-    "Bảng giờ bay lật chữ",
+    "Bảng khởi hành lật chữ trên ảnh thật",
+    "Chân dung kẹp trên thẻ lên máy bay",
     "Máy bay bay theo cuộn",
-    "Boarding pass cho mỗi công ty",
-    "Dấu hộ chiếu kỹ năng"
+    "Bưu thiếp ảnh lật hai mặt"
   ],
   "persona_long": "Người làm sales, phát triển kinh doanh, du lịch, khách sạn, hàng không hoặc bất kỳ ai từng làm việc ở nhiều thành phố và muốn kể sự nghiệp như một chuyến đi",
   "features_long": [
-    "Bảng khởi hành lật chữ ra tên và chức danh khi tải trang",
+    "Bảng khởi hành lật chữ ra tên và chức danh, đặt trên ảnh du lịch thật phủ toàn khung (resort Sơn Trà, Đà Nẵng)",
+    "Chân dung thật kẹp ghim lên thẻ hành khách, kèm chặng bay từ nơi học đến nơi làm hiện tại và hai con số có ngữ cảnh",
     "Bản đồ lộ trình: máy bay bay theo thao tác cuộn qua từng thành phố",
     "Mỗi công ty là một thẻ lên máy bay có cuống vé ghi kết quả nổi bật",
     "Kỹ năng thành con dấu hộ chiếu, giải thưởng thành thị thực",
-    "Dự án là bưu thiếp lật hai mặt, lời giới thiệu là thẻ hành lý"
+    "Dự án là bưu thiếp ảnh thật lật hai mặt, lời giới thiệu là thẻ hành lý"
   ]
 }

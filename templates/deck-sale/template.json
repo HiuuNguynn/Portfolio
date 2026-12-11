@@ -2,24 +2,38 @@
   "name": "deck-sale",
   "title": "Flash sale hồng rực",
   "persona": "Chủ shop online, host livestream",
-  "tags": ["business", "marketing"],
+  "tags": [
+    "business",
+    "marketing"
+  ],
   "collection": "deck",
   "scroll": "slides",
-  "description": "Bộ slide flash sale trắng, hồng điện, vàng chanh và đen: nhãn giá treo dây, starburst SALE, khung livestream thả tim và đồng hồ đếm ngược.",
-  "palette": ["#FFFFFF", "#FF2E7E", "#FFE14D", "#111111"],
-  "fonts": ["Barlow Condensed", "Lexend", "Bungee"],
+  "description": "Bộ slide flash sale hồng phấn và hồng điện: người thật mặc áo dài tách nền đứng lọt vào chữ PORTFOLIO, nhãn giá vàng treo dây, starburst SALE, khung livestream thả tim và đồng hồ đếm ngược.",
+  "palette": [
+    "#FFD6E6",
+    "#FF2E7E",
+    "#C2105A",
+    "#FFE14D",
+    "#111111"
+  ],
+  "fonts": [
+    "Barlow Condensed",
+    "Lexend",
+    "Bungee"
+  ],
   "features": [
     "Slide rơi đung đưa nhãn giá",
+    "Người thật tách nền trước chữ khổng lồ",
     "Khung livestream thả tim",
-    "Đồng hồ đếm ngược dự án",
-    "Bốn dáng người tách nền"
+    "Đồng hồ đếm ngược dự án"
   ],
   "persona_long": "Chủ shop thời trang online, host livestream bán hàng, người bán trên sàn thương mại điện tử hay KOC muốn hồ sơ trông như một bộ slide flash sale rực rỡ, có số đơn và số người xem để chứng minh năng lực",
   "features_long": [
     "Chín slide 16:9 toàn màn hình: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Tâm đắc, Liên hệ, Cảm ơn; bộ đếm 03 / 09 trong thanh hình nhãn giá, chấm điều hướng hình nhãn, phím mũi tên, Space, Home/End, cuộn, vuốt và đường dẫn #experience",
     "Chuyển slide kiểu nhãn giá: slide cũ lật nghiêng như mặt sau của nhãn, slide mới rơi xuống trên sợi dây có khoen rồi đung đưa đến khi đứng yên; chữ khổng lồ lật vào từng chữ cái, starburst bật ra, nhãn treo lắc lư",
-    "Bìa chữ PORTFOLIO nghiêng đậm đổ bóng vàng, người tách nền xách túi mua sắm đứng lọt giữa chữ trước starburst hồng, nhãn giá treo ghi năm và tên shop",
-    "Slide Về mình có khung điện thoại livestream với bình luận, tim bay lên và huy hiệu LIVE; học vấn là ba nhãn giá treo dây, kinh nghiệm là ba phiếu voucher có đường xé răng cưa",
-    "Dự án tâm đắc có con số kết quả trong starburst và đồng hồ đếm ngược chạy thật; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+    "Bìa hồng phấn với chữ PORTFOLIO nghiêng đậm đổ bóng hồng điện, người thật tách nền viền sticker trắng đứng lọt giữa chữ trước starburst, nhãn giá vàng treo ghi năm và tên shop",
+    "Slide xen kẽ hồng phấn #FFD6E6 và hồng điện #FF2E7E, vàng chanh chỉ ở nhãn giá nhỏ; ảnh sản phẩm thật màu thật: livestream, bộ sưu tập, giá treo đồ, túi giấy",
+    "Slide Về mình có khung điện thoại livestream: người tách nền đứng trước giá treo đồ, bình luận chạy, tim bay lên; học vấn là ba nhãn giá treo dây, kinh nghiệm là ba phiếu voucher có đường xé răng cưa",
+    "Dự án tâm đắc có con số kết quả trong starburst và đồng hồ đếm ngược chạy thật; liên hệ có ảnh khung dán nhãn giá; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
   ]
 }

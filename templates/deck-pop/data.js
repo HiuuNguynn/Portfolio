@@ -3,7 +3,7 @@
    Mẫu "deck-pop" là một bộ slide 9 trang: Bìa → Giới thiệu → Học vấn → Kỹ năng → Kinh nghiệm
    → Dự án → Dự án tâm đắc → Liên hệ → Cảm ơn. Thiếu mục nào thì slide đó tự ẩn.
 
-   Template chỉ hiển thị tối đa: 3 số liệu, 3 học vấn, 3 nhóm kỹ năng × 4 mục, 3 kinh nghiệm × 3 ý,
+   Template chỉ hiển thị tối đa: 2 số liệu (viết thành một câu chú thích), 3 học vấn, 3 nhóm kỹ năng × 4 mục, 3 kinh nghiệm × 3 ý,
    4 dự án, 3 ý cho dự án tâm đắc. Dữ liệu có thể nhiều hơn, template tự lấy các mục đầu tiên.
    Giới thiệu chỉ lấy tối đa 3 câu đầu của bio.
 
@@ -11,9 +11,16 @@
    - deck.coverWord   : chữ khổng lồ ở trang bìa. Mặc định: "PORTFOLIO".
    - deck.date        : chữ nhỏ ở góc bìa, vd "12 / 2026". Mặc định: tháng / năm hiện tại.
    - deck.badge       : nhãn vàng dán cạnh hình người ở bìa. Mặc định: ẩn.
-   - deck.poses       : ảnh người tách nền (PNG/WebP/SVG nền trong suốt) cho từng slide:
-                        { cover, about, skills, experience, best, thanks }.
-                        Thiếu ảnh nào thì dùng profile.avatar; không có avatar thì slide đó không có người.
+   - deck.poses       : ảnh người THẬT đã tách nền (PNG/WebP nền trong suốt, cắt ngang hông hoặc đùi)
+                        cho từng slide: { cover, about, skills, experience, best, thanks }.
+                        Nên là nhiều dáng của CÙNG một người, cùng trang phục. Tách nền: scripts/cutout.py.
+                        Thiếu khoá nào thì dùng profile.photo, rồi profile.avatar; không có cả hai thì slide đó không có người.
+                        Đặt khoá thành "" để cố ý bỏ người ở slide đó.
+   - deck.photos      : ảnh khung dán (ảnh thường, không cần tách nền) thay cho người ở slide đó:
+                        { skills: { src, alt, caption } }. Có ảnh khung thì slide đó không dùng ảnh người.
+   - profile.photo    : ảnh tách nền chính, dùng cho mọi slide thiếu ảnh riêng.
+   - projects[].coverAlt : mô tả ảnh bìa dự án (alt). Mặc định: tên dự án.
+   Ảnh demo nằm trong img/photo/ (nguồn: img/photo/CREDITS.md); ảnh thật của khách thay vào đó.
    - projects[].best  : true để chọn dự án tâm đắc. Mặc định: dự án đầu tiên có result.
    - contact.website  : { label, url } hiện ở slide Liên hệ. Mặc định: link đầu tiên có chữ "web" trong label.
    - contact.social   : { label, url } mạng xã hội chính. Mặc định: link đầu tiên còn lại.
@@ -28,14 +35,19 @@ window.PORTFOLIO = {
   deck: {
     coverWord: "PORTFOLIO",
     date: "12 / 2026",
-    badge: "6 năm FMCG & bán lẻ",
     poses: {
-      cover: "img/pose-cover.svg",
-      about: "img/pose-hello.svg",
-      skills: "img/pose-balance.svg",
-      experience: "img/pose-walk.svg",
-      best: "img/pose-point.svg",
-      thanks: "img/pose-hello.svg"
+      cover: "img/photo/fig-fist.png",
+      about: "img/photo/fig-hair.png",
+      experience: "img/photo/fig-hair.png",
+      best: "",
+      thanks: "img/photo/fig-fist.png"
+    },
+    photos: {
+      skills: {
+        src: "img/photo/studio-phone.jpg",
+        alt: "Điện thoại nằm trên bàn trắng, màn hình mở thư mục ứng dụng mạng xã hội",
+        caption: "Mẫu quảng cáo nào cũng được xem trên máy thật trước khi chạy."
+      }
     }
   },
 
@@ -51,13 +63,12 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận dự án freelance từ 01/2027",
-    avatar: "img/pose-hello.svg"
+    photo: "img/photo/fig-fist.png"
   },
 
   stats: [
-    { value: "6+", label: "năm làm FMCG & bán lẻ" },
-    { value: "40+", label: "chiến dịch đã chạy" },
-    { value: "12", label: "thương hiệu đồng hành" }
+    { value: "40 chiến dịch", label: "đã chạy từ 2018" },
+    { value: "12 nhãn hàng", label: "snack, đồ uống và bán lẻ đã đồng hành" }
   ],
 
   education: [
@@ -137,7 +148,8 @@ window.PORTFOLIO = {
         "Phát 200.000 gói dùng thử ở cửa hàng tiện lợi và cổng trường"
       ],
       tags: ["Go-to-market", "KOC", "Sampling"],
-      cover: "img/snack-launch.svg",
+      cover: "img/photo/proj-koc.jpg",
+      coverAlt: "Hai tay cầm điện thoại lướt lưới video của các KOC, phía sau là màn hình laptop",
       link: "#"
     },
     {
@@ -147,7 +159,8 @@ window.PORTFOLIO = {
       year: "2023",
       summary: "Hộp quà Tết in lời chúc riêng cho từng gia đình, bán qua siêu thị và sàn thương mại điện tử.",
       result: { value: "+64%", label: "doanh số mùa Tết" },
-      cover: "img/tet-campaign.svg",
+      cover: "img/photo/proj-tet.jpg",
+      coverAlt: "Điện thoại và ly cà phê sữa trên mặt bàn gỗ cũ, nhìn từ trên xuống",
       link: "#"
     },
     {
@@ -157,17 +170,19 @@ window.PORTFOLIO = {
       year: "2024",
       summary: "Tích điểm bằng mã QR, đổi quà ngay tại quầy, nhắc mua lại theo thói quen từng người.",
       result: { value: "420K", label: "thành viên sau 9 tháng" },
-      cover: "img/loyalty-app.svg",
+      cover: "img/photo/proj-app.jpg",
+      coverAlt: "Bàn tay cầm điện thoại, màn hình nền xanh vàng rực",
       link: "#"
     },
     {
-      title: "Pop-up Bắp Mây",
-      slug: "popup-bap-may",
-      category: "Retail pop-up",
+      title: "Xe kem dùng thử Mây Vàng",
+      slug: "xe-kem-may-vang",
+      category: "Sampling ngoài trời",
       year: "2022",
-      summary: "Gian hàng dùng thử 9m² ở trung tâm thương mại, xoay vòng qua 6 thành phố trong 2 tháng.",
+      summary: "Xe kem vị bắp chạy qua công viên và bờ hồ ở 6 thành phố trong 2 tháng hè, mời người qua đường ăn thử rồi quét mã nhận phiếu mua.",
       result: { value: "52K", label: "lượt dùng thử" },
-      cover: "img/popup-store.svg",
+      cover: "img/photo/proj-kem.jpg",
+      coverAlt: "Cô gái áo xanh lá cười, cầm cây kem ốc quế ở bờ hồ",
       link: "#"
     }
   ],

@@ -36,7 +36,9 @@ window.CATALOG = [
     "path": "templates/sky/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/sky/thumb-desktop.png",
-    "thumb_mobile": "templates/sky/thumb-mobile.png"
+    "thumb_mobile": "templates/sky/thumb-mobile.png",
+    "thumb_small": "templates/sky/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/sky/thumb-mobile-sm.webp"
   },
   {
     "name": "clinic",
@@ -75,7 +77,9 @@ window.CATALOG = [
     "path": "templates/clinic/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/clinic/thumb-desktop.png",
-    "thumb_mobile": "templates/clinic/thumb-mobile.png"
+    "thumb_mobile": "templates/clinic/thumb-mobile.png",
+    "thumb_small": "templates/clinic/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/clinic/thumb-mobile-sm.webp"
   },
   {
     "name": "classroom",
@@ -84,12 +88,12 @@ window.CATALOG = [
     "tags": [
       "education"
     ],
-    "description": "Portfolio là một tiết học trình chiếu: bảng xanh tự viết phấn, học bạ bút đỏ, thời khoá biểu, giáo án dạng sổ và phiếu đăng ký học thử.",
+    "description": "Portfolio là một tiết học trình chiếu: bảng xanh nhạt viết phấn với ảnh thật của cô và lớp học ghim lên bảng, học bạ bút đỏ, thời khoá biểu, giáo án dạng sổ và phiếu đăng ký học thử.",
     "palette": [
-      "#F9D867",
+      "#FBF4D2",
+      "#DCEBDF",
       "#2F5B49",
-      "#D9473A",
-      "#FBFCF6"
+      "#D9473A"
     ],
     "fonts": [
       "Fraunces",
@@ -97,23 +101,25 @@ window.CATALOG = [
       "Itim"
     ],
     "features": [
-      "Bảng xanh tự viết phấn",
-      "Trình chiếu từng tiết",
+      "Bảng xanh nhạt tự viết phấn",
+      "Ảnh thật ghim trên bảng",
       "Học bạ có lời phê",
       "Phiếu đăng ký học thử"
     ],
     "persona_long": "Giáo viên phổ thông, giáo viên trung tâm ngoại ngữ, gia sư và người mở lớp riêng muốn phụ huynh, học viên thấy ngay cách mình dạy và kết quả học trò đạt được",
     "features_long": [
       "Mỗi phần là một slide toàn màn hình với bộ đếm Tiết 01 / 08, chấm điều hướng, phím mũi tên và thước kẻ báo tiến độ",
-      "Bảng xanh viết phấn từng nét khi mở trang, bấm Lau bảng để viết lại; slide mới hiện ra theo nhát lau bảng",
-      "Học bạ với điểm số khoanh bút đỏ, lời phê viết tay, văn bằng và khen thưởng",
+      "Mở đầu là tấm bảng xanh nhạt: lời chào tự viết phấn từng nét, tên giáo viên in lớn, ảnh chân dung và ảnh lớp học thật ghim nam châm, dán băng keo; bấm Lau bảng để viết lại",
+      "Học bạ với hai con số có ngữ cảnh khoanh bút đỏ, lời phê viết tay, văn bằng và khen thưởng",
       "Thời khoá biểu thoáng: mỗi tiết là một nơi dạy, chấm màu là ngày có lớp, bấm để mở chi tiết",
-      "Giáo án dạng sổ có tab, lời nhắn học trò là giấy gấp dán sao vàng, phiếu đăng ký học thử mở sẵn email"
+      "Giáo án dạng sổ có tab và ảnh thật, hoạt động ngoài giờ là ảnh in ghim đinh, lời nhắn học trò là giấy dán sao vàng, phiếu đăng ký học thử mở sẵn email"
     ],
     "path": "templates/classroom/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/classroom/thumb-desktop.png",
-    "thumb_mobile": "templates/classroom/thumb-mobile.png"
+    "thumb_mobile": "templates/classroom/thumb-mobile.png",
+    "thumb_small": "templates/classroom/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/classroom/thumb-mobile-sm.webp"
   },
   {
     "name": "ledger",
@@ -123,12 +129,12 @@ window.CATALOG = [
       "finance",
       "business"
     ],
-    "description": "Portfolio như một bản báo cáo thường niên dịu nhẹ: số liệu chính tự đếm, các chương sự nghiệp trên thước năm và biểu đồ dự án vẽ lại khi cuộn.",
+    "description": "Portfolio như một bản báo cáo thường niên in thật: bìa xanh thẫm với năm in thật to và chân dung thật, bảng số liệu chính tự đếm, các chương sự nghiệp có ảnh văn phòng Hà Nội và biểu đồ dự án vẽ lại khi cuộn.",
     "palette": [
-      "#E6EFE3",
+      "#F1E3BF",
+      "#143D2E",
       "#C29A45",
-      "#4F9A72",
-      "#143D2E"
+      "#4F9A72"
     ],
     "fonts": [
       "Newsreader",
@@ -137,25 +143,28 @@ window.CATALOG = [
       "IBM Plex Sans"
     ],
     "features": [
-      "Bìa báo cáo, hoa văn đồng",
-      "Số liệu chính tự đếm",
-      "Biểu đồ ghim, vẽ lại",
-      "Thư ngỏ có con dấu"
+      "Bìa báo cáo có chân dung thật",
+      "Bảng số liệu chính tự đếm",
+      "Chương nghề có ảnh bối cảnh",
+      "Biểu đồ ghim, vẽ lại"
     ],
     "scroll": "pinned-story",
     "persona_long": "Chuyên viên phân tích tài chính, kế toán, kiểm toán viên, nhân viên ngân hàng hay đầu tư muốn hồ sơ đọc như một bản báo cáo đẹp và dễ hiểu",
     "features_long": [
-      "Phần đầu là bìa báo cáo: chân dung trên vòng hoa văn guilloche tự vẽ, bong bóng chứng chỉ và dải chỉ số chạy chậm",
-      "Bốn số liệu chính đếm lên chính xác theo định dạng số Việt Nam",
-      "Thư ngỏ có chữ ký, vòng phân bổ năng lực bấm được",
-      "Kinh nghiệm thành các chương trên một thước năm, thanh thời gian tự vẽ",
-      "Dự án kể theo kiểu ghim: biểu đồ thác nước, cột, đường vẽ lại và con số chênh lệch đếm lên cho từng chương",
-      "Thẻ cảm ơn kiểu ý kiến kết luận, có con dấu đỏ và nút chép email"
+      "Phần đầu là bìa báo cáo: nền xanh thẫm có hoa văn guilloche bằng đồng, năm báo cáo in thật to, tên, chức danh, hai số liệu nổi bật và chân dung thật cắt dọc",
+      "Dải chỉ số chạy chậm như băng giá in, dừng được bằng nút hoặc khi rê chuột",
+      "Bảng \"Số liệu chính\" như trang điểm nổi bật tài chính: mỗi dòng một con số, đếm lên chính xác theo định dạng số Việt Nam, có chênh lệch so với kỳ trước",
+      "Thư ngỏ trên giấy có chữ ký, vòng phân bổ năng lực bấm được",
+      "Kinh nghiệm mở bằng ảnh toàn khổ phố văn phòng Hà Nội, mỗi chương có ảnh bối cảnh riêng trên một thước năm",
+      "Dự án kể theo kiểu ghim: ảnh phóng to được, biểu đồ thác nước, cột, đường vẽ lại và con số chênh lệch đếm lên",
+      "Trang cuối trên dải xanh thẫm, có con dấu đồng, chữ ký và nút chép email"
     ],
     "path": "templates/ledger/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/ledger/thumb-desktop.png",
-    "thumb_mobile": "templates/ledger/thumb-mobile.png"
+    "thumb_mobile": "templates/ledger/thumb-mobile.png",
+    "thumb_small": "templates/ledger/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/ledger/thumb-mobile-sm.webp"
   },
   {
     "name": "counsel",
@@ -165,12 +174,13 @@ window.CATALOG = [
       "legal",
       "business"
     ],
-    "description": "Portfolio như một bộ hồ sơ pháp lý tông hồng giấy: chân dung sau bìa hồ sơ đóng dấu, mục lục lĩnh vực, vụ việc có dấu kết quả và phiếu yêu cầu tư vấn.",
+    "description": "Portfolio như một bộ hồ sơ pháp lý trên nền hồng tro: bìa hồ sơ đỏ huyết dụ đóng dấu đè lên chân dung đen trắng thật, mục lục lĩnh vực, vụ việc dạng bìa hồ sơ có tab và ảnh bối cảnh, phiếu yêu cầu tư vấn.",
     "palette": [
-      "#F2E9E8",
-      "#D7C1C1",
+      "#EBD3D3",
       "#7A1F2B",
-      "#2B3640"
+      "#5C1520",
+      "#F0DEDE",
+      "#3B1118"
     ],
     "fonts": [
       "Spectral",
@@ -178,23 +188,26 @@ window.CATALOG = [
       "Pinyon Script"
     ],
     "features": [
-      "Khối mở như lật bìa hồ sơ",
-      "Vụ việc đóng dấu kết quả",
+      "Bìa hồ sơ đóng dấu trên ảnh thật",
+      "Vụ việc có tab, ảnh và dấu kết quả",
       "Mục lục lĩnh vực dòng chấm",
       "Phiếu tư vấn mở email"
     ],
-    "persona_long": "Luật sư doanh nghiệp, luật sư tranh tụng, chuyên viên pháp chế hoặc tư vấn viên muốn hồ sơ trông đáng tin, trang trọng mà vẫn nhẹ nhàng",
+    "persona_long": "Luật sư doanh nghiệp, luật sư tranh tụng, chuyên viên pháp chế hoặc tư vấn viên muốn hồ sơ trông đáng tin, trang trọng mà vẫn có cá tính",
     "features_long": [
-      "Trang bìa: chân dung tách nền ngồi sau bìa hồ sơ có số hồ sơ và con dấu tròn kiểu Việt Nam",
-      "Cuộn mask-reveal: mỗi khối mở bằng vệt cắt như lật bìa, tiêu đề hiện từng dòng như mở niêm",
+      "Trang bìa: bìa hồ sơ đỏ huyết dụ có tab số hồ sơ, nhãn tên và con dấu tròn kiểu Việt Nam, đè lên tấm chân dung đen trắng kẹp ghim",
+      "Phối màu đơn sắc hồng tro và đỏ huyết dụ; mọi ảnh tự chuyển đen trắng nên ảnh của khách thay vào vẫn ăn khớp",
+      "Cuộn mask-reveal: mỗi khối mở bằng vệt cắt như lật bìa, tấm ảnh được rút lên khỏi bìa rồi con dấu đóng xuống",
       "Lĩnh vực hành nghề là mục lục có dòng chấm và số vụ việc, kèm ảnh thẻ kẹp ghim",
-      "Ba vụ việc tiêu biểu dạng bìa hồ sơ có tab số hồ sơ, các bên ẩn danh, dấu kết quả đóng cộp",
+      "Ba vụ việc là bìa hồ sơ đỏ có tab so le, ảnh bối cảnh thật (ký kết, thư viện luật, phòng họp), các bên ẩn danh và dấu kết quả",
       "Ấn phẩm dạng cước chú, văn bản xác nhận của khách hàng và phiếu yêu cầu tư vấn mở email soạn sẵn"
     ],
     "path": "templates/counsel/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/counsel/thumb-desktop.png",
-    "thumb_mobile": "templates/counsel/thumb-mobile.png"
+    "thumb_mobile": "templates/counsel/thumb-mobile.png",
+    "thumb_small": "templates/counsel/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/counsel/thumb-mobile-sm.webp"
   },
   {
     "name": "kitchen",
@@ -204,12 +217,12 @@ window.CATALOG = [
       "food",
       "creative"
     ],
-    "description": "Portfolio như một thực đơn nếm thử tông mơ đào: chân dung trên đĩa, phiếu order kinh nghiệm, món tủ vẽ tay và thẻ công thức lật được.",
+    "description": "Portfolio như một thực đơn nếm thử bày trên khăn bàn ô liu sẫm: tấm thực đơn giấy đào ghi tên, đĩa lớn là ảnh món thật nhìn từ trên xuống cạnh ảnh in chân dung đầu bếp, phiếu order kinh nghiệm và thẻ công thức lật được.",
     "palette": [
+      "#4A5526",
       "#FDE1CC",
       "#B3311F",
-      "#5E6A2C",
-      "#3A2C25"
+      "#2E2219"
     ],
     "fonts": [
       "Fraunces",
@@ -217,23 +230,25 @@ window.CATALOG = [
       "Charm"
     ],
     "features": [
-      "Rau thơm bay nhiều lớp",
-      "Đĩa món xoay khi cuộn",
-      "Thẻ công thức lật được",
-      "Thẻ đặt bàn, bảng phấn"
+      "Ảnh món thật trong đĩa sứ xoay khi cuộn",
+      "Chân dung in ảnh cạnh tấm thực đơn",
+      "Phiếu order trên thanh treo bếp",
+      "Thẻ công thức lật được, bảng phấn đặt bàn"
     ],
     "persona_long": "Bếp trưởng, đầu bếp, barista, chủ quán hay người làm F&B muốn khách hàng và nhà tuyển dụng thấy món tủ và kết quả của mình",
     "features_long": [
-      "Chân dung đứng trên chiếc đĩa sứ, hơi nước bốc lên, bong bóng thành tích bay nhẹ",
-      "Rau thơm, hoa hồi, ớt, chanh trôi trên 3 lớp parallax với tốc độ khác nhau",
-      "Kinh nghiệm là phiếu order kẹp trên thanh treo của bếp",
-      "Mỗi món tủ có đĩa vẽ tay xoay theo cú cuộn, thẻ công thức lật mặt và hàng Mình đã làm",
+      "Hero là mặt bàn nhìn từ trên xuống: tấm thực đơn giấy đào ghi tên, chiếc đĩa sứ lớn chứa ảnh món thật và ảnh in chân dung đầu bếp",
+      "Ảnh món, ảnh bếp chỉnh tông ấm, tối, đậm; ảnh của khách thả vào cũng được chỉnh cùng tông",
+      "Kinh nghiệm là ảnh căn bếp và các phiếu order kẹp trên thanh treo",
+      "Mỗi món tủ là ảnh món trong đĩa sứ xoay theo cú cuộn, thẻ công thức lật mặt và hàng Mình đã làm",
       "Liên hệ là thẻ đặt bàn đục lỗ kèm bảng phấn Món đặc biệt hôm nay"
     ],
     "path": "templates/kitchen/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/kitchen/thumb-desktop.png",
-    "thumb_mobile": "templates/kitchen/thumb-mobile.png"
+    "thumb_mobile": "templates/kitchen/thumb-mobile.png",
+    "thumb_small": "templates/kitchen/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/kitchen/thumb-mobile-sm.webp"
   },
   {
     "name": "lens",
@@ -243,12 +258,12 @@ window.CATALOG = [
       "media",
       "creative"
     ],
-    "description": "Buổi trình chiếu ảnh giờ vàng: mỗi phần một khung toàn màn hình, dự án là cuộn phim khoanh bút sáp, bấm xem ảnh kèm thông số.",
+    "description": "Buổi trình chiếu ảnh giờ vàng trong phòng tối: trang đầu là trình chiếu ảnh thật toàn màn hình, mỗi phần một khung, dự án là cuộn phim khoanh bút sáp, bấm xem ảnh kèm thông số.",
     "palette": [
-      "#FCEBDC",
-      "#E1D2EA",
+      "#1F1814",
       "#E8731C",
-      "#1F1814"
+      "#F2A54A",
+      "#D8392A"
     ],
     "fonts": [
       "Fraunces",
@@ -257,16 +272,17 @@ window.CATALOG = [
       "Saira Condensed"
     ],
     "features": [
-      "Trình chiếu từng khung",
+      "Trình chiếu ảnh toàn màn hình",
       "Chuyển khung lá chắn sáng",
       "Cuộn phim khoanh ảnh chọn",
       "Xem ảnh kèm thông số"
     ],
     "persona_long": "Nhiếp ảnh gia cưới, nhiếp ảnh thương mại, nhà làm phim tài liệu hoặc videographer muốn khách xem ảnh như một buổi trình chiếu chậm rãi",
     "features_long": [
+      "Trang đầu là trình chiếu ảnh thật toàn màn hình (đồi cát, xưởng gốm, bến xuồng), có góc khung ngắm, chú thích địa điểm, thông số phơi sáng, thanh tiến độ từng ảnh và nút tạm dừng",
       "Mỗi phần là một khung toàn màn hình, có bộ đếm 'Khung 04 / 08', dải lỗ phim điều hướng và thanh tiến độ",
       "Nhảy khung bằng phím mũi tên, lá chắn sáng lục giác đóng rồi mở; ảnh trong khung trôi chậm kiểu Ken Burns",
-      "Trang đầu là khung ngắm máy ảnh có điểm lấy nét và thông số phơi sáng, kèm chân dung và bong bóng",
+      "Khung con số là ảnh lớn cạnh mảng cam, hai con số viết thành câu có bối cảnh; phần Về mình là ba bản in phơi dưới đèn đỏ buồng tối, ở giữa là chân dung tự chụp",
       "Mỗi series là một cuộn phim tối có lỗ răng cưa, số khung, vòng bút sáp quanh ảnh chọn và lời khen làm phụ đề",
       "Trình xem toàn màn hình với thông số EXIF, dải ảnh nhỏ, phím ← → và vuốt trên điện thoại"
     ],
@@ -274,22 +290,24 @@ window.CATALOG = [
     "path": "templates/lens/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/lens/thumb-desktop.png",
-    "thumb_mobile": "templates/lens/thumb-mobile.png"
+    "thumb_mobile": "templates/lens/thumb-mobile.png",
+    "thumb_small": "templates/lens/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/lens/thumb-mobile-sm.webp"
   },
   {
     "name": "runway",
-    "title": "Bìa tạp chí mốt",
+    "title": "Contact sheet hậu trường",
     "persona": "Stylist, makeup artist, người mẫu",
     "tags": [
       "fashion",
       "creative"
     ],
-    "description": "Portfolio mở đầu bằng một trang bìa tạp chí mang tên bạn, tiếp theo là các trang bộ ảnh và một lookbook trượt ngang có bảng màu cho từng look.",
+    "description": "Portfolio mở đầu bằng một tờ contact sheet hậu trường trên nền mận đậm: các khung ảnh makeup và look thật được khoanh bút sáp, chân dung phóng to đặt đè lên. Tiếp theo là các trang bộ ảnh và một lookbook ảnh thật trượt ngang.",
     "palette": [
+      "#6E1F48",
       "#FDEFEC",
-      "#F3CCC6",
-      "#7B2453",
-      "#C9C8CE"
+      "#FF4F8B",
+      "#2A0A1B"
     ],
     "fonts": [
       "Noto Serif Display",
@@ -297,23 +315,26 @@ window.CATALOG = [
       "Great Vibes"
     ],
     "features": [
-      "Bìa tạp chí mang tên bạn",
-      "Lookbook ghim, trượt ngang",
-      "Thẻ treo đồ kinh nghiệm",
-      "Phỏng vấn hỏi đáp"
+      "Contact sheet hậu trường bằng ảnh thật",
+      "Khoanh chọn bằng bút sáp, kính lúp soi khung",
+      "Lookbook ảnh thật, ghim và trượt ngang",
+      "Thẻ treo đồ kinh nghiệm, phỏng vấn hỏi đáp"
     ],
-    "persona_long": "Stylist thời trang, makeup artist, người mẫu, nhà thiết kế áo cưới hoặc chuyên gia làm đẹp muốn hồ sơ trông như một số tạp chí riêng",
+    "persona_long": "Stylist thời trang, makeup artist, người mẫu, nhà thiết kế áo cưới hoặc chuyên gia làm đẹp muốn hồ sơ trông như bàn làm việc hậu trường của chính mình",
     "features_long": [
-      "Trang đầu là bìa tạp chí: tên in làm măng-sét, hình người tách nền đè lên chữ, dòng tít bong bóng, nhãn giá và mã vạch",
-      "Góc bìa lật được để sang trang tiếp, minh hoạ đung đưa nhẹ như vải trong gió",
-      "Kinh nghiệm là ba thẻ treo trên giá đồ, giải thưởng gọn trong một hàng nhỏ",
-      "Mỗi bộ ảnh là một trang tạp chí: ảnh chính kèm polaroid, một câu trích, con số kết quả, các bước 'Mình đã làm' và dòng ghi công",
-      "Lookbook được ghim và trượt ngang theo cú cuộn với thanh tiến độ; điện thoại vuốt ngang, giảm chuyển động thì thành danh sách"
+      "Hero là một tờ contact sheet trên nền mận đậm: tối đa 12 khung ảnh thật xếp trên các dải phim, khung chọn được khoanh, khung loại bị gạch bằng bút sáp hồng tự vẽ ra khi mở trang",
+      "Chân dung thật của bạn in như một tấm ảnh phóng to kẹp lên tờ contact sheet; di chuột trên máy tính có kính lúp phóng to từng khung",
+      "Tên đặt lớn bằng serif hẹp, kèm hai con số viết thành một câu thay cho hàng thống kê",
+      "Kinh nghiệm là ba thẻ treo trên giá đồ, giải thưởng gọn trong một hàng có đường kẻ mảnh",
+      "Mỗi bộ ảnh là một trang tạp chí màu hồng phấn: ảnh chính bóng, ảnh chi tiết in rời, câu trích, con số kết quả, các bước 'Mình đã làm' và dòng ghi công",
+      "Lookbook ảnh thật được ghim và trượt ngang theo cú cuộn với thanh tiến độ; điện thoại vuốt ngang, giảm chuyển động thì thành danh sách"
     ],
     "path": "templates/runway/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/runway/thumb-desktop.png",
-    "thumb_mobile": "templates/runway/thumb-mobile.png"
+    "thumb_mobile": "templates/runway/thumb-mobile.png",
+    "thumb_small": "templates/runway/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/runway/thumb-mobile-sm.webp"
   },
   {
     "name": "pulse",
@@ -322,12 +343,12 @@ window.CATALOG = [
     "tags": [
       "sport"
     ],
-    "description": "Nền trời sáng, bảng điểm LED tự đếm số, sự nghiệp tính như thời gian chạy, giáo án vẽ theo tuần và thanh kéo so sánh trước sau.",
+    "description": "Nền vàng chanh, ảnh tập thật cắt xiên, bảng điểm LED lam cô-ban tự đếm số với ô màn hình chiếu chân dung HLV, giáo án vẽ theo tuần và thanh kéo so sánh trước sau.",
     "palette": [
-      "#EEF3FD",
-      "#FF5A14",
+      "#DDF247",
       "#1B2A9A",
-      "#C7D6F7"
+      "#FF5A14",
+      "#FFFFFF"
     ],
     "fonts": [
       "Anton",
@@ -336,22 +357,24 @@ window.CATALOG = [
     ],
     "features": [
       "Bảng điểm LED tự đếm",
-      "Cuộn phóng tới từng khối",
+      "Màn hình chiếu chân dung",
       "Giáo án biểu đồ theo tuần",
       "Kéo so sánh trước sau"
     ],
     "persona_long": "Huấn luyện viên cá nhân, HLV thể lực, HLV chạy bộ hoặc vận động viên muốn khách thấy ngay thành tích bằng con số",
     "features_long": [
-      "Tên in cỡ lớn kiểu sân vận động, chân dung HLV trên vầng sáng với bong bóng thành tích",
-      "Bảng điểm LED 7 đoạn lật vào và đếm số, thời gian chạy như đồng hồ bấm giờ",
+      "Đầu trang nền vàng chanh, tên in cỡ sân vận động, ảnh buổi tập thật tràn mép phải với cạnh cắt xiên",
+      "Bảng điểm LED 7 đoạn lật vào và đếm số, ô cuối là màn hình chiếu chân dung thật của HLV",
       "Cuộn kiểu zoom-through: mỗi khối phóng tới và nét dần, vạch làn chạy nhanh hơn khi cuộn",
-      "Kinh nghiệm là thẻ thời gian từng chặng, giáo án có biểu đồ tải theo tuần và thước cường độ",
-      "Thanh kéo so sánh trước sau và lịch đặt buổi tập mở thẳng email"
+      "Các chặng kinh nghiệm trên dải lam cô-ban, giáo án có ảnh thật, biểu đồ tải theo tuần và thước cường độ",
+      "Thanh kéo so sánh trước sau với chú thích trung thực và lịch đặt buổi tập mở thẳng email"
     ],
     "path": "templates/pulse/index.html",
     "collection": "soft",
     "thumb_desktop": "templates/pulse/thumb-desktop.png",
-    "thumb_mobile": "templates/pulse/thumb-mobile.png"
+    "thumb_mobile": "templates/pulse/thumb-mobile.png",
+    "thumb_small": "templates/pulse/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/pulse/thumb-mobile-sm.webp"
   },
   {
     "name": "pharmacy",
@@ -393,7 +416,9 @@ window.CATALOG = [
     ],
     "path": "templates/pharmacy/index.html",
     "thumb_desktop": "templates/pharmacy/thumb-desktop.png",
-    "thumb_mobile": "templates/pharmacy/thumb-mobile.png"
+    "thumb_mobile": "templates/pharmacy/thumb-mobile.png",
+    "thumb_small": "templates/pharmacy/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/pharmacy/thumb-mobile-sm.webp"
   },
   {
     "name": "vows",
@@ -433,7 +458,9 @@ window.CATALOG = [
     ],
     "path": "templates/vows/index.html",
     "thumb_desktop": "templates/vows/thumb-desktop.png",
-    "thumb_mobile": "templates/vows/thumb-mobile.png"
+    "thumb_mobile": "templates/vows/thumb-mobile.png",
+    "thumb_small": "templates/vows/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/vows/thumb-mobile-sm.webp"
   },
   {
     "name": "shield",
@@ -473,7 +500,9 @@ window.CATALOG = [
     ],
     "path": "templates/shield/index.html",
     "thumb_desktop": "templates/shield/thumb-desktop.png",
-    "thumb_mobile": "templates/shield/thumb-mobile.png"
+    "thumb_mobile": "templates/shield/thumb-mobile.png",
+    "thumb_small": "templates/shield/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/shield/thumb-mobile-sm.webp"
   },
   {
     "name": "cabin",
@@ -512,7 +541,9 @@ window.CATALOG = [
     ],
     "path": "templates/cabin/index.html",
     "thumb_desktop": "templates/cabin/thumb-desktop.png",
-    "thumb_mobile": "templates/cabin/thumb-mobile.png"
+    "thumb_mobile": "templates/cabin/thumb-mobile.png",
+    "thumb_small": "templates/cabin/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/cabin/thumb-mobile-sm.webp"
   },
   {
     "name": "scholar",
@@ -552,7 +583,9 @@ window.CATALOG = [
     ],
     "path": "templates/scholar/index.html",
     "thumb_desktop": "templates/scholar/thumb-desktop.png",
-    "thumb_mobile": "templates/scholar/thumb-mobile.png"
+    "thumb_mobile": "templates/scholar/thumb-mobile.png",
+    "thumb_small": "templates/scholar/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/scholar/thumb-mobile-sm.webp"
   },
   {
     "name": "smile",
@@ -592,7 +625,9 @@ window.CATALOG = [
     ],
     "path": "templates/smile/index.html",
     "thumb_desktop": "templates/smile/thumb-desktop.png",
-    "thumb_mobile": "templates/smile/thumb-mobile.png"
+    "thumb_mobile": "templates/smile/thumb-mobile.png",
+    "thumb_small": "templates/smile/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/smile/thumb-mobile-sm.webp"
   },
   {
     "name": "polish",
@@ -633,7 +668,9 @@ window.CATALOG = [
     ],
     "path": "templates/polish/index.html",
     "thumb_desktop": "templates/polish/thumb-desktop.png",
-    "thumb_mobile": "templates/polish/thumb-mobile.png"
+    "thumb_mobile": "templates/polish/thumb-mobile.png",
+    "thumb_small": "templates/polish/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/polish/thumb-mobile-sm.webp"
   },
   {
     "name": "boho",
@@ -675,7 +712,9 @@ window.CATALOG = [
     ],
     "path": "templates/boho/index.html",
     "thumb_desktop": "templates/boho/thumb-desktop.png",
-    "thumb_mobile": "templates/boho/thumb-mobile.png"
+    "thumb_mobile": "templates/boho/thumb-mobile.png",
+    "thumb_small": "templates/boho/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/boho/thumb-mobile-sm.webp"
   },
   {
     "name": "nurse",
@@ -715,7 +754,9 @@ window.CATALOG = [
     ],
     "path": "templates/nurse/index.html",
     "thumb_desktop": "templates/nurse/thumb-desktop.png",
-    "thumb_mobile": "templates/nurse/thumb-mobile.png"
+    "thumb_mobile": "templates/nurse/thumb-mobile.png",
+    "thumb_small": "templates/nurse/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/nurse/thumb-mobile-sm.webp"
   },
   {
     "name": "kinder",
@@ -726,34 +767,36 @@ window.CATALOG = [
     ],
     "collection": "soft",
     "scroll": "parallax",
-    "description": "Một thế giới vẽ bằng sáp màu: đồi cỏ trôi theo nhiều lớp, khối gỗ đếm số, thời khoá biểu tranh trên dây phơi và tranh của các bé.",
+    "description": "Lớp mầm non trên nền trời xanh nhạt: ảnh thật của cô và lớp học dán băng keo trong hero, dải đồi sáp màu nhẹ bên dưới, khối gỗ đếm số, thời khoá biểu tranh trên dây phơi và tường tranh của các bé.",
     "palette": [
-      "#FFF7E8",
+      "#DFF1FF",
       "#F25C54",
-      "#4D9DE0",
-      "#F7C548"
+      "#F7C548",
+      "#4D9DE0"
     ],
     "fonts": [
       "Grandstander",
       "K2D"
     ],
     "features": [
-      "Đồi sáp màu trôi nhiều lớp",
-      "Khối gỗ đồ chơi đếm số",
+      "Ảnh thật dán băng keo, trôi nhiều lớp",
+      "Khối gỗ đồ chơi kèm câu ngữ cảnh",
       "Thời khoá biểu tranh lật",
-      "Tường tranh của các bé"
+      "Tường ảnh dự án của lớp"
     ],
     "persona_long": "Giáo viên mầm non, bảo mẫu, chủ nhóm trẻ hay giáo viên năng khiếu cho trẻ nhỏ muốn ba mẹ thấy ngay một lớp học ấm áp, vui và có nề nếp",
     "features_long": [
-      "Hero là bức tranh sáp màu: mặt trời làm hào quang sau chân dung, đồi cỏ, ngôi nhà và con diều trôi ở các độ sâu khác nhau khi cuộn",
-      "Bốn con số là bốn khối gỗ đồ chơi đỏ, xanh, vàng, lục rơi xuống nảy nhẹ; giới thiệu viết trên trang vở ô li cạnh tranh bé vẽ cô",
+      "Hero là một mảng tường trời xanh nhạt: ảnh thật của cô với các con (chỉ thấy lưng, tay, tranh của bé), ảnh phòng lớp và góc vẽ dán băng keo, mỗi tấm trôi ở một độ sâu khác nhau khi cuộn; dải đồi sáp màu nhạt chạy dưới chân",
+      "Tên cô in lớn với nhãn danh xưng, một nét sáp vàng tự gạch chân tên gọi; dòng đầu ghi nghề và nơi dạy như tiêu đề tạp chí",
+      "Hai con số là hai khối gỗ màu pastel rơi xuống nảy nhẹ, mỗi khối kèm một câu ngữ cảnh; giới thiệu viết trên trang vở ô li cạnh ảnh món quà các bé tặng cô",
       "Một ngày ở lớp là thời khoá biểu bằng tranh kẹp trên dây phơi, bấm để lật xem các con học gì, ô đang diễn ra theo giờ thật có nhãn Bây giờ",
-      "Kinh nghiệm là ô nhảy lò cò, viên sỏi nhảy tới công việc đang xem; dự án là tranh trẻ con dán băng keo trên tường lớp",
-      "Lời nhắn phụ huynh trên giấy sổ liên lạc, thiệp cảm ơn bằng giấy màu có nút chép email; tắt chuyển động thì cuộn thường, không trôi"
+      "Kinh nghiệm là ô nhảy lò cò, viên sỏi nhảy tới công việc đang xem; dự án là ảnh tranh của bé và góc lớp dán trên tường, lời nhắn phụ huynh trên giấy sổ liên lạc, thiệp cảm ơn có ảnh cô và nút chép email"
     ],
     "path": "templates/kinder/index.html",
     "thumb_desktop": "templates/kinder/thumb-desktop.png",
-    "thumb_mobile": "templates/kinder/thumb-mobile.png"
+    "thumb_mobile": "templates/kinder/thumb-mobile.png",
+    "thumb_small": "templates/kinder/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/kinder/thumb-mobile-sm.webp"
   },
   {
     "name": "anatomy",
@@ -765,12 +808,12 @@ window.CATALOG = [
     ],
     "collection": "soft",
     "scroll": "slides",
-    "description": "Giấy ô li, mực đỏ và bút bi xanh: quả tim tự vẽ, thẻ hỏi–đáp lật được, vòng tay luân khoa và poster nghiên cứu, mỗi phần một trang vở.",
+    "description": "Giấy ô li xanh dừa cạn nhạt, mực đỏ và bút bi xanh: quả tim tự vẽ từng nét, ảnh thẻ thật dán băng keo, thẻ hỏi–đáp lật được, vòng tay luân khoa và poster nghiên cứu có ảnh thật, mỗi phần một trang vở.",
     "palette": [
-      "#FBFAF5",
-      "#C8312F",
+      "#E5E9FA",
       "#2445A8",
-      "#1F2430"
+      "#CFC6F2",
+      "#C8312F"
     ],
     "fonts": [
       "IBM Plex Serif",
@@ -779,21 +822,23 @@ window.CATALOG = [
     ],
     "features": [
       "Quả tim tự vẽ từng nét",
+      "Ảnh thẻ thật dán băng keo",
       "Thẻ hỏi–đáp lật được",
-      "Vòng tay luân khoa bệnh viện",
-      "Poster nghiên cứu đổi theo tab"
+      "Vòng tay luân khoa bệnh viện"
     ],
     "persona_long": "Sinh viên y khoa, sinh viên điều dưỡng hay bác sĩ nội trú trẻ muốn thầy cô, bệnh viện và hội đồng tuyển chọn thấy mình học kỹ, đi lâm sàng chăm và có nghiên cứu thật",
     "features_long": [
-      "Trang bìa trên giấy ô li có lề đỏ: quả tim giải phẫu tự vẽ từng nét bút, động mạch tô đỏ, tĩnh mạch tô xanh, chú thích viết tay và ảnh thẻ dán băng keo",
+      "Trang bìa trên giấy ô li xanh dừa cạn nhạt có lề đỏ: tên in lớn, quả tim giải phẫu tự vẽ từng nét bút (động mạch tô đỏ, tĩnh mạch tô xanh, chú thích viết tay), ảnh chân dung thật dán băng keo như ảnh thẻ và một ảnh phòng thực hành dán dưới nút",
       "Mỗi phần là một trang vở chiếm trọn màn hình, cuộn là lật trang; mép phải có tab đánh số, góc dưới có số trang, thước kẻ trên cùng chạy theo tiến độ",
-      "Trang ghi chú có nhãn vở điền tay, bốn con số khoanh mực đỏ và ba thẻ ôn bài hỏi–đáp bấm để lật",
-      "Luân khoa là các vòng tay bệnh viện màu theo khoa, bấm vòng nào thì phiếu luân khoa bên cạnh đổi theo; nghiên cứu là poster ghim hai đinh, chọn dự án ở danh sách bên trái",
-      "Trang cuối có ảnh thứ hai, dòng liên hệ với nút chép email và thẻ lịch trực tuần đánh dấu hôm nay; tắt chuyển động thì cuộn thường, mọi thứ hiện ngay"
+      "Trang ghi chú có nhãn vở điền tay, hai con số khoanh mực đỏ kèm ngữ cảnh và ba thẻ ôn bài hỏi–đáp bấm để lật",
+      "Luân khoa là các vòng tay bệnh viện màu theo khoa, bấm vòng nào thì phiếu luân khoa bên cạnh đổi theo; nghiên cứu là poster ghim hai đinh có ảnh thật, chọn dự án ở danh sách bên trái",
+      "Hoạt động tình nguyện là ảnh thật dán băng keo; trang cuối có ảnh thứ hai, dòng liên hệ với nút chép email và thẻ lịch trực tuần đánh dấu hôm nay; tắt chuyển động thì cuộn thường, mọi thứ hiện ngay"
     ],
     "path": "templates/anatomy/index.html",
     "thumb_desktop": "templates/anatomy/thumb-desktop.png",
-    "thumb_mobile": "templates/anatomy/thumb-mobile.png"
+    "thumb_mobile": "templates/anatomy/thumb-mobile.png",
+    "thumb_small": "templates/anatomy/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/anatomy/thumb-mobile-sm.webp"
   },
   {
     "name": "concierge",
@@ -824,7 +869,9 @@ window.CATALOG = [
     ],
     "path": "templates/concierge/index.html",
     "thumb_desktop": "templates/concierge/thumb-desktop.png",
-    "thumb_mobile": "templates/concierge/thumb-mobile.png"
+    "thumb_mobile": "templates/concierge/thumb-mobile.png",
+    "thumb_small": "templates/concierge/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/concierge/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-pop",
@@ -835,12 +882,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide 9 trang xanh cỏ, xám sương, than chì: chữ khổng lồ, hình người dán sticker tay xách giỏ, túi vàng chanh và hiệu ứng đẩy slide.",
+    "description": "Bộ slide 9 trang xanh cỏ và vàng chanh, chữ đen: chữ khổng lồ, người thật tách nền viền sticker đứng lọt vào chữ, ảnh chiến dịch màu thật và hiệu ứng đẩy slide.",
     "palette": [
-      "#E9ECE8",
       "#2DB34A",
       "#FFE14D",
-      "#1E2220"
+      "#141714",
+      "#136B2D"
     ],
     "fonts": [
       "Anton",
@@ -849,21 +896,24 @@ window.CATALOG = [
     ],
     "features": [
       "Slide đẩy lên, chữ mọc",
-      "Người sticker năm tư thế",
+      "Người thật tách nền viền sticker",
       "Đạo cụ vàng nảy vào",
       "Con số dự án khổng lồ"
     ],
     "persona_long": "Marketer FMCG, brand executive, trade marketing hay người làm bán lẻ muốn hồ sơ trông như một bộ slide pitch thật, vui mắt mà vẫn có số liệu",
     "features_long": [
-      "Bìa chữ PORTFOLIO khổng lồ, hình người đứng lọt giữa các chữ cái với một chữ đè lên phía trước",
-      "Chuyển slide kiểu push: slide sau đẩy slide trước lên, chữ khổng lồ mọc từng ký tự, giỏ mây và túi vàng nảy vào",
-      "Năm tư thế người cắt dán viền trắng: chống hông, vẫy tay, đội túi giữ thăng bằng, sải bước, chỉ tay",
+      "Bìa xanh cỏ với chữ PORTFOLIO khổng lồ, người thật tách nền đứng lọt giữa các chữ cái, nửa dưới một chữ đè lên phía trước",
+      "Slide xen kẽ xanh cỏ #2DB34A và vàng chanh #FFE14D, chữ đen; túi, giỏ vàng viền sticker là motif lặp lại",
+      "Chuyển slide kiểu push: slide sau đẩy slide trước lên, chữ khổng lồ mọc từng ký tự, người trồi lên từ mép dưới, đạo cụ nảy vào",
+      "Hai dáng của cùng một người thật viền trắng kiểu sticker, slide kỹ năng dùng ảnh khung dán băng keo; dự án là ảnh thật màu rực",
       "Slide dự án tâm đắc với con số kết quả cỡ lớn, ba bước làm và ảnh bìa dán sticker",
       "Phím mũi tên, cuộn chuột, chấm điều hướng, hash từng slide; điện thoại cuộn thường, tắt chuyển động thì không hiệu ứng"
     ],
     "path": "templates/deck-pop/index.html",
     "thumb_desktop": "templates/deck-pop/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-pop/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-pop/thumb-mobile.png",
+    "thumb_small": "templates/deck-pop/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-pop/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-ink",
@@ -875,12 +925,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide mực đỏ trên giấy trắng: chữ khổng lồ đập xuống, hình cắt nền chen giữa chữ, lật trang bằng vệt mực loang.",
+    "description": "Bộ slide đỏ mực xen đen mực, chữ trắng: chữ khổng lồ đập xuống, người thật tách nền đen trắng chen giữa chữ, lật trang bằng vệt mực loang.",
     "palette": [
-      "#FAF7F2",
       "#D0102E",
       "#141012",
-      "#A50C25"
+      "#FFFFFF",
+      "#6E0618"
     ],
     "fonts": [
       "Big Shoulders Display",
@@ -890,20 +940,22 @@ window.CATALOG = [
     "features": [
       "Lật trang bằng vệt mực",
       "Chữ khổng lồ đập xuống",
-      "Năm dáng hình cắt nền",
-      "Giọt mực chảy, đọng lại"
+      "Người thật tách nền giữa chữ",
+      "Ảnh in đen trắng pha mực đỏ"
     ],
     "persona_long": "Content writer, copywriter, biên tập viên, người viết kịch bản hay làm SEO content muốn hồ sơ đọc như một bộ slide thuyết trình gọn, đậm chất biên tập",
     "features_long": [
-      "Chín slide toàn màn hình theo đúng mạch trình chiếu: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Dự án tiêu biểu, Liên hệ, Cảm ơn",
+      "Chín slide toàn màn hình theo đúng mạch trình chiếu: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Dự án tiêu biểu, Liên hệ, Cảm ơn; slide đỏ mực và đen mực xen kẽ",
       "Lật trang bằng cuộn chuột, vuốt, phím mũi tên, chấm điều hướng hoặc #hash; vệt mực SVG loang từ góc màn hình để mở slide mới",
-      "Chữ khổng lồ đập xuống rồi nảy nhẹ, tự co giãn theo khung; trang bìa có hình người đứng lọt giữa chữ PORTFOLIO",
-      "Năm dáng hình cắt nền kiểu minh hoạ thời trang: cầm bút máy, khoanh tay tựa vệt mực, ngồi gõ laptop, đeo kính râm, vẫy tay",
-      "Dự án tiêu biểu với con số kết quả cỡ lớn, liên hệ trên nền đỏ có nút chép email; điện thoại cuộn dọc, giảm chuyển động thì cuộn thường"
+      "Chữ khổng lồ đập xuống rồi nảy nhẹ, tự co giãn theo khung; trang bìa có người thật tách nền, viền trắng như hình cắt dán, ngồi viết lọt giữa chữ PORTFOLIO",
+      "Hai dáng của cùng một người (viết sổ, gõ laptop trên chữ Kỹ năng) cùng ảnh in khung dán băng dính; mọi ảnh đen trắng pha mực đỏ nên ảnh của khách tự ăn theo tông",
+      "Dự án tiêu biểu với con số kết quả cỡ lớn, liên hệ có nút chép email; điện thoại cuộn dọc, giảm chuyển động thì cuộn thường; thiếu ảnh thì tự ẩn hình người"
     ],
     "path": "templates/deck-ink/index.html",
     "thumb_desktop": "templates/deck-ink/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-ink/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-ink/thumb-mobile.png",
+    "thumb_small": "templates/deck-ink/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-ink/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-burst",
@@ -915,35 +967,37 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide bê tông xám, cam blaze và đen: starburst răng cưa quay sau đầu nhân vật, chữ khổng lồ rơi từng chữ cái, chuyển slide bằng cú zoom xoay.",
+    "description": "Bộ slide đen và cam đỏ: người thật tách nền đứng lọt vào tên khổng lồ, starburst trắng quay sau đầu, ảnh dự án đen trắng, chuyển slide bằng cú zoom xoay.",
     "palette": [
-      "#D6D3CD",
       "#FF4A1C",
       "#121212",
-      "#EFEDE8"
+      "#FFFFFF",
+      "#C9360E"
     ],
     "fonts": [
       "Unbounded",
-      "Manrope",
-      "Sedgwick Ave Display"
+      "Manrope"
     ],
     "features": [
       "Chuyển slide zoom xoay",
-      "Starburst quay sau nhân vật",
-      "Chữ khổng lồ rơi từng chữ",
+      "Người thật tách nền trước chữ khổng lồ",
+      "Starburst quay sau đầu",
       "Brand board dự án nổi bật"
     ],
     "persona_long": "Graphic designer, art director, designer nhận diện thương hiệu hay bao bì muốn hồ sơ trông như một bộ slide poster chữ to, màu dứt khoát để gửi cho khách hàng và studio",
     "features_long": [
       "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 08, chấm điều hướng, thanh tiến độ, lăn chuột, vuốt, phím mũi tên, Space, Home/End và đường dẫn #experience",
-      "Chuyển slide bằng cú zoom xoay: slide mới xoay vào từ nhỏ, slide cũ phóng to rồi mờ đi; starburst xoay vào, chữ khổng lồ rơi từng chữ cái, hình người trượt lên từ mép dưới",
-      "Bìa HI! I'M KHÁNH với chữ viền CREATIVE PORTFOLIO chạy nền, người tách nền đứng lọt vào chữ, nét cọ khô cam sau tiêu đề",
-      "Kinh nghiệm là timeline ngang bốn studio trên nét cọ, dự án là lưới bốn thẻ bấm xem chi tiết, dự án nổi bật dựng thành brand board có bảng màu, chữ và con số kết quả",
-      "Năm tư thế người tách nền xám đen điểm cam; trên điện thoại slide xếp dọc, giảm chuyển động thì cuộn thường"
+      "Chuyển slide bằng cú zoom xoay: slide mới xoay vào từ nhỏ, slide cũ phóng to rồi mờ đi; starburst xoay vào, chữ khổng lồ rơi từng chữ cái, người tách nền trượt lên từ mép dưới",
+      "Bìa cam với tên khổng lồ, người thật tách nền đứng lọt vào chữ, starburst trắng sau đầu, chữ viền BRAND · PACKAGING · TYPE chạy nền",
+      "Slide xen kẽ cam #FF4A1C và đen #121212; mọi ảnh hiển thị đen trắng tương phản cao nên ảnh của khách cũng tự ăn theo tông",
+      "Kinh nghiệm là timeline ngang trên nét cọ, dự án là lưới bốn thẻ ảnh thật bấm xem chi tiết, dự án nổi bật dựng thành brand board có bảng màu, chữ và con số kết quả",
+      "Hai tư thế của cùng một người thật, ảnh khung dán băng keo ở các slide còn lại; trên điện thoại slide xếp dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-burst/index.html",
     "thumb_desktop": "templates/deck-burst/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-burst/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-burst/thumb-mobile.png",
+    "thumb_small": "templates/deck-burst/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-burst/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-doodle",
@@ -954,12 +1008,12 @@ window.CATALOG = [
     "tags": [
       "business"
     ],
-    "description": "Portfolio trình chiếu tông đá be, đỏ rượu: chữ khổng lồ, hình người đen trắng chen vào chữ, ảnh mood board và nét vẽ tay tự hiện khi sang slide.",
+    "description": "Portfolio trình chiếu nền vàng mù tạt nhạt xen slide đỏ rượu: chữ khổng lồ, người thật tách nền đứng chen vào chữ, ảnh văn phòng và cửa hàng đen trắng ấm kiểu mood board, nét vẽ tay tự hiện khi sang slide.",
     "palette": [
-      "#E7DFD1",
+      "#F2E2A8",
       "#5A1424",
-      "#3D0C18",
-      "#16110F"
+      "#16110F",
+      "#E4CC7C"
     ],
     "fonts": [
       "League Gothic",
@@ -969,20 +1023,22 @@ window.CATALOG = [
     "features": [
       "Lật slide bằng phím, cuộn, vuốt",
       "Nét vẽ tay tự vẽ",
-      "Hình người chen vào chữ",
-      "Ảnh đen trắng kiểu mood board"
+      "Người thật tách nền chen vào chữ",
+      "Ảnh thật đen trắng kiểu mood board"
     ],
     "persona_long": "Project manager, business development, account manager hoặc người làm vận hành bán lẻ muốn hồ sơ trông như một bộ slide thuyết trình gọn, tự tin và có cá tính",
     "features_long": [
       "Mỗi phần là một slide 16:9 toàn màn hình với bộ đếm 03 / 09, thanh tiến độ, chấm điều hướng, phím mũi tên, cuộn chuột, vuốt và link #hash cho từng slide",
-      "Trang bìa: chữ PORTFOLIO khổng lồ, hình người tách nền đứng chen vào giữa chữ, nhãn viết tay có mũi tên chỉ vào",
-      "Chuyển slide bằng crossfade mềm kèm parallax ngang: chữ, ảnh và hình người trượt mỗi lớp một tốc độ, rồi mũi tên, tim, tia sét, ngôi sao tự vẽ ra",
-      "Kinh nghiệm trên slide đỏ rượu nối các vai trò bằng mũi tên vẽ tay, dự án xếp kiểu mood board, slide dự án nổi bật khoanh con số kết quả",
-      "Ảnh tự chuyển đen trắng ấm; điện thoại xếp slide dọc, tắt chuyển động thì cuộn thường và nét vẽ hiện sẵn"
+      "Trang bìa: chữ PORTFOLIO khổng lồ màu đỏ rượu, ảnh người thật tách nền đứng chen vào giữa chữ với viền sticker, nhãn viết tay có mũi tên chỉ vào",
+      "Chuyển slide bằng crossfade mềm kèm parallax ngang: chữ, ảnh và người tách nền trượt mỗi lớp một tốc độ, rồi mũi tên, tim, tia sét, vòng khoanh tự vẽ ra",
+      "Slide sáng vàng mù tạt nhạt xen slide đỏ rượu (Học vấn, Kinh nghiệm, Cảm ơn); dự án là ảnh thật phòng họp, cửa hàng, bắt tay đối tác xếp kiểu mood board, slide dự án nổi bật khoanh con số kết quả",
+      "Ba dáng của cùng một người thật (ôm laptop, cầm máy tính bảng); ảnh tự chuyển đen trắng ấm; thiếu ảnh thì ẩn hình người; điện thoại xếp slide dọc, tắt chuyển động thì cuộn thường và nét vẽ hiện sẵn"
     ],
     "path": "templates/deck-doodle/index.html",
     "thumb_desktop": "templates/deck-doodle/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-doodle/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-doodle/thumb-mobile.png",
+    "thumb_small": "templates/deck-doodle/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-doodle/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-taupe",
@@ -994,12 +1050,12 @@ window.CATALOG = [
       "media",
       "fashion"
     ],
-    "description": "Bộ slide tông be taupe và tím mauve dịu: bóng khung cửa sổ trôi chậm qua từng trang, chữ serif thanh mảnh khổng lồ và ảnh có thanh chú thích.",
+    "description": "Bộ slide đơn sắc tím mauve: slide hồng taupe xen slide mauve đậm, bóng khung cửa sổ trôi chậm, chữ serif thanh mảnh khổng lồ và người thật tách nền cầm máy ảnh đứng lọt giữa chữ PORTFOLIO.",
     "palette": [
-      "#E8DDCF",
-      "#A38D7B",
+      "#E2CFCB",
       "#7E5E69",
-      "#33251E"
+      "#3A2830",
+      "#C8ABA6"
     ],
     "fonts": [
       "Playfair",
@@ -1009,20 +1065,22 @@ window.CATALOG = [
     "features": [
       "Bóng nắng cửa sổ trôi chậm",
       "Chuyển slide vệt sáng lướt",
-      "Người tách nền lồng vào chữ",
-      "Lưới ảnh bấm xem lớn"
+      "Người thật tách nền lồng vào chữ",
+      "Lưới ảnh beauty bấm xem lớn"
     ],
     "persona_long": "Nhiếp ảnh gia chân dung, beauty, thời trang hoặc chủ studio nhỏ muốn hồ sơ trông như một bộ slide tinh tế, nhẹ nhàng để gửi cho thương hiệu và khách hàng",
     "features_long": [
       "Mỗi phần là một slide 16:9 toàn màn hình với bộ đếm 03 / 11, chấm điều hướng, thanh tiến độ, phím mũi tên, Space, Home/End và đường dẫn #ten-slide",
-      "Chuyển slide bằng vệt sáng mềm lướt ngang trong khi slide mới mờ dần vào và thu từ 1.04 về 1; chữ lớn nhô lên từng ký tự, hình người hiện ra như lấy nét",
-      "Bìa có chữ PORTFOLIO serif khổng lồ, hình người mặc suit kem đeo kính râm đứng lồng vào giữa các chữ",
-      "Bóng khung cửa sổ mờ trôi chậm trên mọi slide, khung chỉ mảnh và thanh chú thích tím mauve dưới mỗi ảnh",
-      "Hai dự án là lưới ảnh phong cảnh và dãy chân dung đen trắng, bấm để xem lớn; điện thoại xếp dọc, giảm chuyển động thì cuộn thường"
+      "Chuyển slide bằng vệt sáng mềm lướt ngang trong khi slide mới mờ dần vào và thu từ 1.04 về 1; chữ lớn nhô lên từng ký tự, người tách nền hiện ra như lấy nét",
+      "Bìa có chữ PORTFOLIO serif khổng lồ, ảnh người thật tách nền giơ máy ảnh đứng lồng vào giữa các chữ; ba dáng của cùng một người ở bìa, Về tôi và Liên hệ",
+      "Đơn sắc mauve: slide sáng hồng taupe #E2CFCB xen slide mauve #7E5E69, bóng khung cửa sổ mờ trôi chậm và thanh chú thích mauve dưới mỗi ảnh",
+      "Hai dự án là lưới ảnh beauty màu thật và dãy chân dung đen trắng, bấm để xem lớn; thiếu ảnh tách nền thì ẩn hình người; điện thoại xếp dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-taupe/index.html",
     "thumb_desktop": "templates/deck-taupe/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-taupe/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-taupe/thumb-mobile.png",
+    "thumb_small": "templates/deck-taupe/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-taupe/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-noir",
@@ -1034,12 +1092,11 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Portfolio trình chiếu đen trắng tuyệt đối: chữ cô đặc khổng lồ, người tách nền viền sáng đứng lọt giữa chữ, hạt phim và rèm sáu thanh khép mở giữa các slide.",
+    "description": "Portfolio trình chiếu đen trắng tuyệt đối: chữ cô đặc khổng lồ, người thật tách nền đứng lọt giữa chữ, ảnh phim trường đen trắng, hạt phim và rèm sáu thanh khép mở giữa các slide.",
     "palette": [
       "#060504",
       "#FFFFFF",
-      "#8E8B87",
-      "#C8CCD2"
+      "#8E8B87"
     ],
     "fonts": [
       "League Gothic",
@@ -1047,21 +1104,23 @@ window.CATALOG = [
     ],
     "features": [
       "Rèm sáu thanh chuyển slide",
-      "Người đứng lọt giữa chữ",
-      "Chữ dọc khổng lồ, hạt phim",
+      "Người thật tách nền giữa chữ",
+      "Ảnh đen trắng, hạt phim",
       "Giá treo lookbook tiêu biểu"
     ],
     "persona_long": "Stylist thời trang đường phố, videographer, nhà làm MV, người mẫu hay nhiếp ảnh gia thích ảnh đen trắng muốn hồ sơ trông như một buổi trình chiếu lookbook",
     "features_long": [
       "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 09, thanh tiến độ, vạch điều hướng, mục lục và đường dẫn #education cho từng slide",
       "Chuyển slide bằng rèm sáu thanh đen viền bạc khép lại rồi mở ra; chữ khổng lồ trượt ngang vào, người tách nền hiện dần qua lớp hạt phim",
-      "Trang bìa đặt chữ PORTFOLIO cô đặc khổng lồ, người tách nền viền sáng đứng lọt giữa chữ; slide Học vấn dựng chữ xoay dọc theo mép",
-      "Slide Giới thiệu nền giấy sáng với bảng clapper ghi số liệu, kỹ năng là các viên thuốc chữ cạnh khung ngắm REC",
-      "Dự án tiêu biểu là giá treo lookbook với con số kết quả ánh bạc; trên điện thoại các slide xếp dọc, giảm chuyển động thì cuộn thường"
+      "Trang bìa đặt chữ PORTFOLIO cô đặc khổng lồ, người thật tách nền viền sáng đứng lọt giữa chữ; ba dáng của cùng một người mẫu trải qua các slide",
+      "Mọi ảnh, kể cả ảnh màu của khách, đều hiện đen trắng; slide Học vấn và Kinh nghiệm dùng ảnh khung phim trường có chú thích",
+      "Slide Giới thiệu nền trắng với bảng clapper ghi hai con số, kỹ năng nằm cạnh khung ngắm REC; trên điện thoại các slide xếp dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-noir/index.html",
     "thumb_desktop": "templates/deck-noir/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-noir/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-noir/thumb-mobile.png",
+    "thumb_small": "templates/deck-noir/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-noir/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-retro",
@@ -1073,12 +1132,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide retro thập niên 70 màu kem, mù tạt, ô liu, sô-cô-la: khối màu bo tròn, cổng vòm cầu vồng, bảng phấn mắt, thanh kéo trước/sau.",
+    "description": "Bộ slide retro thập niên 70: slide mù tạt xen ô liu, chữ sô-cô-la và kem đổ bóng, người thật tách nền đứng trong cổng vòm cầu vồng và lọt giữa chữ PORTFOLIO, bảng phấn mắt, thanh kéo so sánh.",
     "palette": [
-      "#F3E9D2",
       "#E3A72F",
       "#6B7A3A",
-      "#4A2C21"
+      "#F3E9D2",
+      "#B4532A"
     ],
     "fonts": [
       "Tilt Warp",
@@ -1087,21 +1146,23 @@ window.CATALOG = [
     ],
     "features": [
       "Sọc màu lướt chuyển slide",
-      "Thanh kéo trước và sau",
+      "Thanh kéo so sánh hai ảnh",
       "Kỹ năng thành bảng phấn",
-      "Người đứng trong cổng vòm"
+      "Người thật đứng trong cổng vòm"
     ],
     "persona_long": "Makeup artist trang điểm cô dâu, editorial, sự kiện, chuyên viên beauty hay làm tóc muốn hồ sơ trông như một bộ slide retro ấm áp, có ảnh trước và sau để khách tin ngay",
     "features_long": [
       "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 09, thanh tiến độ ba sọc, chấm điều hướng hình ô phấn, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #skills cho từng slide",
-      "Chuyển slide bằng bảy dải màu bo tròn mù tạt, gạch, ô liu, sô-cô-la lướt ngang qua màn hình; chữ khổng lồ nhô lên từng chữ cái, khối màu quét vào, hình người bật ra",
-      "Bìa có chữ PORTFOLIO đổ bóng kiểu 70s, người tách nền đứng trong cổng vòm cầu vồng và lọt giữa các chữ cái",
-      "Kỹ năng dựng thành bảng phấn mắt với từng ô màu, kinh nghiệm là ba cột khối màu, slide Trước & Sau có thanh kéo so sánh gương mặt trước và sau khi trang điểm",
-      "Bốn tư thế người cắt dán viền kem cầm cọ, bảng phấn, son; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+      "Slide mù tạt xen ô liu; chuyển slide bằng bảy dải màu bo tròn mù tạt, gạch, ô liu, kem lướt ngang qua màn hình; chữ khổng lồ nhô lên từng chữ cái, khối màu quét vào, người bật ra",
+      "Bìa có chữ PORTFOLIO đổ bóng kiểu 70s, ảnh người thật tách nền đứng trong cổng vòm cầu vồng và lọt giữa các chữ cái; thiếu ảnh thì cổng vòm hiện chữ cái đầu tên",
+      "Kỹ năng dựng thành bảng phấn mắt cạnh một ảnh bàn trang điểm dán băng dính, kinh nghiệm là ba cột khối màu, slide dự án tiêu biểu có thanh kéo so sánh hai ảnh (trước và sau, hoặc bảng phấn và gương mặt)",
+      "Hai dáng của cùng một người mặc sườn xám sọc, ảnh dự án là ảnh trang điểm thật; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-retro/index.html",
     "thumb_desktop": "templates/deck-retro/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-retro/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-retro/thumb-mobile.png",
+    "thumb_small": "templates/deck-retro/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-retro/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-zine",
@@ -1113,12 +1174,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide như một cuốn zine tự làm: chữ cắt dán, băng dính, chấm in lưới, giấy kraft và mực xanh riso cho người pha chế.",
+    "description": "Bộ slide như một cuốn zine photocopy cho người pha chế: giấy kraft màu latte xen trang đen espresso, chữ cắt dán, băng keo, chấm in lưới; barista thật tách nền in đen trắng đứng lọt giữa chữ.",
     "palette": [
-      "#F7F3EA",
       "#D8C3A0",
       "#1A1714",
-      "#00A95C"
+      "#7A4B26",
+      "#EADBC0"
     ],
     "fonts": [
       "Dela Gothic One",
@@ -1129,19 +1190,22 @@ window.CATALOG = [
       "Chữ cắt dán kiểu tạp chí",
       "Slide thực đơn đồ uống",
       "Lật trang như zine dập ghim",
-      "Năm dáng barista tách nền"
+      "Barista thật tách nền in photocopy"
     ],
     "persona_long": "Barista, head barista, trainer pha chế, chủ quán cà phê nhỏ hay người làm đồ uống muốn hồ sơ trông như một cuốn zine cắt dán cá tính",
     "features_long": [
       "Mười slide 16:9: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Menu, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm, chấm điều hướng và đường dẫn #menu",
-      "Bìa chữ PORTFOLIO cắt dán từng ký tự trên giấy kraft, đen và xanh riso, barista bưng tách cà phê đứng lọt giữa chữ",
-      "Slide Menu đồ uống chữ ký với giá, mô tả ngắn và minh hoạ ly; dự án trình bày như ảnh dán băng keo",
-      "Hoạ tiết vòng cà phê, sticker tròn, chấm in lưới và lệch màu riso lặp lại qua các trang",
+      "Bìa chữ PORTFOLIO cắt dán từng ký tự trên giấy kraft, barista thật tách nền cầm ly cà phê đá đứng lọt giữa chữ, in kiểu photocopy đen trắng có chấm lưới",
+      "Phối màu đơn sắc cà phê: slide kraft màu latte xen slide đen espresso, điểm nhấn nâu rang; mọi ảnh tự chuyển đen trắng ngả nâu nên ảnh màu của khách cũng ăn theo tông",
+      "Ảnh thật latte art, pour-over, rang hạt và quầy bar dán băng keo như ảnh in; slide Menu đồ uống chữ ký có giá và mô tả ngắn",
+      "Hoạ tiết vòng đáy ly cà phê, sticker tròn và lớp mực lệch khuôn lặp lại qua các trang; thiếu ảnh người thì bìa hiện chữ cái đầu tên",
       "Điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-zine/index.html",
     "thumb_desktop": "templates/deck-zine/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-zine/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-zine/thumb-mobile.png",
+    "thumb_small": "templates/deck-zine/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-zine/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-blob",
@@ -1153,12 +1217,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide trắng ngà, xanh cobalt và đào: blob mềm biến hình giữa các trang, bong bóng thoại và lời chào Xin chào · Hello · Bonjour viết tay.",
+    "description": "Bộ slide pastel đào nhạt xen dừa cạn nhạt, chữ chàm: blob mềm biến hình giữa các trang, người thật tách nền đứng lọt giữa chữ PORTFOLIO, lời chào Xin chào · Hello · Bonjour viết tay.",
     "palette": [
-      "#F5F3EE",
+      "#FFE6D6",
+      "#E4E3FB",
       "#4338CA",
-      "#FFB38A",
-      "#1E1B3A"
+      "#FFC6A3"
     ],
     "fonts": [
       "Paytone One",
@@ -1166,22 +1230,24 @@ window.CATALOG = [
       "Borel"
     ],
     "features": [
-      "Blob biến hình khi chuyển slide",
+      "Blob pastel biến hình khi chuyển slide",
       "Slide ngôn ngữ có bong bóng",
-      "Năm dáng người tách nền",
+      "Năm dáng người thật tách nền",
       "Chữ khổng lồ nảy từng chữ"
     ],
     "persona_long": "Phiên dịch hội nghị, biên dịch viên, giáo viên ngoại ngữ hay hướng dẫn viên song ngữ muốn hồ sơ trông như một bộ slide thân thiện, nói được nhiều thứ tiếng",
     "features_long": [
       "Mười slide 16:9 toàn màn hình: Bìa, Về mình, Ngôn ngữ, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Dự án tiêu biểu, Liên hệ, Cảm ơn; có bộ đếm 03 / 10, thanh tiến độ, chấm điều hướng và đường dẫn #languages",
-      "Chuyển slide bằng blob SVG biến hình: ba khối màu mềm phồng lên, trôi và đổi màu sang bố cục trang mới, nền đổi tông, chữ khổng lồ nảy từng ký tự như bong bóng",
-      "Bìa chữ PORTFOLIO khổng lồ, người đeo tai nghe phiên dịch đứng lọt giữa chữ, lời chào Xin chào · Hello · Bonjour viết tay và thẻ tên hình bong bóng thoại",
+      "Chuyển slide bằng blob SVG biến hình: ba khối pastel đào và tím nhạt phồng lên, trôi và đổi màu sang bố cục trang mới, nền đổi tông, chữ khổng lồ nảy từng ký tự như bong bóng",
+      "Bìa chữ PORTFOLIO khổng lồ màu chàm, ảnh người thật tách nền đứng lọt giữa chữ, lời chào Xin chào · Hello · Bonjour viết tay và thẻ tên hình bong bóng thoại",
       "Slide Ngôn ngữ riêng: mỗi thứ tiếng là một blob có mã VI / EN / FR, trình độ, thang năm chấm và bong bóng lời chào",
-      "Năm dáng người tách nền viền sticker: đeo tai nghe, ghi chép, vẫy tay, cầm micro, ôm từ điển; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+      "Năm dáng của cùng một người, ảnh thật tách nền: cầm sách, đọc sách, đội sách lên đầu; ảnh dự án là ảnh thật; thiếu ảnh thì ẩn hình người; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-blob/index.html",
     "thumb_desktop": "templates/deck-blob/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-blob/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-blob/thumb-mobile.png",
+    "thumb_small": "templates/deck-blob/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-blob/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-sale",
@@ -1193,10 +1259,11 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide flash sale trắng, hồng điện, vàng chanh và đen: nhãn giá treo dây, starburst SALE, khung livestream thả tim và đồng hồ đếm ngược.",
+    "description": "Bộ slide flash sale hồng phấn và hồng điện: người thật mặc áo dài tách nền đứng lọt vào chữ PORTFOLIO, nhãn giá vàng treo dây, starburst SALE, khung livestream thả tim và đồng hồ đếm ngược.",
     "palette": [
-      "#FFFFFF",
+      "#FFD6E6",
       "#FF2E7E",
+      "#C2105A",
       "#FFE14D",
       "#111111"
     ],
@@ -1207,21 +1274,24 @@ window.CATALOG = [
     ],
     "features": [
       "Slide rơi đung đưa nhãn giá",
+      "Người thật tách nền trước chữ khổng lồ",
       "Khung livestream thả tim",
-      "Đồng hồ đếm ngược dự án",
-      "Bốn dáng người tách nền"
+      "Đồng hồ đếm ngược dự án"
     ],
     "persona_long": "Chủ shop thời trang online, host livestream bán hàng, người bán trên sàn thương mại điện tử hay KOC muốn hồ sơ trông như một bộ slide flash sale rực rỡ, có số đơn và số người xem để chứng minh năng lực",
     "features_long": [
       "Chín slide 16:9 toàn màn hình: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Tâm đắc, Liên hệ, Cảm ơn; bộ đếm 03 / 09 trong thanh hình nhãn giá, chấm điều hướng hình nhãn, phím mũi tên, Space, Home/End, cuộn, vuốt và đường dẫn #experience",
       "Chuyển slide kiểu nhãn giá: slide cũ lật nghiêng như mặt sau của nhãn, slide mới rơi xuống trên sợi dây có khoen rồi đung đưa đến khi đứng yên; chữ khổng lồ lật vào từng chữ cái, starburst bật ra, nhãn treo lắc lư",
-      "Bìa chữ PORTFOLIO nghiêng đậm đổ bóng vàng, người tách nền xách túi mua sắm đứng lọt giữa chữ trước starburst hồng, nhãn giá treo ghi năm và tên shop",
-      "Slide Về mình có khung điện thoại livestream với bình luận, tim bay lên và huy hiệu LIVE; học vấn là ba nhãn giá treo dây, kinh nghiệm là ba phiếu voucher có đường xé răng cưa",
-      "Dự án tâm đắc có con số kết quả trong starburst và đồng hồ đếm ngược chạy thật; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+      "Bìa hồng phấn với chữ PORTFOLIO nghiêng đậm đổ bóng hồng điện, người thật tách nền viền sticker trắng đứng lọt giữa chữ trước starburst, nhãn giá vàng treo ghi năm và tên shop",
+      "Slide xen kẽ hồng phấn #FFD6E6 và hồng điện #FF2E7E, vàng chanh chỉ ở nhãn giá nhỏ; ảnh sản phẩm thật màu thật: livestream, bộ sưu tập, giá treo đồ, túi giấy",
+      "Slide Về mình có khung điện thoại livestream: người tách nền đứng trước giá treo đồ, bình luận chạy, tim bay lên; học vấn là ba nhãn giá treo dây, kinh nghiệm là ba phiếu voucher có đường xé răng cưa",
+      "Dự án tâm đắc có con số kết quả trong starburst và đồng hồ đếm ngược chạy thật; liên hệ có ảnh khung dán nhãn giá; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-sale/index.html",
     "thumb_desktop": "templates/deck-sale/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-sale/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-sale/thumb-mobile.png",
+    "thumb_small": "templates/deck-sale/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-sale/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-gala",
@@ -1233,12 +1303,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide ngà, đất nung, xanh xô thơm: chuyển trang như thiệp cưới mở gấp, hoa ép, ruy băng, lịch trình ngày cưới và sơ đồ bàn tiệc bấm được.",
+    "description": "Bộ slide xanh xô thơm nhạt xen xô thơm đậm, điểm đất nung: chuyển trang như thiệp cưới mở gấp, người thật tách nền đứng lọt giữa chữ PORTFOLIO, ảnh tiệc cưới thật đóng khung giấy, lịch trình ngày cưới và sơ đồ bàn tiệc bấm được.",
     "palette": [
-      "#FAF6EF",
+      "#DCE5D3",
+      "#5E6F56",
       "#C97C5D",
-      "#9AAE8C",
-      "#3A2E2A"
+      "#CBD8C0"
     ],
     "fonts": [
       "Yeseva One",
@@ -1247,21 +1317,24 @@ window.CATALOG = [
     ],
     "features": [
       "Thiệp mở gấp chuyển slide",
+      "Người thật tách nền trên bìa",
       "Lịch trình ngày cưới từng giờ",
-      "Sơ đồ bàn tiệc bấm xem",
-      "Bốn dáng người tách nền"
+      "Sơ đồ bàn tiệc bấm xem"
     ],
     "persona_long": "Wedding planner, điều phối tiệc cưới, người tổ chức sự kiện doanh nghiệp hay chủ studio cưới trọn gói muốn hồ sơ trông như một bộ thiệp mời tinh tế, chỉn chu đến từng phút",
     "features_long": [
-      "Mười slide 16:9: Bìa, Xin chào, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Lịch trình, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm 07 / 10, thanh tiến độ, chấm điều hướng, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #schedule",
-      "Chuyển slide như thiệp cưới mở gấp: hai cánh giấy ngà gập lại có bóng mềm, con dấu sáp in chữ lồng nảy lên giữa dải ruy băng rồi hai cánh mở ra trang mới; chữ khổng lồ mở ra từng ký tự",
-      "Bìa chữ PORTFOLIO serif đậm khổng lồ, người tách nền cầm bìa kẹp hồ sơ, đeo tai nghe bộ đàm, đứng lọt giữa chữ trước tấm thiệp gấp ba màu xô thơm buộc nơ",
-      "Kỹ năng là thực đơn tiệc cưới, kinh nghiệm buộc dọc một dải ruy băng có nơ, lịch trình ngày cưới từ 06:00 đến 21:30, slide Tâm đắc có sơ đồ 12 bàn tròn bấm từng bàn để xem nhóm khách",
-      "Bốn dáng người viền sticker: cầm bìa kẹp, ôm bó hoa, cầm bộ đàm, giơ phong thư dấu sáp; liên hệ là thiệp R.S.V.P; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+      "Mười slide 16:9: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Lịch trình, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm 07 / 10, thanh tiến độ, chấm điều hướng, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #schedule",
+      "Chuyển slide như thiệp cưới mở gấp: hai cánh giấy gập lại có bóng mềm, con dấu sáp in chữ lồng nảy lên giữa dải ruy băng rồi hai cánh mở ra trang mới; chữ khổng lồ mở ra từng ký tự",
+      "Bìa chữ PORTFOLIO serif đậm khổng lồ, người thật tách nền đứng lọt giữa chữ trước tấm thiệp gấp ba màu xô thơm buộc nơ đất nung",
+      "Phối màu tương đồng dịu: slide xô thơm nhạt #DCE5D3 xen #CBD8C0, vài slide xô thơm đậm #5E6F56, đất nung #C97C5D chỉ ở ruy băng, nơ, dấu sáp",
+      "Dự án là bốn ảnh tiệc cưới thật đóng khung giấy, slide Về mình, Kỹ năng và Liên hệ có ảnh thật dán băng keo kèm chú thích; khách có nhiều dáng tách nền thì thay vào từng slide",
+      "Kỹ năng là thực đơn tiệc cưới, kinh nghiệm buộc dọc một dải ruy băng có nơ, lịch trình ngày cưới từ 06:00 đến 21:30, slide Tâm đắc có sơ đồ 12 bàn tròn bấm từng bàn để xem nhóm khách; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-gala/index.html",
     "thumb_desktop": "templates/deck-gala/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-gala/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-gala/thumb-mobile.png",
+    "thumb_small": "templates/deck-gala/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-gala/thumb-mobile-sm.webp"
   },
   {
     "name": "deck-tour",
@@ -1273,12 +1346,12 @@ window.CATALOG = [
     ],
     "collection": "deck",
     "scroll": "slides",
-    "description": "Bộ slide như tấm bản đồ gấp màu giấy, xanh biển, vàng cờ: người cầm cờ dẫn đoàn lọt giữa chữ XIN CHÀO, lộ trình chấm chấm, ghim bản đồ.",
+    "description": "Bộ slide bản đồ gấp, xanh biển xen vàng cờ: người thật tách nền đeo ba lô vàng đứng lọt giữa chữ XIN CHÀO, lộ trình chấm chấm, ghim bản đồ và ảnh thật Hội An, Hạ Long, miền Tây.",
     "palette": [
-      "#FFFDF6",
       "#0F6E8C",
       "#FFC93C",
-      "#1D2B2F"
+      "#1D2B2F",
+      "#F4FAFB"
     ],
     "fonts": [
       "Roboto Slab",
@@ -1288,19 +1361,21 @@ window.CATALOG = [
       "Chuyển slide lướt trên bản đồ",
       "Kinh nghiệm thành lộ trình ghim",
       "Slide ngôn ngữ bóng thoại",
-      "Bong bóng tỉ lệ đoàn khách"
+      "Người thật tách nền, ảnh tour thật"
     ],
     "persona_long": "Hướng dẫn viên du lịch quốc tế, trưởng đoàn, điều hành tour hay nhân viên lữ hành nói nhiều thứ tiếng muốn hồ sơ trông như một cuốn sổ tay bản đồ, kể rõ tuyến đã dẫn, ngôn ngữ và loại đoàn từng phục vụ",
     "features_long": [
       "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 10, thước tỉ lệ bản đồ làm thanh tiến độ, chấm điều hướng hình ghim, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #languages cho từng slide",
       "Chuyển slide kiểu bay trên bản đồ: trang hiện tại thu nhỏ xuống mặt bàn kẻ lưới, lướt sang trang kế, một đường chấm chấm tự vẽ và lá cờ vàng chạy theo, rồi trang mới phóng to; chữ khổng lồ mở gấp từng chữ cái",
-      "Bìa có chữ XIN CHÀO khổng lồ, người tách nền cầm cờ dẫn đoàn đứng lọt giữa hai chữ, đường đồng mức, la bàn, toạ độ và ô chú giải như bản đồ thật",
-      "Kinh nghiệm vẽ thành lộ trình có ghim đánh số, ngôn ngữ là ba bóng thoại Xin chào, Hello, Annyeong, đoàn khách có thước tỉ lệ và bong bóng phần trăm, tour nổi bật kèm bản đồ lộ trình",
-      "Bốn tư thế người cắt dán viền giấy: cầm cờ, đeo micro thuyết minh, chỉ tay giới thiệu, vẫy chào đội mũ; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+      "Bìa nền xanh biển có chữ XIN CHÀO khổng lồ, ảnh người thật tách nền đeo ba lô vàng đứng lọt giữa hai chữ, bóng in lệch như giấy cắt dán, đường đồng mức, la bàn, toạ độ và ô chú giải như bản đồ thật",
+      "Kinh nghiệm vẽ thành lộ trình có ghim đánh số, ngôn ngữ là ba bóng thoại Xin chào, Hello, Annyeong, đoàn khách có thước tỉ lệ và bong bóng phần trăm, tour nổi bật kèm bản đồ vẽ tay và ảnh tour cài góc; trang Liên hệ lồng ảnh đèn lồng Hội An trong ghim bản đồ",
+      "Hai dáng của cùng một người, ảnh thật tách nền; ảnh tour là ảnh thật phố cổ Hội An, vịnh Hạ Long, kênh rạch miền Tây; thiếu ảnh thì ẩn hình người hoặc hiện chữ viết tắt trong ghim; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
     ],
     "path": "templates/deck-tour/index.html",
     "thumb_desktop": "templates/deck-tour/thumb-desktop.png",
-    "thumb_mobile": "templates/deck-tour/thumb-mobile.png"
+    "thumb_mobile": "templates/deck-tour/thumb-mobile.png",
+    "thumb_small": "templates/deck-tour/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deck-tour/thumb-mobile-sm.webp"
   },
   {
     "name": "sunny",
@@ -1337,7 +1412,9 @@ window.CATALOG = [
     ],
     "path": "templates/sunny/index.html",
     "thumb_desktop": "templates/sunny/thumb-desktop.png",
-    "thumb_mobile": "templates/sunny/thumb-mobile.png"
+    "thumb_mobile": "templates/sunny/thumb-mobile.png",
+    "thumb_small": "templates/sunny/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/sunny/thumb-mobile-sm.webp"
   },
   {
     "name": "bento",
@@ -1375,7 +1452,9 @@ window.CATALOG = [
     ],
     "path": "templates/bento/index.html",
     "thumb_desktop": "templates/bento/thumb-desktop.png",
-    "thumb_mobile": "templates/bento/thumb-mobile.png"
+    "thumb_mobile": "templates/bento/thumb-mobile.png",
+    "thumb_small": "templates/bento/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/bento/thumb-mobile-sm.webp"
   },
   {
     "name": "atelier",
@@ -1404,7 +1483,9 @@ window.CATALOG = [
     ],
     "path": "templates/atelier/index.html",
     "thumb_desktop": "templates/atelier/thumb-desktop.png",
-    "thumb_mobile": "templates/atelier/thumb-mobile.png"
+    "thumb_mobile": "templates/atelier/thumb-mobile.png",
+    "thumb_small": "templates/atelier/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/atelier/thumb-mobile-sm.webp"
   },
   {
     "name": "casebook",
@@ -1442,7 +1523,9 @@ window.CATALOG = [
     ],
     "path": "templates/casebook/index.html",
     "thumb_desktop": "templates/casebook/thumb-desktop.png",
-    "thumb_mobile": "templates/casebook/thumb-mobile.png"
+    "thumb_mobile": "templates/casebook/thumb-mobile.png",
+    "thumb_small": "templates/casebook/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/casebook/thumb-mobile-sm.webp"
   },
   {
     "name": "workspace",
@@ -1480,7 +1563,9 @@ window.CATALOG = [
     ],
     "path": "templates/workspace/index.html",
     "thumb_desktop": "templates/workspace/thumb-desktop.png",
-    "thumb_mobile": "templates/workspace/thumb-mobile.png"
+    "thumb_mobile": "templates/workspace/thumb-mobile.png",
+    "thumb_small": "templates/workspace/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/workspace/thumb-mobile-sm.webp"
   },
   {
     "name": "mediakit",
@@ -1511,7 +1596,9 @@ window.CATALOG = [
     ],
     "path": "templates/mediakit/index.html",
     "thumb_desktop": "templates/mediakit/thumb-desktop.png",
-    "thumb_mobile": "templates/mediakit/thumb-mobile.png"
+    "thumb_mobile": "templates/mediakit/thumb-mobile.png",
+    "thumb_small": "templates/mediakit/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/mediakit/thumb-mobile-sm.webp"
   },
   {
     "name": "metrics",
@@ -1550,7 +1637,9 @@ window.CATALOG = [
     ],
     "path": "templates/metrics/index.html",
     "thumb_desktop": "templates/metrics/thumb-desktop.png",
-    "thumb_mobile": "templates/metrics/thumb-mobile.png"
+    "thumb_mobile": "templates/metrics/thumb-mobile.png",
+    "thumb_small": "templates/metrics/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/metrics/thumb-mobile-sm.webp"
   },
   {
     "name": "lineart",
@@ -1580,7 +1669,9 @@ window.CATALOG = [
     ],
     "path": "templates/lineart/index.html",
     "thumb_desktop": "templates/lineart/thumb-desktop.png",
-    "thumb_mobile": "templates/lineart/thumb-mobile.png"
+    "thumb_mobile": "templates/lineart/thumb-mobile.png",
+    "thumb_small": "templates/lineart/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/lineart/thumb-mobile-sm.webp"
   },
   {
     "name": "marble",
@@ -1610,7 +1701,9 @@ window.CATALOG = [
     ],
     "path": "templates/marble/index.html",
     "thumb_desktop": "templates/marble/thumb-desktop.png",
-    "thumb_mobile": "templates/marble/thumb-mobile.png"
+    "thumb_mobile": "templates/marble/thumb-mobile.png",
+    "thumb_small": "templates/marble/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/marble/thumb-mobile-sm.webp"
   },
   {
     "name": "cover",
@@ -1648,7 +1741,9 @@ window.CATALOG = [
     ],
     "path": "templates/cover/index.html",
     "thumb_desktop": "templates/cover/thumb-desktop.png",
-    "thumb_mobile": "templates/cover/thumb-mobile.png"
+    "thumb_mobile": "templates/cover/thumb-mobile.png",
+    "thumb_small": "templates/cover/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/cover/thumb-mobile-sm.webp"
   },
   {
     "name": "clay",
@@ -1678,7 +1773,9 @@ window.CATALOG = [
     ],
     "path": "templates/clay/index.html",
     "thumb_desktop": "templates/clay/thumb-desktop.png",
-    "thumb_mobile": "templates/clay/thumb-mobile.png"
+    "thumb_mobile": "templates/clay/thumb-mobile.png",
+    "thumb_small": "templates/clay/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/clay/thumb-mobile-sm.webp"
   },
   {
     "name": "wander",
@@ -1708,7 +1805,9 @@ window.CATALOG = [
     ],
     "path": "templates/wander/index.html",
     "thumb_desktop": "templates/wander/thumb-desktop.png",
-    "thumb_mobile": "templates/wander/thumb-mobile.png"
+    "thumb_mobile": "templates/wander/thumb-mobile.png",
+    "thumb_small": "templates/wander/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/wander/thumb-mobile-sm.webp"
   },
   {
     "name": "broadsheet",
@@ -1738,7 +1837,9 @@ window.CATALOG = [
     ],
     "path": "templates/broadsheet/index.html",
     "thumb_desktop": "templates/broadsheet/thumb-desktop.png",
-    "thumb_mobile": "templates/broadsheet/thumb-mobile.png"
+    "thumb_mobile": "templates/broadsheet/thumb-mobile.png",
+    "thumb_small": "templates/broadsheet/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/broadsheet/thumb-mobile-sm.webp"
   },
   {
     "name": "tally",
@@ -1776,7 +1877,9 @@ window.CATALOG = [
     ],
     "path": "templates/tally/index.html",
     "thumb_desktop": "templates/tally/thumb-desktop.png",
-    "thumb_mobile": "templates/tally/thumb-mobile.png"
+    "thumb_mobile": "templates/tally/thumb-mobile.png",
+    "thumb_small": "templates/tally/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/tally/thumb-mobile-sm.webp"
   },
   {
     "name": "cargo",
@@ -1807,7 +1910,9 @@ window.CATALOG = [
     ],
     "path": "templates/cargo/index.html",
     "thumb_desktop": "templates/cargo/thumb-desktop.png",
-    "thumb_mobile": "templates/cargo/thumb-mobile.png"
+    "thumb_mobile": "templates/cargo/thumb-mobile.png",
+    "thumb_small": "templates/cargo/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/cargo/thumb-mobile-sm.webp"
   },
   {
     "name": "ielts",
@@ -1847,7 +1952,9 @@ window.CATALOG = [
     ],
     "path": "templates/ielts/index.html",
     "thumb_desktop": "templates/ielts/thumb-desktop.png",
-    "thumb_mobile": "templates/ielts/thumb-mobile.png"
+    "thumb_mobile": "templates/ielts/thumb-mobile.png",
+    "thumb_small": "templates/ielts/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/ielts/thumb-mobile-sm.webp"
   },
   {
     "name": "bloom",
@@ -1876,7 +1983,9 @@ window.CATALOG = [
     ],
     "path": "templates/bloom/index.html",
     "thumb_desktop": "templates/bloom/thumb-desktop.png",
-    "thumb_mobile": "templates/bloom/thumb-mobile.png"
+    "thumb_mobile": "templates/bloom/thumb-mobile.png",
+    "thumb_small": "templates/bloom/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/bloom/thumb-mobile-sm.webp"
   },
   {
     "name": "logofolio",
@@ -1906,7 +2015,9 @@ window.CATALOG = [
     ],
     "path": "templates/logofolio/index.html",
     "thumb_desktop": "templates/logofolio/thumb-desktop.png",
-    "thumb_mobile": "templates/logofolio/thumb-mobile.png"
+    "thumb_mobile": "templates/logofolio/thumb-mobile.png",
+    "thumb_small": "templates/logofolio/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/logofolio/thumb-mobile-sm.webp"
   },
   {
     "name": "brandbook",
@@ -1935,7 +2046,9 @@ window.CATALOG = [
     ],
     "path": "templates/brandbook/index.html",
     "thumb_desktop": "templates/brandbook/thumb-desktop.png",
-    "thumb_mobile": "templates/brandbook/thumb-mobile.png"
+    "thumb_mobile": "templates/brandbook/thumb-mobile.png",
+    "thumb_small": "templates/brandbook/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/brandbook/thumb-mobile-sm.webp"
   },
   {
     "name": "namecard",
@@ -1965,7 +2078,9 @@ window.CATALOG = [
     ],
     "path": "templates/namecard/index.html",
     "thumb_desktop": "templates/namecard/thumb-desktop.png",
-    "thumb_mobile": "templates/namecard/thumb-mobile.png"
+    "thumb_mobile": "templates/namecard/thumb-mobile.png",
+    "thumb_small": "templates/namecard/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/namecard/thumb-mobile-sm.webp"
   },
   {
     "name": "resume",
@@ -1996,7 +2111,9 @@ window.CATALOG = [
     ],
     "path": "templates/resume/index.html",
     "thumb_desktop": "templates/resume/thumb-desktop.png",
-    "thumb_mobile": "templates/resume/thumb-mobile.png"
+    "thumb_mobile": "templates/resume/thumb-mobile.png",
+    "thumb_small": "templates/resume/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/resume/thumb-mobile-sm.webp"
   },
   {
     "name": "plain",
@@ -2025,7 +2142,9 @@ window.CATALOG = [
     ],
     "path": "templates/plain/index.html",
     "thumb_desktop": "templates/plain/thumb-desktop.png",
-    "thumb_mobile": "templates/plain/thumb-mobile.png"
+    "thumb_mobile": "templates/plain/thumb-mobile.png",
+    "thumb_small": "templates/plain/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/plain/thumb-mobile-sm.webp"
   },
   {
     "name": "verde",
@@ -2054,7 +2173,9 @@ window.CATALOG = [
     ],
     "path": "templates/verde/index.html",
     "thumb_desktop": "templates/verde/thumb-desktop.png",
-    "thumb_mobile": "templates/verde/thumb-mobile.png"
+    "thumb_mobile": "templates/verde/thumb-mobile.png",
+    "thumb_small": "templates/verde/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/verde/thumb-mobile-sm.webp"
   },
   {
     "name": "buildteam",
@@ -2085,7 +2206,9 @@ window.CATALOG = [
     ],
     "path": "templates/buildteam/index.html",
     "thumb_desktop": "templates/buildteam/thumb-desktop.png",
-    "thumb_mobile": "templates/buildteam/thumb-mobile.png"
+    "thumb_mobile": "templates/buildteam/thumb-mobile.png",
+    "thumb_small": "templates/buildteam/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/buildteam/thumb-mobile-sm.webp"
   },
   {
     "name": "commit",
@@ -2116,7 +2239,9 @@ window.CATALOG = [
     ],
     "path": "templates/commit/index.html",
     "thumb_desktop": "templates/commit/thumb-desktop.png",
-    "thumb_mobile": "templates/commit/thumb-mobile.png"
+    "thumb_mobile": "templates/commit/thumb-mobile.png",
+    "thumb_small": "templates/commit/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/commit/thumb-mobile-sm.webp"
   },
   {
     "name": "quanan",
@@ -2146,7 +2271,9 @@ window.CATALOG = [
     ],
     "path": "templates/quanan/index.html",
     "thumb_desktop": "templates/quanan/thumb-desktop.png",
-    "thumb_mobile": "templates/quanan/thumb-mobile.png"
+    "thumb_mobile": "templates/quanan/thumb-mobile.png",
+    "thumb_small": "templates/quanan/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/quanan/thumb-mobile-sm.webp"
   },
   {
     "name": "aurora",
@@ -2183,7 +2310,9 @@ window.CATALOG = [
     ],
     "path": "templates/aurora/index.html",
     "thumb_desktop": "templates/aurora/thumb-desktop.png",
-    "thumb_mobile": "templates/aurora/thumb-mobile.png"
+    "thumb_mobile": "templates/aurora/thumb-mobile.png",
+    "thumb_small": "templates/aurora/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/aurora/thumb-mobile-sm.webp"
   },
   {
     "name": "neon",
@@ -2212,7 +2341,9 @@ window.CATALOG = [
     ],
     "path": "templates/neon/index.html",
     "thumb_desktop": "templates/neon/thumb-desktop.png",
-    "thumb_mobile": "templates/neon/thumb-mobile.png"
+    "thumb_mobile": "templates/neon/thumb-mobile.png",
+    "thumb_small": "templates/neon/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/neon/thumb-mobile-sm.webp"
   },
   {
     "name": "rays",
@@ -2242,7 +2373,9 @@ window.CATALOG = [
     ],
     "path": "templates/rays/index.html",
     "thumb_desktop": "templates/rays/thumb-desktop.png",
-    "thumb_mobile": "templates/rays/thumb-mobile.png"
+    "thumb_mobile": "templates/rays/thumb-mobile.png",
+    "thumb_small": "templates/rays/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/rays/thumb-mobile-sm.webp"
   },
   {
     "name": "orbit",
@@ -2280,7 +2413,9 @@ window.CATALOG = [
     ],
     "path": "templates/orbit/index.html",
     "thumb_desktop": "templates/orbit/thumb-desktop.png",
-    "thumb_mobile": "templates/orbit/thumb-mobile.png"
+    "thumb_mobile": "templates/orbit/thumb-mobile.png",
+    "thumb_small": "templates/orbit/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/orbit/thumb-mobile-sm.webp"
   },
   {
     "name": "pantheon",
@@ -2318,7 +2453,9 @@ window.CATALOG = [
     ],
     "path": "templates/pantheon/index.html",
     "thumb_desktop": "templates/pantheon/thumb-desktop.png",
-    "thumb_mobile": "templates/pantheon/thumb-mobile.png"
+    "thumb_mobile": "templates/pantheon/thumb-mobile.png",
+    "thumb_small": "templates/pantheon/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/pantheon/thumb-mobile-sm.webp"
   },
   {
     "name": "reel",
@@ -2358,7 +2495,9 @@ window.CATALOG = [
     ],
     "path": "templates/reel/index.html",
     "thumb_desktop": "templates/reel/thumb-desktop.png",
-    "thumb_mobile": "templates/reel/thumb-mobile.png"
+    "thumb_mobile": "templates/reel/thumb-mobile.png",
+    "thumb_small": "templates/reel/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/reel/thumb-mobile-sm.webp"
   },
   {
     "name": "vinyl",
@@ -2369,12 +2508,12 @@ window.CATALOG = [
       "media",
       "creative"
     ],
-    "description": "Mâm đĩa than vẽ bằng SVG: bấm là cần kim hạ xuống, đĩa quay; bản phát hành là tracklist, lưu diễn là lịch tour, sóng âm làm thanh cuộn.",
+    "description": "Mâm đĩa than trên vùng đèn sân khấu hồng: bấm là cần kim hạ xuống, đĩa quay; chân dung thật của nghệ sĩ là bìa album, lịch lưu diễn có ảnh đêm diễn thật.",
     "palette": [
       "#1A0F14",
-      "#F5EBDD",
       "#FF7A9C",
-      "#5B3A47"
+      "#7A1E3E",
+      "#F5EBDD"
     ],
     "fonts": [
       "Yeseva One",
@@ -2383,21 +2522,24 @@ window.CATALOG = [
     ],
     "features": [
       "Mâm đĩa hạ kim, đĩa quay",
-      "Sóng âm làm thanh cuộn",
-      "Tracklist mặt A, mặt B",
-      "Lịch lưu diễn kèm đặt vé"
+      "Chân dung thật làm bìa album",
+      "Lịch lưu diễn kèm ảnh đêm diễn",
+      "Sóng âm làm thanh cuộn"
     ],
     "persona_long": "Producer, ca sĩ kiêm nhạc sĩ, ban nhạc indie hay người làm nhạc phim muốn khán giả nghe album mới, xem lịch diễn và đặt show trên cùng một trang",
     "features_long": [
-      "Mâm đĩa than vẽ bằng SVG cạnh bìa đĩa có chân dung minh hoạ: bấm vào là cần kim hạ xuống, đĩa quay 33⅓ vòng, kim trôi dần vào tâm theo bài đang phát",
-      "Thanh sóng âm dưới thanh menu tô hồng theo vị trí cuộn, kèm mã thời gian; bấm vào sóng để nhảy tới đoạn bất kỳ",
-      "Bản phát hành chuyển qua lại bằng tab, đĩa trượt ra khỏi bìa; tracklist chia mặt A, mặt B, có thời lượng, khách mời, nhãn đĩa đơn",
-      "Thẻ sản xuất cho nghệ sĩ khác với đĩa nhô khỏi bìa khi rê chuột, kèm vai trò và con số kết quả",
-      "Lịch lưu diễn dạng danh sách vé: ngày lớn, thành phố, sân khấu, trạng thái còn vé, sắp hết, hết vé, đêm đã diễn hiện mờ"
+      "Mâm đĩa than vẽ bằng SVG đặt trên vùng đèn sân khấu hồng: bấm vào là cần kim hạ xuống, đĩa quay 33⅓ vòng, kim trôi dần vào tâm theo bài đang phát",
+      "Chân dung thật của nghệ sĩ in thành bìa album nằm cạnh mâm đĩa, ảnh chỉnh ấm như đèn phòng trà; thiếu ảnh thì bìa chuyển sang chữ cái đầu của tên",
+      "Bản phát hành chuyển qua lại bằng tab, đĩa trượt ra khỏi bìa ảnh; tracklist chia mặt A, mặt B, có thời lượng, khách mời, nhãn đĩa đơn",
+      "Thẻ sản xuất cho nghệ sĩ khác với ảnh phòng thu làm bìa, đĩa nhô khỏi bìa khi rê chuột, kèm vai trò và kết quả",
+      "Lịch lưu diễn dạng danh sách vé có ảnh đêm diễn: ngày lớn, thành phố, sân khấu, trạng thái còn vé, sắp hết, hết vé, đêm đã diễn hiện mờ và đen trắng",
+      "Thanh sóng âm dưới thanh menu tô hồng theo vị trí cuộn, kèm mã thời gian; bấm vào sóng để nhảy tới đoạn bất kỳ"
     ],
     "path": "templates/vinyl/index.html",
     "thumb_desktop": "templates/vinyl/thumb-desktop.png",
-    "thumb_mobile": "templates/vinyl/thumb-mobile.png"
+    "thumb_mobile": "templates/vinyl/thumb-mobile.png",
+    "thumb_small": "templates/vinyl/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/vinyl/thumb-mobile-sm.webp"
   },
   {
     "name": "scope",
@@ -2434,7 +2576,9 @@ window.CATALOG = [
     ],
     "path": "templates/scope/index.html",
     "thumb_desktop": "templates/scope/thumb-desktop.png",
-    "thumb_mobile": "templates/scope/thumb-mobile.png"
+    "thumb_mobile": "templates/scope/thumb-mobile.png",
+    "thumb_small": "templates/scope/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/scope/thumb-mobile-sm.webp"
   },
   {
     "name": "founder",
@@ -2472,7 +2616,9 @@ window.CATALOG = [
     ],
     "path": "templates/founder/index.html",
     "thumb_desktop": "templates/founder/thumb-desktop.png",
-    "thumb_mobile": "templates/founder/thumb-mobile.png"
+    "thumb_mobile": "templates/founder/thumb-mobile.png",
+    "thumb_small": "templates/founder/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/founder/thumb-mobile-sm.webp"
   },
   {
     "name": "adsglass",
@@ -2509,7 +2655,9 @@ window.CATALOG = [
     ],
     "path": "templates/adsglass/index.html",
     "thumb_desktop": "templates/adsglass/thumb-desktop.png",
-    "thumb_mobile": "templates/adsglass/thumb-mobile.png"
+    "thumb_mobile": "templates/adsglass/thumb-mobile.png",
+    "thumb_small": "templates/adsglass/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/adsglass/thumb-mobile-sm.webp"
   },
   {
     "name": "skyline",
@@ -2546,7 +2694,9 @@ window.CATALOG = [
     ],
     "path": "templates/skyline/index.html",
     "thumb_desktop": "templates/skyline/thumb-desktop.png",
-    "thumb_mobile": "templates/skyline/thumb-mobile.png"
+    "thumb_mobile": "templates/skyline/thumb-mobile.png",
+    "thumb_small": "templates/skyline/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/skyline/thumb-mobile-sm.webp"
   },
   {
     "name": "deco",
@@ -2583,7 +2733,9 @@ window.CATALOG = [
     ],
     "path": "templates/deco/index.html",
     "thumb_desktop": "templates/deco/thumb-desktop.png",
-    "thumb_mobile": "templates/deco/thumb-mobile.png"
+    "thumb_mobile": "templates/deco/thumb-mobile.png",
+    "thumb_small": "templates/deco/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/deco/thumb-mobile-sm.webp"
   },
   {
     "name": "blueprint",
@@ -2621,7 +2773,9 @@ window.CATALOG = [
     ],
     "path": "templates/blueprint/index.html",
     "thumb_desktop": "templates/blueprint/thumb-desktop.png",
-    "thumb_mobile": "templates/blueprint/thumb-mobile.png"
+    "thumb_mobile": "templates/blueprint/thumb-mobile.png",
+    "thumb_small": "templates/blueprint/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/blueprint/thumb-mobile-sm.webp"
   },
   {
     "name": "barber",
@@ -2660,7 +2814,9 @@ window.CATALOG = [
     ],
     "path": "templates/barber/index.html",
     "thumb_desktop": "templates/barber/thumb-desktop.png",
-    "thumb_mobile": "templates/barber/thumb-mobile.png"
+    "thumb_mobile": "templates/barber/thumb-mobile.png",
+    "thumb_small": "templates/barber/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/barber/thumb-mobile-sm.webp"
   },
   {
     "name": "forge",
@@ -2690,7 +2846,9 @@ window.CATALOG = [
     ],
     "path": "templates/forge/index.html",
     "thumb_desktop": "templates/forge/thumb-desktop.png",
-    "thumb_mobile": "templates/forge/thumb-mobile.png"
+    "thumb_mobile": "templates/forge/thumb-mobile.png",
+    "thumb_small": "templates/forge/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/forge/thumb-mobile-sm.webp"
   },
   {
     "name": "couture",
@@ -2720,7 +2878,9 @@ window.CATALOG = [
     ],
     "path": "templates/couture/index.html",
     "thumb_desktop": "templates/couture/thumb-desktop.png",
-    "thumb_mobile": "templates/couture/thumb-mobile.png"
+    "thumb_mobile": "templates/couture/thumb-mobile.png",
+    "thumb_small": "templates/couture/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/couture/thumb-mobile-sm.webp"
   },
   {
     "name": "motor",
@@ -2750,7 +2910,9 @@ window.CATALOG = [
     ],
     "path": "templates/motor/index.html",
     "thumb_desktop": "templates/motor/thumb-desktop.png",
-    "thumb_mobile": "templates/motor/thumb-mobile.png"
+    "thumb_mobile": "templates/motor/thumb-mobile.png",
+    "thumb_small": "templates/motor/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/motor/thumb-mobile-sm.webp"
   },
   {
     "name": "speakeasy",
@@ -2788,18 +2950,20 @@ window.CATALOG = [
     ],
     "path": "templates/speakeasy/index.html",
     "thumb_desktop": "templates/speakeasy/thumb-desktop.png",
-    "thumb_mobile": "templates/speakeasy/thumb-mobile.png"
+    "thumb_mobile": "templates/speakeasy/thumb-mobile.png",
+    "thumb_small": "templates/speakeasy/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/speakeasy/thumb-mobile-sm.webp"
   },
   {
     "name": "code",
     "title": "Cửa Sổ Code Sơn Mài",
     "persona": "Lập trình viên, DevOps",
-    "description": "Cả trang là một cửa sổ code editor tông sơn mài: mở file để xem dự án, gõ lệnh trong terminal và nhảy nhanh bằng bảng lệnh Ctrl K.",
+    "description": "Cả trang là một cửa sổ code editor tông sơn mài đỏ: README mở ra một tấm sơn mài với ảnh chân dung thật trong khung xem trước, dự án là các file Markdown có ảnh thật mở như tab ảnh, kèm terminal gõ lệnh và bảng lệnh Ctrl K.",
     "palette": [
       "#2b1a20",
+      "#7a2a24",
       "#e2ae55",
-      "#9bd2bf",
-      "#ef7c5d"
+      "#9bd2bf"
     ],
     "fonts": [
       "Bricolage Grotesque",
@@ -2807,17 +2971,17 @@ window.CATALOG = [
     ],
     "features": [
       "Giao diện trình soạn code",
+      "Ảnh thật duotone sơn mài",
       "Terminal gõ lệnh được",
-      "Bảng lệnh Ctrl+K",
-      "Dự án dạng Markdown"
+      "Bảng lệnh Ctrl+K"
     ],
     "persona_long": "Backend, fullstack hoặc DevOps developer muốn khách hàng và nhà tuyển dụng thấy ngay mình làm việc thế nào trong editor",
     "features_long": [
-      "README.md làm phần giới thiệu, có badge thống kê và avatar pixel",
+      "README.md là tấm sơn mài đỏ viền khảm vàng: tên chữ lớn, một câu giới thiệu, hai con số viết thành câu và ảnh chân dung thật trong khung xem trước",
+      "Ảnh chân dung và ảnh dự án đi qua bộ lọc duotone đỏ sơn mài sang vàng lá, ảnh của khách thả vào cũng ăn tông",
+      "Dự án dạng Markdown: xem mã, xem trước hoặc chia đôi, ảnh bìa hiện như một tab ảnh trong editor",
       "Explorer, tab và syntax highlight: kinh nghiệm thành JSON, giới thiệu thành TypeScript",
-      "Dự án dạng Markdown, xem mã, xem trước hoặc chia đôi kèm ảnh minh họa",
-      "Terminal tự gõ lời chào, nhận lệnh help, projects, open, contact",
-      "Bảng lệnh Ctrl/⌘ K và drawer gọn gàng trên điện thoại"
+      "Terminal tự gõ lời chào, nhận lệnh help, projects, open, contact; bảng lệnh Ctrl/⌘ K và drawer gọn trên điện thoại"
     ],
     "path": "templates/code/index.html",
     "tags": [
@@ -2825,18 +2989,20 @@ window.CATALOG = [
     ],
     "collection": "bold",
     "thumb_desktop": "templates/code/thumb-desktop.png",
-    "thumb_mobile": "templates/code/thumb-mobile.png"
+    "thumb_mobile": "templates/code/thumb-mobile.png",
+    "thumb_small": "templates/code/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/code/thumb-mobile-sm.webp"
   },
   {
     "name": "notebook",
     "title": "Sổ tay làm nghề",
     "persona": "Content, copywriter, người viết",
-    "description": "Portfolio là một cuốn sổ bullet journal mở trên bàn, lật trang bằng các tab màu, đầy nét bút tay, highlight và giấy note.",
+    "description": "Portfolio là một cuốn bullet journal mở trên mặt bàn xanh cobalt: ảnh thật in ra dán băng keo vào trang, chân dung polaroid, lật trang bằng tab màu và nét bút tay.",
     "palette": [
       "#2742A6",
       "#F2F7F3",
-      "#E23E57",
-      "#E2F26B"
+      "#E2F26B",
+      "#E23E57"
     ],
     "fonts": [
       "Be Vietnam Pro",
@@ -2844,17 +3010,17 @@ window.CATALOG = [
     ],
     "features": [
       "Sổ tay 2 trang, lật 3D",
+      "Ảnh thật dán băng keo",
       "Nét bút tự vẽ",
-      "Thẻ dự án dán băng keo",
       "Bưu thiếp liên hệ"
     ],
     "persona_long": "Content creator, copywriter, người viết, marketer và sinh viên ngành sáng tạo muốn portfolio có chất riêng, gần gũi như một cuốn bullet journal",
     "features_long": [
-      "Trang đôi có gáy sổ, tab màu điều hướng và hiệu ứng lật trang 3D",
+      "Trang đôi có gáy sổ trên mặt bàn cobalt, tab màu điều hướng và hiệu ứng lật trang 3D",
+      "Ảnh thật in ra dán vào sổ: chân dung polaroid có chú thích viết tay, ba tấm ảnh đời thường (quán cà phê, buổi quay, bàn viết)",
       "Nét bút tay SVG tự vẽ: khoanh số liệu, mũi tên, highlight cụm từ",
-      "Dự án dạng thẻ index: đề bài, ý tưởng, kết quả kèm mockup",
-      "Checklist kỹ năng và bảng tracker kỹ năng theo từng dự án",
-      "Liên hệ dạng bưu thiếp, bấm để chép email, lời khen là giấy note"
+      "Dự án dạng thẻ index kèm ảnh thật: đề bài, ý tưởng, kết quả",
+      "Checklist kỹ năng, bảng tracker theo dự án; liên hệ dạng bưu thiếp, bấm để chép email"
     ],
     "path": "templates/notebook/index.html",
     "tags": [
@@ -2863,18 +3029,20 @@ window.CATALOG = [
     ],
     "collection": "bold",
     "thumb_desktop": "templates/notebook/thumb-desktop.png",
-    "thumb_mobile": "templates/notebook/thumb-mobile.png"
+    "thumb_mobile": "templates/notebook/thumb-mobile.png",
+    "thumb_small": "templates/notebook/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/notebook/thumb-mobile-sm.webp"
   },
   {
     "name": "exhibit",
     "title": "Triển lãm cá nhân",
     "persona": "Designer, họa sĩ, nhiếp ảnh",
-    "description": "Portfolio dựng như một buổi triển lãm: sảnh tên lớn, bức tường tranh chạy ngang theo cú cuộn, nhãn tác phẩm kiểu bảo tàng và sổ lưu bút để khách để lại lời nhắn.",
+    "description": "Portfolio dựng như một buổi triển lãm trên tường xanh rêu: tên dán chữ lớn, nhãn giới thiệu có ảnh chân dung thật, bao bì và áp phích thật treo dưới đèn rọi, cuộn dọc để đi dọc bức tường tranh.",
     "palette": [
-      "#57232A",
-      "#3E4F5C",
       "#2F4A3F",
-      "#C2A061"
+      "#C2A061",
+      "#E6CDC7",
+      "#9C4352"
     ],
     "fonts": [
       "Cormorant Garamond",
@@ -2882,14 +3050,15 @@ window.CATALOG = [
     ],
     "features": [
       "Tường tranh cuộn ngang",
-      "Nhãn tác phẩm bảo tàng",
-      "Sơ đồ phòng tương tác",
+      "Ảnh sản phẩm thật dưới đèn rọi",
+      "Nhãn giới thiệu có chân dung",
       "Sổ lưu bút"
     ],
     "persona_long": "Nhà thiết kế đồ họa, họa sĩ minh họa, nhiếp ảnh gia hay kiến trúc sư muốn tác phẩm được ngắm như trong bảo tàng",
     "features_long": [
-      "Cuộn dọc kéo bức tường tranh chạy ngang, mỗi nhóm dự án là một phòng có màu tường riêng",
-      "Tác phẩm treo trong ba kiểu khung, có đèn rọi và nhãn bảo tàng bên cạnh",
+      "Sảnh là bức tường xanh rêu: tên nghệ sĩ dán chữ lớn, nhãn giới thiệu có ảnh chân dung thật, hai tác phẩm treo sẵn dưới đèn rọi",
+      "Cuộn dọc kéo bức tường tranh chạy ngang, mỗi nhóm dự án là một phòng có sắc xanh riêng",
+      "Ảnh bao bì, áp phích treo trong ba kiểu khung (passe-partout, khung gỗ, kẹp treo), màu thật với vignette đèn rọi, kèm nhãn bảo tàng",
       "Sơ đồ mặt bằng thu nhỏ, bấm để đi tới từng phòng",
       "Xem chi tiết toàn màn hình, chuyển tác phẩm bằng phím mũi tên, Esc để đóng",
       "Trên điện thoại chuyển thành dãy tranh dọc với thanh báo phòng đang xem"
@@ -2901,17 +3070,19 @@ window.CATALOG = [
     ],
     "collection": "bold",
     "thumb_desktop": "templates/exhibit/thumb-desktop.png",
-    "thumb_mobile": "templates/exhibit/thumb-mobile.png"
+    "thumb_mobile": "templates/exhibit/thumb-mobile.png",
+    "thumb_small": "templates/exhibit/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/exhibit/thumb-mobile-sm.webp"
   },
   {
     "name": "journey",
     "title": "Hành trình cất cánh",
     "persona": "Sales, kinh doanh, du lịch",
-    "description": "Sự nghiệp được kể như một lịch trình bay: bảng khởi hành lật chữ, bản đồ có máy bay bay theo thao tác cuộn, thẻ lên máy bay cho từng công ty và hộ chiếu đóng dấu kỹ năng.",
+    "description": "Sự nghiệp kể như một lịch trình bay: bảng khởi hành lật chữ đặt trên ảnh biển Đà Nẵng phủ toàn khung, chân dung thật kẹp trên thẻ lên máy bay, bản đồ có máy bay bay theo cuộn và hộ chiếu đóng dấu kỹ năng.",
     "palette": [
+      "#E9D8B6",
       "#13294B",
       "#FF5B1F",
-      "#E8E2D2",
       "#E9AE35"
     ],
     "fonts": [
@@ -2921,18 +3092,19 @@ window.CATALOG = [
       "Patrick Hand"
     ],
     "features": [
-      "Bảng giờ bay lật chữ",
+      "Bảng khởi hành lật chữ trên ảnh thật",
+      "Chân dung kẹp trên thẻ lên máy bay",
       "Máy bay bay theo cuộn",
-      "Boarding pass cho mỗi công ty",
-      "Dấu hộ chiếu kỹ năng"
+      "Bưu thiếp ảnh lật hai mặt"
     ],
     "persona_long": "Người làm sales, phát triển kinh doanh, du lịch, khách sạn, hàng không hoặc bất kỳ ai từng làm việc ở nhiều thành phố và muốn kể sự nghiệp như một chuyến đi",
     "features_long": [
-      "Bảng khởi hành lật chữ ra tên và chức danh khi tải trang",
+      "Bảng khởi hành lật chữ ra tên và chức danh, đặt trên ảnh du lịch thật phủ toàn khung (resort Sơn Trà, Đà Nẵng)",
+      "Chân dung thật kẹp ghim lên thẻ hành khách, kèm chặng bay từ nơi học đến nơi làm hiện tại và hai con số có ngữ cảnh",
       "Bản đồ lộ trình: máy bay bay theo thao tác cuộn qua từng thành phố",
       "Mỗi công ty là một thẻ lên máy bay có cuống vé ghi kết quả nổi bật",
       "Kỹ năng thành con dấu hộ chiếu, giải thưởng thành thị thực",
-      "Dự án là bưu thiếp lật hai mặt, lời giới thiệu là thẻ hành lý"
+      "Dự án là bưu thiếp ảnh thật lật hai mặt, lời giới thiệu là thẻ hành lý"
     ],
     "path": "templates/journey/index.html",
     "tags": [
@@ -2940,35 +3112,38 @@ window.CATALOG = [
     ],
     "collection": "bold",
     "thumb_desktop": "templates/journey/thumb-desktop.png",
-    "thumb_mobile": "templates/journey/thumb-mobile.png"
+    "thumb_mobile": "templates/journey/thumb-mobile.png",
+    "thumb_small": "templates/journey/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/journey/thumb-mobile-sm.webp"
   },
   {
     "name": "swiss",
     "title": "Áp phích Thuỵ Sĩ",
     "persona": "Kiến trúc sư, UX/Product designer",
-    "description": "Portfolio dựng trên lưới 12 cột lộ rõ, tên riêng in cỡ khổng lồ, hai mảng màu lam coban và vàng nắng tự sắp xếp lại khi cuộn trang.",
+    "description": "Áp phích Thuỵ Sĩ trên nền lam coban với lưới 12 cột trắng lộ rõ: tên in cỡ khổng lồ, một khối vàng nắng, chân dung đen trắng nằm gọn trong một ô lưới cạnh ảnh bê tông và mô hình kiến trúc.",
     "palette": [
-      "#E6E8EC",
       "#1F3BDB",
       "#FFC627",
+      "#FFFFFF",
       "#0D1333"
     ],
     "fonts": [
       "Archivo"
     ],
     "features": [
-      "Chữ cỡ áp phích",
-      "Lưới 12 cột lộ rõ",
-      "Ảnh bám theo con trỏ",
+      "Nền coban, lưới cột trắng",
+      "Chân dung đen trắng trong ô lưới",
+      "Ảnh dự án bám theo con trỏ",
       "Hồ sơ dự án toàn màn hình"
     ],
     "persona_long": "Kiến trúc sư, designer sản phẩm, designer đồ hoạ hoặc người làm thương hiệu muốn hồ sơ trông như một tấm áp phích có kỷ luật",
     "features_long": [
-      "Tên in cỡ áp phích, hình tròn ở đầu trang xoay và biến thành góc phần tư khi cuộn",
+      "Đầu trang là một tấm áp phích: tên cỡ lớn trải hết 12 cột, khối vàng nắng có hình tròn coban xoay thành góc phần tư khi cuộn, chân dung và ảnh công trình đen trắng nằm trong các ô lưới",
+      "Mọi ảnh tự chuyển sang đen trắng tương phản cao, nên ảnh của khách thả vào vẫn ăn khớp; mặt bằng và sơ đồ luồng giữ nguyên dạng bản vẽ",
       "Danh mục dự án dạng bảng chữ lớn: rê chuột hiện ảnh theo con trỏ, trên điện thoại mở dạng xếp gấp",
-      "Hồ sơ dự án toàn màn hình: ảnh bìa, bộ ba vấn đề / ý tưởng / kết quả với con số lớn, quy trình từng bước",
+      "Hồ sơ dự án toàn màn hình: ảnh bìa có chú thích, bộ ba vấn đề / ý tưởng / kết quả với con số lớn, quy trình từng bước, bản vẽ",
       "Kinh nghiệm là bảng thời gian có trục năm và thanh khoảng thời gian chính xác",
-      "Email in cỡ lớn ở cuối trang, bấm để chép, có nút bật lưới cột"
+      "Email in cỡ lớn trên nền đen-lam ở cuối trang, bấm để chép, có nút bật lưới cột"
     ],
     "path": "templates/swiss/index.html",
     "tags": [
@@ -2976,7 +3151,9 @@ window.CATALOG = [
     ],
     "collection": "bold",
     "thumb_desktop": "templates/swiss/thumb-desktop.png",
-    "thumb_mobile": "templates/swiss/thumb-mobile.png"
+    "thumb_mobile": "templates/swiss/thumb-mobile.png",
+    "thumb_small": "templates/swiss/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/swiss/thumb-mobile-sm.webp"
   },
   {
     "name": "desktop",
@@ -2987,35 +3164,38 @@ window.CATALOG = [
       "developer",
       "playful"
     ],
-    "description": "Portfolio là cả một hệ điều hành hoài cổ: màn hình khởi động, biểu tượng trên desktop, cửa sổ kéo thả, thanh tác vụ và menu Bắt đầu, sang điện thoại thì hoá thành màn hình chính với dock.",
+    "description": "Portfolio là cả một hệ điều hành hoài cổ: hình nền là ảnh thật phố đêm Sài Gòn đặt giữa màn hình xanh dừa cạn, cửa sổ kéo thả chứa ảnh dự án thật và chân dung thật trong cửa sổ giới thiệu; sang điện thoại thì hoá thành màn hình chính với dock.",
     "palette": [
       "#7C8CF8",
-      "#ECE8F5",
       "#FFD54A",
-      "#241F3D"
+      "#241F3D",
+      "#ECE8F5"
     ],
     "fonts": [
       "VT323",
       "Be Vietnam Pro"
     ],
     "features": [
+      "Hình nền ảnh thật Sài Gòn",
       "Cửa sổ kéo thả",
       "Menu Bắt đầu & taskbar",
-      "Showreel hoạt hình",
       "Điện thoại thành màn hình home"
     ],
     "persona_long": "Creative developer, motion designer, nghệ sĩ tương tác, người làm sản phẩm số thích sự vui nhộn",
     "features_long": [
-      "Cửa sổ kéo thả, thu nhỏ, phóng to và đổi kích thước",
-      "Thư mục dự án có xem trước, mở từng dự án thành cửa sổ riêng",
-      "Trình phát showreel động, hộp thư soạn sẵn và bảng vẽ lưu bút",
-      "Menu Bắt đầu, khay đồng hồ và màn hình tắt máy dễ thương",
-      "Trên điện thoại: lưới ứng dụng, dock và trang trượt có cử chỉ quay lại"
+      "Hình nền là ảnh thật đặt kiểu 'Giữa' trong khung xanh dừa cạn, có chú thích tên tệp",
+      "Cửa sổ kéo thả, thu nhỏ, phóng to và đổi kích thước; cửa sổ giới thiệu có ảnh chân dung thật",
+      "Thư mục dự án có ảnh bìa thật, xem trước và mở từng dự án thành cửa sổ riêng",
+      "Showreel chiếu lần lượt ảnh các dự án, hộp thư soạn sẵn và bảng vẽ lưu bút",
+      "Menu Bắt đầu, khay đồng hồ và màn hình tắt máy kiểu CRT",
+      "Trên điện thoại: lưới ứng dụng trên nền ảnh, dock và trang trượt có cử chỉ quay lại"
     ],
     "path": "templates/desktop/index.html",
     "collection": "bold",
     "thumb_desktop": "templates/desktop/thumb-desktop.png",
-    "thumb_mobile": "templates/desktop/thumb-mobile.png"
+    "thumb_mobile": "templates/desktop/thumb-mobile.png",
+    "thumb_small": "templates/desktop/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/desktop/thumb-mobile-sm.webp"
   },
   {
     "name": "passbook",
@@ -3025,12 +3205,12 @@ window.CATALOG = [
     "tags": [
       "finance"
     ],
-    "description": "Cả trang là cuốn sổ tiết kiệm mở trên quầy: bìa tự mở, cột mốc nghề là dòng sao kê đóng dấu đỏ, số dư thành tích tự cộng dồn.",
+    "description": "Cuốn sổ tiết kiệm mở trên quầy gỗ ấm: bìa tự mở, ảnh thẻ thật dán trong sổ, cột mốc nghề là dòng sao kê đóng dấu đỏ, hồ sơ là phiếu có ảnh thật.",
     "palette": [
-      "#E9EFE3",
+      "#7A4E32",
       "#23553F",
       "#C0392B",
-      "#1B1B1B"
+      "#E9EFE3"
     ],
     "fonts": [
       "Taviraj",
@@ -3039,22 +3219,24 @@ window.CATALOG = [
     ],
     "features": [
       "Bìa sổ tự mở",
+      "Ảnh thẻ thật dán trong sổ",
       "Sao kê đóng dấu khi cuộn",
-      "Số dư thành tích cộng dồn",
-      "Phiếu hồ sơ có cuống xé"
+      "Phiếu hồ sơ có ảnh và cuống xé"
     ],
     "persona_long": "Chuyên viên tín dụng, quan hệ khách hàng, giao dịch viên hay thẩm định viên ngân hàng muốn hồ sơ đọc như một cuốn sổ tiết kiệm đáng tin",
     "features_long": [
-      "Mở trang là cuốn sổ tiết kiệm trên quầy xanh: bìa lật mở, trang chủ sổ có ảnh 3×4, dấu xác minh và số sổ đục lỗ",
+      "Mở trang là cuốn sổ tiết kiệm xanh nằm trên quầy gỗ nâu ấm: bìa lật mở, trang chủ sổ dán ảnh thẻ 3×4 thật, dấu xác minh đỏ và số sổ đục lỗ",
       "Điều khoản sử dụng sổ thành nguyên tắc làm việc, chữ ký chủ sổ viết tay",
-      "Số dư thành tích đếm lên kèm biểu đồ bậc thang cộng dồn khách hàng",
+      "Số dư thành tích: hai con số lớn, mỗi số đi kèm một câu bối cảnh, cùng biểu đồ bậc thang cộng dồn khách hàng",
       "Kinh nghiệm, học vấn, giải thưởng thành sao kê theo ngày, có cộng chuyển trang và dấu đỏ đóng khi cuộn",
-      "Dự án là phiếu hồ sơ tín dụng có kẹp giấy, dấu duyệt và cuống kết quả xé được",
+      "Dự án là phiếu hồ sơ tín dụng có kẹp giấy, ảnh thật của khách (vườn cà phê, xưởng gỗ, ruộng lúa) kèm chú thích, dấu duyệt và cuống kết quả xé được",
       "Nhận xét khách hàng thành ô chữ ký mẫu, bìa sau có dải từ và dấu Sẵn sàng tư vấn"
     ],
     "path": "templates/passbook/index.html",
     "thumb_desktop": "templates/passbook/thumb-desktop.png",
-    "thumb_mobile": "templates/passbook/thumb-mobile.png"
+    "thumb_mobile": "templates/passbook/thumb-mobile.png",
+    "thumb_small": "templates/passbook/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/passbook/thumb-mobile-sm.webp"
   },
   {
     "name": "specimen",
@@ -3064,9 +3246,9 @@ window.CATALOG = [
       "dev"
     ],
     "collection": "bold",
-    "description": "Portfolio cho người làm kiểm thử như tủ mẫu vật của nhà tự nhiên học: bug được ghim như côn trùng, ca kiểm thử nằm trong sổ thực địa.",
+    "description": "Portfolio cho người làm kiểm thử như tủ mẫu vật của nhà tự nhiên học, trên nền giấy da vàng đất: bug được ghim như côn trùng, thẻ người phụ trách mang ảnh chân dung thật, ca kiểm thử nằm trong sổ thực địa.",
     "palette": [
-      "#EFE6D2",
+      "#D8B46A",
       "#2E2A24",
       "#B5432F",
       "#6B8F71"
@@ -3078,20 +3260,24 @@ window.CATALOG = [
     ],
     "features": [
       "Tủ kính mẫu vật bug",
+      "Thẻ người phụ trách có ảnh thật",
       "Bắt con bọ bằng chuột",
-      "Sổ thực địa ca kiểm thử",
-      "Minh hoạ côn trùng vẽ tay"
+      "Ảnh thực địa tông sepia ấm"
     ],
     "persona_long": "Tester, QA engineer, kỹ sư kiểm thử tự động, người làm chất lượng phần mềm",
     "features_long": [
-      "Tủ kính gỗ trưng bày ba mẫu bug tiêu biểu, có con bọ rùa bò trên kính để bắt",
+      "Tủ kính gỗ óc chó trưng bày ba mẫu bug tiêu biểu (hình vẽ mẫu vật), có con bọ rùa bò trên kính để bắt",
+      "Thẻ \"phụ trách tủ\" ghim đinh đồng cạnh tủ kính, mang ảnh chân dung thật của người làm kiểm thử",
+      "Ghi chép thực địa với ảnh thật dán băng keo (kính lúp, bàn làm mẫu) và tối đa hai con số có ngữ cảnh",
       "Bảng mẫu vật: mỗi bug có mã, tên khoa học vui, mức độ theo màu đầu ghim, nơi bắt và cách xử lý",
       "Sổ thực địa liệt kê ca kiểm thử với dấu tick, con dấu tỉ lệ đạt và thẻ dụng cụ",
-      "Dự án dạng phác hoạ dán băng keo, nhật ký hành trình và phiếu gửi mẫu vật để liên hệ"
+      "Dự án dùng ảnh thật như bản in dán băng keo, nhật ký hành trình và phiếu gửi mẫu vật để liên hệ"
     ],
     "path": "templates/specimen/index.html",
     "thumb_desktop": "templates/specimen/thumb-desktop.png",
-    "thumb_mobile": "templates/specimen/thumb-mobile.png"
+    "thumb_mobile": "templates/specimen/thumb-mobile.png",
+    "thumb_small": "templates/specimen/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/specimen/thumb-mobile-sm.webp"
   },
   {
     "name": "y2k",
@@ -3102,35 +3288,37 @@ window.CATALOG = [
       "design"
     ],
     "collection": "bold",
-    "description": "Nắp laptop chrome dán đầy sticker 3D kéo thả được, tên chữ chrome, dải chữ chạy theo sóng hồng và thẻ dự án óng ánh kiểu Y2K.",
+    "description": "Nắp laptop chrome trên nền hồng nóng, dán đầy sticker kéo thả được: dải ảnh photo booth chân dung thật, ảnh in góc bàn, tên chữ chrome và thẻ dự án ảnh thật kiểu chụp flash.",
     "palette": [
-      "#E6E8EE",
-      "#111111",
       "#FF4FB8",
-      "#8FD3FF"
+      "#8FD3FF",
+      "#E6E8EE",
+      "#111111"
     ],
     "fonts": [
       "Coiny",
       "Baloo Bhai 2"
     ],
     "features": [
-      "Sticker chrome kéo thả",
-      "Dải chữ chạy theo sóng",
-      "Thẻ dự án ánh hologram",
-      "Con trỏ pixel, đĩa CD"
+      "Sticker kéo thả trên nắp laptop",
+      "Dải ảnh photo booth thật",
+      "Ảnh dự án kiểu chụp flash",
+      "Dải chữ chạy theo sóng"
     ],
     "persona_long": "Sinh viên thiết kế đồ hoạ, minh hoạ hay branding thế hệ Gen Z muốn portfolio vui mắt, cá tính mà vẫn đọc rõ ràng",
     "features_long": [
-      "Mở trang là nắp laptop chrome dán sticker 3D: ngôi sao, tim hồng, bướm, đĩa CD, chân dung tròn; kéo thả bằng chuột, chạm hoặc phím mũi tên, có nút xếp lại",
-      "Tên viết chữ chrome viền đen bóng hồng, câu giới thiệu ngắn, chip emoji và hai nút gọi hành động",
-      "Dải chữ hồng chạy theo đường sóng dưới hero, con số nằm trong huy hiệu răng cưa",
-      "Giới thiệu dạng tấm sticker sheet có thẻ HELLO, kinh nghiệm là tracklist bìa đĩa CD đang quay",
-      "Dự án là thẻ sưu tầm có ánh hologram theo chuột, kết quả số lớn và hàng bước Mình đã làm",
-      "Lời nhận xét hiện trên màn hình điện thoại nắp gập, liên hệ là thiệp cảm ơn kèm dải ảnh dán"
+      "Mở trang là nắp laptop chrome trên nền hồng nóng, dán sticker do chính bạn thiết kế; kéo thả bằng chuột, chạm hoặc phím mũi tên, có nút xếp lại",
+      "Chân dung thật thành một dải ảnh photo booth ba khung dán trên nắp, cạnh tấm ảnh in góc bàn làm việc",
+      "Tên lớn chữ chrome viền đen bóng xanh baby, vai trò in trên băng nhãn kiểu máy dập chữ",
+      "Dải chữ chạy theo sóng xanh baby, giới thiệu dạng sticker sheet kèm hai con số viết thành câu",
+      "Kinh nghiệm là tracklist bìa đĩa CD đang quay; dự án là thẻ sưu tầm ảnh thật kiểu chụp flash, ánh hologram theo chuột",
+      "Lời nhận xét trên màn hình điện thoại nắp gập, liên hệ là thiệp cảm ơn kèm dải ảnh bàn làm việc"
     ],
     "path": "templates/y2k/index.html",
     "thumb_desktop": "templates/y2k/thumb-desktop.png",
-    "thumb_mobile": "templates/y2k/thumb-mobile.png"
+    "thumb_mobile": "templates/y2k/thumb-mobile.png",
+    "thumb_small": "templates/y2k/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/y2k/thumb-mobile-sm.webp"
   },
   {
     "name": "kinetic",
@@ -3141,25 +3329,30 @@ window.CATALOG = [
       "education"
     ],
     "collection": "bold",
-    "description": "Nền đen, chữ khổng lồ luân phiên MC, diễn giả, người kể chuyện; chữ giãn theo chuột, xoay và trượt theo cuộn, sự kiện là danh sách chữ lớn.",
+    "description": "Trang xanh điện, chữ khổng lồ luân phiên MC, diễn giả, người kể chuyện chạy đè lên ảnh sân khấu thật; mọi ảnh in duotone đen, xanh, trắng, sự kiện là danh sách chữ lớn có ảnh bám theo chuột.",
     "palette": [
-      "#0A0A0A",
-      "#FFFFFF",
       "#3D5AFE",
-      "#8C9EFF"
+      "#FFFFFF",
+      "#0A0A0A",
+      "#0B1250",
+      "#2A43D6"
     ],
     "fonts": [
       "Kanit",
       "Mitr"
     ],
     "features": [
-      "Chữ hero luân phiên vừa khung",
+      "Chữ hero luân phiên đè lên ảnh sân khấu thật",
       "Chữ giãn theo con trỏ",
+      "Ảnh duotone xanh, kể cả ảnh của khách",
+      "Ảnh sự kiện bám theo chuột trên danh sách chữ lớn",
       "Showreel phụ đề chữ lớn",
       "Form đặt lịch mở email"
     ],
     "path": "templates/kinetic/index.html",
     "thumb_desktop": "templates/kinetic/thumb-desktop.png",
-    "thumb_mobile": "templates/kinetic/thumb-mobile.png"
+    "thumb_mobile": "templates/kinetic/thumb-mobile.png",
+    "thumb_small": "templates/kinetic/thumb-desktop-sm.webp",
+    "thumb_mobile_small": "templates/kinetic/thumb-mobile-sm.webp"
   }
 ];

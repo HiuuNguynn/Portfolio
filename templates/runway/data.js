@@ -1,17 +1,20 @@
 /* Nội dung demo, nhân vật hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
+   Ảnh trong img/photo/ là ảnh demo (Unsplash, ghi nguồn ở img/photo/CREDITS.md); ảnh thật của khách sẽ thay vào đúng các đường dẫn này.
 
-   Template hiển thị tối đa: 4 số liệu, 6 kỹ năng, 3 kinh nghiệm, 3 bộ ảnh (dự án), 6 look, 3 câu phỏng vấn.
+   Template hiển thị tối đa: 2 số liệu (viết thành một câu ở hero), 6 kỹ năng, 3 kinh nghiệm, 3 bộ ảnh (dự án), 6 look, 3 câu phỏng vấn.
    Dữ liệu có thể nhiều hơn, template chỉ lấy những mục đầu tiên.
 
    Trường riêng của template "runway" (đều không bắt buộc, thiếu thì có giá trị dự phòng):
-   - profile.coverFigure  : hình người tách nền đứng trên bìa tạp chí (mặc định: profile.avatar).
-   - profile.chips        : 3–5 chip có emoji dưới tên (mặc định: tên các nhóm kỹ năng).
-   - profile.facts        : [{ label, value }] 2 thẻ nhỏ ở phần Về mình (mặc định: nơi làm việc và lịch nhận việc).
-   - cover.issue / cover.season : số báo và mùa in trên bìa (mặc định: "Số 01" và năm hiện tại).
-   - cover.lines          : 2–3 dòng tít ngắn quanh bìa, mỗi dòng ≤ 4 chữ (mặc định: lấy từ số liệu).
-   - cover.price          : { label, value } nhãn giá tròn trên bìa (mặc định: ẩn).
-   - cover.barcode        : chuỗi số dưới mã vạch (mặc định: tạo từ số báo).
-   - projects[].emoji     : emoji đứng sau tên bộ ảnh.
+   - profile.photo        : ảnh chân dung thật, in như một tấm ảnh phóng to đặt lên tờ contact sheet và ở phần Liên hệ
+                            (dự phòng: profile.avatar, rồi chữ cái đầu tên).
+   - profile.aboutPhoto   : ảnh hậu trường ở phần Về mình (mặc định: profile.photo); profile.aboutCaption là chú thích ảnh.
+   - profile.facts        : [{ label, value }] 2 dòng ở phần Về mình (mặc định: nơi làm việc và lịch nhận việc).
+   - sheet                : tờ contact sheet ở hero.
+       sheet.roll / sheet.date : chữ in ở mép tờ (mặc định: "Cuộn 01" và năm hiện tại).
+       sheet.note              : một dòng ghi chú bút sáp ở lề dưới (mặc định: ẩn).
+       sheet.frames            : [{ image, alt, mark?, label? }] tối đa 12 khung, 4 khung một dải phim.
+                                 mark: "pick" (khoanh chọn), "x" (gạch bỏ) hoặc "ok" (đánh dấu); label: chữ ngắn cạnh khung.
+                                 Mặc định: lấy ảnh bìa và ảnh phụ của các bộ ảnh, rồi ảnh lookbook.
    - projects[].client    : tên khách hàng / ấn phẩm.
    - projects[].quote     : một câu trích lớn trong trang bộ ảnh (mặc định: không hiện).
    - projects[].credits   : [{ role, name }] dòng ghi công "Stylist · MUA · Ảnh".
@@ -30,36 +33,47 @@ window.PORTFOLIO = {
     name: "Vũ Ngọc Diệp",
     shortName: "Diệp",
     role: "Stylist thời trang & Makeup Artist",
-    tagline: "Stylist kiêm makeup artist. Mình mặc cho câu chuyện trước, rồi mới mặc cho người mẫu, từ bìa tạp chí đến sàn diễn.",
+    tagline: "Mình mặc cho câu chuyện trước, rồi mới mặc cho người mẫu, từ bìa tạp chí đến sàn diễn.",
     bio: [
       "Mình vào nghề từ hậu trường một show diễn, cầm kim băng và học cách thay đồ trong chín mươi giây.",
       "Giờ mình làm việc với hai chiếc vali, một đựng quần áo mượn, một đựng cọ và son, vì gương mặt và bộ đồ phải kể chung một câu chuyện."
     ],
-    chips: ["👗 Styling", "💄 Makeup", "📸 Art direction", "💐 Cô dâu"],
     facts: [
       { label: "Đang làm việc tại", value: "TP. Hồ Chí Minh và Hà Nội" },
       { label: "Lịch nhận việc", value: "Nhận booking từ 01/2027" }
     ],
     location: "TP. Hồ Chí Minh và Hà Nội",
     availability: "Nhận booking từ 01/2027",
-    avatar: "img/avatar.svg",
-    coverFigure: "img/cover-figure.svg",
+    photo: "img/photo/portrait.jpg",
+    avatar: "img/photo/portrait.jpg",
+    aboutPhoto: "img/photo/about-backstage.jpg",
+    aboutCaption: "Phòng hoá trang, show Thu Đông 2025, Quận 1",
     cv: "#"
   },
 
-  cover: {
-    issue: "Số 05",
-    season: "Đông 2026",
-    lines: ["Số đặc biệt ✦", "12 bộ ảnh", "Phỏng vấn độc quyền"],
-    price: { label: "Giá bìa", value: "1 cuộc hẹn" },
-    barcode: "8 936052 026051"
+  sheet: {
+    roll: "Cuộn 05",
+    date: "Hậu trường, Đông 2026",
+    note: "khung 3 lên bìa, khung 8 giữ cho lookbook",
+    frames: [
+      { image: "img/photo/f-window.jpg", alt: "Diệp dặm nền cho người mẫu cạnh cửa sổ studio" },
+      { image: "img/photo/f-hands.jpg", alt: "Kẻ mắt cho người mẫu, tay giữ nhẹ gương mặt" },
+      { image: "img/photo/p-lua-cover.jpg", alt: "Người mẫu choàng voan lụa xanh lá trên nền xám", mark: "pick", label: "bìa" },
+      { image: "img/photo/f-ring.jpg", alt: "Cận cảnh đánh phấn mắt xanh ánh nhũ" },
+      { image: "img/photo/f-mask.jpg", alt: "Makeup artist đeo khẩu trang kẻ mắt cho người mẫu" },
+      { image: "img/photo/p-show-cover.jpg", alt: "Trang điểm hậu trường trong studio tối" },
+      { image: "img/photo/f-studio.jpg", alt: "Toàn cảnh studio, người mẫu đang được dặm phấn", mark: "x" },
+      { image: "img/photo/look-1.jpg", alt: "Người mẫu tóc dài ôm khối lụa đỏ", mark: "pick" },
+      { image: "img/photo/p-blush-cover.jpg", alt: "Cận cảnh phấn mắt hồng được đánh lên mí", mark: "ok" },
+      { image: "img/photo/f-pose.jpg", alt: "Người mẫu tạo dáng trước đèn flash studio" },
+      { image: "img/photo/look-2.jpg", alt: "Người mẫu sơ mi trắng giơ tay trước bầu trời" },
+      { image: "img/photo/look-5.jpg", alt: "Gương mặt vẽ hoa, tóc cài hoa tươi", mark: "x" }
+    ]
   },
 
   stats: [
     { value: "5", label: "năm làm nghề" },
-    { value: "60+", label: "bộ ảnh và lookbook" },
-    { value: "14", label: "show hậu trường" },
-    { value: "30+", label: "nhãn hàng hợp tác" }
+    { value: "14", label: "show hậu trường" }
   ],
 
   skills: [
@@ -102,49 +116,26 @@ window.PORTFOLIO = {
   projects: [
     {
       title: "Mùa lụa trở về",
-      emoji: "🌾",
       slug: "mua-lua",
       category: "Bìa tạp chí",
       client: "Tạp chí Nhịp Mốt, số tháng 3",
       year: "2026",
       role: "Stylist, MUA và art direction",
-      summary: "Câu chuyện bìa về lụa Việt mặc theo cách của người trẻ: rộng, bay và không cần là phẳng.",
+      summary: "Câu chuyện bìa về lụa Việt mặc theo cách của người trẻ: trùm đầu, rộng, bay và không cần là phẳng.",
       quote: "Lụa không cần tạo dáng. Nó chỉ cần gió và một người mẫu dám đứng yên.",
       result: { value: "3 ngày", label: "bán hết bản in đầu" },
-      steps: ["Chọn lụa nhuộm bùn", "May khối áo choàng quá khổ", "Makeup da thật, môi đỏ gạch", "Đứng máy cùng quạt gió"],
+      steps: ["Chọn voan lụa nhuộm lá", "Trùm thành khăn quá khổ", "Makeup da thật, môi hồng đất", "Đứng máy cùng quạt gió"],
       credits: [
         { role: "Stylist", name: "Vũ Ngọc Diệp" },
         { role: "MUA", name: "Vũ Ngọc Diệp" },
         { role: "Ảnh", name: "Lâm Gia Huy" }
       ],
-      cover: "img/p-lua-cover.svg",
-      images: ["img/p-lua-detail.svg"],
-      link: "#"
-    },
-    {
-      title: "Áo dài 1960",
-      emoji: "🌸",
-      slug: "ao-dai-1960",
-      category: "Lookbook",
-      client: "Nhà may Thu Vân",
-      year: "2025",
-      role: "Stylist và art direction",
-      summary: "Lookbook hồi sinh áo dài Sài Gòn thập niên 60: cổ thuyền, tà ngắn ngang gối, vải hoa nhí.",
-      quote: "Chúng mình không may lại quá khứ, chỉ mượn nó một buổi sáng.",
-      result: { value: "320", label: "đơn đặt may tháng đầu" },
-      steps: ["Lục album gia đình chủ tiệm", "Giữ cổ thuyền và tà ngắn", "Tóc bồng, kính mắt mèo", "Chụp phố cổ lúc sáng sớm"],
-      credits: [
-        { role: "Stylist", name: "Vũ Ngọc Diệp" },
-        { role: "MUA", name: "Trần Bảo Ngọc" },
-        { role: "Ảnh", name: "Phan Thục Anh" }
-      ],
-      cover: "img/p-aodai-cover.svg",
-      images: ["img/p-aodai-pair.svg"],
+      cover: "img/photo/p-lua-cover.jpg",
+      images: ["img/photo/p-lua-detail.jpg"],
       link: "#"
     },
     {
       title: "Kim loại mềm",
-      emoji: "✨",
       slug: "kim-loai-mem",
       category: "Show thời trang",
       client: "Tuần lễ Thời trang Phương Nam, Thu Đông 2025",
@@ -159,62 +150,79 @@ window.PORTFOLIO = {
         { role: "Thiết kế", name: "Đoàn Minh Khôi" },
         { role: "Ảnh", name: "Lâm Gia Huy" }
       ],
-      cover: "img/p-show-runway.svg",
-      images: ["img/p-show-chart.svg"],
+      cover: "img/photo/p-show-cover.jpg",
+      images: ["img/photo/p-show-detail.jpg"],
       link: "#"
     },
     {
-      title: "Môi kể chuyện",
-      emoji: "💄",
-      slug: "moi-ke-chuyen",
+      title: "Má hồng san hô",
+      slug: "ma-hong-san-ho",
       category: "Chiến dịch làm đẹp",
-      client: "Mộc Son",
+      client: "Mộc Phấn",
       year: "2026",
       role: "MUA và art direction",
-      summary: "Chiến dịch ra mắt sáu màu son thuần chay, mỗi màu gắn với một người phụ nữ ngoài đời.",
-      quote: "Một thỏi son đẹp nhất khi trông như đã được dùng hằng ngày.",
+      summary: "Chiến dịch ra mắt bốn màu phấn má thuần chay. Mỗi màu được đánh lên một gương mặt thật, không chỉnh da.",
+      quote: "Một màu phấn đẹp nhất khi trông như được đánh vội trước gương lúc bảy giờ sáng.",
       result: { value: "+52%", label: "doanh số tháng đầu" },
-      steps: ["Casting sáu người thật", "Chỉ nhấn màu son", "Chụp son trên nền bạc"],
+      steps: ["Casting bốn người thật", "Phấn hồng lên cả mí mắt", "Chụp bột phấn vỡ trên nền kem"],
       credits: [
         { role: "MUA", name: "Vũ Ngọc Diệp" },
         { role: "Ảnh", name: "Phan Thục Anh" }
       ],
-      cover: "img/p-son-products.svg",
-      images: ["img/p-son-face.svg"],
+      cover: "img/photo/p-blush-cover.jpg",
+      images: ["img/photo/p-blush-detail.jpg"],
       link: "#"
     },
     {
-      title: "Cưới giữa mùa sen",
-      emoji: "🪷",
-      slug: "cuoi-mua-sen",
-      category: "Bộ sưu tập cưới",
+      title: "Giá đồ thêu tay",
+      slug: "gia-do-theu",
+      category: "Lookbook",
+      client: "Nhà may Thu Vân",
+      year: "2025",
+      role: "Stylist và art direction",
+      summary: "Lookbook cho dòng váy thêu tay: mười hai bộ, mượn ánh sáng tự nhiên của xưởng may lúc bốn giờ chiều.",
+      quote: "Chúng mình không may lại quá khứ, chỉ mượn nó một buổi chiều.",
+      result: { value: "320", label: "đơn đặt may tháng đầu" },
+      steps: ["Lục album gia đình chủ tiệm", "Treo đồ theo bảng màu", "Chụp tại xưởng lúc 4 giờ chiều"],
+      credits: [
+        { role: "Stylist", name: "Vũ Ngọc Diệp" },
+        { role: "Ảnh", name: "Phan Thục Anh" }
+      ],
+      cover: "img/photo/p-rack.jpg",
+      images: [],
+      link: "#"
+    },
+    {
+      title: "Sáng ngày cưới",
+      slug: "sang-ngay-cuoi",
+      category: "Trang điểm cô dâu",
       client: "Bridal atelier Ngà",
       year: "2024",
       role: "Stylist và MUA",
-      summary: "Bộ sưu tập váy cưới lấy cảm hứng từ đầm sen tháng sáu, chụp lúc bình minh ở Đồng Tháp.",
+      summary: "Trang điểm cho cô dâu ngay trong phòng khách sạn, giữ lớp nền mỏng để chịu được mười tiếng tiệc.",
       quote: "Cô dâu nên trông giống chính mình, vào buổi sáng đẹp nhất đời.",
       result: { value: "18", label: "cô dâu đặt lịch" },
-      steps: ["Voan dài tạo sương sớm", "Búi thấp cài sen khô", "Makeup bền mười tiếng"],
+      steps: ["Thử makeup trước một tuần", "Nền mỏng, má hồng kem", "Dặm lại giữa hai buổi lễ"],
       credits: [
         { role: "Stylist", name: "Vũ Ngọc Diệp" },
         { role: "Ảnh", name: "Lâm Gia Huy" }
       ],
-      cover: "img/p-cuoi-cover.svg",
-      images: ["img/p-cuoi-detail.svg"],
+      cover: "img/photo/p-bridal.jpg",
+      images: [],
       link: "#"
     }
   ],
 
   lookbook: {
     title: "Lookbook Đông 2026",
-    intro: "Sáu bộ phối cho mùa lạnh, mỗi look có một chi tiết ánh kim.",
+    intro: "Sáu bộ phối cho mùa lạnh, chụp cùng một tuần ở Sài Gòn. Mỗi look có một chi tiết làm điểm nhấn.",
     looks: [
-      { title: "Măng tô nhung mận", note: "Khăn lụa bạc buộc cổ", image: "img/look-1.svg", swatches: [{ name: "Mận chín", hex: "#5A1E3A" }, { name: "Bạc", hex: "#C9C8CE" }, { name: "Hồng phấn", hex: "#F2D5D2" }] },
-      { title: "Vest đỏ son", note: "Môi cùng tông với áo", image: "img/look-2.svg", swatches: [{ name: "Đỏ son", hex: "#C8173A" }, { name: "Đen mận", hex: "#2B1222" }] },
-      { title: "Váy lụa ánh bạc", note: "Khoác cardigan len thô", image: "img/look-3.svg", swatches: [{ name: "Bạc", hex: "#BDBCC4" }, { name: "Kem", hex: "#EFE6DC" }, { name: "Mận", hex: "#5A1E3A" }] },
-      { title: "Áo dài nhung", note: "Hoa tai giọt bạc", image: "img/look-4.svg", swatches: [{ name: "Đen nhung", hex: "#1E0F18" }, { name: "Trắng ngà", hex: "#F6F1EA" }, { name: "Bạc", hex: "#C9C8CE" }] },
-      { title: "Len hồng phấn", note: "Bốt cao, thắt lưng kim loại", image: "img/look-5.svg", swatches: [{ name: "Hồng phấn", hex: "#E9B9B6" }, { name: "Đen mận", hex: "#2B1222" }] },
-      { title: "Dạ hội kim loại", note: "Găng tay dài đỏ son", image: "img/look-6.svg", swatches: [{ name: "Bạc", hex: "#C9C8CE" }, { name: "Đỏ son", hex: "#C8173A" }, { name: "Đen mận", hex: "#2B1222" }] }
+      { title: "Lụa đỏ son", note: "Một khối lụa ôm vai, tóc thẳng mái bằng", image: "img/photo/look-1.jpg", swatches: [{ name: "Đỏ son", hex: "#C8173A" }, { name: "Hồng da", hex: "#E9C3B6" }, { name: "Gỗ trầm", hex: "#4A2E2A" }] },
+      { title: "Sơ mi gió trời", note: "Sơ mi trắng cổ đứng, kính gọng mảnh", image: "img/photo/look-2.jpg", swatches: [{ name: "Trắng", hex: "#F4F4F6" }, { name: "Xanh trời", hex: "#A9C4DA" }] },
+      { title: "Đen tối giản", note: "Váy len đen, tất mỏng, ghế quầy bar", image: "img/photo/look-3.jpg", swatches: [{ name: "Đen", hex: "#1A1416" }, { name: "Trắng studio", hex: "#EDEDEF" }] },
+      { title: "Sequin ánh bạc", note: "Đầm cổ sen đính sequin, tóc bob", image: "img/photo/look-4.jpg", swatches: [{ name: "Bạc", hex: "#C9C8CE" }, { name: "Hồng phấn", hex: "#E9B9B6" }, { name: "Nâu đỏ", hex: "#7A3324" }] },
+      { title: "Hoa trên má", note: "Vẽ hoa bằng màu nước lên gò má", image: "img/photo/look-5.jpg", swatches: [{ name: "Cam hoa", hex: "#F08A4B" }, { name: "Hồng sen", hex: "#E0538E" }, { name: "Vàng nghệ", hex: "#F2C94C" }] },
+      { title: "Bốt cổ thấp", note: "Váy đen, tất mỏng, bốt da ngồi bệt", image: "img/photo/look-6.jpg", swatches: [{ name: "Đen", hex: "#1A1416" }, { name: "Da bò", hex: "#5B3A2E" }] }
     ]
   },
 
@@ -232,7 +240,7 @@ window.PORTFOLIO = {
       role: "Nhiếp ảnh gia thời trang"
     },
     {
-      question: "Vì sao chọn Diệp cho lookbook áo dài?",
+      question: "Vì sao chọn Diệp cho lookbook váy thêu?",
       quote: "Cô ấy là người duy nhất xin xem album cũ của gia đình tôi trước khi bàn đến váy vóc.",
       name: "Bà Nguyễn Thu Vân",
       role: "Chủ nhà may Thu Vân"

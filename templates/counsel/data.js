@@ -4,25 +4,32 @@
    window.PORTFOLIO và dựng giao diện. Nhân vật demo là hư cấu;
    mọi bên trong vụ việc đã được ẩn danh.
 
-   Trang chỉ hiện những gì đẹp nhất: 4 số liệu, 6 lĩnh vực,
-   3 vị trí, 3 vụ việc, 3 ấn phẩm, 3 xếp hạng, 1 lời xác nhận.
-   Dữ liệu có thể dài hơn, phần thừa được bỏ qua.
+   Trang chỉ hiện những gì đẹp nhất: 2 số liệu (viết thành câu ở
+   trang bìa), 6 lĩnh vực, 3 vị trí, 3 vụ việc, 3 ấn phẩm, 3 xếp hạng,
+   1 lời xác nhận. Dữ liệu có thể dài hơn, phần thừa được bỏ qua.
+
+   ẢNH: các ảnh trong img/photo/ là ảnh mẫu từ Unsplash (xem
+   img/photo/CREDITS.md). Khi giao cho khách, thay bằng ảnh của chính
+   khách hàng, giữ nguyên tên trường. Mọi ảnh được trang tự chuyển
+   sang đen trắng, nên ảnh màu bất kỳ cũng ăn khớp.
 
    Trường riêng của mẫu "counsel" (đều tùy chọn, thiếu thì tự ẩn
    hoặc dùng giá trị thay thế):
 
-   profile.honorific   "Luật sư": dòng viết tay phía trên tên.
-   profile.chips       [{ icon, label }]: 3–5 chip ở trang bìa.
-                       Thiếu thì lấy 4 mục đầu của skills.
-   profile.badges      ["…"]: 2–3 bong bóng nổi quanh chân dung.
+   profile.photo       Ảnh chân dung chính (bìa hồ sơ, ảnh thẻ, liên hệ).
+                       Thiếu thì dùng avatar, rồi tới chữ cái đầu tên.
+   profile.honorific   "Luật sư": dòng chữ in nhỏ phía trên tên.
+   profile.chips       ["…"] hoặc [{ label }]: 3–4 lĩnh vực chính in
+                       thành một dòng ở trang bìa. Thiếu thì lấy 4 mục
+                       đầu của skills.
    profile.monogram    "PMĐ": chữ giữa con dấu. Thiếu thì lấy chữ cái
                        đầu của họ tên.
    profile.sealText    Chữ chạy quanh vành con dấu.
-   profile.fileNo      Số hồ sơ in trên bìa hồ sơ dưới chân dung.
+   profile.fileNo      Số hồ sơ in trên tab bìa hồ sơ ở trang bìa.
+   profile.coverStamp  Chữ đóng trên bìa hồ sơ (mặc định "Bảo mật";
+                       để "" để ẩn).
    profile.facts       [{ label, value, note? }]: 2 thẻ nhỏ ở phần
                        giới thiệu (tư cách hành nghề, học vấn…).
-   profile.cutout      Ảnh chân dung tách nền cho trang bìa. Thiếu thì
-                       dùng avatar.
 
    skills[].items      Chuỗi, hoặc { name, ref } để in số ở cuối dòng
                        chấm như số trang mục lục. Trang lấy tối đa
@@ -30,12 +37,14 @@
    skillsRefLabel      Ý nghĩa của số cuối dòng mục lục (mặc định
                        "số vụ việc đã xử lý").
 
-   projects[].emoji    Biểu tượng cạnh tiêu đề vụ việc.
    projects[].caseNo   "HS 2025/014": số hồ sơ trên tab bìa.
    projects[].parties  [{ side, name }]: các bên, đã ẩn danh.
    projects[].outcome  Chữ trên con dấu kết quả ("Hoàn tất", "Thắng kiện").
    projects[].outcomeDate  Ngày trên con dấu.
    projects[].steps    3–4 bước rất ngắn cho hàng "Tôi đã làm".
+   projects[].cover    Ảnh bối cảnh (in đen trắng, kẹp vào bìa hồ sơ).
+   projects[].coverAlt     Mô tả ảnh cho trình đọc màn hình.
+   projects[].coverCaption Chú thích nhỏ dưới ảnh.
 
    publications[]      [{ kind, authors, title, venue, detail?, year,
                          link? }]: in thành cước chú.
@@ -65,19 +74,12 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận vụ việc mới từ tháng 01/2027",
-    avatar: "img/avatar.svg",
-    cutout: "img/portrait-cutout.svg",
+    photo: "img/photo/portrait.jpg",
     cv: "#",
     monogram: "PMĐ",
-    sealText: "PHAN & CỘNG SỰ ✦ ĐOÀN LUẬT SƯ TP. HỒ CHÍ MINH ✦",
+    sealText: "PHAN & CỘNG SỰ • ĐOÀN LUẬT SƯ TP. HỒ CHÍ MINH •",
     fileNo: "LS-2018/0427",
-    chips: [
-      { icon: "🤝", label: "Mua bán & sáp nhập" },
-      { icon: "🏢", label: "Doanh nghiệp" },
-      { icon: "⚖️", label: "Trọng tài" },
-      { icon: "🌏", label: "Đầu tư nước ngoài" }
-    ],
-    badges: ["Đoàn Luật sư TP.HCM ⚖️", "Rising star 2026 ✦", "LL.M. Leiden 🎓"],
+    chips: ["Mua bán & sáp nhập", "Đầu tư nước ngoài", "Trọng tài thương mại", "Quản trị công ty"],
     facts: [
       { label: "Tư cách hành nghề", value: "Luật sư từ 2018", note: "Đoàn Luật sư TP. Hồ Chí Minh" },
       { label: "Học vấn", value: "LL.M. 2021", note: "Luật Thương mại Quốc tế, Đại học Leiden" }
@@ -143,7 +145,6 @@ window.PORTFOLIO = {
 
   projects: [
     {
-      emoji: "🛒",
       caseNo: "HS 2025/014",
       title: "Mua lại 65% chuỗi siêu thị mini",
       slug: "chuoi-sieu-thi-mini",
@@ -159,10 +160,11 @@ window.PORTFOLIO = {
       outcome: "Hoàn tất",
       outcomeDate: "08/2025",
       steps: ["Thẩm định 214 hợp đồng thuê", "Bốn vòng đàm phán SPA", "Thông báo tập trung kinh tế", "Ký và chuyển giao trong một ngày"],
-      cover: "img/deal-structure.svg"
+      cover: "img/photo/signing.jpg",
+      coverAlt: "Bàn tay cầm bút ký lên trang chữ ký của một bản hợp đồng nhiều trang",
+      coverCaption: "Ngày ký và chuyển giao, 08/2025 (ảnh minh họa)"
     },
     {
-      emoji: "☀️",
       caseNo: "HS 2023/031",
       title: "Trọng tài hợp đồng EPC điện mặt trời",
       slug: "trong-tai-epc",
@@ -178,10 +180,11 @@ window.PORTFOLIO = {
       outcome: "Thắng kiện",
       outcomeDate: "11/2023",
       steps: ["Đọc 3.000 trang nhật ký công trường", "Dựng lại tiến độ từng ngày", "Đối chất nhân chứng ba ngày"],
-      cover: "img/award-excerpt.svg"
+      cover: "img/photo/law-books.jpg",
+      coverAlt: "Một dãy sách luật bìa da cũ trên giá gỗ",
+      coverCaption: "Thư viện tra cứu cho bản tự bảo vệ, 2023 (ảnh minh họa)"
     },
     {
-      emoji: "❄️",
       caseNo: "HS 2022/022",
       title: "Liên doanh mạng lưới kho lạnh",
       slug: "lien-doanh-kho-lanh",
@@ -197,7 +200,9 @@ window.PORTFOLIO = {
       outcome: "Hoàn tất",
       outcomeDate: "04/2023",
       steps: ["Soạn term sheet song ngữ", "Đàm phán quyền chọn mua bán", "Xin giấy chứng nhận đầu tư"],
-      cover: "img/jv-termsheet.svg"
+      cover: "img/photo/meeting-room.jpg",
+      coverAlt: "Phòng họp trống với bàn dài và hàng ghế bên cửa kính lớn",
+      coverCaption: "Phòng đàm phán quyền chọn mua bán, 2022 (ảnh minh họa)"
     }
   ],
 

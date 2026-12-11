@@ -1,0 +1,35 @@
+{
+  "name": "desktop",
+  "title": "Máy tính hoài cổ",
+  "persona": "Creative dev, motion designer",
+  "tags": [
+    "creative",
+    "developer",
+    "playful"
+  ],
+  "description": "Portfolio là cả một hệ điều hành hoài cổ: màn hình khởi động, biểu tượng trên desktop, cửa sổ kéo thả, thanh tác vụ và menu Bắt đầu, sang điện thoại thì hoá thành màn hình chính với dock.",
+  "palette": [
+    "#7C8CF8",
+    "#ECE8F5",
+    "#FFD54A",
+    "#241F3D"
+  ],
+  "fonts": [
+    "VT323",
+    "Be Vietnam Pro"
+  ],
+  "features": [
+    "Cửa sổ kéo thả",
+    "Menu Bắt đầu & taskbar",
+    "Showreel hoạt hình",
+    "Điện thoại thành màn hình home"
+  ],
+  "persona_long": "Creative developer, motion designer, nghệ sĩ tương tác, người làm sản phẩm số thích sự vui nhộn",
+  "features_long": [
+    "Cửa sổ kéo thả, thu nhỏ, phóng to và đổi kích thước",
+    "Thư mục dự án có xem trước, mở từng dự án thành cửa sổ riêng",
+    "Trình phát showreel động, hộp thư soạn sẵn và bảng vẽ lưu bút",
+    "Menu Bắt đầu, khay đồng hồ và màn hình tắt máy dễ thương",
+    "Trên điện thoại: lưới ứng dụng, dock và trang trượt có cử chỉ quay lại"
+  ]
+}

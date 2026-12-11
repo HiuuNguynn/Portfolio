@@ -2,24 +2,37 @@
   "name": "deck-burst",
   "title": "Starburst cam rực",
   "persona": "Graphic designer, art director",
-  "tags": ["design", "creative"],
+  "tags": [
+    "design",
+    "creative"
+  ],
   "collection": "deck",
   "scroll": "slides",
-  "description": "Bộ slide bê tông xám, cam blaze và đen: starburst răng cưa quay sau đầu nhân vật, chữ khổng lồ rơi từng chữ cái, chuyển slide bằng cú zoom xoay.",
-  "palette": ["#D6D3CD", "#FF4A1C", "#121212", "#EFEDE8"],
-  "fonts": ["Unbounded", "Manrope", "Sedgwick Ave Display"],
+  "description": "Bộ slide đen và cam đỏ: người thật tách nền đứng lọt vào tên khổng lồ, starburst trắng quay sau đầu, ảnh dự án đen trắng, chuyển slide bằng cú zoom xoay.",
+  "palette": [
+    "#FF4A1C",
+    "#121212",
+    "#FFFFFF",
+    "#C9360E"
+  ],
+  "fonts": [
+    "Unbounded",
+    "Manrope"
+  ],
   "features": [
     "Chuyển slide zoom xoay",
-    "Starburst quay sau nhân vật",
-    "Chữ khổng lồ rơi từng chữ",
+    "Người thật tách nền trước chữ khổng lồ",
+    "Starburst quay sau đầu",
     "Brand board dự án nổi bật"
   ],
   "persona_long": "Graphic designer, art director, designer nhận diện thương hiệu hay bao bì muốn hồ sơ trông như một bộ slide poster chữ to, màu dứt khoát để gửi cho khách hàng và studio",
   "features_long": [
     "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 08, chấm điều hướng, thanh tiến độ, lăn chuột, vuốt, phím mũi tên, Space, Home/End và đường dẫn #experience",
-    "Chuyển slide bằng cú zoom xoay: slide mới xoay vào từ nhỏ, slide cũ phóng to rồi mờ đi; starburst xoay vào, chữ khổng lồ rơi từng chữ cái, hình người trượt lên từ mép dưới",
-    "Bìa HI! I'M KHÁNH với chữ viền CREATIVE PORTFOLIO chạy nền, người tách nền đứng lọt vào chữ, nét cọ khô cam sau tiêu đề",
-    "Kinh nghiệm là timeline ngang bốn studio trên nét cọ, dự án là lưới bốn thẻ bấm xem chi tiết, dự án nổi bật dựng thành brand board có bảng màu, chữ và con số kết quả",
-    "Năm tư thế người tách nền xám đen điểm cam; trên điện thoại slide xếp dọc, giảm chuyển động thì cuộn thường"
-  ]
+    "Chuyển slide bằng cú zoom xoay: slide mới xoay vào từ nhỏ, slide cũ phóng to rồi mờ đi; starburst xoay vào, chữ khổng lồ rơi từng chữ cái, người tách nền trượt lên từ mép dưới",
+    "Bìa cam với tên khổng lồ, người thật tách nền đứng lọt vào chữ, starburst trắng sau đầu, chữ viền BRAND · PACKAGING · TYPE chạy nền",
+    "Slide xen kẽ cam #FF4A1C và đen #121212; mọi ảnh hiển thị đen trắng tương phản cao nên ảnh của khách cũng tự ăn theo tông",
+    "Kinh nghiệm là timeline ngang trên nét cọ, dự án là lưới bốn thẻ ảnh thật bấm xem chi tiết, dự án nổi bật dựng thành brand board có bảng màu, chữ và con số kết quả",
+    "Hai tư thế của cùng một người thật, ảnh khung dán băng keo ở các slide còn lại; trên điện thoại slide xếp dọc, giảm chuyển động thì cuộn thường"
+  ],
+  "thumb_reduced_motion": true
 }

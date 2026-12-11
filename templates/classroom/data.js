@@ -1,22 +1,23 @@
 /* Nội dung demo, nhân vật hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
+   Ảnh trong img/photo/ là ảnh minh hoạ từ Unsplash (xem img/photo/CREDITS.md); ảnh thật của khách thay vào đúng các đường dẫn này.
 
-   Template chỉ hiển thị tối đa: 4 số liệu, 6 chip kỹ năng, 3 kinh nghiệm, 3 giáo án, 2 hoạt động, 3 lời nhắn.
+   Template chỉ hiển thị tối đa: 2 con số, 6 chip kỹ năng, 3 kinh nghiệm, 3 giáo án, 2 hoạt động, 3 lời nhắn.
    Dữ liệu có thể nhiều hơn, template tự lấy các mục đầu tiên.
 
    Trường riêng của template "classroom" (đều không bắt buộc, thiếu thì có giá trị mặc định):
-   - profile.honorific  : danh xưng, vd "Cô", "Thầy". Dùng trong lời chào và tiêu đề. Mặc định: "mình".
-   - profile.boardLines : 1–2 dòng viết bằng phấn trên bảng. Mặc định: ["Hello, class!", shortName].
-   - profile.chips      : 3–5 chip có emoji dưới câu giới thiệu. Mặc định: 4 kỹ năng đầu tiên.
-   - profile.badges     : 2–3 bong bóng nổi quanh ảnh chân dung. Mặc định: tiêu đề 2 thẻ facts đầu.
-   - profile.facts      : 2 thẻ nhỏ cạnh phần giới thiệu, [{ emoji, title, text }]. Mặc định: 2 văn bằng đầu.
+   - profile.photo      : ảnh chân dung thật, ghim trên bảng. Thiếu thì dùng profile.avatar, rồi tới chữ cái đầu tên.
+   - profile.classPhoto : { src, alt, caption } ảnh lớp học ghim cạnh chân dung trên bảng. Thiếu thì ẩn.
+   - profile.honorific  : danh xưng, vd "Cô", "Thầy". Dùng trong tiêu đề. Mặc định: "mình".
+   - profile.boardLines : 1–2 dòng viết bằng phấn trên bảng. Mặc định: ["Hello, class!", "Lesson 01"].
+   - profile.facts      : 2 dòng văn bằng cạnh phần giới thiệu, [{ title, text }]. Mặc định: 2 văn bằng đầu.
    - profile.subject    : môn dạy, in trên nhãn vở. Mặc định: profile.role.
-   - profile.avatar2    : ảnh chân dung thứ hai ở phần liên hệ. Mặc định: dùng lại avatar.
-   - stats[].note       : lời phê bút đỏ dưới con số trong học bạ. Mặc định: ẩn.
+   - profile.avatar2    : ảnh nhỏ ở phần liên hệ. Mặc định: dùng lại ảnh chân dung.
+   - stats[].note       : lời phê bút đỏ cạnh con số trong học bạ. Mặc định: ẩn.
    - experience[].short : tên ngắn của nơi dạy. Mặc định: company.
-   - experience[].color : màu của "tiết" trong thời khoá biểu (hex). Mặc định: vàng, hồng, xanh trời lần lượt.
+   - experience[].color : màu của "tiết" trong thời khoá biểu (hex, nên là màu nhạt). Mặc định: vàng chanh, xanh cốm, xanh lá nhạt.
    - experience[].days  : các ngày có lớp, vd ["T2","T4","CN"]. Mặc định: T2 đến T6.
-   - projects[].emoji   : emoji cạnh tên giáo án. Mặc định: 📘.
-   - activities[].emoji : emoji thay ảnh khi hoạt động không có images. Mặc định: ✏️.
+   - projects[].coverAlt: mô tả ảnh bìa giáo án. Mặc định: "Ảnh minh hoạ giáo án <tên>".
+   - activities[].alt   : mô tả ảnh hoạt động. Mặc định: "Ảnh hoạt động <tên>".
    - testimonials[].star: true để dán sticker ngôi sao. Mặc định: mẩu thứ hai có sao.
    - contact.trial      : { goals: [] } các lựa chọn mục tiêu trên phiếu học thử. Mặc định: bộ lựa chọn chung.
 */
@@ -34,28 +35,28 @@ window.PORTFOLIO = {
     role: "Giáo viên Tiếng Anh THPT, luyện thi IELTS",
     subject: "Tiếng Anh",
     tagline: "Giáo viên Tiếng Anh ở Đà Nẵng, dạy học trò dám nói, dám viết sai rồi sửa, và vào phòng thi IELTS với một kế hoạch rõ ràng.",
-    boardLines: ["Hello, class!", "I'm Ms. Mai Anh"],
-    chips: ["🎯 IELTS Academic", "🗣️ Giao tiếp", "🧪 Học qua dự án", "📖 CLB đọc sách"],
-    badges: ["CELTA Pass A 🎓", "IELTS 8.5 ✨", "7 năm đứng lớp 🍎"],
+    boardLines: ["Good morning, class!", "Lesson 01: meet your teacher"],
     bio: [
       "Cô đứng lớp từ năm 2019, hiện dạy và chủ nhiệm ở Trường THPT Hướng Dương, buổi tối mở lớp IELTS nhóm nhỏ. Bài Writing nào của học trò cũng được cô chữa tay bằng bút đỏ. Cô tin học trò nhớ lâu nhất những gì các em tự làm ra."
     ],
     facts: [
-      { emoji: "🎓", title: "CELTA, Pass A", text: "Cambridge English, 2020" },
-      { emoji: "🏅", title: "IELTS 8.5", text: "Nghe 9.0, Đọc 9.0, Nói 8.5" }
+      { title: "CELTA, Pass A", text: "Cambridge English, 2020" },
+      { title: "IELTS 8.5", text: "Nghe 9.0, Đọc 9.0, Nói 8.5" }
     ],
     location: "Đà Nẵng",
     availability: "Nhận học viên khoá IELTS tháng 01/2027",
-    avatar: "img/avatar.svg",
-    avatar2: "img/avatar-2.svg",
+    photo: "img/photo/mai-anh.jpg",
+    classPhoto: {
+      src: "img/photo/lop-12a1.jpg",
+      alt: "Nhóm nữ sinh lớp 12 mặc áo tốt nghiệp xanh viền đỏ, cùng làm tay hình trái tim trước sân trường",
+      caption: "12A1 ngày bế giảng, 05/2025"
+    },
     cv: "#"
   },
 
   stats: [
-    { value: "7", label: "năm đứng lớp", note: "Bền bỉ, đều tay!" },
-    { value: "1.200+", label: "học trò đã dạy", note: "Nhớ tên gần hết" },
-    { value: "+1.5", label: "band IELTS sau 12 tuần", note: "Tiến bộ rõ rệt" },
-    { value: "98%", label: "đạt 7+ thi tốt nghiệp", note: "Rất tốt, phát huy" }
+    { value: "+1.5", label: "band IELTS trung bình mà 64 học viên khoá online năm 2025 tăng được sau 12 tuần", note: "Tiến bộ rõ rệt" },
+    { value: "98%", label: "học sinh lớp chủ nhiệm đạt từ 7 điểm môn Tiếng Anh thi tốt nghiệp 2025", note: "Rất tốt, phát huy" }
   ],
 
   skills: [
@@ -76,7 +77,7 @@ window.PORTFOLIO = {
         "Đưa học qua dự án vào cả khối 11",
         "98% học sinh đạt từ 7 điểm thi tốt nghiệp 2025"
       ],
-      color: "#F7CF55",
+      color: "#F3DC7A",
       days: ["T2", "T3", "T4", "T5", "T6", "T7"]
     },
     {
@@ -90,7 +91,7 @@ window.PORTFOLIO = {
         "Hơn 350 học viên qua 28 khoá",
         "Học viên ở 9 tỉnh thành học online"
       ],
-      color: "#F5A9BA",
+      color: "#CFE3A6",
       days: ["T2", "T3", "T4", "T5", "T6", "CN"]
     },
     {
@@ -104,7 +105,7 @@ window.PORTFOLIO = {
         "Học viên chấm 4,9/5 suốt 4 kỳ liền",
         "Chuyển 6 lớp sang online trong 2 tuần năm 2020"
       ],
-      color: "#9FCDF2",
+      color: "#A9D3BE",
       days: ["T2", "T4", "T6", "T7", "CN"]
     }
   ],
@@ -119,38 +120,38 @@ window.PORTFOLIO = {
   projects: [
     {
       title: "Green School Project",
-      emoji: "🌱",
       slug: "green-school",
       category: "Học qua dự án",
       year: "2024",
       summary: "Học sinh lớp 11 khảo sát rác nhựa trong trường, rồi thuyết trình đề xuất bằng tiếng Anh trước ban giám hiệu.",
       result: { value: "92%", label: "nhóm đạt mức Tốt khi thuyết trình" },
       steps: ["Đặt câu hỏi dẫn dắt", "Khảo sát bằng tiếng Anh", "Làm poster ba mặt", "Thuyết trình, nhận góp ý"],
-      cover: "img/pbl-green-school.svg",
+      cover: "img/photo/green-school.jpg",
+      coverAlt: "Một học sinh đi bộ dưới hàng cây trong khuôn viên trường, bãi cỏ xanh phía trước",
       link: "#"
     },
     {
       title: "Khoá IELTS Online 6.5+",
-      emoji: "💻",
       slug: "ielts-online",
       category: "Khoá học trực tuyến",
       year: "2025",
       summary: "Mười hai tuần học qua video và Zoom, mỗi tuần một bài Writing được chữa tay, thi thử đủ bốn kỹ năng mỗi tháng.",
       result: { value: "+1.5", label: "band trung bình sau khoá" },
       steps: ["Thi đầu vào, đặt mục tiêu", "Hai buổi Zoom mỗi tuần", "Chữa Writing hằng tuần", "Thi thử tuần 4, 8, 12"],
-      cover: "img/ielts-online.svg",
+      cover: "img/photo/ielts-class.jpg",
+      coverAlt: "Học viên ngồi bàn gỗ trong giảng đường sáng, ghi chép và lắng nghe giáo viên",
       link: "#"
     },
     {
       title: "CLB đọc sách Bookworms",
-      emoji: "📚",
       slug: "bookworms",
       category: "Câu lạc bộ",
       year: "2023",
       summary: "Chiều thứ Năm hằng tuần, học sinh đọc truyện tiếng Anh theo cấp độ, ghi nhật ký đọc và giới thiệu sách cho bạn.",
       result: { value: "146", label: "cuốn sách đọc xong trong năm" },
       steps: ["Chọn sách theo cấp độ", "Ghi nhật ký đọc", "Ba phút giới thiệu sách", "Góp sách lên kệ lớp"],
-      cover: "img/reading-club.svg"
+      cover: "img/photo/bookworms.jpg",
+      coverAlt: "Một nữ sinh cầm cuốn sách mở, ngồi giữa phòng học vắng sau giờ tan lớp"
     }
   ],
 
@@ -160,15 +161,16 @@ window.PORTFOLIO = {
       role: "Lớp 10A5 viết thư và gọi video với một lớp học ở Nhật Bản",
       period: "2025",
       highlights: ["38 học sinh gửi đủ 4 lá thư"],
-      images: ["img/exchange.svg"]
+      images: ["img/photo/hello-neighbours.jpg"],
+      alt: "Học sinh quây quanh bàn học, trò chuyện và chuẩn bị thư giao lưu"
     },
     {
       org: "Nhóm tình nguyện Mùa hè xanh",
       role: "Dạy tiếng Anh hè cho trẻ em xã Hoà Bắc",
       period: "Hè 2022, 2024",
       highlights: ["Hai mùa hè, 60 em nhỏ"],
-      images: ["img/summer-class.svg"],
-      emoji: "☀️"
+      images: ["img/photo/summer-class.jpg"],
+      alt: "Nhóm em nhỏ ở xã Hoà Bắc cười tươi, ngồi sát nhau sau buổi học hè"
     }
   ],
 

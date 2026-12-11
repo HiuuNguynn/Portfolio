@@ -1,0 +1,23 @@
+{
+  "name": "counsel",
+  "title": "Hồ sơ luật sư",
+  "persona": "Luật sư, tư vấn, pháp chế",
+  "tags": ["legal", "business"],
+  "description": "Portfolio như một bộ hồ sơ pháp lý tông hồng giấy: chân dung sau bìa hồ sơ đóng dấu, mục lục lĩnh vực, vụ việc có dấu kết quả và phiếu yêu cầu tư vấn.",
+  "palette": ["#F2E9E8", "#D7C1C1", "#7A1F2B", "#2B3640"],
+  "fonts": ["Spectral", "M PLUS Rounded 1c", "Pinyon Script"],
+  "features": [
+    "Khối mở như lật bìa hồ sơ",
+    "Vụ việc đóng dấu kết quả",
+    "Mục lục lĩnh vực dòng chấm",
+    "Phiếu tư vấn mở email"
+  ],
+  "persona_long": "Luật sư doanh nghiệp, luật sư tranh tụng, chuyên viên pháp chế hoặc tư vấn viên muốn hồ sơ trông đáng tin, trang trọng mà vẫn nhẹ nhàng",
+  "features_long": [
+    "Trang bìa: chân dung tách nền ngồi sau bìa hồ sơ có số hồ sơ và con dấu tròn kiểu Việt Nam",
+    "Cuộn mask-reveal: mỗi khối mở bằng vệt cắt như lật bìa, tiêu đề hiện từng dòng như mở niêm",
+    "Lĩnh vực hành nghề là mục lục có dòng chấm và số vụ việc, kèm ảnh thẻ kẹp ghim",
+    "Ba vụ việc tiêu biểu dạng bìa hồ sơ có tab số hồ sơ, các bên ẩn danh, dấu kết quả đóng cộp",
+    "Ấn phẩm dạng cước chú, văn bản xác nhận của khách hàng và phiếu yêu cầu tư vấn mở email soạn sẵn"
+  ]
+}

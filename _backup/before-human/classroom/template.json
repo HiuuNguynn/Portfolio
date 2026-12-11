@@ -1,0 +1,23 @@
+{
+  "name": "classroom",
+  "title": "Tiết học sinh động",
+  "persona": "Giáo viên, gia sư, trợ giảng",
+  "tags": ["education"],
+  "description": "Portfolio là một tiết học trình chiếu: bảng xanh tự viết phấn, học bạ bút đỏ, thời khoá biểu, giáo án dạng sổ và phiếu đăng ký học thử.",
+  "palette": ["#F9D867", "#2F5B49", "#D9473A", "#FBFCF6"],
+  "fonts": ["Fraunces", "Nunito", "Itim"],
+  "features": [
+    "Bảng xanh tự viết phấn",
+    "Trình chiếu từng tiết",
+    "Học bạ có lời phê",
+    "Phiếu đăng ký học thử"
+  ],
+  "persona_long": "Giáo viên phổ thông, giáo viên trung tâm ngoại ngữ, gia sư và người mở lớp riêng muốn phụ huynh, học viên thấy ngay cách mình dạy và kết quả học trò đạt được",
+  "features_long": [
+    "Mỗi phần là một slide toàn màn hình với bộ đếm Tiết 01 / 08, chấm điều hướng, phím mũi tên và thước kẻ báo tiến độ",
+    "Bảng xanh viết phấn từng nét khi mở trang, bấm Lau bảng để viết lại; slide mới hiện ra theo nhát lau bảng",
+    "Học bạ với điểm số khoanh bút đỏ, lời phê viết tay, văn bằng và khen thưởng",
+    "Thời khoá biểu thoáng: mỗi tiết là một nơi dạy, chấm màu là ngày có lớp, bấm để mở chi tiết",
+    "Giáo án dạng sổ có tab, lời nhắn học trò là giấy gấp dán sao vàng, phiếu đăng ký học thử mở sẵn email"
+  ]
+}

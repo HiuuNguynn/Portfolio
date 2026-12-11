@@ -1,33 +1,42 @@
 /* Nội dung demo: nhân vật, trường lớp và mọi tên đơn vị đều hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
+   Ảnh trong img/photo/ là ảnh minh hoạ từ Unsplash (xem img/photo/CREDITS.md); ảnh thật của khách thay vào đúng các đường dẫn này.
+   Ảnh có trẻ em: chỉ dùng ảnh chụp lưng, bàn tay, tranh vẽ, hoặc làm mờ mặt các bé trước khi đăng.
 
    Template "kinder" dùng schema chung (docs/SCHEMA.md). Template chỉ hiện:
-   4 số liệu (khối gỗ), 8 ô thời khoá biểu tranh, 3 kinh nghiệm, 2 hoạt động, 3 dự án, 3 lời nhắn phụ huynh.
+   2 con số (khối gỗ), 8 ô thời khoá biểu tranh, 3 kinh nghiệm, 2 hoạt động, 3 dự án, 3 lời nhắn phụ huynh.
    Dữ liệu có thể nhiều hơn, template tự chọn phần đầu danh sách.
 
    Trường TUỲ CHỌN riêng của template (thiếu thì phần tương ứng tự ẩn hoặc dùng dự phòng):
 
-   profile.prefix      Danh xưng trước tên: "Cô", "Thầy"                           (thiếu: không hiện)
-   profile.accent      Phần tên tô màu sáp đỏ, ví dụ "Diệp"                          (thiếu: chữ cuối của tên)
-   profile.greeting    Dòng viết tay phía trên tên                                   (thiếu: "Xin chào, mình là")
-   profile.chips       3–5 chip có emoji dưới câu giới thiệu                          (thiếu: lấy từ skills)
-   profile.badges      2–3 bong bóng lời nói bay quanh chân dung                      (thiếu: ẩn)
-   profile.facts       [{ icon, label, text }] 2 nhãn dán nhỏ ở phần Giới thiệu       (thiếu: ẩn)
-   profile.kidArt      { src, caption } Tranh một bạn nhỏ vẽ cô, kẹp ở phần Giới thiệu (thiếu: ẩn tranh)
-   profile.avatar2     Chân dung thứ hai trên thiệp cảm ơn cuối trang                 (thiếu: dùng avatar)
+   profile.photo         Ảnh chính trong hero: cô cùng các con ở lớp      (thiếu: profile.avatar, rồi chữ cái đầu tên)
+   profile.photoAlt      Mô tả ảnh chính                                  (thiếu: "Ảnh <tên> ở lớp")
+   profile.photoCaption  Chú thích viết tay dưới ảnh chính                (thiếu: ẩn)
+   profile.scenes        [{ src, alt, caption }] tối đa 2 ảnh nhỏ dán cạnh ảnh chính:
+                         lớp học, tranh/đôi tay các bé                    (thiếu: ẩn)
+   profile.prefix        Danh xưng trước tên: "Cô", "Thầy"                 (thiếu: không hiện)
+   profile.accent        Phần tên được gạch chân bằng sáp, ví dụ "Diệp"    (thiếu: chữ cuối của tên)
+   profile.chips         3 điều cô làm, in thành một dòng dưới câu giới thiệu   (thiếu: lấy từ skills)
+   profile.facts         [{ icon, label, text }] 2 thẻ nhỏ ở phần Giới thiệu.
+                         icon là một trong: target, heart, star, book      (thiếu icon: theo thứ tự; thiếu facts: ẩn)
+   profile.kidArt        { src, caption, alt } Ảnh tranh/quà các bé tặng cô, kẹp ở phần Giới thiệu (thiếu: ẩn)
+   profile.avatar2       Chân dung trên thiệp cảm ơn cuối trang            (thiếu: dùng profile.photo)
 
-   schedule            [{ time, pic, title, note, emoji? }] Thời khoá biểu bằng tranh, tối đa 8 ô.
-                       pic là một trong: sun, stretch, book, ball, bowl, moon, paint, music, apple, house
-                       (thiếu pic thì hiện emoji). Bấm vào ô để lật xem "các con học được gì".
-                       Ô đang diễn ra theo giờ thật được đánh dấu "Bây giờ".     (thiếu: dựng từ skills, không có giờ)
+   stats                 Hiện 2 số đầu tiên, mỗi số kèm một câu ngữ cảnh trong label.
 
-   projects[].emoji    Biểu tượng sau tiêu đề dự án                                   (thiếu: ẩn)
-   projects[].artist   Dòng chú thích dưới tranh, ví dụ "Tranh của bé Bơ, 5 tuổi"     (thiếu: ẩn)
+   schedule              [{ time, pic, title, note }] Thời khoá biểu bằng tranh, tối đa 8 ô.
+                         pic là một trong: sun, stretch, book, ball, bowl, moon, paint, music, apple, house
+                         (thiếu pic thì dùng tranh theo thứ tự). Bấm vào ô để lật xem "các con học được gì".
+                         Ô đang diễn ra theo giờ thật được đánh dấu "Bây giờ".     (thiếu: dựng từ skills, không có giờ)
 
-   testimonials[]      Dùng làm "lời nhắn của phụ huynh" (quote, name, role)           (thiếu: ẩn phần này)
+   projects[].cover      Ảnh dự án (tranh của các bé, góc lớp)
+   projects[].coverAlt   Mô tả ảnh dự án                                   (thiếu: "Ảnh dự án <tên>")
+   projects[].artist     Dòng chú thích dưới ảnh, ví dụ "Tranh của bé Bơ, 5 tuổi" (thiếu: ẩn)
 
-   contact.address     Nơi làm việc                                                   (thiếu: dùng profile.location)
-   contact.hours       Giờ phụ huynh có thể gặp / gọi                                 (thiếu: ẩn dòng)
-   contact.signoff     Lời nhắn viết tay cạnh ảnh trên thiệp cảm ơn                   (thiếu: ẩn)
+   testimonials[]        Dùng làm "lời nhắn của phụ huynh" (quote, name, role)           (thiếu: ẩn phần này)
+
+   contact.address       Nơi làm việc                                                   (thiếu: dùng profile.location)
+   contact.hours         Giờ phụ huynh có thể gặp / gọi                                 (thiếu: ẩn dòng)
+   contact.signoff       Lời nhắn viết tay cạnh ảnh trên thiệp cảm ơn                   (thiếu: ẩn)
 */
 window.PORTFOLIO = {
   meta: {
@@ -41,9 +50,8 @@ window.PORTFOLIO = {
     name: "Hồ Ngọc Diệp",
     shortName: "Cô Diệp",
     accent: "Diệp",
-    greeting: "Xin chào các con và ba mẹ, cô là",
-    role: "Giáo viên mầm non",
-    tagline: "Giáo viên mầm non lớp Chồi. Cô dạy các con qua chơi, qua màu sáp và những câu chuyện nhỏ mỗi sáng.",
+    role: "Giáo viên mầm non, lớp Chồi 2",
+    tagline: "Cô dạy các bạn 4–5 tuổi qua chơi, qua màu sáp, một vườn rau trồng trong thùng xốp và câu chuyện kể mỗi sáng.",
     bio: [
       "Bảy năm nay, mỗi sáng của cô bắt đầu bằng mười mấy cái ôm ở cửa lớp.",
       "Cô tin trẻ năm tuổi học tốt nhất khi được sờ, được vẽ, được hỏi “vì sao” cả trăm lần.",
@@ -51,22 +59,25 @@ window.PORTFOLIO = {
     ],
     location: "Ninh Kiều, Cần Thơ",
     availability: "Nhận lớp vẽ sáp cuối tuần từ 01/2027",
-    avatar: "img/avatar.svg",
-    avatar2: "img/avatar-wave.svg",
-    kidArt: { src: "img/kid-portrait.svg", caption: "Cô Diệp, tranh của bé Su (5 tuổi)" },
-    chips: ["🧸 Học qua chơi", "📚 Kể chuyện mỗi sáng", "🌱 Vườn rau của lớp", "🤝 Gần gũi phụ huynh"],
-    badges: ["🖍️ 1.200 bức tranh", "⭐ Lớp Chồi 2", "🧸 7 năm đứng lớp"],
+    photo: "img/photo/diep.jpg",
+    photoAlt: "Cô Diệp ngồi xếp bằng trên sàn lớp, giơ khối hình con bò cho các bạn nhỏ đang ngồi quay lưng lại",
+    photoCaption: "Giờ đoán con vật, sáng thứ Ba lớp Chồi 2",
+    scenes: [
+      { src: "img/photo/lop-hoc.jpg", alt: "Phòng lớp sáng nắng với bàn hình bông hoa, ghế vàng và rèm hoa", caption: "Lớp mình lúc 6:45, trước giờ đón bé" },
+      { src: "img/photo/goc-ve.jpg", alt: "Bàn tay một bạn nhỏ đang tô màu nước rực rỡ lên giấy", caption: "Góc vẽ 14:30" }
+    ],
+    avatar2: "img/photo/diep-chan-dung.jpg",
+    kidArt: { src: "img/photo/tranh-ban-tay.jpg", alt: "Hai dấu bàn tay màu cam úp vào nhau, ở giữa là trái tim đỏ", caption: "Bé Su in tay tặng cô ngày 20/11" },
+    chips: ["Học qua chơi", "Kể chuyện mỗi sáng", "Vườn rau của lớp", "Sổ liên lạc bằng tranh"],
     facts: [
-      { icon: "🎯", label: "Năm học này", text: "Mỗi bạn tự kể trọn một câu chuyện trước lớp." },
-      { icon: "💛", label: "Điều cô tin", text: "Không có bé hư, chỉ có bé chưa được hiểu." }
+      { icon: "target", label: "Năm học này", text: "Mỗi bạn tự kể trọn một câu chuyện trước lớp." },
+      { icon: "heart", label: "Điều cô tin", text: "Không có bé hư, chỉ có bé chưa được hiểu." }
     ]
   },
 
   stats: [
-    { value: "7", label: "năm đứng lớp" },
-    { value: "180+", label: "bạn nhỏ đã dạy" },
-    { value: "1.200", label: "bức tranh treo tường" },
-    { value: "98%", label: "phụ huynh hài lòng" }
+    { value: "7", label: "năm đứng lớp, bốn năm gần nhất với các bạn lớp Chồi ở Hạt Đậu Nhỏ" },
+    { value: "28", label: "bạn nhỏ 4–5 tuổi trong lớp Chồi 2 năm học này, mỗi bạn một chậu rau có tên" }
   ],
 
   schedule: [
@@ -128,39 +139,39 @@ window.PORTFOLIO = {
     {
       title: "Vườn rau lớp Chồi",
       slug: "vuon-rau",
-      emoji: "🥕",
       category: "Trải nghiệm",
       year: "2025",
       summary: "Mỗi bạn nhỏ trồng và chăm một chậu rau có tên mình, rồi vẽ nhật ký cây mỗi tuần.",
       result: { value: "32", label: "chậu rau các con tự chăm" },
       steps: ["Xin thùng xốp cũ từ phụ huynh", "Mỗi bé nhận một chậu có tên", "Vẽ nhật ký cây thứ Sáu", "Thu hoạch, nấu canh cả lớp"],
-      cover: "img/art-garden.svg",
-      artist: "Tranh của bé Bơ, 5 tuổi",
+      cover: "img/photo/tranh-vuon.jpg",
+      coverAlt: "Tranh màu nước một hàng hoa đỏ, tím, vàng mọc trên bãi cỏ",
+      artist: "“Vườn nhà mình”, tranh của bé Bơ, 5 tuổi",
       link: "#"
     },
     {
       title: "Túp lều đọc tí hon",
       slug: "lieu-doc",
-      emoji: "📚",
       category: "Đọc sớm",
       year: "2024",
       summary: "Biến một góc lớp thành túp lều sách, nơi các con mượn truyện mang về đọc cùng ba mẹ.",
       result: { value: "140", label: "lượt mượn mỗi học kỳ" },
       steps: ["Dựng lều bằng vải cũ", "Phụ huynh góp 60 cuốn truyện", "Thẻ mượn sách có hình dán", "Bé kể lại truyện vào thứ Hai"],
-      cover: "img/art-reading.svg",
-      artist: "Tranh của bé Na, 5 tuổi"
+      cover: "img/photo/goc-doc.jpg",
+      coverAlt: "Góc lớp có túp lều đọc sách hình ngôi nhà, đệm xám và gối xanh lá",
+      artist: "Túp lều đọc, góc trái phòng lớp"
     },
     {
       title: "Sổ liên lạc bằng tranh",
       slug: "so-lien-lac",
-      emoji: "🖍️",
       category: "Kết nối gia đình",
       year: "2023",
       summary: "Thay lời nhận xét khô khan bằng một bức tranh nhỏ con tự vẽ về ngày của mình.",
       result: { value: "95%", label: "phụ huynh đọc mỗi tuần" },
       steps: ["Mỗi tuần một trang tranh", "Cô ghi một câu khen cụ thể", "Ba mẹ viết lại một dòng"],
-      cover: "img/art-family.svg",
-      artist: "Tranh của bé Su, 5 tuổi"
+      cover: "img/photo/tuong-tranh.jpg",
+      coverAlt: "Tường lớp dán kín tranh sáp và màu nước của các bé: cầu vồng, mặt trời, trái tim",
+      artist: "Trang tranh tuần 12, trước khi gửi về nhà"
     }
   ],
 

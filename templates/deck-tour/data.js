@@ -7,9 +7,14 @@
    profile.coverWord    chữ khổng lồ ở trang bìa. Thiếu: "PORTFOLIO".
    profile.coverDate    dòng tháng/năm ở góc bìa, ví dụ "12 / 2026". Thiếu: tháng/năm hiện tại.
    profile.coords       toạ độ trang trí ở góc bìa, ví dụ "16°04′N · 108°13′E". Thiếu: ẩn.
-   profile.greeting     dòng chào nhỏ dưới chữ "VỀ TÔI". Thiếu: "Xin chào, mình là " + shortName.
-   profile.figures      hình người tách nền cho từng trang: { cover, about, best, contact }.
-                        Thiếu trang nào thì dùng profile.avatar; không có cả hai thì trang đó không có hình.
+   profile.greeting     dòng giới thiệu ngắn dưới chữ "VỀ TÔI". Thiếu: profile.role.
+   profile.photo        ảnh chân dung chính (ưu tiên ảnh người đã tách nền, PNG nền trong).
+   profile.figures      ảnh người tách nền cho từng trang: { cover, about, best, contact }.
+                        Bìa thiếu thì dùng profile.photo, rồi profile.avatar; không có ảnh nào thì bìa chỉ có chữ.
+                        Các trang khác thiếu thì ẩn hình người: "Tour nổi bật" thay bằng ảnh bìa tour cài trên bản đồ,
+                        "Liên hệ" thay bằng contact.photo (ảnh địa danh lồng trong ghim bản đồ) hoặc chữ viết tắt tên.
+                        Ảnh demo nằm trong img/photo/ (xem CREDITS.md); ảnh của khách thay vào cùng tên file.
+   stats                tối đa 2 con số, hiện thành một câu ngắn ở trang "Về tôi".
    languages            [{ code, greet, name, level, score }] cho trang Ngôn ngữ.
                         code: "VI", "EN", "KO"…  greet: lời chào viết bằng chữ Latin (tiếng Hàn ghi phiên âm,
                         ví dụ "Annyeong", vì font web không có chữ Hangul).  score: 1–5 chấm trình độ.
@@ -17,7 +22,9 @@
    groups               [{ label, value, note, share }] cho trang "Đoàn khách". value: số đoàn (chuỗi).
                         share: tỉ lệ % để vẽ thước tỉ lệ và bong bóng. Thiếu share: chia đều. Thiếu groups: ẩn trang.
    projects[].featured  true để chọn tour hiện ở trang "Tour nổi bật". Thiếu: tour đầu tiên.
+   projects[].coverAlt  mô tả ảnh bìa tour (alt). Thiếu: dùng title.
    projects[].map       ảnh bản đồ lộ trình cho trang "Tour nổi bật". Thiếu: dùng cover.
+   contact.photo        ảnh địa danh lồng trong ghim bản đồ ở trang Liên hệ (khi không có figures.contact).
    contact.links        phần tử có label chứa "Web" hiện ở dòng Website; phần tử đầu tiên còn lại là mạng xã hội.
    ========================================================= */
 window.PORTFOLIO = {
@@ -37,26 +44,22 @@ window.PORTFOLIO = {
       "Mình kể lịch sử bằng những chuyện nhỏ, chọn quán ăn như người địa phương và luôn có phương án B khi trời đổi gió.",
       "Với mình, tour hay là khi khách về nước rồi vẫn nhắn hỏi bao giờ quay lại."
     ],
-    location: "Đà Nẵng · Huế · Hội An",
+    location: "Đà Nẵng · Hội An · Hạ Long · Sài Gòn",
     availability: "Nhận đoàn mùa xuân 2027",
-    avatar: "img/fig-cover.svg",
+    photo: "img/photo/fig-backpack.png",
     coverWord: "XIN CHÀO",
     coverDate: "12 / 2026",
     coords: "16°04′N · 108°13′E",
-    greeting: "Xin chào, mình là Yến, người cầm cờ vàng.",
+    greeting: "Người cầm cờ vàng của đoàn, chín mùa liền.",
     figures: {
-      cover: "img/fig-cover.svg",
-      about: "img/fig-about.svg",
-      best: "img/fig-point.svg",
-      contact: "img/fig-contact.svg"
+      cover: "img/photo/fig-backpack.png",
+      about: "img/photo/fig-wave.png"
     }
   },
 
   stats: [
-    { value: "9", label: "năm dẫn đoàn" },
-    { value: "620+", label: "đoàn khách" },
-    { value: "14k", label: "lượt du khách" },
-    { value: "4,97", label: "điểm hài lòng" }
+    { value: "620", label: "đoàn khách đã dẫn từ mùa hè 2017" },
+    { value: "4,97/5", label: "điểm hài lòng trung bình năm 2025" }
   ],
 
   languages: [
@@ -67,7 +70,7 @@ window.PORTFOLIO = {
 
   skills: [
     { group: "Nghiệp vụ", items: ["Thuyết minh di sản", "Điều phối đoàn 45 khách", "Xử lý tình huống", "Sơ cấp cứu"] },
-    { group: "Chuyên tuyến", items: ["Huế – Hội An", "Phong Nha", "Bán đảo Sơn Trà", "Ẩm thực đường phố"] }
+    { group: "Chuyên tuyến", items: ["Huế – Hội An", "Vịnh Hạ Long", "Sài Gòn – miền Tây", "Ẩm thực đường phố"] }
   ],
 
   experience: [
@@ -134,39 +137,43 @@ window.PORTFOLIO = {
         "Qua đèo Hải Vân, dừng chụp ảnh ở điểm vắng người",
         "Lớp làm đèn lồng cho trẻ nhỏ, ông bà nghỉ ở quán trà"
       ],
-      cover: "img/tour-heritage.svg",
+      cover: "img/photo/tour-hoi-an.jpg",
+      coverAlt: "Phố cổ Hội An bên sông Hoài, nhà vàng và thuyền đậu sát bờ",
       map: "img/route-heritage.svg",
       featured: true,
       link: "#"
     },
     {
-      title: "Phong Nha: hang động & sông Son",
-      slug: "phong-nha",
+      title: "Hạ Long: một đêm trên vịnh",
+      slug: "ha-long",
       category: "Thiên nhiên",
       year: "2025",
+      role: "Dẫn tour tiếng Hàn",
+      summary: "Hai ngày một đêm trên tàu cho đoàn gia đình Hàn Quốc, chèo kayak qua hang Luồn lúc nước lặng.",
+      cover: "img/photo/tour-ha-long.jpg",
+      coverAlt: "Tàu du lịch chạy giữa các đảo đá vôi trên vịnh Hạ Long",
+      link: "#"
+    },
+    {
+      title: "Sài Gòn – miền Tây: chợ nổi sớm",
+      slug: "sai-gon-mien-tay",
+      category: "Sông nước",
+      year: "2025",
       role: "Dẫn tour tiếng Anh",
-      summary: "Hai ngày khám phá hang động cho khách lẻ nói tiếng Anh, luôn có lịch trình dự phòng ngày mưa.",
-      cover: "img/tour-cave.svg",
+      summary: "Rời Sài Gòn lúc 5h, xuống xuồng ba lá vào rạch dừa nước, ăn sáng trên chợ nổi.",
+      cover: "img/photo/tour-mien-tay.jpg",
+      coverAlt: "Xuồng ba lá trên con rạch dừa nước ở miền Tây",
       link: "#"
     },
     {
       title: "Hội An chậm",
       slug: "hoi-an-cham",
       category: "Ẩm thực",
-      year: "2025",
-      role: "Thiết kế tour",
-      summary: "Đạp xe qua làng rau, ăn năm món đường phố trong một buổi chiều.",
-      cover: "img/tour-food.svg",
-      link: "#"
-    },
-    {
-      title: "Sơn Trà: biển & gala",
-      slug: "son-tra-gala",
-      category: "Hội nghị",
       year: "2024",
-      role: "Điều phối đoàn 300 khách",
-      summary: "Chương trình team building trên bãi biển và gala tối cho đoàn doanh nghiệp.",
-      cover: "img/tour-mice.svg",
+      role: "Thiết kế tour",
+      summary: "Đạp xe qua làng rau Trà Quế, ăn năm món đường phố trong một buổi chiều.",
+      cover: "img/photo/tour-xe-dap.jpg",
+      coverAlt: "Người đạp xe trên con đường hoa giấy ở Hội An lúc sáng sớm",
       link: "#"
     }
   ],
@@ -178,6 +185,8 @@ window.PORTFOLIO = {
   contact: {
     email: "haiyen.guide@example.com",
     phone: "0900 000 000",
+    photo: "img/photo/place-lanterns.jpg",
+    photoAlt: "Đèn lồng lụa thắp sáng một góc phố Hội An về đêm",
     message: "Đoàn bạn sắp sang miền Trung? Gửi mình lịch trình dự kiến, mình gợi ý tuyến và báo lịch trống trong 24 giờ.",
     links: [
       { label: "Website", url: "#", handle: "haiyenguide.example.com" },

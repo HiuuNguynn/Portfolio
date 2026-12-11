@@ -7,12 +7,12 @@
     "media",
     "creative"
   ],
-  "description": "Mâm đĩa than vẽ bằng SVG: bấm là cần kim hạ xuống, đĩa quay; bản phát hành là tracklist, lưu diễn là lịch tour, sóng âm làm thanh cuộn.",
+  "description": "Mâm đĩa than trên vùng đèn sân khấu hồng: bấm là cần kim hạ xuống, đĩa quay; chân dung thật của nghệ sĩ là bìa album, lịch lưu diễn có ảnh đêm diễn thật.",
   "palette": [
     "#1A0F14",
-    "#F5EBDD",
     "#FF7A9C",
-    "#5B3A47"
+    "#7A1E3E",
+    "#F5EBDD"
   ],
   "fonts": [
     "Yeseva One",
@@ -21,16 +21,17 @@
   ],
   "features": [
     "Mâm đĩa hạ kim, đĩa quay",
-    "Sóng âm làm thanh cuộn",
-    "Tracklist mặt A, mặt B",
-    "Lịch lưu diễn kèm đặt vé"
+    "Chân dung thật làm bìa album",
+    "Lịch lưu diễn kèm ảnh đêm diễn",
+    "Sóng âm làm thanh cuộn"
   ],
   "persona_long": "Producer, ca sĩ kiêm nhạc sĩ, ban nhạc indie hay người làm nhạc phim muốn khán giả nghe album mới, xem lịch diễn và đặt show trên cùng một trang",
   "features_long": [
-    "Mâm đĩa than vẽ bằng SVG cạnh bìa đĩa có chân dung minh hoạ: bấm vào là cần kim hạ xuống, đĩa quay 33⅓ vòng, kim trôi dần vào tâm theo bài đang phát",
-    "Thanh sóng âm dưới thanh menu tô hồng theo vị trí cuộn, kèm mã thời gian; bấm vào sóng để nhảy tới đoạn bất kỳ",
-    "Bản phát hành chuyển qua lại bằng tab, đĩa trượt ra khỏi bìa; tracklist chia mặt A, mặt B, có thời lượng, khách mời, nhãn đĩa đơn",
-    "Thẻ sản xuất cho nghệ sĩ khác với đĩa nhô khỏi bìa khi rê chuột, kèm vai trò và con số kết quả",
-    "Lịch lưu diễn dạng danh sách vé: ngày lớn, thành phố, sân khấu, trạng thái còn vé, sắp hết, hết vé, đêm đã diễn hiện mờ"
+    "Mâm đĩa than vẽ bằng SVG đặt trên vùng đèn sân khấu hồng: bấm vào là cần kim hạ xuống, đĩa quay 33⅓ vòng, kim trôi dần vào tâm theo bài đang phát",
+    "Chân dung thật của nghệ sĩ in thành bìa album nằm cạnh mâm đĩa, ảnh chỉnh ấm như đèn phòng trà; thiếu ảnh thì bìa chuyển sang chữ cái đầu của tên",
+    "Bản phát hành chuyển qua lại bằng tab, đĩa trượt ra khỏi bìa ảnh; tracklist chia mặt A, mặt B, có thời lượng, khách mời, nhãn đĩa đơn",
+    "Thẻ sản xuất cho nghệ sĩ khác với ảnh phòng thu làm bìa, đĩa nhô khỏi bìa khi rê chuột, kèm vai trò và kết quả",
+    "Lịch lưu diễn dạng danh sách vé có ảnh đêm diễn: ngày lớn, thành phố, sân khấu, trạng thái còn vé, sắp hết, hết vé, đêm đã diễn hiện mờ và đen trắng",
+    "Thanh sóng âm dưới thanh menu tô hồng theo vị trí cuộn, kèm mã thời gian; bấm vào sóng để nhảy tới đoạn bất kỳ"
   ]
 }

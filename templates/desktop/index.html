@@ -12,7 +12,7 @@
 <title>Portfolio</title>
 <meta name="description" content="">
 <meta name="theme-color" content="#7C8CF8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l3.6 10.4L30 16l-10.4 3.6L16 30l-3.6-10.4L2 16l10.4-3.6z' fill='%23FFD54A' stroke='%23241F3D' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2.5L29.5 16 16 29.5 2.5 16z' fill='%23FFD54A' stroke='%23241F3D' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M9.5 20c4.5 0 4.5-8 13-8' fill='none' stroke='%23241F3D' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=VT323&display=swap" rel="stylesheet">
@@ -21,10 +21,14 @@
    1. TOKENS
    ========================================================= */
 :root{
+  /* phối màu: bổ túc trực tiếp (complementary): xanh dừa cạn #7C8CF8 làm nền desktop và khung quanh hình nền,
+     đối với vàng #FFD54A ở thanh tiêu đề, nút chính và điểm nhấn; mực tím than #241F3D cho chữ và viền.
+     Ảnh: màu thật, rực (hình nền phố đêm Sài Gòn, ảnh dự án), chỉ tăng nhẹ độ bão hoà. */
+  --bg:#7C8CF8;
   --desk:#7C8CF8; --desk-2:#6673E8; --desk-3:#5562D6;
   --chrome:#ECE8F5; --chrome-hi:#FFFFFF; --chrome-lo:#A9A1C6; --chrome-2:#DDD7EC;
   --ink:#241F3D; --muted:#5D5779; --paper:#FFFFFF; --paper-2:#F7F5FC;
-  --butter:#FFD54A; --butter-2:#FFE68C; --pink:#FF8FC0; --mint:#8EE3C8; --coral:#F2603C;
+  --butter:#FFD54A; --butter-2:#FFE68C; --pink:#FFB547; --mint:#C9D0FF; --coral:#F2603C; --butter-3:#FFF1C7; --peri-lt:#EEF0FF;
   --raise:inset 2px 2px 0 var(--chrome-hi), inset -2px -2px 0 var(--chrome-lo);
   --sink:inset 2px 2px 0 var(--chrome-lo), inset -2px -2px 0 var(--chrome-hi);
   --drop:6px 6px 0 rgba(36,31,61,.28);
@@ -37,7 +41,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{
-  font-family:var(--f-ui); color:var(--ink); background:var(--desk);
+  font-family:var(--f-ui); color:var(--ink); background:var(--bg);
   font-size:15px; line-height:1.6; overflow:hidden;
   -webkit-font-smoothing:antialiased; -webkit-tap-highlight-color:transparent;
 }
@@ -78,20 +82,21 @@ a{color:inherit}
    ========================================================= */
 .desk{position:fixed;inset:0 0 var(--bar) 0;overflow:hidden}
 .wall{position:absolute;inset:0;pointer-events:none;
-  background:
-    radial-gradient(circle at 1px 1px,rgba(255,255,255,.24) 1.3px,transparent 1.6px) 0 0/22px 22px,
-    radial-gradient(ellipse 60% 55% at 92% 105%,rgba(255,143,192,.55),transparent 70%),
-    radial-gradient(ellipse 50% 45% at 70% 0%,rgba(191,208,255,.55),transparent 70%),
-    linear-gradient(165deg,#8E9BFB 0%,var(--desk) 45%,var(--desk-2) 100%);
+  background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.22) 1.3px,transparent 1.6px) 0 0/22px 22px,var(--bg);
 }
-.wall svg{position:absolute;right:0;top:0;height:100%;width:auto;max-width:none}
+/* the wallpaper is set to "Giữa" (centre) mode, the way old OSes did it: the photo sits inside the periwinkle desktop colour */
+.wall__photo{position:absolute;inset:22px 26px 22px 132px;margin:0;overflow:hidden;
+  border:2px solid var(--ink);border-radius:4px;background:var(--desk-3);box-shadow:8px 8px 0 rgba(36,31,61,.32)}
+.wall__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;filter:saturate(1.35) contrast(1.08) brightness(1.06)}
+.wall__photo figcaption{position:absolute;right:10px;bottom:10px;display:flex;gap:10px;align-items:center;max-width:calc(100% - 20px);
+  padding:3px 10px 4px;background:var(--chrome);border:2px solid var(--ink);border-radius:6px;box-shadow:var(--raise);
+  font-family:var(--f-chrome);font-size:19px;line-height:1.1;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wall__photo figcaption b{font-weight:400;color:var(--desk-3)}
 .wall__mark{
   position:absolute;right:3vw;bottom:2vh;font-family:var(--f-chrome);font-size:clamp(90px,13vw,210px);line-height:.8;
-  color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.38);white-space:nowrap;letter-spacing:-2px;
+  color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.45);white-space:nowrap;letter-spacing:-2px;
 }
-.float{animation:float 9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
-.float.d2{animation-duration:11s;animation-delay:-3s}.float.d3{animation-duration:13s;animation-delay:-6s}
-@keyframes float{from{transform:translateY(-8px) rotate(-2deg)}to{transform:translateY(10px) rotate(3deg)}}
+.has-wall .wall__mark{display:none}
 
 /* desktop icons */
 .icons{
@@ -121,7 +126,7 @@ a{color:inherit}
   background:var(--butter-2);border:2px solid var(--ink);border-radius:4px 4px 18px 4px;
   box-shadow:var(--drop);transform:rotate(2.2deg);font-size:14px;line-height:1.45;
 }
-.sticky::before{content:"";position:absolute;left:50%;top:-12px;width:78px;height:22px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,143,192,.75);border:1.5px solid rgba(36,31,61,.35)}
+.sticky::before{content:"";position:absolute;left:50%;top:-12px;width:78px;height:22px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,255,255,.62);border:1.5px solid rgba(36,31,61,.3)}
 .sticky b{display:block;font-size:16px;margin-bottom:4px}
 .sticky p{margin:0}
 .sticky .sticky__loc{margin-top:8px;font-family:var(--f-chrome);font-size:19px;line-height:1}
@@ -185,28 +190,25 @@ h3{font-size:24px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
 h4{font-size:15px;margin:0 0 6px}
 
 /* About */
-.about__head{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:start}
+.about__head{display:grid;grid-template-columns:168px 1fr;gap:22px;align-items:start}
 .about__head.solo{grid-template-columns:1fr}
-.frame{margin:0;width:132px;aspect-ratio:1;border:2px solid var(--ink);border-radius:12px;background:var(--butter-2);overflow:hidden;box-shadow:4px 4px 0 var(--ink)}
-.frame img{width:100%;height:100%;object-fit:cover}
+.frame{margin:0;width:168px;border:2px solid var(--ink);border-radius:6px;background:var(--chrome);padding:6px 6px 0;box-shadow:4px 4px 0 var(--ink);transform:rotate(-1.5deg)}
+.frame img,.frame .ini{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border:2px solid var(--ink);border-radius:3px;background:var(--butter)}
+.frame figcaption{font-family:var(--f-chrome);font-size:17px;line-height:1;padding:6px 2px 6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ini{display:grid;place-items:center;font-family:var(--f-chrome);font-size:46px;line-height:1;color:var(--ink);background:var(--butter)}
 .about__name{font-size:28px;font-weight:800;margin:2px 0 2px;letter-spacing:-.02em}
 .about__role{margin:0 0 10px;font-weight:600;color:var(--desk-3)}
 .about__tag{margin:0;font-size:16px;line-height:1.5}
 .facts{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .facts li{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 8px;border:1.5px solid var(--ink);border-radius:999px;font-size:13px;font-weight:600;background:var(--paper-2)}
-.facts li.hot{background:var(--mint)}
 .facts svg{width:14px;height:14px}
 .about__bio{margin:20px 0 0;padding-top:18px;border-top:2px dashed var(--chrome-lo);max-width:62ch}
 .about__bio p{margin:0 0 12px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0 0;padding:0}
-.stats div{padding:10px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--paper-2);box-shadow:var(--sink)}
-.stats dt{font-size:13px;color:var(--muted);order:2}
-.stats dd{margin:0;font-family:var(--f-chrome);font-size:40px;line-height:.9;color:var(--ink)}
-.stats div{display:flex;flex-direction:column;gap:4px}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 @container (max-width:460px){
-  .about__head{grid-template-columns:88px 1fr;gap:14px}
-  .frame{width:88px}
+  .about__head{grid-template-columns:112px 1fr;gap:16px}
+  .frame{width:112px;padding:4px 4px 0}
+  .frame figcaption{font-size:15px;padding:4px 0}
   .about__name{font-size:22px}
 }
 
@@ -221,7 +223,7 @@ h4{font-size:15px;margin:0 0 6px}
 .xp__main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 240px}
 .xp__grid{overflow:auto;padding:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;align-content:start}
 .file{display:flex;flex-direction:column;gap:6px;padding:8px;border:2px solid transparent;border-radius:10px;background:none;text-align:left}
-.file img{width:100%;aspect-ratio:16/10;object-fit:cover;border:2px solid var(--ink);border-radius:6px;background:var(--chrome-2)}
+.file img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border:2px solid var(--ink);border-radius:6px;background:var(--chrome-2)}
 .file__txt{display:flex;flex-direction:column;gap:3px}
 .file__name{font-weight:700;font-size:14px;line-height:1.3}
 .file__meta{font-family:var(--f-chrome);font-size:17px;line-height:1;color:var(--muted)}
@@ -233,7 +235,7 @@ h4{font-size:15px;margin:0 0 6px}
 .xp__grid.is-list .file img{width:64px;flex:none}
 .xp__grid.is-list .file__txt{display:flex;flex-direction:column;gap:2px}
 .xp__pane{border-left:2px solid var(--ink);background:var(--paper-2);padding:14px;overflow:auto}
-.xp__pane img{border:2px solid var(--ink);border-radius:6px;margin-bottom:12px}
+.xp__pane img{width:100%;aspect-ratio:16/10;object-fit:cover;border:2px solid var(--ink);border-radius:6px;margin-bottom:12px}
 .xp__pane h4{font-size:17px}
 .xp__pane p{font-size:13.5px;line-height:1.5;margin:0 0 12px}
 .xp__pane .res{margin-bottom:12px}
@@ -246,7 +248,7 @@ h4{font-size:15px;margin:0 0 6px}
 .res--sm strong{font-size:32px}
 
 /* Project window */
-.proj__cover{width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:2px solid var(--ink)}
+.proj__cover{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-bottom:2px solid var(--ink)}
 .props{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:14px}
 .props th{text-align:left;font-weight:600;color:var(--muted);width:110px;padding:6px 10px 6px 0;vertical-align:top}
 .props td{padding:6px 0;border-bottom:1px dashed var(--chrome-lo)}
@@ -254,13 +256,14 @@ h4{font-size:15px;margin:0 0 6px}
 .pi{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
 .note{padding:12px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--paper-2)}
 .note p{margin:0;font-size:14.5px;line-height:1.55}
-.note--idea{background:#E9FBF4}
+.note--idea{background:var(--peri-lt)}
 @container (max-width:520px){.pi{grid-template-columns:1fr}}
 .steps{list-style:none;counter-reset:s;margin:8px 0 18px;padding:0}
 .steps li{counter-increment:s;position:relative;padding:8px 0 8px 46px;border-bottom:1px dashed var(--chrome-lo)}
 .steps li::before{content:counter(s);position:absolute;left:0;top:7px;width:30px;height:30px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:8px;background:var(--chrome);box-shadow:var(--raise);font-family:var(--f-chrome);font-size:21px;line-height:1}
 .gallery{display:grid;gap:12px;margin:8px 0 18px}
-.gallery img{border:2px solid var(--ink);border-radius:8px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:2px solid var(--ink);border-radius:8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px}
 
 /* Properties dialog */
@@ -288,7 +291,8 @@ h4{font-size:15px;margin:0 0 6px}
 .cp__sys p{margin:0;font-size:14px;line-height:1.45}
 .cp__sys b{font-size:17px}
 .cp__body{padding:18px}
-.cp__body .stats{margin:0 0 18px}
+.sysinfo{margin:10px 0 0;padding:8px 0 0;border-top:1px dashed var(--chrome-lo);font-size:14px;line-height:1.5}
+.sysinfo b{font-family:var(--f-chrome);font-weight:400;font-size:24px;line-height:1;color:var(--desk-3)}
 .checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px 14px}
 .checks li{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.35}
 .checks li::before{content:"";width:16px;height:16px;flex:none;border:2px solid var(--ink);border-radius:4px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3 3 7-7' fill='none' stroke='%23241F3D' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;box-shadow:inset 1px 1px 0 var(--chrome-lo)}
@@ -313,24 +317,19 @@ h4{font-size:15px;margin:0 0 6px}
 /* Showreel */
 .player{display:flex;flex-direction:column;height:100%;background:#1E1A38;color:#fff}
 .stage{position:relative;aspect-ratio:16/9;max-height:62%;flex:none;overflow:hidden;background:#2B2560;margin:0 auto;width:100%}
-.stage svg{width:100%;height:100%;display:block}
-.stage .lower{position:absolute;left:4%;bottom:7%;max-width:70%}
+.reel{position:absolute;inset:0;margin:0;background:linear-gradient(160deg,#2B2560,var(--desk-3))}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s ease;transform-origin:60% 50%}
+.reel img.is-on{opacity:1;animation:kb 6s linear both}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,40,.78),rgba(20,16,40,0) 55%)}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.stage .lower{position:absolute;left:4%;bottom:7%;max-width:70%;z-index:1}
 .stage .lower small{display:inline-block;font-family:var(--f-chrome);font-size:18px;line-height:1;padding:3px 8px;background:var(--butter);color:var(--ink);border-radius:4px}
-.stage .lower b{display:block;margin-top:6px;font-size:clamp(16px,3.4cqi,26px);line-height:1.15;text-shadow:2px 2px 0 rgba(0,0,0,.35)}
-.stage .rec{position:absolute;right:4%;top:6%;font-family:var(--f-chrome);font-size:19px;display:flex;gap:6px;align-items:center}
-.stage .rec i{width:10px;height:10px;border-radius:50%;background:var(--pink);animation:blink 1s steps(2) infinite}
+.stage .lower b{display:block;margin-top:6px;font-size:clamp(16px,3.4cqi,26px);line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.stage .rec{position:absolute;right:4%;top:6%;z-index:1;font-family:var(--f-chrome);font-size:19px;display:flex;gap:6px;align-items:center;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.stage .rec i{width:10px;height:10px;border-radius:50%;background:var(--coral);animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
-.anim{animation-play-state:running}
-.stage.is-paused .anim,.stage.is-paused .rec i{animation-play-state:paused}
-.ball{animation:bounce 1.2s cubic-bezier(.5,0,.5,1) infinite;transform-box:fill-box;transform-origin:50% 100%}
-@keyframes bounce{0%,100%{transform:translateY(-120px) scale(.92,1.08)}45%{transform:translateY(0) scale(1,1)}50%{transform:translateY(0) scale(1.3,.72)}55%{transform:translateY(-6px) scale(.95,1.05)}}
-.shadow{animation:shad 1.2s cubic-bezier(.5,0,.5,1) infinite;transform-box:fill-box;transform-origin:center}
-@keyframes shad{0%,100%{transform:scale(.45);opacity:.3}50%{transform:scale(1.15);opacity:.6}}
-.spin{animation:spin 8s linear infinite;transform-box:fill-box;transform-origin:center}
-.spin.rev{animation-direction:reverse;animation-duration:12s}
+.stage.is-paused .reel img,.stage.is-paused .rec i{animation-play-state:paused}
 @keyframes spin{to{transform:rotate(360deg)}}
-.tilt{animation:tilt 3.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
-@keyframes tilt{from{transform:scaleY(.35) rotate(-12deg)}to{transform:scaleY(.9) rotate(18deg)}}
 .ctrls{flex:none;display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--chrome);color:var(--ink);border-top:2px solid var(--ink)}
 .ctrls .play{width:42px;height:38px;padding:0}
 .ctrls input[type=range]{flex:1;min-width:60px;accent-color:var(--desk-3);height:24px}
@@ -371,7 +370,7 @@ h4{font-size:15px;margin:0 0 6px}
 .gb__notes{overflow:auto;padding:14px;display:flex;flex-direction:column;gap:12px;background:var(--paper)}
 .gb__notes h4{margin:0}
 .q{margin:0;padding:12px 14px;border:2px solid var(--ink);border-radius:4px 14px 14px 14px;background:var(--butter-2);box-shadow:3px 3px 0 rgba(36,31,61,.25)}
-.q:nth-child(3n){background:#FFE1EE}.q:nth-child(3n+1){background:#E3F8F0}
+.q:nth-child(3n){background:var(--butter-3)}.q:nth-child(3n+1){background:var(--peri-lt)}
 .q p{margin:0 0 8px;font-size:14px;line-height:1.5}
 .q footer{font-size:13px}.q footer span{display:block;color:var(--muted)}
 @container (max-width:560px){.gb{grid-template-columns:1fr;height:auto}.gb__paint{border-right:0;border-bottom:2px solid var(--ink)}}
@@ -383,7 +382,7 @@ h4{font-size:15px;margin:0 0 6px}
 .trash td:first-child{font-family:var(--f-chrome);font-size:18px;line-height:1.15;overflow-wrap:anywhere}
 .trash td small{display:block;font-family:var(--f-ui);font-size:12.5px;color:var(--muted)}
 .trash__foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;background:var(--chrome);border-top:2px solid var(--ink);position:sticky;bottom:0}
-.alert{display:flex;gap:14px;align-items:flex-start;margin:14px;padding:14px;border:2px solid var(--ink);border-radius:12px;background:#FFE1EE;box-shadow:4px 4px 0 var(--ink)}
+.alert{display:flex;gap:14px;align-items:flex-start;margin:14px;padding:14px;border:2px solid var(--ink);border-radius:12px;background:var(--butter-3);box-shadow:4px 4px 0 var(--ink)}
 .alert svg{width:40px;height:40px;flex:none}
 .alert p{margin:0 0 10px;font-size:14px}
 
@@ -414,9 +413,10 @@ h4{font-size:15px;margin:0 0 6px}
 }
 @keyframes menuIn{from{opacity:0;transform:translateY(10px) scale(.97)}}
 .sm__head{display:flex;gap:12px;align-items:center;margin:4px;padding:12px;border-radius:12px 12px 6px 6px;background:var(--desk-3);color:#fff}
-.sm__head img{width:52px;height:52px;border-radius:12px;border:2px solid var(--ink);background:var(--butter-2)}
+.sm__head img,.sm__head .ini{width:52px;height:52px;flex:none;border-radius:12px;border:2px solid var(--ink);background:var(--butter);object-fit:cover;object-position:50% 30%;font-size:28px}
 .sm__head b{display:block;font-size:16px;line-height:1.25}
 .sm__head span{font-size:13px;opacity:.85}
+.sm__head .ini{display:grid;place-items:center;opacity:1;color:var(--ink);font-size:28px}
 .sm__list{list-style:none;margin:0;padding:6px}
 .sm__list button{width:100%;display:flex;align-items:center;gap:12px;padding:6px 10px;border:0;border-radius:8px;background:none;text-align:left;font-size:14.5px;font-weight:500}
 .sm__list button:hover,.sm__list button:focus-visible{background:var(--butter);box-shadow:none;outline:2px solid var(--ink);outline-offset:-2px}
@@ -441,11 +441,10 @@ h4{font-size:15px;margin:0 0 6px}
 @keyframes fadeOut{to{opacity:0;visibility:hidden}}
 .bye{background:radial-gradient(ellipse at 50% 40%,#3D3780,#2E2A5C 70%)}
 .bye svg{width:150px;height:auto;margin:0 auto 18px}
+.crt-line{transform-box:fill-box;transform-origin:center;animation:crt .7s cubic-bezier(.6,0,.4,1) both}
+@keyframes crt{0%{transform:scale(1,40);opacity:1}55%{transform:scale(1,1);opacity:1}100%{transform:scale(.06,1);opacity:.9}}
 .bye h2{font-family:var(--f-chrome);font-weight:400;font-size:clamp(44px,8vw,72px);line-height:.9;margin:0 0 12px;color:var(--butter)}
 .bye p{margin:0 auto 22px;max-width:40ch;opacity:.85}
-.zz{animation:zz 2.4s ease-in-out infinite;transform-box:fill-box}
-.zz.b{animation-delay:-.8s}.zz.c{animation-delay:-1.6s}
-@keyframes zz{0%{opacity:0;transform:translate(0,6px)}40%{opacity:1}100%{opacity:0;transform:translate(10px,-18px)}}
 
 /* =========================================================
    8. PHONE MODE (≤ 760px)
@@ -453,9 +452,11 @@ h4{font-size:15px;margin:0 0 6px}
 .dock{display:none}
 @media (max-width:760px){
   body{overflow:hidden}
-  .desk{inset:0;overflow-y:auto;overflow-x:hidden;padding:0 16px 128px;display:flex;flex-direction:column}
+  .desk{inset:0;overflow-y:auto;overflow-x:hidden;padding:8px 24px 136px;display:flex;flex-direction:column}
   .wall{position:fixed}
-  .wall svg{opacity:.6;right:-38%}
+  .wall__photo{inset:8px;border-radius:24px;box-shadow:none}
+  .wall__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(36,31,61,.45),rgba(36,31,61,.05) 30%,rgba(36,31,61,.05) 62%,rgba(85,98,214,.6))}
+  .wall__photo figcaption{display:none}
   .wall__mark{display:none}
   .taskbar,.sticky,.startmenu{display:none!important}
   .home{display:block;position:relative}
@@ -464,10 +465,10 @@ h4{font-size:15px;margin:0 0 6px}
   .statusbar svg{width:20px;height:14px}
   .hello{margin:8px 0 18px;padding:16px;display:grid;grid-template-columns:68px 1fr;gap:14px;align-items:center;
     background:var(--chrome);border:2px solid var(--ink);border-radius:22px;box-shadow:var(--raise),5px 5px 0 rgba(36,31,61,.3);text-align:left;width:100%}
-  .hello img{width:68px;height:68px;border-radius:16px;border:2px solid var(--ink);background:var(--butter-2)}
+  .hello img,.hello .ini{width:68px;height:68px;border-radius:16px;border:2px solid var(--ink);background:var(--butter);object-fit:cover;object-position:50% 30%}
+  .hello .ini{display:grid;place-items:center;margin:0;font-size:34px;line-height:1;color:var(--ink)}
   .hello b{display:block;font-size:19px;line-height:1.2;letter-spacing:-.01em}
   .hello span{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:2px}
-  .hello em{display:inline-block;margin-top:8px;font-style:normal;font-size:12px;font-weight:600;padding:2px 10px;border:1.5px solid var(--ink);border-radius:999px;background:var(--mint)}
   .icons{position:relative;z-index:1;inset:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 6px;padding:4px 0 0;flex:none}
   .icons li:has(> [data-dock="1"]){display:none}
   .icon{width:auto;padding:0;gap:6px}
@@ -494,7 +495,7 @@ h4{font-size:15px;margin:0 0 6px}
   @keyframes sheetOut{to{transform:translateX(100%)}}
   .win__bar{height:52px;margin:0;border-radius:0;padding:env(safe-area-inset-top) 12px 0 8px;cursor:default;border-bottom:2px solid var(--ink)}
   .win.is-active .win__bar{box-shadow:none}
-  .win__back{display:flex;width:auto;height:34px;padding:0 12px 0 8px;gap:4px;align-items:center;font-family:var(--f-chrome);font-size:20px;line-height:1}
+  .win__back{display:flex;width:auto;height:44px;padding:0 12px 0 8px;gap:4px;align-items:center;font-family:var(--f-chrome);font-size:20px;line-height:1}
   .win__back svg{width:14px;height:14px}
   .win__ico,.win__ctl,.win__status{display:none}
   .win__title{font-size:22px;color:var(--ink)}
@@ -511,7 +512,7 @@ h4{font-size:15px;margin:0 0 6px}
    ========================================================= */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .float,.anim,.boot__logo{animation:none!important}
+  .reel img,.boot__logo,.crt-line{animation:none!important}
 }
 </style>
 </head>
@@ -519,7 +520,7 @@ h4{font-size:15px;margin:0 0 6px}
 
 <div class="boot" id="boot" hidden aria-hidden="true">
   <div class="boot__in">
-    <svg class="boot__logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.6 10.4L30 16l-10.4 3.6L16 30l-3.6-10.4L2 16l10.4-3.6z" fill="#FFD54A" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+    <svg class="boot__logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5L29.5 16 16 29.5 2.5 16z" fill="#FFD54A" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 20c4.5 0 4.5-8 13-8" fill="none" stroke="#2E2A5C" stroke-width="2.2" stroke-linecap="round"/></svg>
     <div class="boot__name" id="bootName"></div>
     <div class="boot__bar" id="bootBar"></div>
     <div class="boot__line" id="bootLine"></div>
@@ -529,37 +530,7 @@ h4{font-size:15px;margin:0 0 6px}
 
 <main class="desk" id="desk">
   <div class="wall" aria-hidden="true">
-    <svg viewBox="0 0 900 900" preserveAspectRatio="xMaxYMid meet">
-      <defs>
-        <linearGradient id="gT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0A8"/><stop offset=".55" stop-color="#FFD54A"/><stop offset="1" stop-color="#F0A93A"/></linearGradient>
-        <radialGradient id="gS" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#FFF"/><stop offset=".25" stop-color="#FFC3DD"/><stop offset=".8" stop-color="#FF8FC0"/><stop offset="1" stop-color="#E0679E"/></radialGradient>
-        <pattern id="pC" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#241F3D" opacity=".14"/><rect x="14" y="14" width="14" height="14" fill="#241F3D" opacity=".14"/></pattern>
-      </defs>
-      <g class="float">
-        <ellipse cx="640" cy="250" rx="170" ry="70" fill="none" stroke="#241F3D" stroke-width="66" opacity=".18" transform="translate(10 14) rotate(-18 640 250)"/>
-        <ellipse cx="640" cy="250" rx="170" ry="70" fill="none" stroke="url(#gT)" stroke-width="62" transform="rotate(-18 640 250)"/>
-        <ellipse cx="640" cy="250" rx="170" ry="70" fill="none" stroke="#241F3D" stroke-width="3" transform="rotate(-18 640 250)"/>
-        <ellipse cx="640" cy="250" rx="201" ry="101" fill="none" stroke="#241F3D" stroke-width="3" transform="rotate(-18 640 250)"/>
-        <ellipse cx="640" cy="250" rx="139" ry="39" fill="none" stroke="#241F3D" stroke-width="3" transform="rotate(-18 640 250)"/>
-      </g>
-      <g class="float d2">
-        <circle cx="770" cy="560" r="96" fill="#241F3D" opacity=".18" transform="translate(10 12)"/>
-        <circle cx="770" cy="560" r="96" fill="url(#gS)" stroke="#241F3D" stroke-width="3"/>
-        <circle cx="770" cy="560" r="96" fill="url(#pC)" clip-path="circle(96px at 770px 560px)" opacity=".7"/>
-        <ellipse cx="740" cy="520" rx="26" ry="16" fill="#fff" opacity=".85" transform="rotate(-30 740 520)"/>
-      </g>
-      <g class="float d3">
-        <path d="M520 600l70-40 70 40-70 40z" fill="#C9F5E6" stroke="#241F3D" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M520 600v80l70 40v-80z" fill="#8EE3C8" stroke="#241F3D" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M660 600v80l-70 40v-80z" fill="#5FC4A6" stroke="#241F3D" stroke-width="3" stroke-linejoin="round"/>
-      </g>
-      <path d="M430 430c30-40 60 40 90 0s60 40 90 0 60 40 90 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
-      <g fill="#fff" stroke="#241F3D" stroke-width="2.5" stroke-linejoin="round">
-        <path d="M470 160l6 17 17 6-17 6-6 17-6-17-17-6 17-6z"/>
-        <path d="M850 380l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
-        <path d="M600 790l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#FFD54A"/>
-      </g>
-    </svg>
+    <figure class="wall__photo" id="wallPhoto" hidden></figure>
     <div class="wall__mark" id="wallMark"></div>
   </div>
 
@@ -584,7 +555,7 @@ h4{font-size:15px;margin:0 0 6px}
 <nav class="dock" id="dock" aria-label="Thanh dock"></nav>
 
 <footer class="taskbar" id="taskbar">
-  <button class="start" id="startBtn" type="button" aria-expanded="false" aria-controls="startMenu"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.6 10.4L30 16l-10.4 3.6L16 30l-3.6-10.4L2 16l10.4-3.6z" fill="#fff" stroke="#241F3D" stroke-width="2.4" stroke-linejoin="round"/><circle cx="25" cy="7" r="3.2" fill="#FF8FC0" stroke="#241F3D" stroke-width="2"/></svg>Bắt đầu</button>
+  <button class="start" id="startBtn" type="button" aria-expanded="false" aria-controls="startMenu"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5L29.5 16 16 29.5 2.5 16z" fill="#fff" stroke="#241F3D" stroke-width="2.4" stroke-linejoin="round"/><path d="M9.5 20c4.5 0 4.5-8 13-8" fill="none" stroke="#241F3D" stroke-width="2.2" stroke-linecap="round"/></svg>Bắt đầu</button>
   <ul class="tasks" id="tasks" aria-label="Cửa sổ đang mở"></ul>
   <div class="tray"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8h3l5-4v12l-5-4H3z" fill="#241F3D"/><path d="M14 7c1.5 1.6 1.5 4.4 0 6M16.5 5c2.6 2.8 2.6 7.2 0 10" fill="none" stroke="#241F3D" stroke-width="1.8" stroke-linecap="round"/></svg><time id="clock"></time></div>
 </footer>
@@ -595,14 +566,10 @@ h4{font-size:15px;margin:0 0 6px}
   <div>
     <svg viewBox="0 0 160 140" aria-hidden="true">
       <rect x="20" y="10" width="120" height="90" rx="14" fill="#ECE8F5" stroke="#fff" stroke-width="4"/>
-      <rect x="32" y="22" width="96" height="62" rx="8" fill="#7C8CF8"/>
-      <path d="M56 52q8 6 16 0M88 52q8 6 16 0" fill="none" stroke="#241F3D" stroke-width="4" stroke-linecap="round"/>
-      <path d="M72 68q8 5 16 0" fill="none" stroke="#241F3D" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="52" cy="64" r="5" fill="#FF8FC0"/><circle cx="108" cy="64" r="5" fill="#FF8FC0"/>
+      <rect x="32" y="22" width="96" height="62" rx="8" fill="#16132B"/>
+      <rect class="crt-line" x="38" y="52" width="84" height="2" rx="1" fill="#FFD54A"/>
+      <circle cx="122" cy="93" r="3" fill="#FFD54A"/>
       <path d="M62 100l-8 26h52l-8-26" fill="#ECE8F5" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
-      <text class="zz" x="132" y="18" fill="#FFD54A" font-family="VT323,monospace" font-size="22">z</text>
-      <text class="zz b" x="142" y="10" fill="#FFD54A" font-family="VT323,monospace" font-size="18">z</text>
-      <text class="zz c" x="150" y="4" fill="#FFD54A" font-family="VT323,monospace" font-size="14">z</text>
     </svg>
     <h2 id="byeTitle">Hẹn gặp lại!</h2>
     <p id="byeText"></p>
@@ -637,28 +604,39 @@ $("#srTitle").textContent = [P.name, P.role].filter(Boolean).join(", ");
 $("#wallMark").textContent = OS;
 $("#bootName").textContent = OS;
 
+/* ---------- portrait + wallpaper (real photos, with fallbacks) ---------- */
+const PHOTO = P.photo || P.avatar || "";
+const initials = (P.name || "?").trim().split(/\s+/).map(w => w[0]).slice(-2).join("").toUpperCase();
+const face = alt => PHOTO ? `<img src="${esc(PHOTO)}" alt="${esc(alt)}" decoding="async">` : `<span class="ini" aria-hidden="true">${esc(initials)}</span>`;
+if (X.wallpaper) {
+  const wp = $("#wallPhoto");
+  wp.innerHTML = `<img src="${esc(X.wallpaper)}" alt="" decoding="async" fetchpriority="high"><figcaption><b>hinh-nen.jpg</b>${X.wallpaperCaption ? `<span>${esc(X.wallpaperCaption)}</span>` : ""}</figcaption>`;
+  wp.hidden = false;
+  document.body.classList.add("has-wall");
+  $("img", wp).addEventListener("error", () => { wp.hidden = true; document.body.classList.remove("has-wall"); });
+}
+
 /* ---------- icons (original line art) ---------- */
 const K = "#241F3D";
 const ICONS = {
   about:`<svg viewBox="0 0 48 48"><rect x="9" y="7" width="30" height="36" rx="4" fill="#fff" stroke="${K}" stroke-width="2.5"/><path d="M15 21h18M15 27h18M15 33h11" stroke="#7C8CF8" stroke-width="2.5" stroke-linecap="round"/><rect x="9" y="7" width="30" height="8" rx="3" fill="#FFD54A" stroke="${K}" stroke-width="2.5"/><path d="M16 4v6M24 4v6M32 4v6" stroke="${K}" stroke-width="2.5" stroke-linecap="round"/></svg>`,
   projects:`<svg viewBox="0 0 48 48"><path d="M5 14a3 3 0 0 1 3-3h10l4 4h18a3 3 0 0 1 3 3v4H5z" fill="#5562D6" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><rect x="11" y="15" width="24" height="12" rx="1.5" fill="#fff" stroke="${K}" stroke-width="2" transform="rotate(-6 23 21)"/><path d="M4 21h40l-3 18a3 3 0 0 1-3 2.6H10A3 3 0 0 1 7 39z" fill="#FFD54A" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M18 31h12" stroke="${K}" stroke-width="2.5" stroke-linecap="round"/></svg>`,
-  resume:`<svg viewBox="0 0 48 48"><path d="M11 5h18l9 9v29H11z" fill="#fff" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M29 5v9h9" fill="#ECE8F5" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 20h12M16 25h16M16 30h10" stroke="#A9A1C6" stroke-width="2.5" stroke-linecap="round"/><rect x="6" y="32" width="24" height="12" rx="3" fill="#FF8FC0" stroke="${K}" stroke-width="2.5"/><text x="18" y="42" text-anchor="middle" font-family="VT323,monospace" font-size="12" fill="${K}">PDF</text></svg>`,
+  resume:`<svg viewBox="0 0 48 48"><path d="M11 5h18l9 9v29H11z" fill="#fff" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M29 5v9h9" fill="#ECE8F5" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 20h12M16 25h16M16 30h10" stroke="#A9A1C6" stroke-width="2.5" stroke-linecap="round"/><rect x="6" y="32" width="24" height="12" rx="3" fill="#FFB547" stroke="${K}" stroke-width="2.5"/><text x="18" y="42" text-anchor="middle" font-family="VT323,monospace" font-size="12" fill="${K}">PDF</text></svg>`,
   showreel:`<svg viewBox="0 0 48 48"><rect x="5" y="17" width="38" height="25" rx="4" fill="#5562D6" stroke="${K}" stroke-width="2.5"/><path d="M21 23.5v12l10-6z" fill="#FFD54A" stroke="${K}" stroke-width="2" stroke-linejoin="round"/><g transform="rotate(-14 6 15)"><rect x="5" y="7" width="38" height="9" rx="2.5" fill="#fff" stroke="${K}" stroke-width="2.5"/><path d="M12 7l-4 9M21 7l-4 9M30 7l-4 9M39 7l-4 9" stroke="${K}" stroke-width="3"/></g></svg>`,
-  contact:`<svg viewBox="0 0 48 48"><rect x="4" y="11" width="40" height="28" rx="4" fill="#fff" stroke="${K}" stroke-width="2.5"/><path d="M5 13l19 14 19-14" fill="none" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><rect x="31" y="6" width="13" height="14" rx="1.5" fill="#FF8FC0" stroke="${K}" stroke-width="2.2" stroke-dasharray="2 1.4"/><circle cx="37.5" cy="13" r="3" fill="#FFD54A" stroke="${K}" stroke-width="1.6"/></svg>`,
-  experience:`<svg viewBox="0 0 48 48"><path d="M17 14v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4" fill="none" stroke="${K}" stroke-width="2.5"/><rect x="5" y="14" width="38" height="27" rx="5" fill="#8EE3C8" stroke="${K}" stroke-width="2.5"/><path d="M5 25h38" stroke="${K}" stroke-width="2.5"/><rect x="19" y="21" width="10" height="8" rx="2" fill="#FFD54A" stroke="${K}" stroke-width="2.5"/></svg>`,
-  skills:`<svg viewBox="0 0 48 48"><rect x="5" y="7" width="38" height="34" rx="5" fill="#ECE8F5" stroke="${K}" stroke-width="2.5"/><path d="M15 13v22M24 13v22M33 13v22" stroke="#A9A1C6" stroke-width="3" stroke-linecap="round"/><rect x="10" y="26" width="10" height="6" rx="2" fill="#FFD54A" stroke="${K}" stroke-width="2.2"/><rect x="19" y="15" width="10" height="6" rx="2" fill="#FF8FC0" stroke="${K}" stroke-width="2.2"/><rect x="28" y="22" width="10" height="6" rx="2" fill="#8EE3C8" stroke="${K}" stroke-width="2.2"/></svg>`,
-  guestbook:`<svg viewBox="0 0 48 48"><path d="M24 5C12 5 4 13 4 23c0 9 7 16 15 16 4 0 4-3 3-5-1-3 1-5 4-5h6c7 0 12-4 12-10C44 11 35 5 24 5z" fill="#fff" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="14" cy="21" r="3.6" fill="#FF8FC0" stroke="${K}" stroke-width="1.8"/><circle cx="22" cy="13" r="3.6" fill="#FFD54A" stroke="${K}" stroke-width="1.8"/><circle cx="32" cy="14" r="3.6" fill="#7C8CF8" stroke="${K}" stroke-width="1.8"/><circle cx="37" cy="23" r="3.6" fill="#8EE3C8" stroke="${K}" stroke-width="1.8"/><path d="M30 44l14-18" stroke="${K}" stroke-width="5" stroke-linecap="round"/><path d="M30 44l14-18" stroke="#F2603C" stroke-width="2.4" stroke-linecap="round"/></svg>`,
-  trash:`<svg viewBox="0 0 48 48"><circle cx="29" cy="9" r="5" fill="#FF8FC0" stroke="${K}" stroke-width="2.2"/><path d="M11 15h26l-3 27H14z" fill="#DDD7EC" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M19 21l1 15M24 21v15M29 21l-1 15" stroke="${K}" stroke-width="2.2" stroke-linecap="round"/><rect x="8" y="11" width="32" height="6" rx="2.5" fill="#fff" stroke="${K}" stroke-width="2.5"/></svg>`,
-  project:`<svg viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="30" rx="4" fill="#fff" stroke="${K}" stroke-width="2.5"/><circle cx="17" cy="20" r="4" fill="#FFD54A" stroke="${K}" stroke-width="2"/><path d="M7 36l12-10 8 6 6-5 9 8" fill="#8EE3C8" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/></svg>`,
-  power:`<svg viewBox="0 0 48 48"><circle cx="24" cy="25" r="16" fill="#FF8FC0" stroke="${K}" stroke-width="2.5"/><path d="M24 12v13" stroke="${K}" stroke-width="3.2" stroke-linecap="round"/><path d="M17 17a10 10 0 1 0 14 0" fill="none" stroke="${K}" stroke-width="3" stroke-linecap="round"/></svg>`
+  contact:`<svg viewBox="0 0 48 48"><rect x="4" y="11" width="40" height="28" rx="4" fill="#fff" stroke="${K}" stroke-width="2.5"/><path d="M5 13l19 14 19-14" fill="none" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><rect x="31" y="6" width="13" height="14" rx="1.5" fill="#FFB547" stroke="${K}" stroke-width="2.2" stroke-dasharray="2 1.4"/><circle cx="37.5" cy="13" r="3" fill="#FFD54A" stroke="${K}" stroke-width="1.6"/></svg>`,
+  experience:`<svg viewBox="0 0 48 48"><path d="M17 14v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4" fill="none" stroke="${K}" stroke-width="2.5"/><rect x="5" y="14" width="38" height="27" rx="5" fill="#C9D0FF" stroke="${K}" stroke-width="2.5"/><path d="M5 25h38" stroke="${K}" stroke-width="2.5"/><rect x="19" y="21" width="10" height="8" rx="2" fill="#FFD54A" stroke="${K}" stroke-width="2.5"/></svg>`,
+  skills:`<svg viewBox="0 0 48 48"><rect x="5" y="7" width="38" height="34" rx="5" fill="#ECE8F5" stroke="${K}" stroke-width="2.5"/><path d="M15 13v22M24 13v22M33 13v22" stroke="#A9A1C6" stroke-width="3" stroke-linecap="round"/><rect x="10" y="26" width="10" height="6" rx="2" fill="#FFD54A" stroke="${K}" stroke-width="2.2"/><rect x="19" y="15" width="10" height="6" rx="2" fill="#FFB547" stroke="${K}" stroke-width="2.2"/><rect x="28" y="22" width="10" height="6" rx="2" fill="#C9D0FF" stroke="${K}" stroke-width="2.2"/></svg>`,
+  guestbook:`<svg viewBox="0 0 48 48"><path d="M24 5C12 5 4 13 4 23c0 9 7 16 15 16 4 0 4-3 3-5-1-3 1-5 4-5h6c7 0 12-4 12-10C44 11 35 5 24 5z" fill="#fff" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="14" cy="21" r="3.6" fill="#FFB547" stroke="${K}" stroke-width="1.8"/><circle cx="22" cy="13" r="3.6" fill="#FFD54A" stroke="${K}" stroke-width="1.8"/><circle cx="32" cy="14" r="3.6" fill="#7C8CF8" stroke="${K}" stroke-width="1.8"/><circle cx="37" cy="23" r="3.6" fill="#C9D0FF" stroke="${K}" stroke-width="1.8"/><path d="M30 44l14-18" stroke="${K}" stroke-width="5" stroke-linecap="round"/><path d="M30 44l14-18" stroke="#F2603C" stroke-width="2.4" stroke-linecap="round"/></svg>`,
+  trash:`<svg viewBox="0 0 48 48"><circle cx="29" cy="9" r="5" fill="#FFB547" stroke="${K}" stroke-width="2.2"/><path d="M11 15h26l-3 27H14z" fill="#DDD7EC" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><path d="M19 21l1 15M24 21v15M29 21l-1 15" stroke="${K}" stroke-width="2.2" stroke-linecap="round"/><rect x="8" y="11" width="32" height="6" rx="2.5" fill="#fff" stroke="${K}" stroke-width="2.5"/></svg>`,
+  project:`<svg viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="30" rx="4" fill="#fff" stroke="${K}" stroke-width="2.5"/><circle cx="17" cy="20" r="4" fill="#FFD54A" stroke="${K}" stroke-width="2"/><path d="M7 36l12-10 8 6 6-5 9 8" fill="#C9D0FF" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/></svg>`,
+  power:`<svg viewBox="0 0 48 48"><circle cx="24" cy="25" r="16" fill="#FFB547" stroke="${K}" stroke-width="2.5"/><path d="M24 12v13" stroke="${K}" stroke-width="3.2" stroke-linecap="round"/><path d="M17 17a10 10 0 1 0 14 0" fill="none" stroke="${K}" stroke-width="3" stroke-linecap="round"/></svg>`
 };
 const SM = {
   min:`<svg viewBox="0 0 12 12"><path d="M2 9h8" stroke="${K}" stroke-width="2.4" stroke-linecap="round"/></svg>`,
   max:`<svg viewBox="0 0 12 12"><rect x="2" y="2" width="8" height="8" rx="1.5" fill="none" stroke="${K}" stroke-width="2"/></svg>`,
   x:`<svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="${K}" stroke-width="2.4" stroke-linecap="round"/></svg>`,
   back:`<svg viewBox="0 0 14 14"><path d="M9 2L4 7l5 5" fill="none" stroke="${K}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  pin:`<svg viewBox="0 0 14 14"><path d="M7 13s4.5-4.2 4.5-7.4A4.5 4.5 0 0 0 2.5 5.6C2.5 8.8 7 13 7 13z" fill="#FF8FC0" stroke="${K}" stroke-width="1.6"/><circle cx="7" cy="5.6" r="1.6" fill="${K}"/></svg>`,
-  dot:`<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="4" fill="#2E9E73" stroke="${K}" stroke-width="1.5"/></svg>`,
+  pin:`<svg viewBox="0 0 14 14"><path d="M7 13s4.5-4.2 4.5-7.4A4.5 4.5 0 0 0 2.5 5.6C2.5 8.8 7 13 7 13z" fill="#FFB547" stroke="${K}" stroke-width="1.6"/><circle cx="7" cy="5.6" r="1.6" fill="${K}"/></svg>`,
   link:`<svg viewBox="0 0 14 14"><path d="M6 8l2-2M5 5.5L6.5 4a2.5 2.5 0 0 1 3.5 3.5L8.5 9M9 8.5L7.5 10A2.5 2.5 0 0 1 4 6.5L5.5 5" fill="none" stroke="${K}" stroke-width="1.6" stroke-linecap="round"/></svg>`,
   send:`<svg viewBox="0 0 18 18"><path d="M2 9l14-6-5 13-2.5-5.2z" fill="#fff" stroke="${K}" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 10.8L16 3" stroke="${K}" stroke-width="1.8"/></svg>`,
   play:`<svg viewBox="0 0 18 18"><path d="M5 3v12l10-6z" fill="${K}"/></svg>`,
@@ -672,7 +650,7 @@ const short = P.shortName || (P.name || "").split(" ").pop() || "tôi";
 const projects = has(D.projects) ? D.projects : [];
 const APPS = {};
 function app(id, o){ APPS[id] = Object.assign({id}, o); }
-app("about",    {phone:"Giới thiệu", label:`Về ${short}.txt`, menu:`Giới thiệu ${short}`, icon:"about", w:680, h:760, render:renderAbout});
+app("about",    {phone:"Giới thiệu", label:`Về ${short}.txt`, menu:`Giới thiệu ${short}`, icon:"about", w:680, h:700, render:renderAbout});
 if (projects.length) app("projects", {phone:"Dự án", label:"Dự án", menu:"Thư mục dự án", icon:"projects", w:820, h:600, render:renderProjects});
 if (has(D.experience) || has(D.education) || has(D.awards)) app("experience", {phone:"Kinh nghiệm", label:"Kinh nghiệm.sys", menu:"Kinh nghiệm và giải thưởng", icon:"experience", w:620, h:600, render:renderExperience});
 if (has(D.skills) || has(D.stats)) app("skills", {phone:"Kỹ năng", label:"Kỹ năng.cpl", menu:"Bảng kỹ năng", icon:"skills", w:620, h:560, render:renderSkills});
@@ -702,13 +680,12 @@ function bindIcon(btn){
 $$(".icon").forEach(bindIcon);
 $("#desk").addEventListener("pointerdown", e => { if (!e.target.closest(".icon")) $$(".icon.is-sel").forEach(b => b.classList.remove("is-sel")); });
 
-if (P.availability || P.location) {
+if (P.name || P.role) {
   const s = $("#sticky");
-  s.innerHTML = `${P.availability ? `<b>${esc(P.availability)}</b>` : ""}<p>${esc(P.role || "")}</p>${P.location ? `<div class="sticky__loc">${esc(P.location)}</div>` : ""}`;
+  s.innerHTML = `${P.name ? `<b>${esc(P.name)}</b>` : ""}${P.role ? `<p>${esc(P.role)}</p>` : ""}${P.location ? `<div class="sticky__loc">${esc(P.location)}</div>` : ""}`;
   s.hidden = false;
 }
-$("#hello").innerHTML = `${P.avatar ? `<img src="${esc(P.avatar)}" alt="">` : ""}<div><b>${esc(P.name || "")}</b><span>${esc(P.role || "")}</span>${P.availability ? `<em>${esc(P.availability)}</em>` : ""}</div>`;
-if (!P.avatar) $("#hello").style.gridTemplateColumns = "1fr";
+$("#hello").innerHTML = `${face("")}<div><b>${esc(P.name || "")}</b><span>${esc(P.role || "")}</span></div>`;
 $("#hello").setAttribute("aria-label", `Mở ${APPS.about.menu}`);
 $("#hello").addEventListener("click", e => openApp("about", e.currentTarget));
 if (has(D.testimonials)) {
@@ -926,7 +903,7 @@ addEventListener("resize", () => {
    ========================================================= */
 const startBtn = $("#startBtn"), startMenu = $("#startMenu");
 startMenu.innerHTML = `
-  <div class="sm__head">${P.avatar ? `<img src="${esc(P.avatar)}" alt="">` : ""}<div><b>${esc(P.name || "")}</b><span>${esc(P.role || "")}</span></div></div>
+  <div class="sm__head">${face("")}<div><b>${esc(P.name || "")}</b><span>${esc(P.role || "")}</span></div></div>
   <ul class="sm__list">
     ${Object.values(APPS).map(a => `<li><button type="button" data-open="${a.id}">${ICONS[a.icon]}${esc(a.menu)}</button></li>`).join("")}
     <li><hr></li>
@@ -1006,26 +983,26 @@ function boot(done){
 /* =========================================================
    APP RENDERERS  (each returns {html, status, mount?})
    ========================================================= */
+/* at most two numbers, written as a sentence (no stat tiles) */
 function stats(){
-  return has(D.stats) ? `<dl class="stats">${D.stats.map(s => `<div><dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd></div>`).join("")}</dl>` : "";
+  const st = has(D.stats) ? D.stats.filter(s => s && s.value).slice(0, 2) : [];
+  return st.length ? `<p class="sysinfo">${st.map(s => `<b>${esc(s.value)}</b> ${esc(s.label || "")}`).join(", ")}.</p>` : "";
 }
 function renderAbout(){
   const bio = has(P.bio) ? P.bio : [];
   const html = `<div class="pad">
-    <div class="about__head${P.avatar ? "" : " solo"}">
-      ${P.avatar ? `<figure class="frame"><img src="${esc(P.avatar)}" alt="Chân dung ${esc(P.name)}"></figure>` : ""}
+    <div class="about__head">
+      <figure class="frame">${face(`Chân dung ${P.name || ""}`)}${PHOTO ? `<figcaption>${esc((short || "anh").toLowerCase())}.jpg</figcaption>` : `<figcaption aria-hidden="true">&nbsp;</figcaption>`}</figure>
       <div>
         <h3 class="about__name">${esc(P.name)}</h3>
         <p class="about__role">${esc(P.role)}</p>
         ${P.tagline ? `<p class="about__tag">${esc(P.tagline)}</p>` : ""}
         <ul class="facts">
           ${P.location ? `<li>${SM.pin}${esc(P.location)}</li>` : ""}
-          ${P.availability ? `<li class="hot">${SM.dot}${esc(P.availability)}</li>` : ""}
         </ul>
       </div>
     </div>
     ${bio.length ? `<div class="about__bio">${bio.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
-    ${stats()}
     <div class="actions">
       ${APPS.projects ? `<button class="btn btn--primary" type="button" data-open="projects">${ICONS.projects}Mở thư mục dự án</button>` : ""}
       <button class="btn" type="button" data-open="contact">${ICONS.contact}Viết thư cho ${esc(short)}</button>
@@ -1043,7 +1020,7 @@ function renderProjects(){
     <div class="xp__main">
       <div class="xp__grid scroll">
         ${projects.map((p, i) => `<button class="file${i === 0 ? " is-sel" : ""}" type="button" data-i="${i}">
-          ${p.cover ? `<img src="${esc(p.cover)}" alt="" loading="lazy">` : ""}
+          ${p.cover ? `<img src="${esc(p.cover)}" alt="" loading="lazy" decoding="async" width="160" height="100">` : ""}
           <span class="file__txt"><span class="file__name">${esc(p.title)}</span><span class="file__meta">${esc(p.category || "")}${p.year ? `, ${esc(p.year)}` : ""}</span></span>
         </button>`).join("")}
       </div>
@@ -1054,7 +1031,7 @@ function renderProjects(){
     const pane = $(".xp__pane", el), grid = $(".xp__grid", el);
     const show = i => {
       const p = projects[i];
-      pane.innerHTML = `${p.cover ? `<img src="${esc(p.cover)}" alt="">` : ""}<h4>${esc(p.title)}</h4><p>${esc(p.summary || "")}</p>
+      pane.innerHTML = `${p.cover ? `<img src="${esc(p.cover)}" alt="${esc(p.title)}: ảnh bìa" decoding="async">` : ""}<h4>${esc(p.title)}</h4><p>${esc(p.summary || "")}</p>
         ${p.result ? `<div class="res res--sm"><strong>${esc(p.result.value)}</strong><span>${esc(p.result.label)}</span></div>` : ""}
         <button class="btn btn--primary" type="button" data-open="project:${esc(p.slug)}">Mở dự án</button>`;
     };
@@ -1079,7 +1056,7 @@ function renderProject(p){
   const imgs = has(p.images) ? p.images : [];
   const rows = [["Thể loại", p.category], ["Năm", p.year], ["Vai trò", p.role]].filter(r => r[1]);
   const html = `<article>
-    ${p.cover ? `<img class="proj__cover" src="${esc(p.cover)}" alt="${esc(p.title)}: ảnh bìa dự án">` : ""}
+    ${p.cover ? `<img class="proj__cover" src="${esc(p.cover)}" alt="${esc(p.title)}: ảnh bìa dự án" decoding="async" width="760" height="475">` : ""}
     <div class="pad">
       <h3>${esc(p.title)}</h3>
       ${p.summary ? `<p class="lead">${esc(p.summary)}</p>` : ""}
@@ -1089,7 +1066,7 @@ function renderProject(p){
         ${p.problem ? `<div class="note"><h4>Bài toán</h4><p>${esc(p.problem)}</p></div>` : ""}
         ${p.idea ? `<div class="note note--idea"><h4>Ý tưởng</h4><p>${esc(p.idea)}</p></div>` : ""}</div>` : ""}
       ${has(p.steps) ? `<h4>Các bước thực hiện</h4><ol class="steps">${p.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}
-      ${imgs.length ? `<div class="gallery">${imgs.map((s, i) => `<img src="${esc(s)}" alt="${esc(p.title)}: hình minh hoạ ${i + 1}" loading="lazy">`).join("")}</div>` : ""}
+      ${imgs.length ? `<div class="gallery">${imgs.map((s, i) => `<figure><img src="${esc(s)}" alt="${esc(p.title)}: ảnh tư liệu ${i + 1}" loading="lazy" decoding="async" width="720" height="480"></figure>`).join("")}</div>` : ""}
       ${has(p.tags) ? `<div class="tags">${p.tags.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>` : ""}
       ${p.link || p.repo ? `<div class="actions">
         ${p.link ? `<a class="btn btn--primary" href="${esc(p.link)}" target="_blank" rel="noopener">Xem dự án</a>` : ""}
@@ -1136,10 +1113,9 @@ function renderExperience(){
 function renderSkills(){
   const groups = has(D.skills) ? D.skills : [];
   const html = `<div>
-    <div class="cp__sys"><svg class="cp__logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.6 10.4L30 16l-10.4 3.6L16 30l-3.6-10.4L2 16l10.4-3.6z" fill="#FFD54A" stroke="#241F3D" stroke-width="1.8" stroke-linejoin="round"/></svg>
-      <p><b>${esc(OS)}</b><br>Đã đăng ký cho ${esc(P.name)}<br><span class="muted">${esc(P.role || "")}</span></p></div>
+    <div class="cp__sys"><svg class="cp__logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5L29.5 16 16 29.5 2.5 16z" fill="#FFD54A" stroke="#241F3D" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 20c4.5 0 4.5-8 13-8" fill="none" stroke="#241F3D" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <div><p><b>${esc(OS)}</b><br>Đã đăng ký cho ${esc(P.name)}<br><span class="muted">${esc(P.role || "")}</span></p>${stats()}</div></div>
     <div class="cp__body">
-      ${stats()}
       ${groups.map(g => `<fieldset class="group"><legend>${esc(g.group)}</legend><ul class="checks">${(g.items || []).map(i => `<li>${esc(i)}</li>`).join("")}</ul></fieldset>`).join("")}
     </div></div>`;
   const total = groups.reduce((n, g) => n + (g.items || []).length, 0);
@@ -1180,16 +1156,7 @@ function renderShowreel(){
   const fmt = s => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
   const html = `<div class="player">
     <div class="stage${reduce ? " is-paused" : ""}">
-      <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs><linearGradient id="sg${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2560"/><stop offset="1" stop-color="#5562D6"/></linearGradient></defs>
-        <rect width="640" height="360" fill="url(#sg${uid})"/>
-        <g stroke="#fff" stroke-opacity=".14">${Array.from({length:13}, (_, i) => `<line x1="${320 + (i - 6) * 20}" y1="250" x2="${320 + (i - 6) * 120}" y2="360"/>`).join("")}<line x1="0" y1="250" x2="640" y2="250"/><line x1="0" y1="270" x2="640" y2="270"/><line x1="0" y1="300" x2="640" y2="300"/><line x1="0" y1="345" x2="640" y2="345"/></g>
-        <g transform="translate(470 120)"><g class="anim spin"><ellipse class="anim tilt" cx="0" cy="0" rx="70" ry="70" fill="none" stroke="#FFD54A" stroke-width="18"/></g></g>
-        <g class="anim spin rev" style="transform-origin:150px 130px"><rect x="128" y="60" width="26" height="26" rx="4" fill="#8EE3C8" stroke="#241F3D" stroke-width="3"/><circle cx="150" cy="200" r="10" fill="#FF8FC0" stroke="#241F3D" stroke-width="3"/></g>
-        <ellipse class="anim shadow" cx="320" cy="282" rx="34" ry="8" fill="#000"/>
-        <circle class="anim ball" cx="320" cy="248" r="32" fill="#FF8FC0" stroke="#241F3D" stroke-width="4"/>
-        <path d="M60 60l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#fff"/>
-      </svg>
+      <div class="reel" aria-hidden="true">${projects.map((p, i) => p.cover ? `<img src="${esc(p.cover)}" alt="" data-r="${i}" decoding="async">` : "").join("")}</div>
       <div class="rec"><i></i>REEL ${esc(new Date().getFullYear())}</div>
       <div class="lower"><small class="ch-n"></small><b class="ch-t"></b></div>
     </div>
@@ -1212,6 +1179,7 @@ function renderShowreel(){
         $(".ch-n", el).textContent = `Chương ${c + 1} / ${projects.length}`;
         $(".ch-t", el).textContent = projects[c].title;
         $$(".chapters button", el).forEach((b, i) => b.classList.toggle("is-on", i === c));
+        $$(".reel img", el).forEach(im => im.classList.toggle("is-on", +im.dataset.r === c));
       }
     };
     const setPlay = v => {
@@ -1241,7 +1209,7 @@ function renderContact(){
   const html = `<form class="mail" novalidate>
     <div class="mail__bar"><button class="btn btn--primary" type="submit">${SM.send}Gửi thư</button>
       ${C.phone ? `<a class="btn" href="tel:${esc(String(C.phone).replace(/\s+/g, ""))}">Gọi ${esc(C.phone)}</a>` : ""}</div>
-    ${C.message ? `<p class="mail__note">${esc(C.message)}</p>` : ""}
+    ${C.message || P.availability ? `<p class="mail__note">${esc(C.message || "")}${C.message && P.availability ? " " : ""}${P.availability ? `${esc(P.availability)}.` : ""}</p>` : ""}
     <div class="mail__fields">
       <span class="lbl">Đến:</span><div class="to"><span class="chip">${esc(C.email || "")}</span><button type="button" data-copy>Sao chép</button></div>
       <label for="mf${uid}">Tên bạn:</label><input class="field" id="mf${uid}" name="from" autocomplete="name" placeholder="Ví dụ: Minh Anh, studio Hạt Dẻ">
@@ -1270,7 +1238,7 @@ function renderContact(){
 
 function renderGuestbook(){
   const ts = has(D.testimonials) ? D.testimonials : [];
-  const COLORS = ["#241F3D", "#F2603C", "#FFD54A", "#7C8CF8", "#2E9E73", "#FF8FC0"];
+  const COLORS = ["#241F3D", "#F2603C", "#FFD54A", "#7C8CF8", "#2E9E73", "#FFB547"];
   const html = `<div class="gb">
     <div class="gb__paint">
       <div class="gb__tools" role="group" aria-label="Bút vẽ">

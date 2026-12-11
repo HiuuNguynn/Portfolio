@@ -2,12 +2,12 @@
   "name": "exhibit",
   "title": "Triển lãm cá nhân",
   "persona": "Designer, họa sĩ, nhiếp ảnh",
-  "description": "Portfolio dựng như một buổi triển lãm: sảnh tên lớn, bức tường tranh chạy ngang theo cú cuộn, nhãn tác phẩm kiểu bảo tàng và sổ lưu bút để khách để lại lời nhắn.",
+  "description": "Portfolio dựng như một buổi triển lãm trên tường xanh rêu: tên dán chữ lớn, nhãn giới thiệu có ảnh chân dung thật, bao bì và áp phích thật treo dưới đèn rọi, cuộn dọc để đi dọc bức tường tranh.",
   "palette": [
-    "#57232A",
-    "#3E4F5C",
     "#2F4A3F",
-    "#C2A061"
+    "#C2A061",
+    "#E6CDC7",
+    "#9C4352"
   ],
   "fonts": [
     "Cormorant Garamond",
@@ -15,14 +15,15 @@
   ],
   "features": [
     "Tường tranh cuộn ngang",
-    "Nhãn tác phẩm bảo tàng",
-    "Sơ đồ phòng tương tác",
+    "Ảnh sản phẩm thật dưới đèn rọi",
+    "Nhãn giới thiệu có chân dung",
     "Sổ lưu bút"
   ],
   "persona_long": "Nhà thiết kế đồ họa, họa sĩ minh họa, nhiếp ảnh gia hay kiến trúc sư muốn tác phẩm được ngắm như trong bảo tàng",
   "features_long": [
-    "Cuộn dọc kéo bức tường tranh chạy ngang, mỗi nhóm dự án là một phòng có màu tường riêng",
-    "Tác phẩm treo trong ba kiểu khung, có đèn rọi và nhãn bảo tàng bên cạnh",
+    "Sảnh là bức tường xanh rêu: tên nghệ sĩ dán chữ lớn, nhãn giới thiệu có ảnh chân dung thật, hai tác phẩm treo sẵn dưới đèn rọi",
+    "Cuộn dọc kéo bức tường tranh chạy ngang, mỗi nhóm dự án là một phòng có sắc xanh riêng",
+    "Ảnh bao bì, áp phích treo trong ba kiểu khung (passe-partout, khung gỗ, kẹp treo), màu thật với vignette đèn rọi, kèm nhãn bảo tàng",
     "Sơ đồ mặt bằng thu nhỏ, bấm để đi tới từng phòng",
     "Xem chi tiết toàn màn hình, chuyển tác phẩm bằng phím mũi tên, Esc để đóng",
     "Trên điện thoại chuyển thành dãy tranh dọc với thanh báo phòng đang xem"

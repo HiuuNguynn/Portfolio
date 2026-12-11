@@ -1,29 +1,35 @@
 /* Nội dung demo: nhân vật, trường, bệnh viện và hội nghị đều hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
+   Ảnh trong img/photo/ là ảnh minh hoạ từ Unsplash (xem img/photo/CREDITS.md); ảnh thật của khách thay vào đúng các đường dẫn này.
 
    Template "anatomy" dùng schema chung (docs/SCHEMA.md). Mỗi phần là một trang vở:
-   Bìa → Ghi chú (giới thiệu + 4 số liệu) → Luân khoa (kinh nghiệm) → Tình nguyện (hoạt động)
+   Bìa → Ghi chú (giới thiệu + 2 con số) → Luân khoa (kinh nghiệm) → Tình nguyện (hoạt động)
    → Nghiên cứu (dự án) → Trang cuối (liên hệ). Thiếu dữ liệu phần nào thì trang đó tự ẩn.
-   Template chỉ hiện: 4 số liệu, 3 thẻ hỏi–đáp, 4 vòng tay luân khoa, 3 hoạt động, 3 dự án,
-   2 giải thưởng, 1 lời nhận xét, 5 chip ở trang bìa (dữ liệu có thể nhiều hơn).
+   Template chỉ hiện: 2 con số, 3 thẻ hỏi–đáp, 4 vòng tay luân khoa, 3 hoạt động, 3 dự án,
+   2 giải thưởng, 1 lời nhận xét (dữ liệu có thể nhiều hơn, template lấy các mục đầu).
 
    Trường TUỲ CHỌN riêng của template (thiếu thì phần tương ứng tự ẩn hoặc dùng dự phòng):
 
+   profile.photo       Ảnh chân dung thật, dán băng keo như ảnh thẻ ở trang bìa     (thiếu: profile.avatar, rồi chữ cái đầu tên)
+   profile.photoNote   Chữ nhỏ cạnh tên dưới ảnh thẻ, ví dụ "Y6 · 2026"              (thiếu: ẩn)
+   profile.studyPhoto  { src, alt, caption, place } ảnh học tập / bệnh viện dán dưới nút ở trang bìa
+                                                                                      (thiếu: ẩn)
    profile.prefix      Danh xưng trước tên, ví dụ "SV.", "BS."                    (thiếu: không hiện)
-   profile.accent      Phần tên in nghiêng màu đỏ, ví dụ "Thư"                      (thiếu: chữ cuối của tên)
-   profile.eyebrow     Dòng viết tay trên tên ở trang bìa                           (thiếu: "Xin chào, mình là")
-   profile.chips       3–5 chip có emoji dưới câu giới thiệu                          (thiếu: lấy từ skills)
-   profile.badges      2–3 bong bóng nhỏ quanh hình vẽ trang bìa                      (thiếu: ẩn)
-   profile.avatarAlt   Ảnh thứ hai ở trang cuối                                       (thiếu: dùng avatar)
+   profile.eyebrow     Dòng tiêu đề chạy nhỏ trên tên ở trang bìa                   (thiếu: role · location)
+   profile.avatarAlt   Ảnh thứ hai ở trang cuối                                       (thiếu: dùng profile.photo)
+   profile.avatarAltText  Mô tả ảnh thứ hai cho người dùng trình đọc màn hình       (thiếu: "Ảnh <tên>")
    profile.signoff     Lời viết tay dưới ảnh ở trang cuối                             (thiếu: ẩn)
+   profile.availability  Một dòng chữ thường ở trang cuối: "Đang tìm: ..."          (thiếu: ẩn)
    profile.figure      Hình tim tự vẽ ở trang bìa: { title, labels: [3 chữ], note }
                        labels lần lượt chỉ: tĩnh mạch chủ trên, động mạch chủ, thất trái
                                                                                       (thiếu: chữ mặc định)
+   stats               Tối đa 2 con số; label nên là cả một câu có ngữ cảnh          (thiếu: ẩn)
    flashcards          [{ q, a }] 2–3 thẻ hỏi–đáp lật được ở trang Ghi chú            (thiếu: dựng từ profile.facts
                                                                                        { label, text }, nếu không có thì ẩn)
    experience[]        .band   chữ ngắn in trên vòng tay, ví dụ "NỘI"                 (thiếu: tag đầu tiên hoặc "KHOA")
                        .color  "red" | "blue" | "ink" | "rose"                        (thiếu: xoay vòng theo thứ tự)
-   projects[]          .emoji  biểu tượng sau tiêu đề                                 (thiếu: ẩn)
-                       .venue  nơi trình bày, in dưới tiêu đề poster                  (thiếu: dùng category · year)
+   activities[]        .alt    mô tả ảnh hoạt động                                    (thiếu: "Ảnh hoạt động <tên>")
+   projects[]          .venue  nơi trình bày, in dưới tiêu đề poster                  (thiếu: dùng category · year)
+                       .coverAlt  mô tả ảnh trên poster                               (thiếu: "Ảnh minh hoạ: <tên>")
    schedule            Thẻ "Lịch trực" ở trang cuối:
                        { title?, note?, days: [{ day: "T2", kind: "truc"|"hoc"|"ranh", text }] }
                                                                                       (thiếu: ẩn thẻ)
@@ -39,8 +45,7 @@ window.PORTFOLIO = {
   profile: {
     name: "Đặng Minh Thư",
     shortName: "Minh Thư",
-    accent: "Thư",
-    eyebrow: "Xin chào, mình là",
+    eyebrow: "Sổ tay lâm sàng · Hà Nội · 2026",
     role: "Sinh viên Y6 đa khoa",
     tagline: "Sinh viên Y6 đa khoa. Mình ghi chép kỹ, hỏi bệnh chậm rãi và đang ôn thi bác sĩ nội trú Nội khoa.",
     bio: [
@@ -50,24 +55,28 @@ window.PORTFOLIO = {
     ],
     location: "Hà Nội",
     availability: "Tìm vị trí thực tập & trợ giảng giải phẫu",
-    avatar: "img/avatar.svg",
-    avatarAlt: "img/avatar-study.svg",
+    photo: "img/photo/minh-thu.jpg",
+    photoNote: "Y6 · 2026",
+    studyPhoto: {
+      src: "img/photo/phong-thuc-hanh.jpg",
+      alt: "Phòng thực hành giải phẫu: mô hình thân người bổ dọc đặt trên bàn trắng, các mảnh mô hình cơ quan bày phía trước",
+      caption: "Chiều thứ Năm ở phòng giải phẫu. Quả tim bên cạnh mình vẽ lại từ mô hình này.",
+      place: "Phòng thực hành giải phẫu · 11/2026"
+    },
+    avatarAlt: "img/photo/minh-thu-hanh-lang.jpg",
+    avatarAltText: "Minh Thư mặc áo trắng, ôm tập hồ sơ xanh, đứng ở hành lang khu giảng đường",
     cv: "#",
-    chips: ["🫀 Tim mạch", "🩺 Khám lâm sàng", "📚 Ôn nội trú", "🤝 Tình nguyện"],
-    badges: ["Y6 · GPA 3,62 ✨", "120+ ca trực đêm 🌙", "Poster hội nghị SV 🏅"],
     figure: {
       title: "Hình 1 · Tim, mặt trước",
       labels: ["Tĩnh mạch chủ trên", "Động mạch chủ", "Thất trái"],
       note: "ôn lần 3 ✓"
     },
-    signoff: "Hẹn gặp ở buổi giao ban nhé ♡"
+    signoff: "Hẹn gặp ở buổi giao ban nhé"
   },
 
   stats: [
-    { value: "3,62", label: "GPA hệ 4" },
-    { value: "120+", label: "ca trực đêm" },
-    { value: "6", label: "khoa lâm sàng" },
-    { value: "350", label: "giờ tình nguyện" }
+    { value: "3,62", label: "điểm trung bình hệ 4 sau năm năm học, trong nhóm 10% đầu khoá 2021" },
+    { value: "24", label: "bệnh án đầy đủ mình tự làm trong bốn tháng ở khoa Nội tim mạch" }
   ],
 
   flashcards: [
@@ -134,21 +143,24 @@ window.PORTFOLIO = {
       role: "Trưởng nhóm khám sàng lọc",
       period: "2023 – nay",
       highlights: ["8 chuyến khám miễn phí vùng cao"],
-      images: ["img/act-camp.svg"]
+      images: ["img/photo/kham-sang-loc.jpg"],
+      alt: "Nhân viên y tế mặc áo blouse trắng viền xanh, đeo ống nghe, đứng trong phòng bệnh sáng sủa"
     },
     {
       org: "Đội Sơ cứu Cộng đồng",
       role: "Hướng dẫn viên BLS",
       period: "2024 – nay",
       highlights: ["Dạy ép tim cho 15 lớp học sinh"],
-      images: ["img/act-cpr.svg"]
+      images: ["img/photo/mo-hinh-tim.jpg"],
+      alt: "Mô hình tim người bằng nhựa đặt trên bàn trắng, dùng khi giảng về ép tim"
     },
     {
       org: "Ngày hội Hiến máu Sinh viên",
       role: "Điều phối tình nguyện viên",
       period: "2022 – 2025",
       highlights: ["4 mùa, 600+ đơn vị máu"],
-      images: ["img/act-blood.svg"]
+      images: ["img/photo/ong-nghe.jpg"],
+      alt: "Ống nghe y tế màu đen đặt trên nền xanh nhạt"
     }
   ],
 
@@ -159,13 +171,13 @@ window.PORTFOLIO = {
       category: "Poster nghiên cứu",
       year: "2026",
       role: "Tác giả chính",
-      emoji: "🫀",
       venue: "Hội nghị Sinh viên NCKH Liên Hà 2026",
       summary: "Khảo sát 210 bệnh nhân ngoại trú để hiểu vì sao người cao tuổi hay bỏ thuốc huyết áp.",
       result: { value: "62%", label: "tuân thủ tốt" },
       tags: ["Tim mạch", "Lão khoa"],
       steps: ["Thiết kế bảng hỏi", "Phỏng vấn 210 người", "Phân tích SPSS", "Trình bày poster"],
-      cover: "img/poster-htn.svg"
+      cover: "img/photo/huyet-ap-ke.jpg",
+      coverAlt: "Ống nghe và máy đo huyết áp đồng hồ đặt trên tấm vải trắng"
     },
     {
       title: "Sổ tay vẽ tay giải phẫu tim",
@@ -173,13 +185,13 @@ window.PORTFOLIO = {
       category: "Học liệu",
       year: "2025",
       role: "Vẽ & biên soạn",
-      emoji: "✏️",
       venue: "Chia sẻ miễn phí cho các khoá dưới",
       summary: "Bốn mươi trang hình vẽ tay về tim, có ghi chú hai màu cho dễ ôn.",
       result: { value: "2.300", label: "lượt tải về" },
       tags: ["Giải phẫu", "Minh hoạ"],
       steps: ["Vẽ 40 hình", "Nhờ thầy duyệt", "Scan & dàn trang", "Chia sẻ miễn phí"],
-      cover: "img/poster-atlas.svg"
+      cover: "img/photo/atlas-giai-phau.jpg",
+      coverAlt: "Sách giải phẫu tim mở đôi, có ảnh van tim, một chiếc ống nghe đặt trên trang"
     },
     {
       title: "Báo cáo ca viêm nội tâm mạc nhiễm khuẩn",
@@ -187,13 +199,13 @@ window.PORTFOLIO = {
       category: "Báo cáo ca",
       year: "2026",
       role: "Người trình bày",
-      emoji: "🩺",
       venue: "Giao ban Khoa Nội tim mạch",
       summary: "Trình bày diễn tiến một ca bệnh từ lúc nhập viện tới khi hết sốt sau bốn tuần.",
       result: { value: "A+", label: "điểm báo cáo" },
       tags: ["Nội khoa", "Ca lâm sàng"],
       steps: ["Theo dõi ca bệnh", "Đọc 12 bài báo", "Làm slide", "Trình bày giao ban"],
-      cover: "img/poster-case.svg"
+      cover: "img/photo/sach-va-ong-nghe.jpg",
+      coverAlt: "Chồng sách y khoa dày, bút chì và ống nghe trên mặt bàn"
     }
   ],
 

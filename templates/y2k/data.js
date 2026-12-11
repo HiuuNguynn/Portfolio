@@ -2,19 +2,26 @@
    NỘI DUNG PORTFOLIO "Y2K STICKER": chỉ cần sửa file này.
    Toàn bộ là dữ liệu giả lập (nhân vật, trường, studio, quán đều hư cấu).
 
+   Ảnh trong img/photo/ là ảnh demo từ Unsplash (xem img/photo/CREDITS.md).
+   Khi dùng thật, thay bằng ảnh của chính khách hàng. Các trường ảnh (đều tuỳ chọn):
+   - profile.photo      chân dung thật, thành khung đầu của dải ảnh photo booth dán trên nắp laptop.
+                        Nên dọc 4:5, mặt ở nửa trên. Thiếu thì dùng profile.avatar, thiếu nữa thì hiện chữ cái đầu.
+   - profile.photoAlt   mô tả chân dung cho trình đọc màn hình (thiếu: "Chân dung " + tên)
+   - projects[].cover   ảnh dự án, khung ngang 4:3.  projects[].coverAlt: mô tả ảnh.
+
    Trường riêng của mẫu này (đều tuỳ chọn, thiếu thì mẫu tự dùng mặc định):
-   - y2k.chips      3–5 nhãn ngắn có emoji dưới câu giới thiệu ở hero
-                    (mặc định: lấy 4 kỹ năng đầu tiên trong skills)
-   - y2k.hello      chữ trên sticker chào ở bảng sticker (mặc định "hi! mình là " + shortName)
-   - y2k.marquee    các cụm chữ chạy trên dải sóng dưới hero
-                    (mặc định: availability + các kỹ năng)
-   - y2k.facts      2 thẻ nhỏ [{ label, value }] cạnh phần giới thiệu (không có thì ẩn)
-   - y2k.stickers   sticker kéo thả trên nắp laptop ở hero:
-                    [{ src, alt, x, y, w, r }]  x, y, w tính theo % bề rộng nắp, r là góc xoay (độ)
-                    (mặc định: bộ 8 sticker chrome có sẵn trong img/stk-*.svg)
-   - projects[].emoji   emoji đứng trước tên dự án (không có thì bỏ)
-   Ảnh chân dung (profile.avatar) tự thành sticker tròn ở giữa nắp laptop
-   và ba khung ảnh dán ở phần liên hệ.
+   - y2k.booth      thêm 1–2 khung cho dải photo booth: [{ src, alt }], ảnh ngang 4:3.
+                    Thiếu thì lặp lại profile.photo với ba kiểu cắt khác nhau.
+   - y2k.snap       một tấm ảnh in lấy liền dán trên nắp laptop: { src, alt, caption }, ảnh vuông.
+   - y2k.desk       tối đa 3 ảnh bàn làm việc cho dải ảnh ở thiệp liên hệ: [{ src, alt }], ngang 4:3.
+                    Thiếu thì dùng ảnh bìa dự án.
+   - y2k.hello      chữ trên sticker chữ ở nắp laptop (mặc định: shortName)
+   - y2k.marquee    các cụm chữ chạy trên dải sóng dưới hero (mặc định: availability + các kỹ năng)
+   - y2k.facts      2 thẻ nhỏ [{ label, value }] trong tấm sticker sheet (không có thì ẩn)
+   - y2k.stickers   sticker kéo thả (thiết kế của chính bạn) trên nắp laptop:
+                    [{ src, alt, x, y, w, r }]  x, w tính theo % bề rộng nắp, y theo % chiều cao, r là góc xoay (độ)
+                    (mặc định: bộ 7 sticker chrome có sẵn trong img/stk-*.svg)
+   stats: chỉ 2 con số đầu được dùng, viết thành một câu ở phần giới thiệu, nên ghi nhãn có bối cảnh.
    ========================================================= */
 window.PORTFOLIO = {
   meta: {
@@ -24,22 +31,30 @@ window.PORTFOLIO = {
   },
 
   y2k: {
-    chips: ["🎀 Branding", "✦ Chữ chrome 3D", "🐱 Sticker", "🖨️ Poster in lụa"],
-    hello: "hi! mình là Bảo Anh",
+    hello: "rõ trước, xinh sau",
     marquee: ["Tìm thực tập hè 2027", "Branding", "Poster", "Sticker", "Chrome 3D", "Rất thích in lụa"],
     facts: [
       { label: "Mục tiêu 2027", value: "Thực tập branding ở một studio nhỏ" },
       { label: "Đang mê", value: "Chữ chrome & in lụa hai màu" }
     ],
+    booth: [
+      { src: "img/photo/ba-booth-2.jpg", alt: "Bảo Anh đeo tai nghe, cầm bút dạ tô màu bản phác" },
+      { src: "img/photo/ba-booth-3.jpg", alt: "Bảo Anh phác tay bên cạnh laptop đang mở file thiết kế" }
+    ],
+    snap: { src: "img/photo/desk-snap.jpg", alt: "Góc bàn nhìn từ trên xuống: bát bi thuỷ tinh xanh, chậu xương rồng nhỏ, giấy note bảy màu", caption: "góc bàn, 11/2026" },
+    desk: [
+      { src: "img/photo/desk-sketch.jpg", alt: "Tay phác bằng bút chì trên giấy vẽ" },
+      { src: "img/photo/desk-pens.jpg", alt: "Hai xô hồng đựng đầy bút dạ và kéo" },
+      { src: "img/photo/desk-notes.jpg", alt: "Giấy note, kính râm vàng và bút gel trên bàn trắng" }
+    ],
     stickers: [
-      { src: "img/stk-star.svg", alt: "Ngôi sao chrome", x: 1, y: 3, w: 25, r: -14 },
-      { src: "img/stk-heart.svg", alt: "Trái tim hồng", x: 73, y: 2, w: 24, r: 12 },
-      { src: "img/stk-pen.svg", alt: "Công cụ pen", x: 77, y: 34, w: 21, r: 8 },
-      { src: "img/stk-butterfly.svg", alt: "Bướm xanh", x: 3, y: 41, w: 23, r: -8 },
-      { src: "img/stk-cd.svg", alt: "Đĩa CD", x: 70, y: 64, w: 27, r: 0 },
-      { src: "img/stk-smiley.svg", alt: "Mặt cười", x: 6, y: 72, w: 20, r: 10 },
-      { src: "img/stk-phone.svg", alt: "Điện thoại nắp gập", x: 58, y: 2, w: 13, r: 16 },
-      { src: "img/stk-sparkle.svg", alt: "Ánh sao", x: 28, y: 6, w: 11, r: 0 }
+      { src: "img/stk-star.svg", alt: "Ngôi sao chrome", x: 2, y: 4, w: 22, r: -14 },
+      { src: "img/stk-heart.svg", alt: "Trái tim hồng", x: 77, y: 3, w: 21, r: 12 },
+      { src: "img/stk-phone.svg", alt: "Điện thoại nắp gập", x: 61, y: 4, w: 12, r: 16 },
+      { src: "img/stk-pen.svg", alt: "Công cụ pen", x: 80, y: 37, w: 18, r: 8 },
+      { src: "img/stk-butterfly.svg", alt: "Bướm xanh", x: 3, y: 40, w: 21, r: -8 },
+      { src: "img/stk-cd.svg", alt: "Đĩa CD", x: 73, y: 67, w: 24, r: 0 },
+      { src: "img/stk-smiley.svg", alt: "Mặt cười", x: 6, y: 73, w: 18, r: 10 }
     ]
   },
 
@@ -49,21 +64,20 @@ window.PORTFOLIO = {
     role: "Sinh viên năm 3 · Thiết kế đồ hoạ",
     tagline: "Mình làm nhận diện thương hiệu, poster và sticker lấp lánh: rõ ràng trước, đáng yêu sau.",
     bio: [
-      "Mình là Bảo Anh, sinh viên năm 3 ngành Thiết kế đồ hoạ, mê màu chrome, chữ tròn và mọi thứ dán được.",
+      "Năm 3 Thiết kế đồ hoạ ở Phương Nam. Mình mê màu chrome, chữ tròn và mọi thứ dán được lên nắp laptop.",
       "Mình hay bắt đầu từ một bản phác tay xấu xí rồi mài dần thành hệ thống gọn gàng, dùng được thật.",
       "Hè 2027 mình đang tìm chỗ thực tập về branding hoặc motion."
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Tìm thực tập branding · hè 2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/ba-portrait.jpg",
+    photoAlt: "Quách Bảo Anh đeo tai nghe, kính cận, áo hồng, đang tô bản phác bằng bút dạ",
     cv: "#"
   },
 
   stats: [
-    { value: "14", label: "dự án đã hoàn thành" },
-    { value: "120+", label: "sticker tự vẽ" },
-    { value: "3", label: "giải thưởng sinh viên" },
-    { value: "3.52", label: "GPA trên thang 4" }
+    { value: "14", label: "dự án hoàn thành trong ba năm học" },
+    { value: "120", label: "sticker tự vẽ từ năm 2024" }
   ],
 
   skills: [
@@ -125,7 +139,6 @@ window.PORTFOLIO = {
   projects: [
     {
       title: "Trà sữa Mây Hồng",
-      emoji: "🧋",
       slug: "may-hong",
       category: "Nhận diện thương hiệu",
       year: "2026",
@@ -134,12 +147,12 @@ window.PORTFOLIO = {
       result: { value: "+40%", label: "đơn mang đi sau 1 tháng" },
       tags: ["Logo", "Bao bì"],
       steps: ["Moodboard Y2K", "Phác 30 logo", "Mockup bao bì", "In thử, chỉnh màu"],
-      cover: "img/proj-mayhong.svg",
+      cover: "img/photo/p-may-hong.jpg",
+      coverAlt: "Mẫu bao bì, khay màu và bản phác trên bàn studio",
       link: "#"
     },
     {
       title: "Sóng 2K",
-      emoji: "🎧",
       slug: "song-2k",
       category: "Poster & typography",
       year: "2025",
@@ -148,12 +161,12 @@ window.PORTFOLIO = {
       result: { value: "600", label: "vé bán hết trong 3 ngày" },
       tags: ["Poster", "Chữ 3D"],
       steps: ["Chọn từ khoá “sóng”", "Dựng chữ chrome", "Lưới poster A2", "Bản động 6 giây"],
-      cover: "img/proj-song2k.svg",
+      cover: "img/photo/p-song-2k.jpg",
+      coverAlt: "Bàn làm việc nhiều màu, màn hình đang mở dải chuyển màu cam xanh",
       link: "#"
     },
     {
       title: "Mèo Mập",
-      emoji: "🐱",
       slug: "meo-map",
       category: "Minh hoạ sticker",
       year: "2026",
@@ -162,19 +175,20 @@ window.PORTFOLIO = {
       result: { value: "18K", label: "lượt tải tuần đầu" },
       tags: ["Minh hoạ", "Sticker"],
       steps: ["Phác 40 biểu cảm", "Chọn 24 mẫu", "Tô màu, viền trắng", "Xuất bản động"],
-      cover: "img/proj-meomap.svg",
+      cover: "img/photo/p-meo-map.jpg",
+      coverAlt: "Sticker mặt cười “Hello!” dán trên laptop đặt trên bàn gỗ",
       link: "#"
     },
     {
       title: "Chrome Type Lab",
-      emoji: "✦",
       slug: "type-lab",
       category: "Thử nghiệm 3D",
       year: "2026",
       summary: "Tự học dựng chữ chrome trong Blender, mỗi tuần một chữ cái.",
       result: { value: "26", label: "chữ cái trong 26 tuần" },
       steps: ["Dựng khối", "Đánh đèn", "Xuất poster"],
-      cover: "img/proj-typelab.svg",
+      cover: "img/photo/p-type-lab.jpg",
+      coverAlt: "Hai màn hình nền hồng tím trên bàn làm việc",
       link: "#"
     }
   ],

@@ -8,6 +8,17 @@
 
   Ô "tracker" ở chương Kỹ năng tự đánh dấu khi một skill trong skills[].items
   trùng (không phân biệt hoa thường) với một tag trong projects[].tags.
+
+  Ảnh trong img/photo/ là ảnh demo từ Unsplash (xem img/photo/CREDITS.md).
+  Khi dùng thật, thay bằng ảnh của chính khách hàng. Các trường ảnh (đều không bắt buộc):
+    profile.photo         Ảnh chân dung thật, dán như ảnh polaroid ở trang đầu. Nên dọc 4:5.
+                          Thiếu thì dùng profile.avatar, thiếu nữa thì hiện chữ cái đầu của tên.
+    profile.photoAlt      Mô tả ảnh chân dung cho trình đọc màn hình   (thiếu: "Chân dung " + tên)
+    profile.photoCaption  Dòng viết tay dưới ảnh polaroid, ví dụ nơi chụp và năm
+    profile.photos        Tối đa 3 ảnh đời thường dán vào trang phải: [{ src, alt, caption }].
+                          Ảnh thứ hai nên dọc 4:5, hai ảnh còn lại ngang 4:3.
+    projects[].cover      Ảnh dự án, khung ngang 3:2.  projects[].coverAlt: mô tả ảnh.
+  stats chỉ hiện 2 con số đầu tiên, nên viết nhãn có bối cảnh (năm, tên dự án).
 */
 window.PORTFOLIO = {
   meta: {
@@ -27,15 +38,20 @@ window.PORTFOLIO = {
     ],
     location: "Hà Nội",
     availability: "Nhận dự án freelance từ 01/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/ha-portrait.jpg",
+    photoAlt: "Lê Thu Hà cười, tay chống cằm, ngồi cạnh cửa sổ một quán cà phê",
+    photoCaption: "Hà, quán quen ở Ngọc Hà, 2026",
+    photos: [
+      { src: "img/photo/desk-cafe.jpg", alt: "Quán cà phê tường vàng phủ dây leo ở Hội An, chiếc xe đạp đỏ dựng trước cửa", caption: "Hội An, 03/2026: viết nháp Giọng Gác ở đây" },
+      { src: "img/photo/desk-phone.jpg", alt: "Tay cầm điện thoại, màn hình đang khung một góc quán cà phê để quay", caption: "quay thử cảnh mở đầu" },
+      { src: "img/photo/desk-writing.jpg", alt: "Bàn tay viết vào cuốn sổ kế hoạch bên tách cà phê trên bàn gỗ", caption: "mọi brief bắt đầu bằng bút, rồi mới tới máy" }
+    ],
     cv: "#"
   },
 
   stats: [
-    { value: "2+", label: "năm làm content ở agency" },
-    { value: "12", label: "thương hiệu đã đồng hành" },
-    { value: "340+", label: "bài viết và kịch bản đã lên sóng" },
-    { value: "4,8/5", label: "điểm hài lòng trung bình của khách" }
+    { value: "12", label: "thương hiệu mình đã viết cùng, từ 2023 đến nay" },
+    { value: "2,1 tr", label: "lượt tiếp cận của chiến dịch Mùa da khoẻ, 2024" }
   ],
 
   skills: [
@@ -101,7 +117,8 @@ window.PORTFOLIO = {
       idea: "Đổi câu hỏi thành \"da bạn đang mệt chỗ nào?\". 12 câu chuyện thật từ khách hàng thành key visual, caption và chuỗi video KOC.",
       result: { value: "+42%", label: "doanh số serum sau 6 tuần" },
       tags: ["Copywriting quảng cáo", "Storytelling", "Content calendar", "Meta Business Suite"],
-      cover: "img/project-campaign.svg",
+      cover: "img/photo/p-mua-da-khoe.jpg",
+      coverAlt: "Hai tay cầm điện thoại lướt một trang ảnh sản phẩm trên mặt bàn đá",
       link: "#"
     },
     {
@@ -115,7 +132,8 @@ window.PORTFOLIO = {
       idea: "Mỗi tập là một câu hỏi \"ngớ ngẩn\" mà ai đi làm cũng từng muốn hỏi sếp. Quay ngay tại không gian, diễn viên là khách thuê chỗ.",
       result: { value: "18K", label: "người theo dõi trong 6 tuần" },
       tags: ["Kịch bản video ngắn", "Lên ý tưởng TikTok", "Quay dựng CapCut"],
-      cover: "img/project-tiktok.svg",
+      cover: "img/photo/p-sep-oi.jpg",
+      coverAlt: "Điện thoại gắn chân máy đang quay một bạn nữ ngồi trên ghế sofa",
       link: "#"
     },
     {
@@ -129,7 +147,8 @@ window.PORTFOLIO = {
       idea: "Gom từ khoá theo câu hỏi thật của người nấu (\"chảo chống dính bị tróc có sao không?\"), mỗi bài trả lời trọn một câu hỏi.",
       result: { value: "x3,4", label: "traffic tự nhiên sau 5 tháng" },
       tags: ["Viết bài SEO", "Google Search Console", "Ahrefs", "Content calendar"],
-      cover: "img/project-blog.svg",
+      cover: "img/photo/p-nha-bep.jpg",
+      coverAlt: "Laptop mở cạnh tách cà phê và cuốn sổ đen trên bàn gỗ",
       link: "#"
     },
     {
@@ -143,7 +162,8 @@ window.PORTFOLIO = {
       idea: "Phỏng vấn 20 khách quen để tìm ra cách quán \"nói chuyện\", rồi viết thành quy tắc kèm 60 cặp câu nên và không nên.",
       result: { value: "-60%", label: "thời gian sửa bài của quản lý" },
       tags: ["Brand voice & tone", "Storytelling", "Notion", "Canva & Figma cơ bản"],
-      cover: "img/project-guideline.svg",
+      cover: "img/photo/p-giong-gac.jpg",
+      coverAlt: "Bên trong một quán cà phê: bàn gỗ dài, đèn thả, khách ngồi làm việc",
       link: "#"
     }
   ],

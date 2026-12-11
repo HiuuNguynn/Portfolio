@@ -2,24 +2,35 @@
   "name": "y2k",
   "title": "Sticker Y2K",
   "persona": "Sinh viên ngành thiết kế",
-  "tags": ["student", "design"],
+  "tags": [
+    "student",
+    "design"
+  ],
   "collection": "bold",
-  "description": "Nắp laptop chrome dán đầy sticker 3D kéo thả được, tên chữ chrome, dải chữ chạy theo sóng hồng và thẻ dự án óng ánh kiểu Y2K.",
-  "palette": ["#E6E8EE", "#111111", "#FF4FB8", "#8FD3FF"],
-  "fonts": ["Coiny", "Baloo Bhai 2"],
+  "description": "Nắp laptop chrome trên nền hồng nóng, dán đầy sticker kéo thả được: dải ảnh photo booth chân dung thật, ảnh in góc bàn, tên chữ chrome và thẻ dự án ảnh thật kiểu chụp flash.",
+  "palette": [
+    "#FF4FB8",
+    "#8FD3FF",
+    "#E6E8EE",
+    "#111111"
+  ],
+  "fonts": [
+    "Coiny",
+    "Baloo Bhai 2"
+  ],
   "features": [
-    "Sticker chrome kéo thả",
-    "Dải chữ chạy theo sóng",
-    "Thẻ dự án ánh hologram",
-    "Con trỏ pixel, đĩa CD"
+    "Sticker kéo thả trên nắp laptop",
+    "Dải ảnh photo booth thật",
+    "Ảnh dự án kiểu chụp flash",
+    "Dải chữ chạy theo sóng"
   ],
   "persona_long": "Sinh viên thiết kế đồ hoạ, minh hoạ hay branding thế hệ Gen Z muốn portfolio vui mắt, cá tính mà vẫn đọc rõ ràng",
   "features_long": [
-    "Mở trang là nắp laptop chrome dán sticker 3D: ngôi sao, tim hồng, bướm, đĩa CD, chân dung tròn; kéo thả bằng chuột, chạm hoặc phím mũi tên, có nút xếp lại",
-    "Tên viết chữ chrome viền đen bóng hồng, câu giới thiệu ngắn, chip emoji và hai nút gọi hành động",
-    "Dải chữ hồng chạy theo đường sóng dưới hero, con số nằm trong huy hiệu răng cưa",
-    "Giới thiệu dạng tấm sticker sheet có thẻ HELLO, kinh nghiệm là tracklist bìa đĩa CD đang quay",
-    "Dự án là thẻ sưu tầm có ánh hologram theo chuột, kết quả số lớn và hàng bước Mình đã làm",
-    "Lời nhận xét hiện trên màn hình điện thoại nắp gập, liên hệ là thiệp cảm ơn kèm dải ảnh dán"
+    "Mở trang là nắp laptop chrome trên nền hồng nóng, dán sticker do chính bạn thiết kế; kéo thả bằng chuột, chạm hoặc phím mũi tên, có nút xếp lại",
+    "Chân dung thật thành một dải ảnh photo booth ba khung dán trên nắp, cạnh tấm ảnh in góc bàn làm việc",
+    "Tên lớn chữ chrome viền đen bóng xanh baby, vai trò in trên băng nhãn kiểu máy dập chữ",
+    "Dải chữ chạy theo sóng xanh baby, giới thiệu dạng sticker sheet kèm hai con số viết thành câu",
+    "Kinh nghiệm là tracklist bìa đĩa CD đang quay; dự án là thẻ sưu tầm ảnh thật kiểu chụp flash, ánh hologram theo chuột",
+    "Lời nhận xét trên màn hình điện thoại nắp gập, liên hệ là thiệp cảm ơn kèm dải ảnh bàn làm việc"
   ]
 }

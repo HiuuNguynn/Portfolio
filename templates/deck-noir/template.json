@@ -8,12 +8,11 @@
   ],
   "collection": "deck",
   "scroll": "slides",
-  "description": "Portfolio trình chiếu đen trắng tuyệt đối: chữ cô đặc khổng lồ, người tách nền viền sáng đứng lọt giữa chữ, hạt phim và rèm sáu thanh khép mở giữa các slide.",
+  "description": "Portfolio trình chiếu đen trắng tuyệt đối: chữ cô đặc khổng lồ, người thật tách nền đứng lọt giữa chữ, ảnh phim trường đen trắng, hạt phim và rèm sáu thanh khép mở giữa các slide.",
   "palette": [
     "#060504",
     "#FFFFFF",
-    "#8E8B87",
-    "#C8CCD2"
+    "#8E8B87"
   ],
   "fonts": [
     "League Gothic",
@@ -21,17 +20,17 @@
   ],
   "features": [
     "Rèm sáu thanh chuyển slide",
-    "Người đứng lọt giữa chữ",
-    "Chữ dọc khổng lồ, hạt phim",
+    "Người thật tách nền giữa chữ",
+    "Ảnh đen trắng, hạt phim",
     "Giá treo lookbook tiêu biểu"
   ],
   "persona_long": "Stylist thời trang đường phố, videographer, nhà làm MV, người mẫu hay nhiếp ảnh gia thích ảnh đen trắng muốn hồ sơ trông như một buổi trình chiếu lookbook",
   "features_long": [
     "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 09, thanh tiến độ, vạch điều hướng, mục lục và đường dẫn #education cho từng slide",
     "Chuyển slide bằng rèm sáu thanh đen viền bạc khép lại rồi mở ra; chữ khổng lồ trượt ngang vào, người tách nền hiện dần qua lớp hạt phim",
-    "Trang bìa đặt chữ PORTFOLIO cô đặc khổng lồ, người tách nền viền sáng đứng lọt giữa chữ; slide Học vấn dựng chữ xoay dọc theo mép",
-    "Slide Giới thiệu nền giấy sáng với bảng clapper ghi số liệu, kỹ năng là các viên thuốc chữ cạnh khung ngắm REC",
-    "Dự án tiêu biểu là giá treo lookbook với con số kết quả ánh bạc; trên điện thoại các slide xếp dọc, giảm chuyển động thì cuộn thường"
+    "Trang bìa đặt chữ PORTFOLIO cô đặc khổng lồ, người thật tách nền viền sáng đứng lọt giữa chữ; ba dáng của cùng một người mẫu trải qua các slide",
+    "Mọi ảnh, kể cả ảnh màu của khách, đều hiện đen trắng; slide Học vấn và Kinh nghiệm dùng ảnh khung phim trường có chú thích",
+    "Slide Giới thiệu nền trắng với bảng clapper ghi hai con số, kỹ năng nằm cạnh khung ngắm REC; trên điện thoại các slide xếp dọc, giảm chuyển động thì cuộn thường"
   ],
   "thumb_reduced_motion": true
 }

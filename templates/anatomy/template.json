@@ -8,12 +8,12 @@
   ],
   "collection": "soft",
   "scroll": "slides",
-  "description": "Giấy ô li, mực đỏ và bút bi xanh: quả tim tự vẽ, thẻ hỏi–đáp lật được, vòng tay luân khoa và poster nghiên cứu, mỗi phần một trang vở.",
+  "description": "Giấy ô li xanh dừa cạn nhạt, mực đỏ và bút bi xanh: quả tim tự vẽ từng nét, ảnh thẻ thật dán băng keo, thẻ hỏi–đáp lật được, vòng tay luân khoa và poster nghiên cứu có ảnh thật, mỗi phần một trang vở.",
   "palette": [
-    "#FBFAF5",
-    "#C8312F",
+    "#E5E9FA",
     "#2445A8",
-    "#1F2430"
+    "#CFC6F2",
+    "#C8312F"
   ],
   "fonts": [
     "IBM Plex Serif",
@@ -22,16 +22,16 @@
   ],
   "features": [
     "Quả tim tự vẽ từng nét",
+    "Ảnh thẻ thật dán băng keo",
     "Thẻ hỏi–đáp lật được",
-    "Vòng tay luân khoa bệnh viện",
-    "Poster nghiên cứu đổi theo tab"
+    "Vòng tay luân khoa bệnh viện"
   ],
   "persona_long": "Sinh viên y khoa, sinh viên điều dưỡng hay bác sĩ nội trú trẻ muốn thầy cô, bệnh viện và hội đồng tuyển chọn thấy mình học kỹ, đi lâm sàng chăm và có nghiên cứu thật",
   "features_long": [
-    "Trang bìa trên giấy ô li có lề đỏ: quả tim giải phẫu tự vẽ từng nét bút, động mạch tô đỏ, tĩnh mạch tô xanh, chú thích viết tay và ảnh thẻ dán băng keo",
+    "Trang bìa trên giấy ô li xanh dừa cạn nhạt có lề đỏ: tên in lớn, quả tim giải phẫu tự vẽ từng nét bút (động mạch tô đỏ, tĩnh mạch tô xanh, chú thích viết tay), ảnh chân dung thật dán băng keo như ảnh thẻ và một ảnh phòng thực hành dán dưới nút",
     "Mỗi phần là một trang vở chiếm trọn màn hình, cuộn là lật trang; mép phải có tab đánh số, góc dưới có số trang, thước kẻ trên cùng chạy theo tiến độ",
-    "Trang ghi chú có nhãn vở điền tay, bốn con số khoanh mực đỏ và ba thẻ ôn bài hỏi–đáp bấm để lật",
-    "Luân khoa là các vòng tay bệnh viện màu theo khoa, bấm vòng nào thì phiếu luân khoa bên cạnh đổi theo; nghiên cứu là poster ghim hai đinh, chọn dự án ở danh sách bên trái",
-    "Trang cuối có ảnh thứ hai, dòng liên hệ với nút chép email và thẻ lịch trực tuần đánh dấu hôm nay; tắt chuyển động thì cuộn thường, mọi thứ hiện ngay"
+    "Trang ghi chú có nhãn vở điền tay, hai con số khoanh mực đỏ kèm ngữ cảnh và ba thẻ ôn bài hỏi–đáp bấm để lật",
+    "Luân khoa là các vòng tay bệnh viện màu theo khoa, bấm vòng nào thì phiếu luân khoa bên cạnh đổi theo; nghiên cứu là poster ghim hai đinh có ảnh thật, chọn dự án ở danh sách bên trái",
+    "Hoạt động tình nguyện là ảnh thật dán băng keo; trang cuối có ảnh thứ hai, dòng liên hệ với nút chép email và thẻ lịch trực tuần đánh dấu hôm nay; tắt chuyển động thì cuộn thường, mọi thứ hiện ngay"
   ]
 }

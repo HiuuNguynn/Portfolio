@@ -2,6 +2,8 @@
    deck-sale · data.js
    Toàn bộ nội dung nằm ở đây. index.html chỉ đọc window.PORTFOLIO.
    Nhân vật, shop, nhãn hàng và địa chỉ trong bản demo đều là hư cấu.
+   Ảnh demo là ảnh thật từ Unsplash (xem img/photo/CREDITS.md); ảnh của khách thay vào cùng chỗ.
+   Người mẫu trong ảnh demo chỉ minh họa, không phải "Hoa Ngọc Bích".
 
    Trường RIÊNG của mẫu deck-sale (đều không bắt buộc; thiếu thì mẫu tự ẩn hoặc dùng giá trị thay thế):
    profile.coverWord   chữ khổng lồ ở trang bìa. Thiếu: "PORTFOLIO".
@@ -10,8 +12,15 @@
    profile.liveTime    giờ livestream cố định, ví dụ "20:00". Có thì hiện huy hiệu "LIVE 20:00" ở bìa
                        và trong khung livestream trang Về mình. Thiếu: chỉ hiện chữ LIVE.
    profile.comments    2–3 bình luận mẫu chạy trong khung livestream trang Về mình. Thiếu: không hiện.
-   profile.figures     hình người tách nền cho từng trang: { cover, about, skills, contact }.
-                       Thiếu trang nào thì dùng profile.avatar; không có cả hai thì trang đó không có hình.
+   profile.photo       ảnh người đã tách nền (PNG/WebP trong suốt) cho bìa. Dự phòng: profile.avatar.
+                       Không có ảnh nào thì bìa chỉ còn chữ khổng lồ và starburst.
+   profile.photoAlt    mô tả ảnh bìa (alt). Thiếu: tên và vai trò.
+   profile.figures     ảnh tách nền riêng cho từng trang: { cover, about, skills, contact }.
+                       Thiếu cover/about/skills thì dùng profile.photo rồi profile.avatar; không có thì trang đó không có hình.
+                       contact chỉ dùng khi được khai báo; thiếu thì trang Liên hệ hiện profile.contactPhoto.
+   profile.liveScene   ảnh nền trong khung livestream (trang Về mình), ví dụ góc kho hay giá treo đồ. Thiếu: nền hồng nhạt.
+   profile.contactPhoto ảnh khung dán nhãn giá ở trang Liên hệ: { src, alt, caption }. Thiếu: không hiện.
+   stats               tối đa 2 con số, mỗi số kèm ngữ cảnh trong label.
    projects[].featured true để chọn dự án ở trang "Tâm đắc". Thiếu: dự án đầu tiên.
    projects[].timer    chuỗi giờ "03:00:00" hiện thành đồng hồ đếm ngược ở trang "Tâm đắc". Thiếu: ẩn đồng hồ.
    contact.links       phần tử có label "Website" hiện ở dòng Website; phần tử đầu tiên còn lại là mạng xã hội.
@@ -35,7 +44,9 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận hợp tác livestream từ 01/2027",
-    avatar: "img/fig-cover.svg",
+    photo: "img/photo/fig-ao-dai.webp",
+    photoAlt: "Hoa Ngọc Bích mặc áo dài hồng cài hoa trên tóc, nhìn sang bên",
+    avatar: "img/photo/fig-ao-dai.webp",
     coverWord: "PORTFOLIO",
     coverDate: "12 / 2026",
     shop: "Bích Closet",
@@ -46,18 +57,21 @@ window.PORTFOLIO = {
       { name: "lan_anh", text: "Vải mát thật, em mặc rồi" }
     ],
     figures: {
-      cover: "img/fig-cover.svg",
-      about: "img/fig-live.svg",
-      skills: "img/fig-stride.svg",
-      contact: "img/fig-wave.svg"
+      cover: "img/photo/fig-ao-dai.webp",
+      about: "img/photo/fig-live.webp",
+      skills: "img/photo/fig-hoa-ly.webp"
+    },
+    liveScene: "img/photo/live-bg.jpg",
+    contactPhoto: {
+      src: "img/photo/flatlay.jpg",
+      alt: "Túi da xanh rêu, khăn lụa vàng và kính râm đồi mồi bày trên nền hồng da",
+      caption: "Set đồ chụp cho phiên live · 11/2026"
     }
   },
 
   stats: [
-    { value: "6 năm", label: "bán hàng online" },
-    { value: "128K", label: "người theo dõi" },
-    { value: "3.200", label: "đơn trong một phiên" },
-    { value: "4.9★", label: "điểm đánh giá shop" }
+    { value: "128.000", label: "người theo dõi kênh live của shop" },
+    { value: "Dưới 3%", label: "đơn bị hoàn, nhờ đo size kỹ trước khi chốt" }
   ],
 
   skills: [
@@ -124,7 +138,7 @@ window.PORTFOLIO = {
         "Đội kho đóng gói ngay trong đêm, giao từ sáng hôm sau"
       ],
       timer: "03:00:00",
-      cover: "img/proj-1212.svg",
+      cover: "img/photo/proj-1212.jpg",
       featured: true,
       link: "#"
     },
@@ -135,7 +149,7 @@ window.PORTFOLIO = {
       year: "2026",
       summary: "Áo dài cách tân in hoa đào, bán hết 1.100 bộ trong chín ngày.",
       result: { value: "1.100", label: "bộ bán hết" },
-      cover: "img/proj-tet.svg",
+      cover: "img/photo/proj-tet.jpg",
       link: "#"
     },
     {
@@ -145,7 +159,7 @@ window.PORTFOLIO = {
       year: "2025",
       summary: "Chuỗi 30 video khách thật thử đồ thật, đạt 2,4 triệu lượt xem.",
       result: { value: "2,4M", label: "lượt xem" },
-      cover: "img/proj-video.svg",
+      cover: "img/photo/proj-video.jpg",
       link: "#"
     },
     {
@@ -153,9 +167,9 @@ window.PORTFOLIO = {
       slug: "dong-goi-xanh",
       category: "Vận hành",
       year: "2024",
-      summary: "Đổi sang hộp giấy tái chế và thiệp cảm ơn viết tay cho mọi đơn.",
+      summary: "Đổi túi nilon sang túi giấy kraft và thiệp cảm ơn viết tay cho mọi đơn.",
       result: { value: "-40%", label: "túi nilon" },
-      cover: "img/proj-pack.svg",
+      cover: "img/photo/proj-pack.jpg",
       link: "#"
     }
   ],

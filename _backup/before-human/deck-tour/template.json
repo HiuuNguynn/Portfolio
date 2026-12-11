@@ -1,0 +1,25 @@
+{
+  "name": "deck-tour",
+  "title": "Bản đồ dẫn tour",
+  "persona": "Hướng dẫn viên, lữ hành",
+  "tags": ["business", "media"],
+  "collection": "deck",
+  "scroll": "slides",
+  "description": "Bộ slide như tấm bản đồ gấp màu giấy, xanh biển, vàng cờ: người cầm cờ dẫn đoàn lọt giữa chữ XIN CHÀO, lộ trình chấm chấm, ghim bản đồ.",
+  "palette": ["#FFFDF6", "#0F6E8C", "#FFC93C", "#1D2B2F"],
+  "fonts": ["Roboto Slab", "Noto Sans"],
+  "features": [
+    "Chuyển slide lướt trên bản đồ",
+    "Kinh nghiệm thành lộ trình ghim",
+    "Slide ngôn ngữ bóng thoại",
+    "Bong bóng tỉ lệ đoàn khách"
+  ],
+  "persona_long": "Hướng dẫn viên du lịch quốc tế, trưởng đoàn, điều hành tour hay nhân viên lữ hành nói nhiều thứ tiếng muốn hồ sơ trông như một cuốn sổ tay bản đồ, kể rõ tuyến đã dẫn, ngôn ngữ và loại đoàn từng phục vụ",
+  "features_long": [
+    "Mỗi phần là một slide 16:9 toàn màn hình có bộ đếm 03 / 10, thước tỉ lệ bản đồ làm thanh tiến độ, chấm điều hướng hình ghim, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #languages cho từng slide",
+    "Chuyển slide kiểu bay trên bản đồ: trang hiện tại thu nhỏ xuống mặt bàn kẻ lưới, lướt sang trang kế, một đường chấm chấm tự vẽ và lá cờ vàng chạy theo, rồi trang mới phóng to; chữ khổng lồ mở gấp từng chữ cái",
+    "Bìa có chữ XIN CHÀO khổng lồ, người tách nền cầm cờ dẫn đoàn đứng lọt giữa hai chữ, đường đồng mức, la bàn, toạ độ và ô chú giải như bản đồ thật",
+    "Kinh nghiệm vẽ thành lộ trình có ghim đánh số, ngôn ngữ là ba bóng thoại Xin chào, Hello, Annyeong, đoàn khách có thước tỉ lệ và bong bóng phần trăm, tour nổi bật kèm bản đồ lộ trình",
+    "Bốn tư thế người cắt dán viền giấy: cầm cờ, đeo micro thuyết minh, chỉ tay giới thiệu, vẫy chào đội mũ; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "ledger",
+  "title": "Báo cáo thường niên",
+  "persona": "Tài chính, kế toán, ngân hàng",
+  "tags": ["finance", "business"],
+  "description": "Portfolio như một bản báo cáo thường niên dịu nhẹ: số liệu chính tự đếm, các chương sự nghiệp trên thước năm và biểu đồ dự án vẽ lại khi cuộn.",
+  "palette": ["#E6EFE3", "#C29A45", "#4F9A72", "#143D2E"],
+  "fonts": ["Newsreader", "M PLUS Rounded 1c", "Charm", "IBM Plex Sans"],
+  "features": [
+    "Bìa báo cáo, hoa văn đồng",
+    "Số liệu chính tự đếm",
+    "Biểu đồ ghim, vẽ lại",
+    "Thư ngỏ có con dấu"
+  ],
+  "scroll": "pinned-story",
+  "persona_long": "Chuyên viên phân tích tài chính, kế toán, kiểm toán viên, nhân viên ngân hàng hay đầu tư muốn hồ sơ đọc như một bản báo cáo đẹp và dễ hiểu",
+  "features_long": [
+    "Phần đầu là bìa báo cáo: chân dung trên vòng hoa văn guilloche tự vẽ, bong bóng chứng chỉ và dải chỉ số chạy chậm",
+    "Bốn số liệu chính đếm lên chính xác theo định dạng số Việt Nam",
+    "Thư ngỏ có chữ ký, vòng phân bổ năng lực bấm được",
+    "Kinh nghiệm thành các chương trên một thước năm, thanh thời gian tự vẽ",
+    "Dự án kể theo kiểu ghim: biểu đồ thác nước, cột, đường vẽ lại và con số chênh lệch đếm lên cho từng chương",
+    "Thẻ cảm ơn kiểu ý kiến kết luận, có con dấu đỏ và nút chép email"
+  ]
+}

@@ -12,13 +12,18 @@
 <style>
 /* =========================================================
    deck-noir · trình chiếu đen trắng cho stylist & videographer
-   Màu: đen ấm #060504, trắng #FFFFFF, xám #8E8B87, một chi tiết bạc #C8CCD2
+   Màu: đen ấm #060504, trắng #FFFFFF, xám #8E8B87 (đen trắng là bản sắc của mẫu này)
+   Ảnh: người thật tách nền và ảnh phim trường, tất cả hiển thị đen trắng bằng CSS
    Chữ: League Gothic (tiêu đề khổng lồ) + Inter Tight (nội dung)
    Chuyển slide: rèm 6 thanh đen khép lại rồi mở ra
    ========================================================= */
 :root{
+  /* phối màu: đơn sắc (monochromatic), đen #060504, trắng #FFFFFF và các sắc xám #8E8B87.
+     Ngoại lệ được phép theo COLOR.md §3: đen trắng chính là ý tưởng của mẫu (trình chiếu lookbook phim đen trắng). */
   --noir:#060504; --white:#fff; --grey:#8e8b87; --soft:#cfccc8; --rule:#2b2927;
-  --chrome:#c8ccd2; --paper:#eceae6; --ink:#060504; --ink-2:#55524f;
+  --chrome:#c8ccd2; --paper:#ffffff; --ink:#060504; --ink-2:#55524f;
+  --bw:grayscale(1) contrast(1.06);
+  --rim:drop-shadow(0 0 1px rgba(255,255,255,.55)) drop-shadow(0 0 22px rgba(255,255,255,.07));
   --u:min(1vw, calc(100svh * 16 / 900));
   --body:clamp(14px, calc(var(--u) * 1.04), 18px);
   --small:clamp(12.5px, calc(var(--u) * .9), 15px);
@@ -53,19 +58,29 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .slide.paper{background:var(--paper); color:var(--ink)}
 .paper .gw{color:var(--ink)}
 .stage{position:relative; display:flex; flex-direction:column; gap:22px; max-width:640px; margin:0 auto}
-.fig{display:block; height:auto; pointer-events:none; user-select:none}
+.fig{display:block; height:auto; pointer-events:none; user-select:none; filter:var(--bw) var(--rim)}
+.paper .fig{filter:var(--bw)}
+.fig.is-gone{display:none}
 .grey{color:var(--grey)}
 .paper .grey{color:var(--ink-2)}
 .pill{display:inline-flex; align-items:center; min-height:34px; padding:5px 15px; border:1px solid currentColor; border-radius:999px; font-size:var(--small); font-weight:500; line-height:1.3; white-space:nowrap}
 .pills{display:flex; flex-wrap:wrap; gap:8px}
 .frame{position:relative; outline:1px solid var(--white); outline-offset:6px}
-.frame img{width:100%; height:100%; object-fit:cover}
+.frame img{width:100%; height:100%; object-fit:cover; filter:var(--bw)}
+/* framed b/w still that replaces a figure on education / experience */
+.still{position:relative; margin:6px}
+.still .ph{position:relative; aspect-ratio:4/3; outline:1px solid var(--white); outline-offset:6px; overflow:hidden; background:#151311}
+.still img{width:100%; height:100%; object-fit:cover; filter:var(--bw)}
+.still figcaption{margin-top:14px; font-size:var(--small); color:var(--grey); display:flex; gap:10px; align-items:baseline}
+.still figcaption::before{content:""; width:22px; height:1px; background:var(--grey); flex:0 0 auto; transform:translateY(-.3em)}
 
 /* cover / contact: the figure is tucked into the giant word */
 .tuck{position:relative; display:flex; justify-content:center; margin:0 -16px}
 .tuck .fig{position:relative; z-index:2; height:min(70svh, 600px); width:auto}
 .tuck .gw{position:absolute; left:16px; right:16px; bottom:15%; z-index:1; text-align:center}
 .tuck .gw.front{z-index:3; clip-path:inset(64% -2% -10% -2%)}
+.tuck.nofig{min-height:46svh}
+.tuck.nofig .gw.front{display:none}
 .meta-top{display:flex; justify-content:space-between; gap:16px; font-size:var(--small); color:var(--grey)}
 .meta-row{display:flex; justify-content:space-between; gap:16px; font-size:var(--small)}
 .meta-row b{display:block; font-weight:600; font-size:var(--body)}
@@ -87,14 +102,16 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 
 .s-about{padding-bottom:calc(31vw + 40px)}
 .s-about .gw.bleed{position:absolute; left:0; right:0; bottom:0; text-align:center; transform:translateY(24%)}
-.s-about .fig{height:min(60svh, 520px); width:auto; margin:0 auto; position:relative; z-index:2}
+.s-about .fig{width:min(100%, 480px); height:auto; max-height:56svh; object-fit:contain; margin:0 auto; position:relative; z-index:2}
 .bio p + p{margin-top:.7em}
 .bio{max-width:62ch}
+.place{margin-top:1.1em; font-size:var(--small); color:var(--grey)}
 
-.s-education{padding-left:calc(16px + 26vw)}
-.s-education .gw.vert{position:absolute; left:4px; top:72px; bottom:24px; writing-mode:vertical-rl; transform:rotate(180deg); text-align:center; padding:0 0 0 .1em}
+.s-education{padding-left:calc(20px + 32vw)}
+/* rotated 180°: right padding here becomes room on the left for the stacked Vietnamese accents */
+.s-education .gw.vert{position:absolute; left:4px; top:72px; bottom:24px; writing-mode:vertical-rl; transform:rotate(180deg); text-align:center; padding:0 .16em 0 .14em}
 .s-education .fig{position:absolute; left:2vw; bottom:0; height:min(44svh, 360px); width:auto; z-index:2; opacity:.96}
-.s-education .stage{padding-bottom:min(47svh, 390px)}
+.s-education.has-fig .stage{padding-bottom:min(47svh, 390px)}
 .edu li{padding:16px 0; border-top:1px solid var(--rule)}
 .edu li:last-child{border-bottom:1px solid var(--rule)}
 .edu .when{font-family:var(--display); font-size:22px; color:var(--grey); line-height:1}
@@ -103,7 +120,8 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .edu .note{font-size:var(--small); color:var(--grey)}
 
 .vf{position:relative; aspect-ratio:16/9; margin:6px}
-.vf img{width:100%; height:100%; object-fit:cover}
+.vf img{width:100%; height:100%; object-fit:cover; filter:var(--bw)}
+.vf figcaption{position:absolute; z-index:2; left:14px; bottom:12px; font-size:12px; font-weight:600; letter-spacing:.04em; color:var(--white); text-shadow:0 1px 6px rgba(0,0,0,.7)}
 .vf::before,.vf::after{content:""; position:absolute; width:22px; height:22px; border:2px solid var(--white); z-index:2}
 .vf::before{left:10px; top:10px; border-right:0; border-bottom:0}
 .vf::after{right:10px; bottom:10px; border-left:0; border-top:0}
@@ -116,6 +134,7 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .groups .pill:hover{background:var(--white); color:var(--noir)}
 
 .s-experience .fig{height:min(52svh, 440px); width:auto; align-self:flex-end; margin:-28px -8px -10px 0; position:relative; z-index:2}
+.s-experience .still .ph{aspect-ratio:16/10}
 .jobs{display:grid; gap:26px}
 .jobs .when{font-family:var(--display); font-size:22px; color:var(--grey); line-height:1}
 .jobs h3{font-size:clamp(30px, 8.6vw, 42px); margin:6px 0 2px}
@@ -131,11 +150,12 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .card{display:block; text-decoration:none}
 .card .frame{aspect-ratio:16/10; outline-offset:4px; overflow:hidden; margin:5px}
 .card img{object-position:50% 22%; transition:transform .8s var(--ease), filter .8s}
-.card:hover img,.card:focus-visible img{transform:scale(1.05); filter:contrast(1.15)}
+.card:hover img,.card:focus-visible img{transform:scale(1.05); filter:grayscale(1) contrast(1.2)}
 .card h3{font-size:clamp(22px, 6vw, 30px); margin-top:12px}
 .card p{font-size:var(--small); color:var(--grey); line-height:1.4}
 
 .s-best .frame{aspect-ratio:3/2; margin:6px}
+.s-best .frame img{object-position:50% 12%}
 .best-meta{font-size:var(--small)}
 .best h3{font-size:clamp(34px, 10vw, 48px)}
 .result{display:flex; flex-direction:column; gap:2px; margin:14px 0 6px}
@@ -155,7 +175,7 @@ h1,h2,h3,p,dl,dd,figure{margin:0}
 .copy{border:1px solid var(--grey); background:none; border-radius:999px; padding:3px 12px; font-size:12.5px; font-weight:500; cursor:pointer; color:var(--white)}
 .copy:hover{border-color:var(--white)}
 .thanks{font-size:var(--small); color:var(--grey)}
-.s-contact .fig{scale:-1 1}
+.thanks span{display:block}
 
 /* ---------- fixed chrome ---------- */
 .chrome{position:fixed; inset:0 0 auto; z-index:60; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; pointer-events:none; mix-blend-mode:difference; color:#fff}
@@ -201,12 +221,13 @@ html.switching .grain{opacity:.2}
 /* ---------- entrance (only with motion) ---------- */
 html.motion .slide .mv{transform:translateX(var(--from, 14vw)); opacity:0}
 html.motion .slide.in .mv{transform:none; opacity:1; transition:transform 1.2s var(--ease) .05s, opacity .5s ease .05s}
-html.motion .slide .fig{opacity:0; filter:brightness(.12) contrast(1.9) blur(5px); transform:translateY(2.5%)}
-html.motion .slide.in .fig{opacity:1; filter:none; transform:none; transition:opacity 1s ease .4s, filter 1.5s ease .4s, transform 1.5s var(--ease) .4s}
+html.motion .slide .fig{opacity:0; filter:grayscale(1) brightness(.12) contrast(1.9) blur(5px); transform:translateY(2.5%)}
+html.motion .slide.in .fig{opacity:1; filter:var(--bw) var(--rim); transform:none; transition:opacity 1s ease .4s, filter 1.5s ease .4s, transform 1.5s var(--ease) .4s}
 html.motion .slide .txt{opacity:0; transform:translateY(14px)}
 html.motion .slide.in .txt{opacity:1; transform:none; transition:opacity .7s ease .75s, transform .9s var(--ease) .75s}
 html.motion .slide.in .txt.d2{transition-delay:.9s}
 html.motion .slide.in .txt.d3{transition-delay:1.05s}
+html.motion .paper.slide.in .fig{filter:var(--bw)}
 html.motion .slate .clap{transform:rotate(-11deg)}
 html.motion .slide.in .slate .clap{transform:none; transition:transform .22s cubic-bezier(.6,0,1,.6) 1.45s}
 html.motion .vf .rec i{animation:blink 1.2s steps(2, jump-none) infinite}
@@ -247,21 +268,21 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   .tuck{position:absolute; inset:0; margin:0; display:block}
   .tuck .fig{position:absolute; left:50%; bottom:calc(var(--u) * 1); height:calc(var(--u) * 53.5); width:auto; transform-origin:50% 100%; translate:-50% 0}
   .tuck .gw{left:calc(var(--u) * 3); right:calc(var(--u) * 3); bottom:calc(var(--u) * 11)}
-  .tuck .gw.front{clip-path:inset(62% -2% -10% -2%)}
+  .tuck .gw.front{clip-path:inset(52% -2% -10% -2%)}
   .s-cover .meta-row{left:calc(var(--u) * 3); right:calc(var(--u) * 3); bottom:calc(var(--u) * 3); align-items:flex-end}
   .s-cover .meta-row > div:last-child{text-align:right}
   .s-cover .meta-top{left:calc(var(--u) * 3); right:calc(var(--u) * 3); top:calc(var(--u) * 6); display:flex; justify-content:space-between; font-size:var(--small); color:var(--grey)}
 
   /* intro (paper) */
   .s-intro .gw{left:calc(var(--u) * 4); top:calc(var(--u) * 1); width:calc(var(--u) * 64)}
-  .s-intro .panel{left:calc(var(--u) * 66); top:calc(var(--u) * 4); width:calc(var(--u) * 29); height:calc(var(--u) * 48.5); margin:0}
+  .s-intro .panel{left:calc(var(--u) * 64); top:calc(var(--u) * 4); width:calc(var(--u) * 32); height:calc(var(--u) * 48.5); margin:0}
   .s-intro .panel::before{inset:calc(var(--u) * 13) 0 0 0}
   .s-intro .intro-copy{left:calc(var(--u) * 4); top:calc(var(--u) * 24); width:calc(var(--u) * 56)}
   .lead{font-size:calc(var(--u) * 4.9)}
   .s-intro .tagline{margin-top:calc(var(--u) * 1.1); max-width:44ch; color:var(--ink-2)}
   .s-intro .slate{left:calc(var(--u) * 4); bottom:calc(var(--u) * 3.2); width:calc(var(--u) * 56)}
   .slate .clap{height:calc(var(--u) * 1.8)}
-  .slate dl{grid-template-columns:repeat(4, 1fr)}
+  .slate dl{grid-template-columns:repeat(2, 1fr)}
   .slate div{border-top:0; border-right:1px solid #34312f; padding:calc(var(--u) * 1.1) calc(var(--u) * 1.4)}
   .slate div:last-child{border-right:0}
   .slate dd{font-size:calc(var(--u) * 4)}
@@ -269,14 +290,16 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   /* about */
   .s-about{padding:0}
   .s-about .gw.bleed{left:50%; right:auto; width:calc(var(--u) * 96); translate:-50% 0; bottom:0; transform:translateY(23%)}
-  .s-about .fig{left:calc(var(--u) * 9); bottom:0; height:calc(var(--u) * 54); width:auto; margin:0}
-  .s-about .about-copy{left:calc(var(--u) * 51); top:calc(var(--u) * 7); width:calc(var(--u) * 42)}
+  .s-about .fig{left:calc(var(--u) * 3); bottom:calc(var(--u) * 1.5); height:calc(var(--u) * 46); width:auto; max-width:none; max-height:none; margin:0}
+  .s-about .about-copy{left:calc(var(--u) * 55); top:calc(var(--u) * 7); width:calc(var(--u) * 39)}
   .s-about .about-copy .pills{margin-top:calc(var(--u) * 1.8)}
 
   /* education: rotated word */
   .s-education{padding:0}
   .s-education .gw.vert{left:calc(50% - var(--u) * 49); top:calc(50% - var(--u) * 28.125); bottom:auto; height:calc(var(--u) * 56.25); width:auto}
   .s-education .fig{left:calc(var(--u) * 11); bottom:0; height:calc(var(--u) * 52); width:auto}
+  .s-education .still{left:calc(var(--u) * 28); top:calc(var(--u) * 9); width:calc(var(--u) * 14); margin:0}
+  .s-education .still .ph{aspect-ratio:auto; height:calc(var(--u) * 33)}
   .s-education .stage{padding:0}
   .s-education .edu-wrap{left:calc(var(--u) * 44); top:calc(var(--u) * 7); width:calc(var(--u) * 50)}
   .edu li{padding:calc(var(--u) * 1.5) 0}
@@ -292,6 +315,8 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   /* experience */
   .s-experience .gw{left:calc(var(--u) * 4); top:calc(var(--u) * 1.5); width:calc(var(--u) * 74)}
   .s-experience .fig{right:calc(var(--u) * 4); bottom:0; height:calc(var(--u) * 52); width:auto; margin:0; z-index:2}
+  .s-experience .still{left:calc(var(--u) * 79); top:calc(var(--u) * 15); width:calc(var(--u) * 17); margin:0}
+  .s-experience .still .ph{aspect-ratio:auto; height:calc(var(--u) * 30)}
   .s-experience .jobs{left:calc(var(--u) * 4); top:calc(var(--u) * 25); width:calc(var(--u) * 70); grid-template-columns:repeat(3, 1fr); gap:calc(var(--u) * 2.6)}
   .jobs .when{font-size:calc(var(--u) * 1.9)}
   .jobs h3{font-size:calc(var(--u) * 3.4)}
@@ -318,7 +343,7 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   .s-contact .tuck .gw.front{clip-path:inset(60% -2% -10% -2%)}
   .s-contact .tuck .fig{height:calc(var(--u) * 50)}
   .s-contact .msg{left:calc(var(--u) * 4); top:calc(var(--u) * 6.5); width:calc(var(--u) * 30); font-size:calc(var(--u) * 1.6)}
-  .s-contact .thanks{right:calc(var(--u) * 4); top:calc(var(--u) * 6.5); text-align:right; max-width:22ch}
+  .s-contact .thanks{right:calc(var(--u) * 4); top:calc(var(--u) * 6.5); text-align:right; max-width:36ch}
   .s-contact .fields{left:calc(var(--u) * 4); right:calc(var(--u) * 4); bottom:calc(var(--u) * 3.5); grid-template-columns:auto auto 1fr auto auto; gap:calc(var(--u) * 1.5) calc(var(--u) * 3)}
   .s-contact .fields .field:nth-child(3){grid-column:4}
   .s-contact .fields .field:nth-child(4){grid-column:5}
@@ -373,11 +398,24 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function arr(a){ return Array.isArray(a) ? a.filter(function(x){ return x != null && x !== ''; }) : []; }
   function pad(n){ return (n < 10 ? '0' : '') + n; }
-  function pose(k){ return (P.poses && P.poses[k]) || P.avatar || ''; }
+  function pose(k){ return (P.poses && P.poses[k]) || P.photo || P.avatar || ''; }
+  function poseAlt(k){ return (P.poseAlt && P.poseAlt[k]) || (name ? 'Ảnh tách nền của ' + name : ''); }
+  function still(k){ var st = P.stills && P.stills[k]; return st && st.src ? st : null; }
+  function stillFig(st){
+    return '<figure class="still txt"><div class="ph"><img src="' + esc(st.src) + '" alt="' + esc(st.alt || '') + '" loading="lazy" decoding="async" width="1200" height="900" onerror="this.closest(\'.still\').remove()"></div>' +
+      (st.caption ? '<figcaption>' + esc(st.caption) + '</figcaption>' : '') + '</figure>';
+  }
   function word(w, cls, fit, cap){
     return '<h2 class="gw ' + (cls || '') + '" data-fit="' + (fit || 'w') + '"' + (cap ? ' data-cap="' + cap + '"' : '') + '><span class="mv">' + esc(w) + '</span></h2>';
   }
-  function fig(src, alt){ return src ? '<img class="fig" src="' + esc(src) + '" alt="' + esc(alt || '') + '">' : ''; }
+  // a broken cut-out hides itself instead of showing a broken-image icon
+  window.noirNoFig = function(img){
+    img.classList.add('is-gone');
+    var t = img.closest('.tuck'); if (t) t.classList.add('nofig');
+    var pn = img.closest('.panel'); if (pn) pn.remove();
+    var s = img.closest('.slide'); if (s) s.classList.remove('has-fig');
+  };
+  function fig(src, alt){ return src ? '<img class="fig" src="' + esc(src) + '" alt="' + esc(alt || '') + '" decoding="async" draggable="false" onerror="noirNoFig(this)">' : ''; }
 
   var M = D.meta || {};
   document.documentElement.lang = M.lang || 'vi';
@@ -394,11 +432,12 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
     var w = P.coverWord || 'PORTFOLIO';
     var h = '<div class="stage">';
     h += '<div class="meta-top txt"><span>' + esc(P.location || '') + '</span><span>' + (P.since ? 'Làm nghề từ ' + esc(P.since) : '') + '</span></div>';
-    h += '<div class="tuck">' +
+    var cf = pose('cover');
+    h += '<div class="tuck' + (cf ? '' : ' nofig') + '">' +
          '<h1 class="gw back" data-fit="w"><span class="sr">' + esc(name) + ', </span><span class="mv">' + esc(w) + '</span></h1>' +
-         fig(pose('cover'), name ? 'Ảnh tách nền của ' + name : '') +
+         fig(cf, poseAlt('cover')) +
          '<div class="gw front" data-fit="w" aria-hidden="true"><span class="mv">' + esc(w) + '</span></div></div>';
-    h += '<div class="meta-row txt d2"><div><b>' + esc(P.role || name) + '</b>' + (P.availability ? '<span class="grey">' + esc(P.availability) + '</span>' : '') + '</div>' +
+    h += '<div class="meta-row txt d2"><div><b>' + esc(P.role || name) + '</b>' + (name && P.role ? '<span class="grey">' + esc(name) + '</span>' : '') + '</div>' +
          '<div class="hint grey">Cuộn, vuốt hoặc dùng phím mũi tên để xem tiếp</div></div>';
     h += '</div>';
     add('cover', 'Bìa', 'dark', h);
@@ -406,12 +445,12 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
 
   /* ---------- 2. introduction (paper) ---------- */
   (function(){
-    var st = arr(D.stats).slice(0, 4);
+    var st = arr(D.stats).slice(0, 2);
     var lead = P.intro || P.tagline;
     if (!lead && !st.length) return;
-    var h = '<div class="stage">' + word('Xin chào', 'hello', 'w', 19);
+    var h = '<div class="stage">' + word('Giới thiệu', 'hello', 'w', 19);
     var f = pose('intro');
-    if (f) h += '<div class="panel">' + fig(f, name ? name + ' đeo tai nghe' : '') + '</div>';
+    if (f) h += '<div class="panel">' + fig(f, poseAlt('intro')) + '</div>';
     h += '<div class="intro-copy txt">' + (lead ? '<p class="lead disp">' + esc(lead) + '</p>' : '') +
          (P.intro && P.tagline ? '<p class="tagline">' + esc(P.tagline) + '</p>' : '') + '</div>';
     if (st.length){
@@ -427,10 +466,9 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   (function(){
     var bio = arr(P.bio).slice(0, 3);
     if (!bio.length) return;
-    var pills = [P.location, P.availability].filter(Boolean);
-    var h = '<div class="stage">' + fig(pose('about'), name ? name + ' vắt áo khoác qua vai' : '') +
+    var h = '<div class="stage">' + fig(pose('about'), poseAlt('about')) +
       '<div class="about-copy txt"><div class="bio">' + bio.map(function(p){ return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' +
-      (pills.length ? '<div class="pills">' + pills.map(function(p){ return '<span class="pill">' + esc(p) + '</span>'; }).join('') + '</div>' : '') +
+      (P.location ? '<p class="place">' + esc(P.location) + '</p>' : '') +
       '</div></div>' + word('Về mình', 'bleed');
     add('about', 'Về mình', 'dark', h);
   })();
@@ -439,12 +477,13 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   (function(){
     var ed = arr(D.education).slice(0, 3);
     if (!ed.length) return;
-    var h = word('Học vấn', 'vert', 'h') + '<div class="stage">' + fig(pose('education'), name ? name + ' đặt tay lên đầu' : '') +
+    var es = still('education'), ef = es ? '' : pose('education');
+    var h = word('Học vấn', 'vert', 'h') + '<div class="stage">' + (es ? stillFig(es) : fig(ef, poseAlt('education'))) +
       '<div class="edu-wrap txt"><ul class="edu">' + ed.map(function(e){
         return '<li><p class="when">' + esc(e.period || '') + '</p><h3 class="school disp">' + esc(e.school) + '</h3>' +
           (e.degree ? '<p class="deg">' + esc(e.degree) + '</p>' : '') + (e.note ? '<p class="note">' + esc(e.note) + '</p>' : '') + '</li>';
       }).join('') + '</ul></div></div>';
-    add('education', 'Học vấn', 'dark', h);
+    add('education', 'Học vấn', 'dark' + (ef ? ' has-fig' : ''), h);
   })();
 
   /* ---------- 5. skills ---------- */
@@ -452,9 +491,14 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
     var sk = arr(D.skills).slice(0, 3);
     if (!sk.length) return;
     var pr = arr(D.projects);
-    var img = (sk.filter(function(s){ return s.image; })[0] || {}).image || (pr[1] && pr[1].cover) || (pr[0] && pr[0].cover) || '';
+    var g0 = sk.filter(function(s){ return s.image; })[0];
+    var alt0 = pr[1] ? pr[1] : pr[0];
+    var img = g0 ? g0.image : (alt0 && alt0.cover) || '';
+    var imgAlt = g0 ? (g0.imageAlt || '') : (alt0 ? (alt0.coverAlt || alt0.title) : '');
+    var cap = g0 ? g0.caption : '';
     var h = '<div class="stage">' + word('Kỹ năng');
-    if (img) h += '<figure class="vf frame txt"><img src="' + esc(img) + '" alt="Khung hình minh hoạ từ một dự án quay"><span class="rec" aria-hidden="true"><i></i>REC</span></figure>';
+    if (img) h += '<figure class="vf frame txt"><img src="' + esc(img) + '" alt="' + esc(imgAlt) + '" loading="lazy" decoding="async" width="1600" height="900" onerror="this.closest(\'.vf\').remove()"><span class="rec" aria-hidden="true"><i></i>REC</span>' +
+      (cap ? '<figcaption>' + esc(cap) + '</figcaption>' : '') + '</figure>';
     h += '<div class="groups txt d2">' + sk.map(function(g){
       return '<div><h3 class="disp">' + esc(g.group) + '</h3>' + (g.note ? '<p class="note">' + esc(g.note) + '</p>' : '<p class="note"></p>') +
         '<ul class="pills">' + arr(g.items).slice(0, 4).map(function(i){ return '<li class="pill">' + esc(i) + '</li>'; }).join('') + '</ul></div>';
@@ -466,13 +510,14 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
   (function(){
     var ex = arr(D.experience).slice(0, 3);
     if (!ex.length) return;
-    var h = '<div class="stage">' + word('Kinh nghiệm') + fig(pose('experience'), name ? name + ' cầm ván trượt' : '') +
+    var xs = still('experience');
+    var h = '<div class="stage">' + word('Kinh nghiệm') + (xs ? '' : fig(pose('experience'), poseAlt('experience'))) +
       '<div class="jobs txt">' + ex.map(function(j){
         return '<article><p class="when">' + esc(j.period || '') + '</p><h3 class="disp">' + esc(j.role) + '</h3>' +
           '<p class="co">' + esc(j.company) + (j.location ? ' <span>' + esc(j.location) + '</span>' : '') + '</p>' +
           (arr(j.highlights).length ? '<ul>' + arr(j.highlights).slice(0, 3).map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'
             : (j.summary ? '<ul><li>' + esc(j.summary) + '</li></ul>' : '')) + '</article>';
-      }).join('') + '</div></div>';
+      }).join('') + '</div>' + (xs ? stillFig(xs) : '') + '</div>';
     add('experience', 'Kinh nghiệm', 'dark', h);
   })();
 
@@ -489,7 +534,7 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
       '<div class="grid txt">' + pr.map(function(p){
         var tagOpen = p.link ? '<a class="card" href="' + esc(p.link) + '">' : '<div class="card">';
         var tagClose = p.link ? '</a>' : '</div>';
-        return tagOpen + (p.cover ? '<div class="frame"><img src="' + esc(p.cover) + '" alt="' + esc(p.title) + '" loading="lazy"></div>' : '') +
+        return tagOpen + (p.cover ? '<div class="frame"><img src="' + esc(p.cover) + '" alt="' + esc(p.coverAlt || p.title) + '" loading="lazy" decoding="async" width="1600" height="1000" onerror="this.parentNode.remove()"></div>' : '') +
           '<h3 class="disp">' + esc(p.title) + '</h3><p>' + esc([p.category, p.year].filter(Boolean).join(', ')) + '</p>' + tagClose;
       }).join('') + '</div></div>';
     add('projects', 'Dự án', 'dark', h);
@@ -501,7 +546,7 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
     if (!b) return;
     var pts = arr(b.highlights).length ? arr(b.highlights) : arr(b.steps);
     var h = '<div class="stage">' + word(b.word || 'Dự án 01', '', 'w', 24);
-    if (b.cover) h += '<figure class="frame"><img src="' + esc(b.cover) + '" alt="' + esc(b.title) + '"></figure>';
+    if (b.cover) h += '<figure class="frame"><img src="' + esc(b.cover) + '" alt="' + esc(b.coverAlt || b.title) + '" loading="lazy" decoding="async" width="1500" height="1000" onerror="this.parentNode.remove()"></figure>';
     h += '<div class="best txt"><h3 class="disp">' + esc(b.title) + '</h3>' +
       '<p class="best-meta grey">' + esc([b.category, b.year, b.role].filter(Boolean).join(', ')) + '</p>' +
       (b.result ? '<p class="result"><b>' + esc(b.result.value) + '</b><span>' + esc(b.result.label || '') + '</span></p>' : (b.summary ? '<p>' + esc(b.summary) + '</p>' : '')) +
@@ -523,8 +568,8 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
     var w = 'Liên hệ';
     var h = '<div class="stage">' +
       (C.message ? '<p class="msg txt">' + esc(C.message) + '</p>' : '') +
-      '<p class="thanks txt d2">Cảm ơn bạn đã xem hết.' + (P.shortName ? ' ' + esc(P.shortName) + '.' : '') + '</p>' +
-      '<div class="tuck">' + word(w, 'back', 'w', 27) + fig(pose('contact'), '') +
+      '<p class="thanks txt d2">' + (P.availability ? '<span>' + esc(P.availability) + '.</span>' : '') + 'Cảm ơn bạn đã xem hết.' + (P.shortName ? ' ' + esc(P.shortName) + '.' : '') + '</p>' +
+      '<div class="tuck' + (pose('contact') ? '' : ' nofig') + '">' + word(w, 'back', 'w', 27) + fig(pose('contact'), poseAlt('contact')) +
       '<div class="gw front" data-fit="w" data-cap="27" aria-hidden="true"><span class="mv">' + esc(w) + '</span></div></div>' +
       '<dl class="fields txt d2">' + f.join('') + '</dl></div>';
     add('contact', 'Liên hệ', 'dark', h);
@@ -579,7 +624,7 @@ html.motion .grain{animation:jitter .9s steps(5) infinite}
       target = el.clientWidth;
     }
     var fs = 100 * target / size;
-    if (vertical && !mqDeck.matches) fs = Math.min(fs, window.innerWidth * .34);
+    if (vertical && !mqDeck.matches) fs = Math.min(fs, window.innerWidth * .28);
     var cap = +el.getAttribute('data-cap');
     if (cap && mqDeck.matches) fs = Math.min(fs, cap * Math.min(window.innerWidth / 100, window.innerHeight * 16 / 900));
     el.style.fontSize = fs.toFixed(2) + 'px';

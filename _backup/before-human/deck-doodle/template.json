@@ -1,0 +1,25 @@
+{
+  "name": "deck-doodle",
+  "title": "Deck nét vẽ tay",
+  "persona": "PM, phát triển kinh doanh",
+  "collection": "deck",
+  "scroll": "slides",
+  "tags": ["business"],
+  "description": "Portfolio trình chiếu tông đá be, đỏ rượu: chữ khổng lồ, hình người đen trắng chen vào chữ, ảnh mood board và nét vẽ tay tự hiện khi sang slide.",
+  "palette": ["#E7DFD1", "#5A1424", "#3D0C18", "#16110F"],
+  "fonts": ["League Gothic", "Manrope", "Patrick Hand"],
+  "features": [
+    "Lật slide bằng phím, cuộn, vuốt",
+    "Nét vẽ tay tự vẽ",
+    "Hình người chen vào chữ",
+    "Ảnh đen trắng kiểu mood board"
+  ],
+  "persona_long": "Project manager, business development, account manager hoặc người làm vận hành bán lẻ muốn hồ sơ trông như một bộ slide thuyết trình gọn, tự tin và có cá tính",
+  "features_long": [
+    "Mỗi phần là một slide 16:9 toàn màn hình với bộ đếm 03 / 09, thanh tiến độ, chấm điều hướng, phím mũi tên, cuộn chuột, vuốt và link #hash cho từng slide",
+    "Trang bìa: chữ PORTFOLIO khổng lồ, hình người tách nền đứng chen vào giữa chữ, nhãn viết tay có mũi tên chỉ vào",
+    "Chuyển slide bằng crossfade mềm kèm parallax ngang: chữ, ảnh và hình người trượt mỗi lớp một tốc độ, rồi mũi tên, tim, tia sét, ngôi sao tự vẽ ra",
+    "Kinh nghiệm trên slide đỏ rượu nối các vai trò bằng mũi tên vẽ tay, dự án xếp kiểu mood board, slide dự án nổi bật khoanh con số kết quả",
+    "Ảnh tự chuyển đen trắng ấm; điện thoại xếp slide dọc, tắt chuyển động thì cuộn thường và nét vẽ hiện sẵn"
+  ]
+}

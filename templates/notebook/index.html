@@ -1,6 +1,7 @@
 <!doctype html>
 <!--
-  Template "notebook": một cuốn bullet journal mở trên bàn.
+  Template "notebook": một cuốn bullet journal mở trên mặt bàn xanh cobalt,
+  ảnh thật in ra rồi dán băng keo vào trang (chân dung polaroid, quán cà phê, buổi quay).
   Mọi nội dung nằm trong data.js (window.PORTFOLIO). File này chỉ chứa giao diện,
   nhãn cố định và script render. Đổi màu ở khối :root bên dưới.
 -->
@@ -13,15 +14,20 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='3' width='22' height='26' rx='3' fill='%232742A6'/%3E%3Crect x='22' y='7' width='7' height='7' rx='2' fill='%23FF9EBB'/%3E%3Crect x='22' y='16' width='7' height='7' rx='2' fill='%238FD6B4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/photo/ha-portrait.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Patrick+Hand&display=swap&subset=vietnamese" rel="stylesheet">
 <script src="data.js"></script>
 <style>
 /* ============ 1. TOKENS ============ */
 :root{
-  --desk:#C4CCD6;            /* mặt bàn */
-  --desk-ink:#3A4560;
-  --cover:#2742A6;           /* bìa sổ */
-  --cover-deep:#1C3184;
+  /* phối màu: bổ túc bộ ba (triadic): xanh cobalt #2742A6 làm chủ đạo (mặt bàn),
+     vàng chanh #E2F26B (bút dạ quang) và đỏ #E23E57 (bút đỏ) chỉ dùng ở chi tiết nhỏ.
+     Trang sổ giữ màu giấy. Ảnh: màu thật, hơi ấm, như ảnh in dán vào sổ. */
+  --desk:#2742A6;            /* mặt bàn: nền trang */
+  --desk-ink:#E3E8FF;        /* chữ trên mặt bàn */
+  --desk-ink-2:#B9C4F5;
+  --cover:#15246B;           /* bìa sổ: cobalt sẫm để tách khỏi mặt bàn */
+  --cover-deep:#0D1749;
   --paper:#F2F7F3;           /* giấy: trắng ngả bạc hà */
   --paper-edge:#DCE5DF;
   --dot:#BFCFC6;
@@ -30,6 +36,9 @@
   --ink-2:#56607A;
   --ball:#3150D8;            /* bút bi xanh: chữ viết tay */
   --pen:#E23E57;             /* bút đỏ: khoanh tròn, mũi tên */
+  --pen-ink:#C42640;         /* bút đỏ khi là chữ (đủ tương phản trên giấy) */
+  --print:#FFFDF8;           /* viền ảnh in */
+  --photo-grade:saturate(1.04) contrast(1.03) sepia(.1);
   --hl:#E2F26B;              /* bút dạ quang */
   --t1:#FF9EBB; --t2:#FFC94D; --t3:#8FD6B4; --t4:#9DB4FF; --t5:#C9A7F5;   /* màu tab */
   --n1:#FFE97A; --n2:#FFC9DA; --n3:#C3ECD8;   /* giấy note */
@@ -51,11 +60,12 @@ body{
   background-image:var(--noise);
   min-height:100vh;overflow-x:clip;-webkit-font-smoothing:antialiased;
 }
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ul{list-style:none}
 :focus-visible{outline:3px solid var(--ball);outline-offset:3px;border-radius:6px}
+.desk-head :focus-visible,.desk-foot :focus-visible,.tab:focus-visible{outline-color:var(--hl)}
 [tabindex="-1"]:focus{outline:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hand{font-family:var(--f-hand);font-weight:400;letter-spacing:.01em}
@@ -65,16 +75,16 @@ ul{list-style:none}
 /* ============ 3. DESK HEADER ============ */
 .desk-head{width:min(1240px,100% - 140px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 10px;color:var(--desk-ink)}
 .brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;min-width:0}
-.brand b{font-weight:800;font-size:19px;letter-spacing:-.01em;color:var(--ink)}
-.brand span{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cv-link{flex:none;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;text-decoration:none;padding:8px 14px 8px 12px;border-radius:999px;background:var(--paper);color:var(--ink);box-shadow:0 2px 0 rgba(31,39,71,.18)}
+.brand b{font-weight:800;font-size:19px;letter-spacing:-.01em;color:#fff}
+.brand span{font-size:14px;color:var(--desk-ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cv-link{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:14px;text-decoration:none;padding:8px 16px 8px 13px;border-radius:999px;background:var(--hl);color:var(--ink);box-shadow:0 2px 0 rgba(8,14,48,.35)}
 .cv-link svg{width:16px;height:16px}
-.cv-link:hover{background:#fff}
+.cv-link:hover{background:#EEF89A}
 
 /* ============ 4. PLANNER SHELL ============ */
 .planner{position:relative;width:min(1240px,100% - 140px);margin:26px auto 96px}
 .cover{position:absolute;inset:-14px;border-radius:16px;background:var(--cover);
-  box-shadow:inset 0 0 0 2px var(--cover-deep),0 40px 70px -30px rgba(25,33,70,.55),0 10px 24px -8px rgba(25,33,70,.35)}
+  box-shadow:inset 0 0 0 2px var(--cover-deep),0 44px 70px -26px rgba(6,10,40,.7),0 12px 26px -8px rgba(6,10,40,.5)}
 .cover::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:26px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(0,0,0,.28),transparent)}
 .ribbon{position:absolute;left:calc(50% + 34px);top:calc(100% - 10px);width:15px;height:92px;background:var(--pen);z-index:1;
   clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);box-shadow:inset -3px 0 0 rgba(0,0,0,.12);transform:rotate(4deg);transform-origin:top}
@@ -153,15 +163,16 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
 .meta-list{margin-top:14px;display:grid;gap:4px;font-size:14.5px;color:var(--ink-2)}
 .meta-list li{display:flex;gap:9px;align-items:center}
 .meta-list svg{width:15px;height:15px;flex:none;color:var(--ink)}
-.snap{position:relative;width:168px;margin:6px 6px 0 0;transform:rotate(2.5deg)}
-.snap .frame{background:#fff;padding:7px;border-radius:3px;box-shadow:0 1px 1px rgba(31,39,71,.12),0 14px 22px -14px rgba(31,39,71,.5)}
-.snap img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 20%;background:var(--t1);border-radius:2px}
-.clip{position:absolute;top:-22px;left:22px;width:26px;height:64px;z-index:2;transform:rotate(-8deg)}
-.snap-note{position:absolute;left:-104px;bottom:-30px;width:110px;color:var(--ball);font-size:20px;line-height:1;transform:rotate(-6deg)}
-.snap-note .anno{position:absolute;left:44px;top:-50px;width:58px;height:46px}
-.sticker{position:absolute;right:-26px;bottom:-40px;width:108px;height:108px;border-radius:50%;background:var(--t2);display:grid;place-items:center;text-align:center;
-  font-size:12px;font-weight:700;line-height:1.25;padding:14px;transform:rotate(9deg);box-shadow:0 2px 0 rgba(31,39,71,.18),inset 0 0 0 3px rgba(255,255,255,.55)}
-.tagline{margin-top:58px;font-size:clamp(19px,1.65vw,22px);line-height:1.5;font-weight:500;max-width:30ch;letter-spacing:-.01em}
+/* polaroid portrait, taped onto the page */
+.snap{position:relative;width:206px;margin:2px 4px 0 0;transform:rotate(2.4deg);background:var(--print);padding:9px 9px 0;border-radius:2px;
+  box-shadow:0 1px 1px rgba(31,39,71,.14),0 16px 24px -14px rgba(31,39,71,.55)}
+.snap img,.snap .initials{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;background:var(--t1);filter:var(--photo-grade)}
+.snap .initials{display:grid;place-items:center;font-size:64px;font-weight:800;letter-spacing:-.04em;color:var(--ink);filter:none}
+.snap figcaption{padding:9px 2px 11px;font-size:17px;line-height:1.2;color:#36405E;text-align:center;min-height:44px}
+.tp{position:absolute;z-index:2;width:92px;height:26px;background:var(--tc,var(--hl));opacity:.82;mix-blend-mode:multiply;
+  clip-path:polygon(3% 0,97% 0,100% 18%,96% 36%,100% 54%,96% 72%,100% 90%,97% 100%,3% 100%,0 88%,4% 70%,0 52%,4% 34%,0 16%)}
+.snap .tp{top:-13px;left:50%;margin-left:-46px;transform:rotate(-4deg)}
+.tagline{margin-top:46px;font-size:clamp(19px,1.65vw,22px);line-height:1.5;font-weight:500;max-width:30ch;letter-spacing:-.01em}
 .bio{margin-top:22px;max-width:54ch;color:#2E3756}
 .bio p{font-size:15.5px}
 .cta-row{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
@@ -171,6 +182,20 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
 .btn svg{width:17px;height:17px}
 .textlink{font-weight:600;font-size:15px;text-underline-offset:4px;text-decoration-thickness:1.5px;text-decoration-color:var(--ball)}
 
+/* printed photos taped into the right page */
+.prints{display:grid;grid-template-columns:repeat(12,1fr);align-items:start;margin:10px 0 6px}
+.print{position:relative;background:var(--print);padding:7px 7px 0;border-radius:2px;transform:rotate(var(--r,0deg));
+  box-shadow:0 1px 1px rgba(31,39,71,.14),0 14px 20px -14px rgba(31,39,71,.55)}
+.print img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--paper-edge);filter:var(--photo-grade)}
+.print figcaption{padding:7px 2px 9px;font-size:16px;line-height:1.2;color:#36405E}
+.print .tp{top:-12px;left:18px;transform:rotate(-6deg)}
+.print:nth-child(1){grid-column:1/8;grid-row:1;--r:-1.6deg;z-index:1}
+.print:nth-child(2){grid-column:8/13;grid-row:1/3;margin:34px 0 0 -6px;--r:2.4deg;--tc:var(--t1);z-index:2}
+.print:nth-child(2) img{aspect-ratio:4/5}
+.print:nth-child(2) .tp{left:auto;right:14px;transform:rotate(5deg)}
+.print:nth-child(3){grid-column:2/8;grid-row:2;margin-top:18px;--r:1deg;--tc:var(--t3)}
+.prints.n1 .print{grid-column:1/10}
+.prints.n2 .print:nth-child(2){grid-row:1}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:30px 26px;margin-top:8px}
 .stat .num{position:relative;display:inline-block;font-size:clamp(34px,3.2vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1;padding:12px 14px 10px}
 .stat .num .anno{position:absolute;left:-12px;top:-8px;width:calc(100% + 24px);height:calc(100% + 14px)}
@@ -185,7 +210,7 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
 /* ============ 8. WORK (journal entries) ============ */
 .entry{position:relative;padding:0 0 34px 0}
 .entry+.entry{padding-top:30px;border-top:1.5px dashed rgba(31,39,71,.18)}
-.entry .date{display:inline-block;position:relative;color:var(--pen);font-size:22px;line-height:1.1;margin-bottom:10px}
+.entry .date{display:inline-block;position:relative;color:var(--pen-ink);font-size:22px;line-height:1.1;margin-bottom:10px}
 .entry .date .anno{position:absolute;left:-2px;right:-6px;bottom:-9px;height:10px;width:calc(100% + 8px)}
 .entry .date .anno path{stroke:var(--pen);stroke-width:2.2}
 .entry h3{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
@@ -219,8 +244,9 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
 .card-hd{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
 .card h3{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin-top:4px}
 .card .sum{margin-top:26px;font-size:15.5px}
-.mock{margin:18px -6px 0;border-radius:6px;overflow:hidden;box-shadow:0 0 0 1px rgba(31,39,71,.1)}
-.mock img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.mock{margin:20px -4px 0;padding:6px;background:var(--print);border-radius:2px;transform:rotate(var(--mr,.8deg));
+  box-shadow:0 1px 1px rgba(31,39,71,.14),0 12px 18px -12px rgba(31,39,71,.5)}
+.mock img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--paper-edge);filter:var(--photo-grade)}
 .flow{margin-top:20px;display:grid;grid-template-columns:1fr 38px 1fr;gap:4px;align-items:start}
 .flow .lbl{display:block;color:var(--ball);font-size:19px;line-height:1.1;margin-bottom:4px}
 .flow p{font-size:14.5px;line-height:1.55}
@@ -283,7 +309,7 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
 .addr-row .h{color:var(--ink-2);font-weight:500;font-size:14px;margin-left:6px}
 .copy{position:relative;font-weight:700;font-size:17px;text-align:left;overflow-wrap:anywhere;border-radius:6px;padding:2px 4px;margin:-2px -4px}
 .copy:hover{background:rgba(226,242,107,.6)}
-.copy-note{position:absolute;left:100%;top:50%;margin-left:12px;transform:translateY(-50%) rotate(-4deg);white-space:nowrap;color:var(--pen);font-family:var(--f-hand);font-size:19px;opacity:0;transition:opacity .2s}
+.copy-note{position:absolute;left:100%;top:50%;margin-left:12px;transform:translateY(-50%) rotate(-4deg);white-space:nowrap;color:var(--pen-ink);font-family:var(--f-hand);font-size:19px;opacity:0;transition:opacity .2s}
 .copy.done .copy-note{opacity:1}
 .email-note{position:relative;margin:30px 0 0 auto;width:max-content;max-width:100%;color:var(--ball);font-size:20px;line-height:1.1;transform:rotate(-3deg);padding-right:8px}
 .email-note .anno{position:absolute;left:-58px;top:-38px;width:54px;height:44px}
@@ -309,6 +335,7 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
 .turn:hover{background:rgba(49,80,216,.08)}
 .turn.m-only{display:none}
 
+.avail{margin-top:18px;font-size:15px;font-weight:600;color:var(--ink)}
 .desk-foot{width:min(1240px,100% - 140px);margin:-50px auto 40px;color:var(--desk-ink);font-size:13.5px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:40}
 .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -344,10 +371,10 @@ mark.hl{color:inherit;background:none;padding:0 .14em;margin:0 -.04em;
   .brand span{display:none}
   .half,.page-r .half{padding:36px 20px 80px}
   .about-top{grid-template-columns:1fr}
-  .snap{width:150px;margin:20px 0 0 auto;right:8px}
-  .snap-note{left:-118px;bottom:24px}
-  .sticker{right:-18px;bottom:-34px;width:92px;height:92px;font-size:10.5px;padding:11px}
-  .tagline{margin-top:44px}
+  .about-top{gap:8px}
+  .snap{width:min(196px,58vw);margin:18px 10px 0 auto}
+  .tagline{margin-top:36px}
+  .print figcaption{font-size:15px}
   .stats{gap:24px 16px}
   .card{padding:28px 18px 20px}
   .pc-in{padding:22px 18px 20px}
@@ -433,7 +460,6 @@ const BOX = 'M4 4c6-1 12-1 17 0 1 6 1 11 0 17-6 1-11 1-17 0-1-6-1-11 0-17z';
 
 const ICON = {
   pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
-  dot:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#3FB37F"/><circle cx="12" cy="12" r="9" fill="none" stroke="#3FB37F" stroke-opacity=".35" stroke-width="2"/></svg>',
   down:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
   task:'<svg class="sig" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.2" fill="currentColor"/></svg>',
   event:'<svg class="sig" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="5" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
@@ -445,16 +471,21 @@ const chips = tags => arr(tags).length ? '<ul class="chips">' + arr(tags).map(t 
 const title = (t, d) => '<div class="title-wrap"><h2 class="ch-title">' + t + '</h2>' + squiggle(d) + '</div>';
 
 /* ---------- chapter: about ---------- */
+function initialsBox(){
+  const ini = String(P.name || '').trim().split(/\s+/).filter(Boolean);
+  const txt = ini.length > 1 ? ini[0][0] + ini[ini.length - 1][0] : (ini[0] || '·').slice(0, 2);
+  return '<span class="initials" role="img" aria-label="' + esc(P.name || 'Chân dung') + '">' + esc(txt.toUpperCase()) + '</span>';
+}
 function aboutL(){
   const metaRows = [];
   if (P.location) metaRows.push('<li>' + ICON.pin + esc(P.location) + '</li>');
-  if (P.availability && !P.avatar) metaRows.push('<li>' + ICON.dot + esc(P.availability) + '</li>');
-  const avatar = P.avatar ? '<figure class="snap">' +
-      '<svg class="clip" viewBox="0 0 26 64" aria-hidden="true"><path d="M8 50V12a5 5 0 0 1 10 0v40a8 8 0 0 1-16 0V16" fill="none" stroke="#8C95A8" stroke-width="2.6" stroke-linecap="round"/></svg>' +
-      '<div class="frame"><img src="' + esc(P.avatar) + '" alt="Ảnh chân dung ' + plain(P.name) + '"></div>' +
-      (P.availability ? '<p class="sticker">' + esc(P.availability) + '</p>' : '') +
-      '<figcaption class="snap-note hand">mình đây!' + anno('', '0 0 58 46', ['M6 40C14 18 30 8 52 6', 'M42 1l11 5-8 9'], .9) + '</figcaption>' +
-    '</figure>' : '';
+  const portrait = P.photo || P.avatar;
+  const pic = portrait
+    ? '<img src="' + esc(portrait) + '" alt="' + esc(P.photoAlt || ('Chân dung ' + (P.name || ''))) + '" width="800" height="1000" decoding="async" fetchpriority="high" data-fallback="initials">'
+    : initialsBox();
+  const avatar = '<figure class="snap"><span class="tp" aria-hidden="true"></span>' + pic +
+      ((P.photoCaption || P.location) ? '<figcaption class="hand">' + esc(P.photoCaption || P.location) + '</figcaption>' : '') +
+    '</figure>';
   const ctas = [];
   if (projs.length) ctas.push('<a class="btn" href="#projects" data-go="projects">Xem dự án đã làm</a>');
   if (C.email) ctas.push('<a class="textlink" href="#contact" data-go="contact">Gửi mình một lời nhắn</a>');
@@ -467,8 +498,13 @@ function aboutL(){
 }
 function aboutR(){
   let h = '';
-  const stats = arr(D.stats).slice(0, 4);
-  if (stats.length) h += '<h2 class="ph">Tóm tắt bằng con số</h2><div class="stats">' + stats.map((s, i) =>
+  const shots = arr(P.photos).filter(x => x && x.src).slice(0, 3);
+  if (shots.length) h += '<h2 class="ph">Dán vào sổ tuần này</h2><div class="prints n' + shots.length + '">' + shots.map((x, i) =>
+    '<figure class="print"><span class="tp" aria-hidden="true"></span><img src="' + esc(x.src) + '" alt="' + esc(x.alt || x.caption || '') + '"' +
+    (i === 1 ? ' width="800" height="1000"' : ' width="1200" height="900"') + ' decoding="async">' +
+    (x.caption ? '<figcaption class="hand">' + esc(x.caption) + '</figcaption>' : '') + '</figure>').join('') + '</div>';
+  const stats = arr(D.stats).slice(0, 2);
+  if (stats.length) h += '<h2 class="ph' + (h ? ' ph-gap' : '') + '">Hai con số mình nhớ</h2><div class="stats">' + stats.map((s, i) =>
     '<div class="stat"><span class="num">' + esc(s.value) + circle(i, .5 + i * .25) + '</span><span class="lbl">' + esc(s.label) + '</span></div>').join('') + '</div>';
   const acts = arr(D.activities);
   if (acts.length) h += '<h2 class="ph' + (h ? ' ph-gap' : '') + '">Ngoài giờ làm</h2><ul class="entries-mini">' + acts.map(a =>
@@ -522,7 +558,7 @@ function card(p, i){
     '<div class="card-hd"><span>' + esc(p.category) + '</span><span>' + esc(p.year) + '</span></div>' +
     '<h3>' + esc(p.title) + '</h3>' +
     (p.summary ? '<p class="sum">' + marked(p.summary) + '</p>' : '') +
-    (img ? '<figure class="mock"><img src="' + esc(img) + '" alt="Hình minh hoạ dự án ' + esc(p.title) + '" loading="lazy"></figure>' : '') +
+    (img ? '<figure class="mock" style="--mr:' + (i % 2 ? -.8 : .7) + 'deg"><img src="' + esc(img) + '" alt="' + esc(p.coverAlt || ('Ảnh dự án ' + (p.title || ''))) + '" width="1400" height="933" loading="lazy" decoding="async"></figure>' : '') +
     flow + res +
     (p.role ? '<p class="rl"><b>Vai trò:</b> ' + esc(p.role) + '</p>' : '') +
     ((arr(p.tags).length || links.length) ? '<div class="card-ft">' + chips(p.tags) + (links.length ? '<span>' + links.join(' ') + '</span>' : '') + '</div>' : '') +
@@ -578,6 +614,7 @@ function contactL(){
       (C.message ? '<p class="pc-msg">' + plain(C.message) + '</p>' : '') +
       '<p class="pc-sign hand">' + esc(P.shortName || P.name || '') + '</p>' +
       '<div class="addr">' + rows.join('') + '</div>' +
+      (P.availability ? '<p class="avail">' + esc(P.availability) + '</p>' : '') +
     '</div></div>' +
     (C.email ? '<p class="email-note hand" id="copyHint">bấm vào email để chép' + anno('', '0 0 54 44', ['M50 40C40 20 26 10 6 6', 'M16 1L5 6l8 9'], 1) + '</p>' : '');
 }
@@ -769,6 +806,23 @@ function copyText(text, btn){
   };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
 }
+
+/* ---------- broken photo: portrait falls back to initials, other prints are removed ---------- */
+document.addEventListener('error', e => {
+  const im = e.target;
+  if (!im || im.tagName !== 'IMG') return;
+  if (im.dataset.fallback === 'initials') im.outerHTML = initialsBox();
+  else {
+    const f = im.closest('.print,.mock'), box = im.closest('.prints');
+    if (f) f.remove();
+    if (box && !box.querySelector('.print')) {   // every print failed: drop the empty block and its heading
+      const hd = box.previousElementSibling, nx = box.nextElementSibling;
+      if (hd && hd.classList.contains('ph')) hd.remove();
+      if (nx && nx.classList.contains('ph-gap')) nx.classList.remove('ph-gap');
+      box.remove();
+    }
+  }
+}, true);
 
 /* ---------- start ---------- */
 showOnly(halvesL, cur); showOnly(halvesR, cur); markBlank(); placeTabs(false);

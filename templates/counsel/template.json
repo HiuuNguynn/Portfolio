@@ -3,21 +3,22 @@
   "title": "Hồ sơ luật sư",
   "persona": "Luật sư, tư vấn, pháp chế",
   "tags": ["legal", "business"],
-  "description": "Portfolio như một bộ hồ sơ pháp lý tông hồng giấy: chân dung sau bìa hồ sơ đóng dấu, mục lục lĩnh vực, vụ việc có dấu kết quả và phiếu yêu cầu tư vấn.",
-  "palette": ["#F2E9E8", "#D7C1C1", "#7A1F2B", "#2B3640"],
+  "description": "Portfolio như một bộ hồ sơ pháp lý trên nền hồng tro: bìa hồ sơ đỏ huyết dụ đóng dấu đè lên chân dung đen trắng thật, mục lục lĩnh vực, vụ việc dạng bìa hồ sơ có tab và ảnh bối cảnh, phiếu yêu cầu tư vấn.",
+  "palette": ["#EBD3D3", "#7A1F2B", "#5C1520", "#F0DEDE", "#3B1118"],
   "fonts": ["Spectral", "M PLUS Rounded 1c", "Pinyon Script"],
   "features": [
-    "Khối mở như lật bìa hồ sơ",
-    "Vụ việc đóng dấu kết quả",
+    "Bìa hồ sơ đóng dấu trên ảnh thật",
+    "Vụ việc có tab, ảnh và dấu kết quả",
     "Mục lục lĩnh vực dòng chấm",
     "Phiếu tư vấn mở email"
   ],
-  "persona_long": "Luật sư doanh nghiệp, luật sư tranh tụng, chuyên viên pháp chế hoặc tư vấn viên muốn hồ sơ trông đáng tin, trang trọng mà vẫn nhẹ nhàng",
+  "persona_long": "Luật sư doanh nghiệp, luật sư tranh tụng, chuyên viên pháp chế hoặc tư vấn viên muốn hồ sơ trông đáng tin, trang trọng mà vẫn có cá tính",
   "features_long": [
-    "Trang bìa: chân dung tách nền ngồi sau bìa hồ sơ có số hồ sơ và con dấu tròn kiểu Việt Nam",
-    "Cuộn mask-reveal: mỗi khối mở bằng vệt cắt như lật bìa, tiêu đề hiện từng dòng như mở niêm",
+    "Trang bìa: bìa hồ sơ đỏ huyết dụ có tab số hồ sơ, nhãn tên và con dấu tròn kiểu Việt Nam, đè lên tấm chân dung đen trắng kẹp ghim",
+    "Phối màu đơn sắc hồng tro và đỏ huyết dụ; mọi ảnh tự chuyển đen trắng nên ảnh của khách thay vào vẫn ăn khớp",
+    "Cuộn mask-reveal: mỗi khối mở bằng vệt cắt như lật bìa, tấm ảnh được rút lên khỏi bìa rồi con dấu đóng xuống",
     "Lĩnh vực hành nghề là mục lục có dòng chấm và số vụ việc, kèm ảnh thẻ kẹp ghim",
-    "Ba vụ việc tiêu biểu dạng bìa hồ sơ có tab số hồ sơ, các bên ẩn danh, dấu kết quả đóng cộp",
+    "Ba vụ việc là bìa hồ sơ đỏ có tab so le, ảnh bối cảnh thật (ký kết, thư viện luật, phòng họp), các bên ẩn danh và dấu kết quả",
     "Ấn phẩm dạng cước chú, văn bản xác nhận của khách hàng và phiếu yêu cầu tư vấn mở email soạn sẵn"
   ]
 }

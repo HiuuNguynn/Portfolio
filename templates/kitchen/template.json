@@ -2,22 +2,34 @@
   "name": "kitchen",
   "title": "Thực đơn nếm thử",
   "persona": "Đầu bếp, F&B, barista",
-  "tags": ["food", "creative"],
-  "description": "Portfolio như một thực đơn nếm thử tông mơ đào: chân dung trên đĩa, phiếu order kinh nghiệm, món tủ vẽ tay và thẻ công thức lật được.",
-  "palette": ["#FDE1CC", "#B3311F", "#5E6A2C", "#3A2C25"],
-  "fonts": ["Fraunces", "Nunito", "Charm"],
+  "tags": [
+    "food",
+    "creative"
+  ],
+  "description": "Portfolio như một thực đơn nếm thử bày trên khăn bàn ô liu sẫm: tấm thực đơn giấy đào ghi tên, đĩa lớn là ảnh món thật nhìn từ trên xuống cạnh ảnh in chân dung đầu bếp, phiếu order kinh nghiệm và thẻ công thức lật được.",
+  "palette": [
+    "#4A5526",
+    "#FDE1CC",
+    "#B3311F",
+    "#2E2219"
+  ],
+  "fonts": [
+    "Fraunces",
+    "Nunito",
+    "Charm"
+  ],
   "features": [
-    "Rau thơm bay nhiều lớp",
-    "Đĩa món xoay khi cuộn",
-    "Thẻ công thức lật được",
-    "Thẻ đặt bàn, bảng phấn"
+    "Ảnh món thật trong đĩa sứ xoay khi cuộn",
+    "Chân dung in ảnh cạnh tấm thực đơn",
+    "Phiếu order trên thanh treo bếp",
+    "Thẻ công thức lật được, bảng phấn đặt bàn"
   ],
   "persona_long": "Bếp trưởng, đầu bếp, barista, chủ quán hay người làm F&B muốn khách hàng và nhà tuyển dụng thấy món tủ và kết quả của mình",
   "features_long": [
-    "Chân dung đứng trên chiếc đĩa sứ, hơi nước bốc lên, bong bóng thành tích bay nhẹ",
-    "Rau thơm, hoa hồi, ớt, chanh trôi trên 3 lớp parallax với tốc độ khác nhau",
-    "Kinh nghiệm là phiếu order kẹp trên thanh treo của bếp",
-    "Mỗi món tủ có đĩa vẽ tay xoay theo cú cuộn, thẻ công thức lật mặt và hàng Mình đã làm",
+    "Hero là mặt bàn nhìn từ trên xuống: tấm thực đơn giấy đào ghi tên, chiếc đĩa sứ lớn chứa ảnh món thật và ảnh in chân dung đầu bếp",
+    "Ảnh món, ảnh bếp chỉnh tông ấm, tối, đậm; ảnh của khách thả vào cũng được chỉnh cùng tông",
+    "Kinh nghiệm là ảnh căn bếp và các phiếu order kẹp trên thanh treo",
+    "Mỗi món tủ là ảnh món trong đĩa sứ xoay theo cú cuộn, thẻ công thức lật mặt và hàng Mình đã làm",
     "Liên hệ là thẻ đặt bàn đục lỗ kèm bảng phấn Món đặc biệt hôm nay"
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "name": "pulse",
+  "title": "Bảng điểm thi đấu",
+  "persona": "PT, huấn luyện viên, VĐV",
+  "tags": ["sport"],
+  "description": "Nền trời sáng, bảng điểm LED tự đếm số, sự nghiệp tính như thời gian chạy, giáo án vẽ theo tuần và thanh kéo so sánh trước sau.",
+  "palette": ["#EEF3FD", "#FF5A14", "#1B2A9A", "#C7D6F7"],
+  "fonts": ["Anton", "Nunito", "Sriracha"],
+  "features": [
+    "Bảng điểm LED tự đếm",
+    "Cuộn phóng tới từng khối",
+    "Giáo án biểu đồ theo tuần",
+    "Kéo so sánh trước sau"
+  ],
+  "persona_long": "Huấn luyện viên cá nhân, HLV thể lực, HLV chạy bộ hoặc vận động viên muốn khách thấy ngay thành tích bằng con số",
+  "features_long": [
+    "Tên in cỡ lớn kiểu sân vận động, chân dung HLV trên vầng sáng với bong bóng thành tích",
+    "Bảng điểm LED 7 đoạn lật vào và đếm số, thời gian chạy như đồng hồ bấm giờ",
+    "Cuộn kiểu zoom-through: mỗi khối phóng tới và nét dần, vạch làn chạy nhanh hơn khi cuộn",
+    "Kinh nghiệm là thẻ thời gian từng chặng, giáo án có biểu đồ tải theo tuần và thước cường độ",
+    "Thanh kéo so sánh trước sau và lịch đặt buổi tập mở thẳng email"
+  ]
+}

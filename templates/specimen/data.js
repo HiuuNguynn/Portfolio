@@ -2,13 +2,27 @@
    NỘI DUNG PORTFOLIO — template "specimen" (bảng mẫu vật côn trùng).
    Chỉ cần sửa file này. Toàn bộ là dữ liệu giả lập (nhân vật hư cấu).
 
+   ẢNH: các ảnh trong img/photo/ là ảnh mẫu từ Unsplash (xem
+   img/photo/CREDITS.md). Khi giao cho khách, thay bằng ảnh của chính
+   khách (giữ tên file hoặc sửa đường dẫn bên dưới). Trang tự phủ một
+   tông ấm hơi nâu đỏ (sepia nhẹ) lên mọi ảnh nên ảnh nào cũng hợp tủ.
+
+   profile.photo?    Ảnh chân dung chính, nằm trong thẻ "người phụ trách"
+                     ghim cạnh tủ kính ở hero. Nên là ảnh dọc 4:5.
+                     → thiếu: dùng profile.avatar, rồi tới chữ cái đầu tên.
+   profile.photoAlt? Mô tả ảnh chân dung cho trình đọc màn hình.
+   projects[].cover  Ảnh dự án (ảnh thật, tỉ lệ 8:5 là đẹp nhất).
+   projects[].coverAlt? Mô tả ảnh dự án. Thiếu → "Ảnh dự án <tên>".
+
    Ngoài schema chung (docs/SCHEMA.md), template này đọc thêm
    các trường TUỲ CHỌN sau. Thiếu trường nào thì có giá trị thay thế:
 
    specimen?: {
      cabinet?: "Tủ số 1 · Lỗi tiêu biểu",   // bảng đồng dưới tủ kính ở hero
      motto?:   "…",                          // dòng chữ viết tay cạnh tên
-     note?:    "…"                           // ghi chú bút chì ở phần giới thiệu
+     note?:    "…",                          // ghi chú bút chì ở phần giới thiệu
+     photos?:  [{ src, alt, caption? }]      // 1–2 ảnh thực địa ở phần giới thiệu
+                                             // (ảnh lớn trước, ảnh chi tiết sau)
    }
      → thiếu: dùng nhãn mặc định.
 
@@ -38,36 +52,40 @@
 window.PORTFOLIO = {
   meta: {
     lang: "vi",
-    title: "Đường Minh Triết · QA Engineer",
-    description: "Portfolio của Đường Minh Triết, kỹ sư kiểm thử phần mềm: bảng mẫu vật những con bug đã bắt, sổ ca kiểm thử và hành trình làm QA."
+    title: "Đường Minh Thư · QA Engineer",
+    description: "Portfolio của Đường Minh Thư, kỹ sư kiểm thử phần mềm: bảng mẫu vật những con bug đã bắt, sổ ca kiểm thử và hành trình làm QA."
   },
 
   profile: {
-    name: "Đường Minh Triết",
-    shortName: "Triết",
+    name: "Đường Minh Thư",
+    shortName: "Thư",
     role: "QA Engineer · Kiểm thử tự động",
     tagline: "Mình săn bug như nhà tự nhiên học săn côn trùng: kiên nhẫn, tò mò, và ghi chép thật kỹ trước khi người dùng kịp gặp chúng.",
     bio: [
-      "Mình là Triết, năm năm làm kiểm thử cho ví điện tử, app giao đồ ăn và vài sản phẩm nhỏ đáng yêu.",
+      "Năm năm nay mình làm kiểm thử cho ví điện tử, app giao đồ ăn và vài sản phẩm nhỏ đáng yêu.",
       "Mình viết test tự động bằng Playwright và Appium, nhưng vẫn tin vào một buổi exploratory testing với ly cà phê và cuốn sổ."
     ],
     location: "Đà Nẵng",
     availability: "Nhận dự án kiểm thử từ 02/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/curator.jpg",
+    photoAlt: "Đường Minh Thư đeo kính, mặc áo kẻ ô xám, một tay cầm laptop, mỉm cười",
     cv: "#"
   },
 
   specimen: {
     cabinet: "Tủ số 1 · Mẫu vật tiêu biểu",
     motto: "bắt bug, không bắt nạt dev :)",
-    note: "mỗi con bug đều có nơi ở riêng, chỉ cần biết tìm"
+    note: "mỗi con bug đều có nơi ở riêng, chỉ cần biết tìm",
+    photos: [
+      { src: "img/photo/field-lens.jpg", alt: "Bàn tay cầm kính lúp hướng thẳng về phía người xem", caption: "Buổi exploratory testing, Đà Nẵng 2025" },
+      { src: "img/photo/field-bench.jpg", alt: "Bàn làm mẫu vật với bướm, bọ cánh cứng và kẹp gắp trong tủ kính", caption: "Bàn làm mẫu, nơi mình học cách ghi nhãn" }
+    ]
   },
 
+  // Tối đa 2 con số, mỗi con số kèm ngữ cảnh.
   stats: [
-    { value: "5+", label: "năm săn bug" },
-    { value: "1.240", label: "bug đã ghi nhận" },
-    { value: "−84%", label: "lỗi lọt production" },
-    { value: "2.300", label: "ca test tự động" }
+    { value: "1.240", label: "bug đã ghi nhận trong năm năm, ở ba công ty" },
+    { value: "−84%", label: "lỗi lọt production ở ví Hạt Thóc sau một năm có bộ test tự động" }
   ],
 
   bugs: [
@@ -131,7 +149,7 @@ window.PORTFOLIO = {
       summary: "Dựng bộ test tự động cho luồng nạp, rút và thanh toán QR, chạy sau mỗi lần merge.",
       result: { value: "−84%", label: "lỗi lọt production" },
       tags: ["Playwright", "Appium", "CI"],
-      cover: "img/cover-pay.svg", link: "#"
+      cover: "img/photo/proj-pay.jpg", coverAlt: "Laptop mở trình soạn mã nền tối trong căn phòng thiếu sáng", link: "#"
     },
     {
       title: "Mùa Tết không sập của Bếp Nhà",
@@ -139,7 +157,7 @@ window.PORTFOLIO = {
       summary: "Giả lập đợt đặt món đêm giao thừa để tìm điểm nghẽn trước khi khách thật tìm ra.",
       result: { value: "12k", label: "đơn mỗi phút vẫn ổn" },
       tags: ["k6", "Grafana"],
-      cover: "img/cover-load.svg", link: "#"
+      cover: "img/photo/proj-load.jpg", coverAlt: "Laptop hiện mã nguồn đặt cạnh chậu xương rồng nhỏ bên cửa kính", link: "#"
     },
     {
       title: "Bộ kiểm tra trợ năng Sách Gió",
@@ -147,7 +165,7 @@ window.PORTFOLIO = {
       summary: "Checklist và script nhỏ giúp app sách nói dùng tốt với trình đọc màn hình.",
       result: { value: "31", label: "lỗi trợ năng được sửa" },
       tags: ["a11y", "TalkBack", "VoiceOver"],
-      cover: "img/cover-a11y.svg", link: "#"
+      cover: "img/photo/proj-a11y.jpg", coverAlt: "Kính lúp soi lên bàn phím laptop", link: "#"
     }
   ],
 
@@ -180,17 +198,17 @@ window.PORTFOLIO = {
   ],
 
   testimonials: [
-    { quote: "Triết tìm ra bug trước cả khi mình viết xong code. Hơi đáng sợ, nhưng rất đáng tin.", name: "Lã Quốc Bảo", role: "Backend lead, Hạt Thóc Pay" },
-    { quote: "Báo cáo bug của Triết rõ đến mức dev đọc xong là sửa được ngay, không cần hỏi lại.", name: "Phí Ngọc Hân", role: "Product manager, Bếp Nhà" }
+    { quote: "Thư tìm ra bug trước cả khi mình viết xong code. Hơi đáng sợ, nhưng rất đáng tin.", name: "Lã Quốc Bảo", role: "Backend lead, Hạt Thóc Pay" },
+    { quote: "Báo cáo bug của Thư rõ đến mức dev đọc xong là sửa được ngay, không cần hỏi lại.", name: "Phí Ngọc Hân", role: "Product manager, Bếp Nhà" }
   ],
 
   contact: {
-    email: "triet.duong@example.com",
+    email: "thu.duong@example.com",
     phone: "0900 000 000",
     message: "Sản phẩm của bạn có con bug nào đang lẩn trốn? Gửi mình xem thử nhé.",
     links: [
-      { label: "GitHub", url: "#", handle: "@triet-bat-bug" },
-      { label: "LinkedIn", url: "#", handle: "duong-minh-triet" },
+      { label: "GitHub", url: "#", handle: "@thu-bat-bug" },
+      { label: "LinkedIn", url: "#", handle: "duong-minh-thu" },
       { label: "Blog", url: "#", handle: "Sổ tay săn bug" }
     ]
   }

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="26"/></filter>
+<mask id="m"><rect width="1600" height="1000" fill="#fff"/><g filter="url(#b)"><path d="M260.0 -140.0 L560.0 -140.0 L820.4 280.0 L520.4 280.0Z" fill="#000" /><path d="M606.0 -140.0 L906.0 -140.0 L1166.4 280.0 L866.4 280.0Z" fill="#000" /><path d="M548.9 326.0 L848.9 326.0 L1109.3 746.0 L809.3 746.0Z" fill="#000" /><path d="M894.9 326.0 L1194.9 326.0 L1455.3 746.0 L1155.3 746.0Z" fill="#000" /></g></mask>
+<radialGradient id="r" cx=".45" cy=".35" r=".8"><stop offset="0" stop-color="#3a281e" stop-opacity=".55"/><stop offset="1" stop-color="#3a281e" stop-opacity="1"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="url(#r)" mask="url(#m)"/>
+</svg>

@@ -4,12 +4,14 @@
   "persona": "MC, diễn giả, người dẫn",
   "tags": ["media", "education"],
   "collection": "bold",
-  "description": "Nền đen, chữ khổng lồ luân phiên MC, diễn giả, người kể chuyện; chữ giãn theo chuột, xoay và trượt theo cuộn, sự kiện là danh sách chữ lớn.",
-  "palette": ["#0A0A0A", "#FFFFFF", "#3D5AFE", "#8C9EFF"],
+  "description": "Trang xanh điện, chữ khổng lồ luân phiên MC, diễn giả, người kể chuyện chạy đè lên ảnh sân khấu thật; mọi ảnh in duotone đen, xanh, trắng, sự kiện là danh sách chữ lớn có ảnh bám theo chuột.",
+  "palette": ["#3D5AFE", "#FFFFFF", "#0A0A0A", "#0B1250", "#2A43D6"],
   "fonts": ["Kanit", "Mitr"],
   "features": [
-    "Chữ hero luân phiên vừa khung",
+    "Chữ hero luân phiên đè lên ảnh sân khấu thật",
     "Chữ giãn theo con trỏ",
+    "Ảnh duotone xanh, kể cả ảnh của khách",
+    "Ảnh sự kiện bám theo chuột trên danh sách chữ lớn",
     "Showreel phụ đề chữ lớn",
     "Form đặt lịch mở email"
   ]

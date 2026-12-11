@@ -2,13 +2,25 @@
   kinetic · data.js
   Toàn bộ nội dung của trang nằm ở đây (window.PORTFOLIO). Xem docs/SCHEMA.md.
 
+  Nhân vật demo là hư cấu. Ảnh demo lấy từ Unsplash (xem img/photo/CREDITS.md); khi giao cho khách,
+  thay bằng ảnh thật của khách (giữ tên file hoặc đổi đường dẫn ở đây). Mọi ảnh đều được trang tự
+  chuyển sang duotone đen, xanh điện, trắng, nên ảnh màu bình thường cũng hợp tông.
+
   Trường riêng của mẫu "kinetic" (đều tuỳ chọn, thiếu thì tự ẩn hoặc dùng giá trị mặc định):
+  - profile.stage:   ảnh sân khấu ở hero, chữ khổng lồ chạy đè lên ảnh. Nên là ảnh bạn cầm micro trước khán phòng.
+                     Thiếu thì dùng profile.photo; thiếu cả hai thì hero chỉ còn chữ.
+    profile.stageAlt, profile.stageCaption: mô tả ảnh cho trình đọc màn hình và chú thích nhỏ dưới ảnh.
+    profile.stagePosition: object-position của CSS (ví dụ "40% 50%") để giữ người trong khung khi ảnh bị cắt.
+  - profile.photo:   chân dung thật ở phần Giới thiệu (tỉ lệ 4:5). Thiếu thì dùng profile.avatar, rồi tới chữ cái đầu tên.
+    profile.photoAlt: mô tả chân dung.
+  - stats:           chỉ dùng 2 mục đầu, mỗi mục là một con số kèm một câu có bối cảnh.
+  - projects[].coverAlt: mô tả ảnh sự kiện. Thiếu thì dùng "Ảnh sự kiện" + tên.
   - profile.words:   các chữ khổng lồ luân phiên ở hero, ví dụ ["MC", "DIỄN GIẢ", "NGƯỜI KỂ CHUYỆN"].
                      Thiếu thì dùng profile.role. Nên viết ngắn, tối đa 3 từ mỗi mục.
   - formats[]:       các thể loại sự kiện chạy trên hai dải chữ. Thiếu thì lấy category của projects.
   - projects[].date, .venue:  ngày và địa điểm hiện bên cạnh tên sự kiện. Thiếu thì dùng year và ẩn địa điểm.
   - upcoming[]:      lịch sắp tới { date: "14.12", title, place?, status? }, tối đa 3.
-  - showreel:        { poster, duration?, title?, url?, lines: ["câu thoại 1", …] }.
+  - showreel:        { poster, posterAlt?, duration?, title?, url?, lines: ["câu thoại 1", …] }.
                      Bấm phát sẽ chạy các câu thoại thành phụ đề chữ lớn trên poster.
                      Có url thật (khác "#") thì hiện thêm nút "Xem bản đầy đủ". Thiếu cả poster lẫn lines thì ẩn mục.
   - skills[0]:       nhóm đầu tiên được dựng thành danh sách chữ lớn xoay theo cuộn ("Mình nói về").
@@ -33,17 +45,20 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Còn 6 tối cuối tuần trống trong quý 1/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/quan-chan-dung.jpg",
+    photoAlt: "Châu Minh Quân trong áo khoác jeans, đứng nghiêng nhìn sang trái trước một ô cửa kính",
+    stage: "img/photo/quan-san-khau.jpg",
+    stageAlt: "Minh Quân đứng quay lưng cầm micro và thẻ kịch bản, cạnh người dẫn cùng, trước khán phòng kín chỗ",
+    stageCaption: "Lễ tốt nghiệp, Học viện Truyền thông Phương Nam, 2025",
+    stagePosition: "40% 50%",
     cv: "#"
   },
 
   formats: ["Gala", "Hội nghị", "Talkshow", "Lễ ra mắt", "Gây quỹ", "Tiệc cưới", "Workshop"],
 
   stats: [
-    { value: "11", label: "năm cầm micro" },
-    { value: "640+", label: "sự kiện đã dẫn" },
-    { value: "4.800", label: "khách, khán phòng lớn nhất" },
-    { value: "2", label: "ngôn ngữ: Việt · Anh" }
+    { value: "640", label: "sự kiện đã dẫn trong mười một năm, từ tiệc cưới tám mươi khách đến hội nghị hai ngày, bằng tiếng Việt lẫn tiếng Anh." },
+    { value: "4.800", label: "khách ở khán phòng lớn nhất mình từng đứng: lễ tốt nghiệp Học viện Truyền thông Phương Nam năm 2025." }
   ],
 
   skills: [
@@ -92,7 +107,8 @@ window.PORTFOLIO = {
       idea: "Đảo thứ tự hai phần trao giải, chèn màn giao lưu năm phút với khán phòng để giữ nhịp mà không ai nhận ra.",
       result: { value: "1.200", label: "khách mời" },
       tags: ["Song ngữ", "Trao giải", "Doanh nghiệp"],
-      cover: "img/ev-gala.svg"
+      cover: "img/photo/ev-gala.jpg",
+      coverAlt: "Khách gala đứng nâng ly dưới những chùm đèn lớn trong sảnh tiệc"
     },
     {
       title: "Diễn đàn Số Phía Nam",
@@ -107,7 +123,8 @@ window.PORTFOLIO = {
       idea: "Thẻ thời gian ba màu cho từng diễn giả và một câu chuyển tiếp soạn riêng cho mỗi người.",
       result: { value: "38", label: "diễn giả đúng giờ" },
       tags: ["Hội nghị", "Toạ đàm", "Công nghệ"],
-      cover: "img/ev-forum.svg"
+      cover: "img/photo/ev-forum.jpg",
+      coverAlt: "Diễn giả đứng trên sân khấu tròn trước giảng đường kín người, màn chiếu phía sau"
     },
     {
       title: "Talkshow Nói Để Được Nghe",
@@ -122,7 +139,8 @@ window.PORTFOLIO = {
       idea: "Mở đầu bằng trò chơi 30 giây cho cả hội trường, rồi mời ba bạn lên kể chuyện của mình.",
       result: { value: "12", label: "trường, 5.600 sinh viên" },
       tags: ["Sinh viên", "Diễn thuyết"],
-      cover: "img/ev-talk.svg"
+      cover: "img/photo/ev-talk.jpg",
+      coverAlt: "Khán giả trẻ ngồi kín các hàng ghế trong hội trường tối, hướng lên sân khấu"
     },
     {
       title: "Ra mắt ứng dụng Ví Lúa",
@@ -135,7 +153,8 @@ window.PORTFOLIO = {
       summary: "Dẫn song song sân khấu thật và phòng livestream, đọc bình luận khán giả theo thời gian thực.",
       result: { value: "82K", label: "lượt xem trực tiếp" },
       tags: ["Livestream", "Sản phẩm"],
-      cover: "img/ev-launch.svg"
+      cover: "img/photo/ev-launch.jpg",
+      coverAlt: "Khán giả ngồi xem màn hình lớn, bên trái là góc quay livestream với đèn và máy quay"
     },
     {
       title: "Đêm nhạc Mùa Đông Ấm",
@@ -148,7 +167,8 @@ window.PORTFOLIO = {
       summary: "Đêm nhạc gây quỹ áo ấm cho trẻ em vùng cao, mình dẫn và kể câu chuyện giữa các tiết mục.",
       result: { value: "1,4 tỷ", label: "đồng gây quỹ trong một đêm" },
       tags: ["Cộng đồng", "Âm nhạc"],
-      cover: "img/ev-charity.svg"
+      cover: "img/photo/ev-charity.jpg",
+      coverAlt: "Đám đông giơ tay trước sân khấu ngoài trời, những chùm đèn trắng toả ra trong khói"
     }
   ],
 
@@ -159,7 +179,8 @@ window.PORTFOLIO = {
   ],
 
   showreel: {
-    poster: "img/showreel.svg",
+    poster: "img/photo/showreel.jpg",
+    posterAlt: "Sân khấu trống phủ khói, micro và trống dưới những chùm đèn xanh",
     title: "Showreel 2026",
     duration: "02:48",
     url: "#",

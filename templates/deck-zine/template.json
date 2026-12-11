@@ -2,24 +2,37 @@
   "name": "deck-zine",
   "title": "Zine cà phê cắt dán",
   "persona": "Barista, pha chế, trainer",
-  "tags": ["food", "creative"],
+  "tags": [
+    "food",
+    "creative"
+  ],
   "collection": "deck",
   "scroll": "slides",
-  "description": "Bộ slide như một cuốn zine tự làm: chữ cắt dán, băng dính, chấm in lưới, giấy kraft và mực xanh riso cho người pha chế.",
-  "palette": ["#F7F3EA", "#D8C3A0", "#1A1714", "#00A95C"],
-  "fonts": ["Dela Gothic One", "Alfa Slab One", "Chivo Mono"],
+  "description": "Bộ slide như một cuốn zine photocopy cho người pha chế: giấy kraft màu latte xen trang đen espresso, chữ cắt dán, băng keo, chấm in lưới; barista thật tách nền in đen trắng đứng lọt giữa chữ.",
+  "palette": [
+    "#D8C3A0",
+    "#1A1714",
+    "#7A4B26",
+    "#EADBC0"
+  ],
+  "fonts": [
+    "Dela Gothic One",
+    "Alfa Slab One",
+    "Chivo Mono"
+  ],
   "features": [
     "Chữ cắt dán kiểu tạp chí",
     "Slide thực đơn đồ uống",
     "Lật trang như zine dập ghim",
-    "Năm dáng barista tách nền"
+    "Barista thật tách nền in photocopy"
   ],
   "persona_long": "Barista, head barista, trainer pha chế, chủ quán cà phê nhỏ hay người làm đồ uống muốn hồ sơ trông như một cuốn zine cắt dán cá tính",
   "features_long": [
     "Mười slide 16:9: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Menu, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm, chấm điều hướng và đường dẫn #menu",
-    "Bìa chữ PORTFOLIO cắt dán từng ký tự trên giấy kraft, đen và xanh riso, barista bưng tách cà phê đứng lọt giữa chữ",
-    "Slide Menu đồ uống chữ ký với giá, mô tả ngắn và minh hoạ ly; dự án trình bày như ảnh dán băng keo",
-    "Hoạ tiết vòng cà phê, sticker tròn, chấm in lưới và lệch màu riso lặp lại qua các trang",
+    "Bìa chữ PORTFOLIO cắt dán từng ký tự trên giấy kraft, barista thật tách nền cầm ly cà phê đá đứng lọt giữa chữ, in kiểu photocopy đen trắng có chấm lưới",
+    "Phối màu đơn sắc cà phê: slide kraft màu latte xen slide đen espresso, điểm nhấn nâu rang; mọi ảnh tự chuyển đen trắng ngả nâu nên ảnh màu của khách cũng ăn theo tông",
+    "Ảnh thật latte art, pour-over, rang hạt và quầy bar dán băng keo như ảnh in; slide Menu đồ uống chữ ký có giá và mô tả ngắn",
+    "Hoạ tiết vòng đáy ly cà phê, sticker tròn và lớp mực lệch khuôn lặp lại qua các trang; thiếu ảnh người thì bìa hiện chữ cái đầu tên",
     "Điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
   ]
 }

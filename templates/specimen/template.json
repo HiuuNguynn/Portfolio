@@ -4,20 +4,22 @@
   "persona": "Tester, QA engineer",
   "tags": ["dev"],
   "collection": "bold",
-  "description": "Portfolio cho người làm kiểm thử như tủ mẫu vật của nhà tự nhiên học: bug được ghim như côn trùng, ca kiểm thử nằm trong sổ thực địa.",
-  "palette": ["#EFE6D2", "#2E2A24", "#B5432F", "#6B8F71"],
+  "description": "Portfolio cho người làm kiểm thử như tủ mẫu vật của nhà tự nhiên học, trên nền giấy da vàng đất: bug được ghim như côn trùng, thẻ người phụ trách mang ảnh chân dung thật, ca kiểm thử nằm trong sổ thực địa.",
+  "palette": ["#D8B46A", "#2E2A24", "#B5432F", "#6B8F71"],
   "fonts": ["Vollkorn", "Victor Mono", "Grape Nuts"],
   "features": [
     "Tủ kính mẫu vật bug",
+    "Thẻ người phụ trách có ảnh thật",
     "Bắt con bọ bằng chuột",
-    "Sổ thực địa ca kiểm thử",
-    "Minh hoạ côn trùng vẽ tay"
+    "Ảnh thực địa tông sepia ấm"
   ],
   "persona_long": "Tester, QA engineer, kỹ sư kiểm thử tự động, người làm chất lượng phần mềm",
   "features_long": [
-    "Tủ kính gỗ trưng bày ba mẫu bug tiêu biểu, có con bọ rùa bò trên kính để bắt",
+    "Tủ kính gỗ óc chó trưng bày ba mẫu bug tiêu biểu (hình vẽ mẫu vật), có con bọ rùa bò trên kính để bắt",
+    "Thẻ \"phụ trách tủ\" ghim đinh đồng cạnh tủ kính, mang ảnh chân dung thật của người làm kiểm thử",
+    "Ghi chép thực địa với ảnh thật dán băng keo (kính lúp, bàn làm mẫu) và tối đa hai con số có ngữ cảnh",
     "Bảng mẫu vật: mỗi bug có mã, tên khoa học vui, mức độ theo màu đầu ghim, nơi bắt và cách xử lý",
     "Sổ thực địa liệt kê ca kiểm thử với dấu tick, con dấu tỉ lệ đạt và thẻ dụng cụ",
-    "Dự án dạng phác hoạ dán băng keo, nhật ký hành trình và phiếu gửi mẫu vật để liên hệ"
+    "Dự án dùng ảnh thật như bản in dán băng keo, nhật ký hành trình và phiếu gửi mẫu vật để liên hệ"
   ]
 }

@@ -2,7 +2,14 @@
    Trường riêng của template "journey" (đều không bắt buộc):
    - experience[].code   : mã sân bay 3 chữ cho thành phố của chặng (vd "DAD"). Thiếu thì tự suy từ location.
    - education[].location / education[].code : điểm xuất phát trên bản đồ.
-   - profile.nationality : hiện trên trang hộ chiếu. */
+   - profile.nationality : hiện trên trang hộ chiếu.
+   - profile.photo / photoAlt : chân dung thật, kẹp trên thẻ lên máy bay ở đầu trang và in trên trang hộ chiếu.
+       Thiếu thì dùng profile.avatar, thiếu nữa thì hiện chữ viết tắt tên.
+   - profile.cover / coverAlt / coverCaption / coverPos : ảnh du lịch phủ toàn khung phía sau bảng khởi hành
+       (ảnh ngang, nên ≥1600px). coverPos là object-position, vd "50% 40%". Thiếu ảnh thì nền navy.
+   - projects[].coverAlt / coverPos : mô tả và điểm lấy nét của ảnh mặt trước bưu thiếp (ảnh ngang 3:2).
+   - stats : chỉ hiện tối đa 2 con số, ghi kèm ngữ cảnh, trên thẻ hành khách.
+   Ảnh mẫu trong img/photo/ lấy từ Unsplash (xem img/photo/CREDITS.md); ảnh thật của khách thay vào cùng đường dẫn. */
 window.PORTFOLIO = {
   meta: {
     lang: "vi",
@@ -22,15 +29,18 @@ window.PORTFOLIO = {
     location: "Singapore",
     nationality: "Việt Nam",
     availability: "Vị trí BD Manager tại TP.HCM hoặc Singapore, từ 03/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/portrait.jpg",
+    photoAlt: "Chân dung Võ Thanh Tâm đeo kính râm, áo nỉ trắng, đứng ngoài bãi biển lúc chiều",
+    cover: "img/photo/hero-son-tra.jpg",
+    coverAlt: "Dãy biệt thự resort trên sườn bán đảo Sơn Trà nhìn ra biển Đà Nẵng lúc bình minh",
+    coverCaption: "Bán đảo Sơn Trà, Đà Nẵng. Nơi tôi ký hợp đồng MICE đầu tiên, 2021.",
+    coverPos: "50% 46%",
     cv: "#"
   },
 
   stats: [
-    { value: "4+", label: "năm kinh nghiệm B2B" },
-    { value: "4", label: "thành phố đã làm việc" },
-    { value: "140+", label: "hợp đồng doanh nghiệp đã ký" },
-    { value: "$2,6M", label: "doanh thu mang về" }
+    { value: "140", label: "hợp đồng doanh nghiệp ký từ 2021 đến nay" },
+    { value: "$2,6M", label: "doanh thu mang về cho bốn công ty" }
   ],
 
   skills: [
@@ -116,7 +126,8 @@ window.PORTFOLIO = {
       idea: "Tổ chức 4 chuyến famtrip cho trưởng phòng nhân sự, mỗi chuyến kèm một sự kiện thật để họ tự kiểm chứng.",
       result: { value: "$1,2M", label: "doanh thu năm đầu" },
       tags: ["Famtrip", "MICE", "Singapore"],
-      cover: "img/postcard-mice.svg"
+      cover: "img/photo/pc-famtrip.jpg",
+      coverAlt: "Đoàn khách famtrip chèo kayak và tắm biển trước một khu resort lợp mái lá"
     },
     {
       title: "Chương trình đối tác B2B Cùng Bay",
@@ -129,7 +140,8 @@ window.PORTFOLIO = {
       idea: "Một cổng đặt phòng có giá công khai, hoa hồng tăng theo số đêm phòng và nhóm Zalo hỗ trợ trong 15 phút.",
       result: { value: "68", label: "đại lý ký mới trong 9 tháng" },
       tags: ["Đại lý", "Hoa hồng", "Zalo OA"],
-      cover: "img/postcard-partners.svg"
+      cover: "img/photo/pc-runway.jpg",
+      coverAlt: "Máy bay nối đuôi nhau chờ cất cánh trên đường băng Tân Sơn Nhất chiều nhiều mây"
     },
     {
       title: "Chiến dịch doanh thu Mùa mưa Sài Gòn",
@@ -142,7 +154,8 @@ window.PORTFOLIO = {
       idea: "Gói họp nửa ngày kèm phòng nghỉ cho doanh nghiệp, bán qua 20 key account sẵn có thay vì giảm giá đại trà.",
       result: { value: "+27%", label: "RevPAR so với cùng kỳ" },
       tags: ["RevPAR", "Staycation", "Corporate"],
-      cover: "img/postcard-rain.svg"
+      cover: "img/photo/pc-lobby.jpg",
+      coverAlt: "Sảnh khách sạn tông gỗ ấm với sofa thấp, quầy bar và cây xanh bên cửa sổ"
     }
   ],
 

@@ -2,12 +2,12 @@
   "name": "code",
   "title": "Cửa Sổ Code Sơn Mài",
   "persona": "Lập trình viên, DevOps",
-  "description": "Cả trang là một cửa sổ code editor tông sơn mài: mở file để xem dự án, gõ lệnh trong terminal và nhảy nhanh bằng bảng lệnh Ctrl K.",
+  "description": "Cả trang là một cửa sổ code editor tông sơn mài đỏ: README mở ra một tấm sơn mài với ảnh chân dung thật trong khung xem trước, dự án là các file Markdown có ảnh thật mở như tab ảnh, kèm terminal gõ lệnh và bảng lệnh Ctrl K.",
   "palette": [
     "#2b1a20",
+    "#7a2a24",
     "#e2ae55",
-    "#9bd2bf",
-    "#ef7c5d"
+    "#9bd2bf"
   ],
   "fonts": [
     "Bricolage Grotesque",
@@ -15,16 +15,16 @@
   ],
   "features": [
     "Giao diện trình soạn code",
+    "Ảnh thật duotone sơn mài",
     "Terminal gõ lệnh được",
-    "Bảng lệnh Ctrl+K",
-    "Dự án dạng Markdown"
+    "Bảng lệnh Ctrl+K"
   ],
   "persona_long": "Backend, fullstack hoặc DevOps developer muốn khách hàng và nhà tuyển dụng thấy ngay mình làm việc thế nào trong editor",
   "features_long": [
-    "README.md làm phần giới thiệu, có badge thống kê và avatar pixel",
+    "README.md là tấm sơn mài đỏ viền khảm vàng: tên chữ lớn, một câu giới thiệu, hai con số viết thành câu và ảnh chân dung thật trong khung xem trước",
+    "Ảnh chân dung và ảnh dự án đi qua bộ lọc duotone đỏ sơn mài sang vàng lá, ảnh của khách thả vào cũng ăn tông",
+    "Dự án dạng Markdown: xem mã, xem trước hoặc chia đôi, ảnh bìa hiện như một tab ảnh trong editor",
     "Explorer, tab và syntax highlight: kinh nghiệm thành JSON, giới thiệu thành TypeScript",
-    "Dự án dạng Markdown, xem mã, xem trước hoặc chia đôi kèm ảnh minh họa",
-    "Terminal tự gõ lời chào, nhận lệnh help, projects, open, contact",
-    "Bảng lệnh Ctrl/⌘ K và drawer gọn gàng trên điện thoại"
+    "Terminal tự gõ lời chào, nhận lệnh help, projects, open, contact; bảng lệnh Ctrl/⌘ K và drawer gọn trên điện thoại"
   ]
 }

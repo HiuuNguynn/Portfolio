@@ -3,23 +3,34 @@
   "collection": "bold",
   "title": "Sổ tiết kiệm",
   "persona": "Tín dụng, giao dịch viên ngân hàng",
-  "tags": ["finance"],
-  "description": "Cả trang là cuốn sổ tiết kiệm mở trên quầy: bìa tự mở, cột mốc nghề là dòng sao kê đóng dấu đỏ, số dư thành tích tự cộng dồn.",
-  "palette": ["#E9EFE3", "#23553F", "#C0392B", "#1B1B1B"],
-  "fonts": ["Taviraj", "Sono", "Ephesis"],
+  "tags": [
+    "finance"
+  ],
+  "description": "Cuốn sổ tiết kiệm mở trên quầy gỗ ấm: bìa tự mở, ảnh thẻ thật dán trong sổ, cột mốc nghề là dòng sao kê đóng dấu đỏ, hồ sơ là phiếu có ảnh thật.",
+  "palette": [
+    "#7A4E32",
+    "#23553F",
+    "#C0392B",
+    "#E9EFE3"
+  ],
+  "fonts": [
+    "Taviraj",
+    "Sono",
+    "Ephesis"
+  ],
   "features": [
     "Bìa sổ tự mở",
+    "Ảnh thẻ thật dán trong sổ",
     "Sao kê đóng dấu khi cuộn",
-    "Số dư thành tích cộng dồn",
-    "Phiếu hồ sơ có cuống xé"
+    "Phiếu hồ sơ có ảnh và cuống xé"
   ],
   "persona_long": "Chuyên viên tín dụng, quan hệ khách hàng, giao dịch viên hay thẩm định viên ngân hàng muốn hồ sơ đọc như một cuốn sổ tiết kiệm đáng tin",
   "features_long": [
-    "Mở trang là cuốn sổ tiết kiệm trên quầy xanh: bìa lật mở, trang chủ sổ có ảnh 3×4, dấu xác minh và số sổ đục lỗ",
+    "Mở trang là cuốn sổ tiết kiệm xanh nằm trên quầy gỗ nâu ấm: bìa lật mở, trang chủ sổ dán ảnh thẻ 3×4 thật, dấu xác minh đỏ và số sổ đục lỗ",
     "Điều khoản sử dụng sổ thành nguyên tắc làm việc, chữ ký chủ sổ viết tay",
-    "Số dư thành tích đếm lên kèm biểu đồ bậc thang cộng dồn khách hàng",
+    "Số dư thành tích: hai con số lớn, mỗi số đi kèm một câu bối cảnh, cùng biểu đồ bậc thang cộng dồn khách hàng",
     "Kinh nghiệm, học vấn, giải thưởng thành sao kê theo ngày, có cộng chuyển trang và dấu đỏ đóng khi cuộn",
-    "Dự án là phiếu hồ sơ tín dụng có kẹp giấy, dấu duyệt và cuống kết quả xé được",
+    "Dự án là phiếu hồ sơ tín dụng có kẹp giấy, ảnh thật của khách (vườn cà phê, xưởng gỗ, ruộng lúa) kèm chú thích, dấu duyệt và cuống kết quả xé được",
     "Nhận xét khách hàng thành ô chữ ký mẫu, bìa sau có dải từ và dấu Sẵn sàng tư vấn"
   ]
 }

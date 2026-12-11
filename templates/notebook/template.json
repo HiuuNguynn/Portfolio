@@ -2,12 +2,12 @@
   "name": "notebook",
   "title": "Sổ tay làm nghề",
   "persona": "Content, copywriter, người viết",
-  "description": "Portfolio là một cuốn sổ bullet journal mở trên bàn, lật trang bằng các tab màu, đầy nét bút tay, highlight và giấy note.",
+  "description": "Portfolio là một cuốn bullet journal mở trên mặt bàn xanh cobalt: ảnh thật in ra dán băng keo vào trang, chân dung polaroid, lật trang bằng tab màu và nét bút tay.",
   "palette": [
     "#2742A6",
     "#F2F7F3",
-    "#E23E57",
-    "#E2F26B"
+    "#E2F26B",
+    "#E23E57"
   ],
   "fonts": [
     "Be Vietnam Pro",
@@ -15,16 +15,16 @@
   ],
   "features": [
     "Sổ tay 2 trang, lật 3D",
+    "Ảnh thật dán băng keo",
     "Nét bút tự vẽ",
-    "Thẻ dự án dán băng keo",
     "Bưu thiếp liên hệ"
   ],
   "persona_long": "Content creator, copywriter, người viết, marketer và sinh viên ngành sáng tạo muốn portfolio có chất riêng, gần gũi như một cuốn bullet journal",
   "features_long": [
-    "Trang đôi có gáy sổ, tab màu điều hướng và hiệu ứng lật trang 3D",
+    "Trang đôi có gáy sổ trên mặt bàn cobalt, tab màu điều hướng và hiệu ứng lật trang 3D",
+    "Ảnh thật in ra dán vào sổ: chân dung polaroid có chú thích viết tay, ba tấm ảnh đời thường (quán cà phê, buổi quay, bàn viết)",
     "Nét bút tay SVG tự vẽ: khoanh số liệu, mũi tên, highlight cụm từ",
-    "Dự án dạng thẻ index: đề bài, ý tưởng, kết quả kèm mockup",
-    "Checklist kỹ năng và bảng tracker kỹ năng theo từng dự án",
-    "Liên hệ dạng bưu thiếp, bấm để chép email, lời khen là giấy note"
+    "Dự án dạng thẻ index kèm ảnh thật: đề bài, ý tưởng, kết quả",
+    "Checklist kỹ năng, bảng tracker theo dự án; liên hệ dạng bưu thiếp, bấm để chép email"
   ]
 }

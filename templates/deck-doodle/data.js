@@ -7,8 +7,13 @@
    profile.coverWord   chữ khổng lồ ở trang bìa. Thiếu: "PORTFOLIO".
    profile.issued      tháng / năm in ở góc bìa, ví dụ "12 / 2026". Thiếu: tháng hiện tại.
    profile.hello       chữ viết tay cạnh mũi tên chỉ vào hình ở bìa. Thiếu: "<shortName> đây!".
-   profile.poses       { about, skills, contact } hình tách nền cho từng slide. Thiếu: dùng profile.avatar.
-   profile.photos      ảnh nhỏ xếp kiểu mood board (nên có 4 ảnh). Ảnh màu sẽ tự chuyển sang đen trắng.
+   profile.photo       ảnh người thật ĐÃ TÁCH NỀN (PNG trong suốt) đứng chen vào chữ ở bìa.
+                       Thiếu: dùng profile.avatar; thiếu cả hai thì mẫu ẩn hình người, chữ bìa vẫn đủ.
+   profile.poses       { about, skills, contact } ảnh tách nền cho từng slide (cùng một người, cùng buổi chụp).
+                       Thiếu: dùng ảnh bìa.
+   profile.photos      ảnh nhỏ xếp kiểu mood board (nên có 4 ảnh, có alt). Ảnh màu tự chuyển đen trắng ấm.
+   Ảnh demo lấy từ Unsplash, nguồn ghi ở img/photo/CREDITS.md. Ảnh của khách thay vào cùng chỗ:
+   tách nền bằng scripts/cutout.py rồi lưu PNG ≤ 450 KB.
    skills[0]           nhóm đầu là "kỹ năng chính", in chữ lớn kèm icon vẽ tay.
    skills[].icons      icon vẽ tay cho từng mục: "plan" | "deal" | "data" | "team" | "star" | "bolt".
                        Thiếu: lần lượt plan, deal, data, team.
@@ -16,6 +21,7 @@
    experience          hiện tối đa 3 vai trò, xếp từ cũ đến mới (trong data ghi mới nhất trước).
    experience[].images ảnh nhỏ đầu cột (lấy ảnh đầu). Thiếu: ẩn.
    projects[].featured true để chọn dự án cho slide "Nổi bật". Thiếu: dự án đầu tiên có result.
+   projects[].coverAlt mô tả ảnh bìa dự án. Thiếu: dùng tên dự án.
    contact.links       link có label "Website" vào ô website, link khác đầu tiên vào ô mạng xã hội.
    ========================================================= */
 window.PORTFOLIO = {
@@ -36,17 +42,17 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Sẵn sàng cho vai trò PM / BD từ 02/2027",
-    avatar: "img/fig-cover.svg",
+    photo: "img/photo/fig-cover.png",
     poses: {
-      about: "img/fig-walk.svg",
-      skills: "img/fig-present.svg",
-      contact: "img/fig-tablet.svg"
+      about: "img/photo/fig-about.png",
+      skills: "img/photo/fig-skills.png",
+      contact: "img/photo/fig-contact.png"
     },
     photos: [
-      { src: "img/tile-building.svg", caption: "Quận 1, 7 giờ sáng" },
-      { src: "img/tile-laptop.svg", caption: "bàn làm việc" },
-      { src: "img/tile-office.svg", caption: "văn phòng tầng 9" },
-      { src: "img/tile-meeting.svg", caption: "phòng họp số 3" }
+      { src: "img/photo/toa-nha.jpg", caption: "Bình Thạnh, 7 giờ sáng", alt: "Toà tháp kính cao nhất Sài Gòn nhìn từ chân toà nhà" },
+      { src: "img/photo/bang-ke-hoach.jpg", caption: "bảng kế hoạch tuần", alt: "Tay ghim một tờ giấy lên bảng kế hoạch dự án" },
+      { src: "img/photo/van-phong.jpg", caption: "văn phòng tầng 9", alt: "Hai người đứng bên cửa kính văn phòng nhìn ra thành phố" },
+      { src: "img/photo/phong-hop.jpg", caption: "phòng họp số 3", alt: "Hai đồng nghiệp cúi xem tài liệu trong buổi họp" }
     ],
     coverWord: "PORTFOLIO",
     issued: "12 / 2026",
@@ -54,10 +60,10 @@ window.PORTFOLIO = {
     cv: "#"
   },
 
+  // tối đa 2 con số, ghi kèm bối cảnh
   stats: [
-    { value: "5", label: "năm trong công nghệ & bán lẻ" },
-    { value: "18", label: "cửa hàng mới khai trương" },
-    { value: "40+", label: "đối tác B2B đã ký" }
+    { value: "18", label: "cửa hàng mới khai trương đúng hẹn trong năm 2024" },
+    { value: "42", label: "đối tác B2B đã ký ở miền Tây từ 2022" }
   ],
 
   skills: [
@@ -82,7 +88,7 @@ window.PORTFOLIO = {
         "Triển khai ERP cho 60 cửa hàng, giảm 40% thời gian xử lý đơn",
         "Dựng báo cáo tuần trên Power BI cho ban giám đốc"
       ],
-      images: ["img/tile-meeting.svg"]
+      images: ["img/photo/phong-hop.jpg"]
     },
     {
       company: "Sóng Việt Software",
@@ -95,7 +101,7 @@ window.PORTFOLIO = {
         "Đàm phán 3 hợp đồng khung trị giá 14 tỷ đồng",
         "Mở kênh đại lý phân phối cho khu vực miền Tây"
       ],
-      images: ["img/tile-office.svg"]
+      images: ["img/photo/proj-b2b.jpg"]
     },
     {
       company: "Chuỗi siêu thị Mai Hương",
@@ -108,7 +114,7 @@ window.PORTFOLIO = {
         "Chăm sóc 120 khách sỉ khu vực Thủ Đức",
         "Đề xuất quy trình đặt hàng qua Zalo OA"
       ],
-      images: ["img/tile-store.svg"]
+      images: ["img/photo/sieu-thi.jpg"]
     }
   ],
 
@@ -135,7 +141,8 @@ window.PORTFOLIO = {
         "Đào tạo 320 nhân viên theo lịch cuốn chiếu, go-live không dừng bán"
       ],
       tags: ["SAP Business One", "Agile", "Quản trị thay đổi"],
-      cover: "img/scene-meeting.svg",
+      cover: "img/photo/proj-erp.jpg",
+      coverAlt: "Hai đồng nghiệp trao đổi bên laptop trong văn phòng mở",
       featured: true,
       link: "#"
     },
@@ -146,7 +153,8 @@ window.PORTFOLIO = {
       year: "2024",
       summary: "Bộ playbook 90 ngày đưa mỗi cửa hàng từ ký mặt bằng đến khai trương đúng hẹn.",
       result: { value: "18/18", label: "cửa hàng khai trương đúng hạn" },
-      cover: "img/tile-store.svg"
+      cover: "img/photo/proj-cua-hang.jpg",
+      coverAlt: "Bên trong một cửa hàng mới với kệ hộp trắng và biển số khu"
     },
     {
       title: "Hợp tác phân phối B2B miền Tây",
@@ -155,7 +163,8 @@ window.PORTFOLIO = {
       year: "2023",
       summary: "Đàm phán và vận hành mạng lưới 12 đại lý, mở kênh doanh thu mới cho phần mềm bán hàng.",
       result: { value: "14 tỷ", label: "giá trị hợp đồng khung" },
-      cover: "img/tile-handshake.svg"
+      cover: "img/photo/proj-b2b.jpg",
+      coverAlt: "Hai người bắt tay trước toà nhà kính, chụp từ dưới lên"
     },
     {
       title: "Chuyển đổi CRM sang Salesforce",
@@ -164,7 +173,8 @@ window.PORTFOLIO = {
       year: "2026",
       summary: "Di chuyển 85.000 hồ sơ khách hàng sang CRM mới mà không mất lịch sử giao dịch.",
       result: { value: "85K", label: "hồ sơ chuyển đổi" },
-      cover: "img/tile-dashboard.svg"
+      cover: "img/photo/proj-crm.jpg",
+      coverAlt: "Hai đồng nghiệp cùng xem màn hình laptop ở bàn làm việc"
     }
   ],
 

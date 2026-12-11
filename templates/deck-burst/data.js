@@ -1,22 +1,33 @@
 /*
   deck-burst · dữ liệu demo (nhân vật hư cấu)
   ------------------------------------------------------------------
-  Theo SCHEMA.md chung. Các trường RIÊNG của mẫu này (đều tuỳ chọn, có giá trị dự phòng):
+  Theo SCHEMA.md chung. Ảnh demo là ảnh thật từ Unsplash (xem img/photo/CREDITS.md); ảnh của khách thay vào cùng chỗ.
+  Mọi ảnh được hiển thị đen trắng bằng CSS, nên ảnh màu của khách cũng tự ăn theo tông của mẫu.
 
-  deck.coverLines   ["HI! I'M", "KHÁNH"]      Chữ khổng lồ ở bìa. Dự phòng: ["HI! I'M", profile.shortName in hoa].
-  deck.backdrop     "CREATIVE PORTFOLIO"       Chữ viền chạy nền ở bìa. Dự phòng: "CREATIVE PORTFOLIO".
+  profile.photo     Ảnh người tách nền (PNG trong suốt) cho bìa. Dự phòng: deck.figures.cover, rồi profile.avatar,
+                    rồi chữ cái đầu tên trên starburst.
+
+  Các trường RIÊNG của mẫu này (đều tuỳ chọn, có giá trị dự phòng):
+  deck.coverLines   ["Portfolio", "Khánh"]     Dòng nhỏ trên nét cọ + chữ khổng lồ ở bìa. Dự phòng: ["Portfolio", profile.shortName].
+  deck.backdrop     "BRAND · PACKAGING · TYPE"  Chữ viền chạy nền ở bìa.
   deck.closing      ["LET'S CREATE", ...]      Chữ khổng lồ ở slide liên hệ (mỗi phần tử 1 dòng). Dự phòng: ["LIÊN HỆ"].
-  deck.thanks       "THANK YOU"                Dòng cảm ơn nhỏ cuối trang. Dự phòng: "THANK YOU".
-  deck.figures      { cover, background, skills, voices, contact }
-                    Ảnh người tách nền (SVG/PNG trong suốt) cho từng slide. Thiếu ảnh nào thì slide đó không có hình người.
-                    Ảnh bìa dự phòng: profile.avatar.
+  deck.thanks       "THANK YOU"                Dòng cảm ơn nhỏ cuối trang.
+  deck.figures      { cover, voices, background?, skills?, contact? }
+                    Ảnh người tách nền (PNG trong suốt, nên cùng một người, cùng bộ đồ) cho từng slide.
+                    Thiếu ảnh nào thì slide đó dùng ảnh khung (deck.photos) hoặc không có hình người.
+  deck.figureAlt    { cover, voices, ... }     Mô tả ảnh (alt) cho từng ảnh tách nền.
+  deck.photos       { background, skills }     Ảnh khung đen trắng dán băng keo: { src, alt, caption }.
+                    Chỉ hiện khi slide đó không có ảnh tách nền.
   deck.best         slug của dự án được dựng thành slide "brand board". Dự phòng: dự án đầu tiên có "board", rồi dự án đầu tiên.
 
+  projects[].cover / coverAlt   Ảnh thẻ dự án và mô tả ảnh.
   projects[].board  { palette: [{ hex, name }], type: [{ name, use }], captions: ["…", "…", "…"] }
                     Chỉ dùng cho dự án nổi bật. images[0..2] là ba ô ảnh của brand board (logo, biển hiệu, vật phẩm),
                     captions là chú thích tương ứng. Thiếu palette/type thì ô đó tự ẩn.
   experience[].highlights  slide timeline chỉ hiện tối đa 2 ý / công ty.
   contact.links     2 liên kết đầu tiên được hiện cùng email + điện thoại (đủ 4 ô liên hệ).
+  profile.availability     một dòng chữ thường ở slide liên hệ (không phải nhãn trạng thái).
+  stats             không hiển thị trong mẫu này; số liệu nên viết thẳng vào bio.
 */
 window.PORTFOLIO = {
   meta: {
@@ -31,12 +42,12 @@ window.PORTFOLIO = {
     role: "Graphic Designer & Art Director",
     tagline: "Mình làm thương hiệu cho những quán nhỏ, sản phẩm Việt và những ý tưởng muốn được nhìn thấy từ xa.",
     bio: [
-      "Năm năm làm nghề, mình đi từ studio nhỏ ở Bình Thạnh tới vị trí art director, thiết kế cho hơn 60 thương hiệu.",
+      "Năm năm làm nghề, mình đi từ một studio nhỏ ở Bình Thạnh tới vị trí art director, thiết kế cho hơn 60 thương hiệu, phần lớn là quán ăn và hàng Việt.",
       "Mình thích chữ to, màu dứt khoát và những hệ thống nhận diện đủ chặt để cả team cùng dùng."
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận dự án nhận diện từ 02/2027",
-    avatar: "img/fig-hi.svg",
+    photo: "img/photo/fig-heart.png",
     cv: "#"
   },
 
@@ -104,10 +115,11 @@ window.PORTFOLIO = {
       problem: "Quán ngon nhưng nằm sâu trong hẻm, khách đi ngang không nhận ra.",
       idea: "Lấy chiếc phin làm biểu tượng, đặt trong vòng cam đọc được từ đầu hẻm.",
       result: { value: "+62%", label: "khách quay lại sau 3 tháng" },
-      steps: ["Biển hộp đèn tròn nhìn rõ từ đầu hẻm", "Ly, túi, thẻ thành viên chung một hệ màu", "Bộ hướng dẫn 24 trang cho nhân viên tự làm ấn phẩm"],
+      steps: ["Biển treo đầu hẻm, nhìn rõ từ ngoài đường lớn", "Ly, túi, thẻ thành viên chung một hệ màu", "Bộ hướng dẫn 24 trang cho nhân viên tự làm ấn phẩm"],
       tags: ["Logo", "Biển hiệu", "Bao bì"],
-      cover: "img/cafe-cover.svg",
-      images: ["img/cafe-logo.svg", "img/cafe-sign.svg", "img/cafe-merch.svg"],
+      cover: "img/photo/proj-phin.jpg",
+      coverAlt: "Phin cà phê nhỏ giọt trên ly thuỷ tinh, đặt trên bàn gỗ ngoài hiên",
+      images: ["img/cafe-logo.svg", "img/photo/proj-phin-hem.jpg", "img/photo/proj-phin-ly.jpg"],
       board: {
         palette: [
           { hex: "#FF4A1C", name: "Cam lò rang" },
@@ -119,7 +131,7 @@ window.PORTFOLIO = {
           { name: "Gác Display", use: "Logo, biển hiệu" },
           { name: "Manrope", use: "Menu, ấn phẩm" }
         ],
-        captions: ["Logo vòng cam", "Biển hộp đèn", "Ly, túi tote, thẻ thành viên"]
+        captions: ["Logo vòng cam", "Biển treo đầu hẻm", "Ly giấy mang đi"]
       },
       link: "#"
     },
@@ -134,7 +146,8 @@ window.PORTFOLIO = {
       idea: "Chữ khổng lồ, một nút đặt lịch luôn nằm trong tầm ngón cái.",
       result: { value: "+47%", label: "lượt đăng ký tập thử" },
       tags: ["Web", "UI", "Art direction"],
-      cover: "img/fitness-web.svg",
+      cover: "img/photo/proj-bat.jpg",
+      coverAlt: "Một võ sĩ tung cú đấm vào bao cát trong phòng tập boxing",
       link: "#"
     },
     {
@@ -147,7 +160,8 @@ window.PORTFOLIO = {
       idea: "Mỗi bìa chỉ dùng hai màu và một hình khối gợi thành phố.",
       result: { value: "12.000", label: "bản in đợt đầu" },
       tags: ["Bìa sách", "Minh hoạ"],
-      cover: "img/books.svg",
+      cover: "img/photo/proj-sach.jpg",
+      coverAlt: "Hai cuốn sách bìa ảnh đồi núi nằm chồng lên nhau dưới vệt nắng",
       link: "#"
     },
     {
@@ -160,7 +174,8 @@ window.PORTFOLIO = {
       problem: "Bao bì cũ lẫn vào hàng chục nhãn kẹo dừa khác trên kệ.",
       result: { value: "+35%", label: "doanh số kênh siêu thị" },
       tags: ["Bao bì", "Hệ màu"],
-      cover: "img/packaging.svg",
+      cover: "img/photo/proj-coco.jpg",
+      coverAlt: "Kẹo dừa tròn phủ dừa nạo trong nửa gáo dừa trên nền xanh",
       link: "#"
     }
   ],
@@ -188,17 +203,22 @@ window.PORTFOLIO = {
   },
 
   deck: {
-    coverLines: ["HI! I'M", "KHÁNH"],
-    backdrop: "CREATIVE PORTFOLIO",
+    coverLines: ["Portfolio", "Khánh"],
+    backdrop: "BRAND · PACKAGING · TYPE",
     closing: ["LET'S CREATE", "SOMETHING", "GREAT"],
     thanks: "THANK YOU",
     best: "phin-house",
     figures: {
-      cover: "img/fig-hi.svg",
-      background: "img/fig-phone.svg",
-      skills: "img/fig-stylus.svg",
-      voices: "img/fig-chair.svg",
-      contact: "img/fig-laugh.svg"
+      cover: "img/photo/fig-heart.png",
+      voices: "img/photo/fig-wow.png"
+    },
+    figureAlt: {
+      cover: "Mai Quốc Khánh mặc sơ mi denim, hai tay đặt lên ngực, nghiêng đầu cười",
+      voices: "Mai Quốc Khánh ôm đầu, tròn mắt ngạc nhiên"
+    },
+    photos: {
+      background: { src: "img/photo/studio-mau.jpg", alt: "Bàn làm việc với sách mẫu màu, thẻ giấy màu và máy tính bảng phác bảng phối màu", caption: "Bàn làm việc, Thủ Đức · 2025" },
+      skills: { src: "img/photo/studio-phac-thao.jpg", alt: "Tay cầm bút vẽ phác nhân vật trên máy tính bảng", caption: "Phác thảo trên máy tính bảng" }
     }
   }
 };

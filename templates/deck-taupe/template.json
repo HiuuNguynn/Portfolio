@@ -4,22 +4,35 @@
   "persona": "Nhiếp ảnh chân dung, beauty",
   "collection": "deck",
   "scroll": "slides",
-  "tags": ["media", "fashion"],
-  "description": "Bộ slide tông be taupe và tím mauve dịu: bóng khung cửa sổ trôi chậm qua từng trang, chữ serif thanh mảnh khổng lồ và ảnh có thanh chú thích.",
-  "palette": ["#E8DDCF", "#A38D7B", "#7E5E69", "#33251E"],
-  "fonts": ["Playfair", "Mulish", "Great Vibes"],
+  "tags": [
+    "media",
+    "fashion"
+  ],
+  "description": "Bộ slide đơn sắc tím mauve: slide hồng taupe xen slide mauve đậm, bóng khung cửa sổ trôi chậm, chữ serif thanh mảnh khổng lồ và người thật tách nền cầm máy ảnh đứng lọt giữa chữ PORTFOLIO.",
+  "palette": [
+    "#E2CFCB",
+    "#7E5E69",
+    "#3A2830",
+    "#C8ABA6"
+  ],
+  "fonts": [
+    "Playfair",
+    "Mulish",
+    "Great Vibes"
+  ],
   "features": [
     "Bóng nắng cửa sổ trôi chậm",
     "Chuyển slide vệt sáng lướt",
-    "Người tách nền lồng vào chữ",
-    "Lưới ảnh bấm xem lớn"
+    "Người thật tách nền lồng vào chữ",
+    "Lưới ảnh beauty bấm xem lớn"
   ],
   "persona_long": "Nhiếp ảnh gia chân dung, beauty, thời trang hoặc chủ studio nhỏ muốn hồ sơ trông như một bộ slide tinh tế, nhẹ nhàng để gửi cho thương hiệu và khách hàng",
   "features_long": [
     "Mỗi phần là một slide 16:9 toàn màn hình với bộ đếm 03 / 11, chấm điều hướng, thanh tiến độ, phím mũi tên, Space, Home/End và đường dẫn #ten-slide",
-    "Chuyển slide bằng vệt sáng mềm lướt ngang trong khi slide mới mờ dần vào và thu từ 1.04 về 1; chữ lớn nhô lên từng ký tự, hình người hiện ra như lấy nét",
-    "Bìa có chữ PORTFOLIO serif khổng lồ, hình người mặc suit kem đeo kính râm đứng lồng vào giữa các chữ",
-    "Bóng khung cửa sổ mờ trôi chậm trên mọi slide, khung chỉ mảnh và thanh chú thích tím mauve dưới mỗi ảnh",
-    "Hai dự án là lưới ảnh phong cảnh và dãy chân dung đen trắng, bấm để xem lớn; điện thoại xếp dọc, giảm chuyển động thì cuộn thường"
-  ]
+    "Chuyển slide bằng vệt sáng mềm lướt ngang trong khi slide mới mờ dần vào và thu từ 1.04 về 1; chữ lớn nhô lên từng ký tự, người tách nền hiện ra như lấy nét",
+    "Bìa có chữ PORTFOLIO serif khổng lồ, ảnh người thật tách nền giơ máy ảnh đứng lồng vào giữa các chữ; ba dáng của cùng một người ở bìa, Về tôi và Liên hệ",
+    "Đơn sắc mauve: slide sáng hồng taupe #E2CFCB xen slide mauve #7E5E69, bóng khung cửa sổ mờ trôi chậm và thanh chú thích mauve dưới mỗi ảnh",
+    "Hai dự án là lưới ảnh beauty màu thật và dãy chân dung đen trắng, bấm để xem lớn; thiếu ảnh tách nền thì ẩn hình người; điện thoại xếp dọc, giảm chuyển động thì cuộn thường"
+  ],
+  "thumb_reduced_motion": true
 }

@@ -1,0 +1,25 @@
+{
+  "name": "deck-ink",
+  "title": "Mực đỏ trình chiếu",
+  "persona": "Content writer, copywriter, biên tập",
+  "tags": ["marketing", "creative"],
+  "collection": "deck",
+  "scroll": "slides",
+  "description": "Bộ slide mực đỏ trên giấy trắng: chữ khổng lồ đập xuống, hình cắt nền chen giữa chữ, lật trang bằng vệt mực loang.",
+  "palette": ["#FAF7F2", "#D0102E", "#141012", "#A50C25"],
+  "fonts": ["Big Shoulders Display", "Hanken Grotesk", "Xanh Mono"],
+  "features": [
+    "Lật trang bằng vệt mực",
+    "Chữ khổng lồ đập xuống",
+    "Năm dáng hình cắt nền",
+    "Giọt mực chảy, đọng lại"
+  ],
+  "persona_long": "Content writer, copywriter, biên tập viên, người viết kịch bản hay làm SEO content muốn hồ sơ đọc như một bộ slide thuyết trình gọn, đậm chất biên tập",
+  "features_long": [
+    "Chín slide toàn màn hình theo đúng mạch trình chiếu: Bìa, Về mình, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Dự án tiêu biểu, Liên hệ, Cảm ơn",
+    "Lật trang bằng cuộn chuột, vuốt, phím mũi tên, chấm điều hướng hoặc #hash; vệt mực SVG loang từ góc màn hình để mở slide mới",
+    "Chữ khổng lồ đập xuống rồi nảy nhẹ, tự co giãn theo khung; trang bìa có hình người đứng lọt giữa chữ PORTFOLIO",
+    "Năm dáng hình cắt nền kiểu minh hoạ thời trang: cầm bút máy, khoanh tay tựa vệt mực, ngồi gõ laptop, đeo kính râm, vẫy tay",
+    "Dự án tiêu biểu với con số kết quả cỡ lớn, liên hệ trên nền đỏ có nút chép email; điện thoại cuộn dọc, giảm chuyển động thì cuộn thường"
+  ]
+}

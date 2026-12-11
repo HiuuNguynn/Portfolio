@@ -2,6 +2,8 @@
 <!--
   Template "code": portfolio dạng cửa sổ code editor.
   Theme "Sơn mài": bề mặt sơn mài nâu đỏ, chữ vỏ trứng, token vàng lá, son đỏ, xà cừ.
+  Ảnh thật: chân dung nằm trong một khung "xem trước" của README, ảnh dự án hiện trong tab ảnh của editor.
+  Mọi ảnh đi qua bộ lọc SVG #lacquer (duotone đỏ sơn mài sang vàng lá), nên ảnh của khách thả vào cũng ăn tông.
   Toàn bộ nội dung nằm trong data.js (window.PORTFOLIO). File này chỉ chứa layout, style và phần render.
   Deep link: index.html#/projects/<slug>.md mở thẳng một file.
 -->
@@ -11,7 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Portfolio</title>
 <meta name="description" content="">
-<meta name="theme-color" content="#1d1115">
+<meta name="theme-color" content="#2b1a20">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e2ae55'/%3E%3Cpath d='M10 10l-5 6 5 6M22 10l5 6-5 6M18 8l-4 16' stroke='%232a1219' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +23,10 @@
    1. TOKENS: theme "Sơn mài" (lacquer). Đổi màu chỉ ở đây.
    ========================================================= */
 :root{
+  /* phối màu: bổ túc xen kẽ (split-complementary): đỏ sơn mài (#2B1A20 nền, #7A2A24 tấm sơn) làm chủ đạo;
+     ngọc bích #9BD2BF (phía đối diện của đỏ) và vàng lá #E2AE55 là hai điểm nhấn tách nhau.
+     Ảnh: duotone sơn mài, bóng tối đỏ thẫm sang vùng sáng vàng lá (bộ lọc #lacquer). */
+  --bg:#2b1a20;      /* nền trang */
   /* lacquer surfaces, dark to light */
   --lac-0:#1d1115;   /* title bar, activity bar */
   --lac-1:#23151a;   /* explorer, terminal */
@@ -33,7 +39,7 @@
   /* eggshell text */
   --egg:#f0e4cd;
   --egg-2:#bfac9c;
-  --egg-3:#8a756c;
+  --egg-3:#a08b81;
 
   /* inlay tokens */
   --gold:#e2ae55;
@@ -61,7 +67,7 @@
 *,*::before,*::after{box-sizing:border-box}
 *{margin:0}
 html,body{height:100%}
-body{background:var(--lac-0);color:var(--egg);font:15px/1.5 var(--f-ui);overflow:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{background:var(--bg);color:var(--egg);font:15px/1.5 var(--f-ui);overflow:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 a{color:inherit}
 img{max-width:100%;display:block}
@@ -241,40 +247,78 @@ a.t-str:hover{text-decoration-color:currentColor;background:rgba(155,210,191,.08
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips code{white-space:normal}
 
-/* README hero */
-.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 26px;align-items:end}
-.avatar{width:116px;height:116px;border-radius:10px;background:var(--cinnabar-deep);padding:10px;box-shadow:inset 0 0 0 2px var(--gold),inset 0 0 0 6px var(--cinnabar-deep),inset 0 0 0 7px rgba(226,174,85,.45)}
-.avatar img{width:100%;height:100%;image-rendering:pixelated;object-fit:contain}
-.avatar pre{font:800 44px/1 var(--f-ui);color:var(--gold);display:grid;place-items:center;height:100%}
-.hero h1{margin:0}
-.role{font:400 13.5px/1.5 var(--f-mono);color:var(--egg-2);margin-top:10px}
-.tagline{font-size:clamp(1.3rem,2.3vw,1.8rem);line-height:1.34;font-weight:380;color:var(--egg);max-width:30ch;margin-top:30px!important;letter-spacing:-.008em;font-variation-settings:"opsz" 32}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px!important}
-.badge{display:inline-flex;font:500 12px/1 var(--f-mono);border-radius:4px;overflow:hidden;white-space:nowrap}
-.badge .bl{background:#43303a;color:var(--egg-2);padding:6px 8px}
-.badge .bv{background:var(--c,var(--gold));color:var(--on-gold);padding:6px 8px;font-weight:700}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px!important;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 18px;border-radius:7px;font-weight:620;font-size:14.5px;text-decoration:none;background:var(--gold);color:var(--on-gold);transition:background .15s}
+/* duotone: mọi ảnh thật đi qua bộ lọc #lacquer (định nghĩa trong <svg> đầu body) */
+.duo{position:relative;overflow:hidden;background:#5f1d23}
+.duo img{width:100%;height:100%;object-fit:cover;filter:url(#lacquer)}
+
+/* README hero: một tấm sơn mài đỏ có viền khảm vàng, chứa khung xem trước ảnh chân dung */
+.md.readme{max-width:1080px;padding-top:26px}
+.pane{container-type:inline-size}
+.lid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,300px);grid-template-areas:"txt pv";gap:28px 48px;align-items:center;padding:34px 34px 34px 48px;border-radius:14px;background:linear-gradient(140deg,#7a2a24 0%,#621f25 48%,#4a1820 100%);box-shadow:0 24px 60px -30px rgba(10,2,5,.8)}
+.lid::before{content:"";position:absolute;inset:9px;border:1px solid rgba(226,174,85,.34);border-radius:8px;pointer-events:none}
+.lid-txt{grid-area:txt;min-width:0;position:relative}
+.lid .file{font:500 12.5px/1 var(--f-mono);color:#e9cdb0;display:flex;align-items:center;gap:8px}
+.lid .file::after{content:"";flex:1;height:1px;background:rgba(226,174,85,.35);max-width:120px}
+.md .lid h1{margin-top:16px;font-size:clamp(2.5rem,5.2cqi,4.3rem);line-height:.98;font-weight:780;letter-spacing:-.03em;color:#fbf1de}
+.lid .role{font:500 14px/1.5 var(--f-mono);color:#efd6bc;margin-top:14px}
+.lid .role .sep{color:var(--gold);padding:0 .5ch}
+.lid .tagline{font-size:clamp(1.15rem,2.1cqi,1.5rem);line-height:1.38;font-weight:400;color:#fbf1de;max-width:34ch;margin-top:20px;letter-spacing:-.008em;font-variation-settings:"opsz" 32}
+.facts{font:400 13.5px/1.65 var(--f-mono);color:#efd6bc;margin-top:16px;max-width:56ch}
+.facts b{color:var(--gold);font-weight:700}
+.facts .cm{color:var(--gold);opacity:.85}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:7px;font-weight:620;font-size:14.5px;text-decoration:none;background:var(--gold);color:var(--on-gold);transition:background .15s}
 .btn:hover{background:var(--amber)}
 .btn.ghost{background:transparent;color:var(--egg);box-shadow:inset 0 0 0 1px var(--lac-4)}
 .btn.ghost:hover{background:var(--lac-3)}
+.lid .btn.ghost{color:#fbf1de;box-shadow:inset 0 0 0 1px rgba(251,241,222,.45)}
+.lid .btn.ghost:hover{background:rgba(251,241,222,.1)}
 .btn .ico{width:16px;height:16px}
-.hint{font-size:13px;color:var(--egg-3);display:inline-flex;align-items:center;gap:6px;margin-left:4px}
-.avail{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--pearl);background:rgba(155,210,191,.08);border:1px solid rgba(155,210,191,.2);padding:5px 12px 5px 10px;border-radius:30px}
-.avail::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pearl);box-shadow:0 0 0 3px rgba(155,210,191,.18)}
+.hint{font-size:13px;color:#e2c8ae;display:inline-flex;align-items:center;gap:6px;margin-left:4px}
+.lid kbd{background:rgba(29,17,21,.45);border-color:rgba(226,174,85,.35);color:#f0dcc4}
 
-.frows{display:grid;gap:2px;margin-top:.9em}
-.frow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;text-align:left;padding:12px 14px;border-radius:var(--r-m);border:1px solid transparent}
+/* khung "xem trước" ảnh: một cửa sổ editor thu nhỏ */
+.pv{grid-area:pv;position:relative;margin:0;background:var(--lac-1);border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px rgba(226,174,85,.5),0 28px 50px -22px rgba(12,2,5,.85)}
+.pv-bar,.shot-bar{display:flex;align-items:stretch;height:34px;background:var(--lac-0);border-bottom:1px solid var(--line);font:500 12px/1 var(--f-mono);color:var(--egg-2)}
+.pv-tab{display:flex;align-items:center;gap:6px;padding:0 12px;background:var(--lac-1);border-right:1px solid var(--line);position:relative;white-space:nowrap;min-width:0}
+.pv-tab::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--gold)}
+.pv-tab span{overflow:hidden;text-overflow:ellipsis}
+.pv-bar em,.shot-bar em{margin-left:auto;align-self:center;padding:0 12px;font-style:normal;color:var(--egg-3);white-space:nowrap}
+.fi-img{color:var(--pearl)}
+.pv-img{aspect-ratio:4/5}
+.pv-img img{object-position:var(--pos,62% 40%)}
+.pv-ini{aspect-ratio:4/5;display:grid;place-items:center;background:linear-gradient(150deg,#7a2a24,#3a1218);font:800 clamp(4rem,14cqi,7rem)/1 var(--f-ui);color:var(--gold);letter-spacing:-.04em}
+.pv figcaption,.shot figcaption{font:400 12px/1.5 var(--f-mono);color:var(--egg-2);padding:9px 12px 10px;border-top:1px solid var(--line)}
+.pv figcaption .cm,.shot figcaption .cm{color:var(--egg-3)}
+
+@container (max-width:620px){
+  .lid{grid-template-columns:minmax(0,1fr);grid-template-areas:"pv" "txt";padding:14px 14px 30px;gap:24px}
+  .lid::before{inset:6px}
+  .lid-txt{padding:0 12px}
+  .md .lid h1{margin-top:14px;font-size:clamp(2.3rem,11cqi,3.4rem)}
+  .pv-img,.pv-ini{aspect-ratio:16/11}
+  .pv-empty{display:none}
+}
+
+.readme-note{color:var(--egg-2)}
+.frows{display:grid;gap:4px;margin-top:.9em}
+.frow{display:grid;grid-template-columns:132px minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:6px 18px;align-items:start;text-align:left;padding:10px;border-radius:var(--r-m);border:1px solid transparent}
 .frow:hover{background:var(--lac-3);border-color:var(--lac-4)}
-.frow .fi{font-size:10px}
-.frow .fp{font:500 13.5px/1.4 var(--f-mono);color:var(--egg)}
+.fthumb{grid-row:1/3;aspect-ratio:16/10;border-radius:6px;box-shadow:0 0 0 1px var(--lac-4);display:grid;place-items:center}
+.fthumb .fi{font-size:12px}
+.frow .fp{font:500 13.5px/1.4 var(--f-mono);color:var(--egg);padding-top:4px}
 .frow .fs{grid-column:2/4;font-size:14.5px;color:var(--egg-2);line-height:1.5}
-.frow .fr{font:600 12.5px/1 var(--f-mono);color:var(--gold);white-space:nowrap}
+.frow .fr{font:600 12.5px/1 var(--f-mono);color:var(--gold);white-space:nowrap;padding-top:6px}
+@container (max-width:520px){
+  .frow{grid-template-columns:88px minmax(0,1fr);gap:4px 14px}
+  .frow .fr{grid-column:2;justify-self:start;padding-top:0}
+  .frow .fs{grid-column:1/3;margin-top:6px}
+  .fthumb{grid-row:1/3}
+}
 
-/* project preview */
+/* project preview: ảnh dự án mở như một tab ảnh trong editor */
 .shot{border-radius:10px;overflow:hidden;border:1px solid var(--lac-4);background:var(--lac-1);margin-top:1.6em!important}
-.shot img{width:100%;height:auto}
-.shot figcaption{font:400 12px/1.4 var(--f-mono);color:var(--egg-3);padding:9px 14px;border-top:1px solid var(--line)}
+.shot-img{aspect-ratio:16/10}
 .callout{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:16px 20px;border-radius:var(--r-m);border:1px solid rgba(226,174,85,.3);background:rgba(226,174,85,.07);margin-top:1.4em!important}
 .callout b{font-size:2rem;line-height:1;font-weight:760;color:var(--gold);letter-spacing:-.02em}
 .callout span{color:var(--egg-2);font-size:15px}
@@ -334,7 +378,6 @@ a.t-str:hover{text-decoration-color:currentColor;background:rgba(155,210,191,.08
 .status button.si:hover,.status a.si:hover{background:rgba(42,18,25,.1)}
 .status .ico{width:14px;height:14px;stroke-width:2}
 .status .sp{flex:1}
-.status .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#2f6b57;box-shadow:0 0 0 2px rgba(47,107,87,.25)}
 .status .mono{font-family:var(--f-mono);font-weight:500;font-size:11.5px}
 .status .si.brand{background:var(--on-gold);color:var(--gold);font-weight:700}
 
@@ -395,11 +438,7 @@ a.t-str:hover{text-decoration-color:currentColor;background:rgba(155,210,191,.08
   .l,.lens{grid-template-columns:3.6ch 10px minmax(0,1fr)}
   .x{padding-right:14px}
   .md{padding:26px 18px 72px;font-size:15.5px}
-  .hero{grid-template-columns:minmax(0,1fr);gap:18px}
-  .avatar{width:88px;height:88px;padding:7px}
   .md h1{font-size:2.15rem}
-  .frow{padding:12px 10px}
-  .frow .fr{grid-column:2/4;justify-self:start}
   .terminal{height:min(44dvh,330px)}
   .term-body{font-size:12.5px;padding:4px 12px 12px}
   .status .hide-m{display:none}
@@ -415,6 +454,17 @@ a.t-str:hover{text-decoration-color:currentColor;background:rgba(155,210,191,.08
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- duotone sơn mài: đen -> đỏ thẫm -> son -> vàng lá -> vàng nhạt -->
+  <filter id="lacquer" color-interpolation-filters="sRGB">
+    <feColorMatrix type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".15 .47 .80 .93 .98"/>
+      <feFuncG type="table" tableValues=".04 .10 .36 .67 .90"/>
+      <feFuncB type="table" tableValues=".07 .12 .18 .33 .70"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
 <a class="sr-only" href="#editor">Bỏ qua tới nội dung</a>
 <div class="ide" id="ide">
   <header class="titlebar">
@@ -522,7 +572,7 @@ const ICON = {
   ext: '<svg class="ico" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19.5 4.5L11 13M17 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 4 18.5v-10A1.5 1.5 0 0 1 5.5 7H10"/></svg>',
   dl: '<svg class="ico" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg>'
 };
-const FI = { md: ['M↓', 'fi-md'], ts: ['TS', 'fi-ts'], json: ['{ }', 'fi-json'], sh: ['$_', 'fi-sh'] };
+const FI = { md: ['M↓', 'fi-md'], ts: ['TS', 'fi-ts'], json: ['{ }', 'fi-json'], sh: ['$_', 'fi-sh'], img: ['IMG', 'fi-img'] };
 const fileIcon = ext => { const f = FI[ext] || ['·', '']; return `<span class="fi ${f[1]}" aria-hidden="true">${f[0]}</span>`; };
 
 /* syntax token builders (output is already-escaped HTML) */
@@ -589,44 +639,58 @@ const projPath = pr => `projects/${slug(pr.slug || pr.title) || 'du-an'}.md`;
 const tones = ['var(--gold)', 'var(--pearl)', 'var(--rose)', 'var(--lilac)'];
 
 /* ---------- README.md ---------- */
+const photo = P.photo || P.avatar || '';
+const baseName = src => String(src || '').split(/[?#]/)[0].split('/').pop();
+const facts = stats.slice(0, 2); // tối đa 2 con số, viết thành câu
+const factsText = facts.map(s => `${s.value} ${s.label || ''}`.trim()).join(', ');
+const avail = P.availability ? String(P.availability).replace(/[.\s]+$/, '') : '';
 addFile({
   path: 'README.md', lang: 'Markdown', md: true, defaultView: 'preview',
   source() {
     const t = [];
-    if (P.avatar) t.push(`<img src="${P.avatar}" width="116" alt="${P.name || ''}" />`, '');
+    if (photo) t.push(`<img src="${photo}" width="340" alt="${P.photoAlt || P.name || ''}" />`, '');
     t.push(`# ${P.name || ''}`, '');
-    t.push(`**${P.role || ''}**${P.location ? `, ${P.location}` : ''}`, '');
+    if (P.role || P.location) t.push(`**${P.role || ''}**${P.location ? `, ${P.location}` : ''}`, '');
     if (P.tagline) t.push(`> ${P.tagline}`, '');
-    stats.forEach((s, i) => t.push(`![${s.label}](badges/stat-${i + 1}.svg) \`${s.value}\``));
-    if (stats.length) t.push('');
-    if (P.availability) t.push(`**Trạng thái:** ${P.availability}`, '');
+    if (factsText) t.push(`${factsText}.`, '');
     if (projs.length) { t.push('## Dự án', ''); projs.forEach(pr => t.push(`- [${pr.title}](${projPath(pr)}): ${pr.summary || ''}`)); t.push(''); }
     if (arr(P.bio).length) { t.push('## Về mình', ''); arr(P.bio).forEach(b => t.push(b, '')); }
-    if (awards.length) { t.push('## Giải thưởng', ''); awards.forEach(a => t.push(`- **${a.title}**, ${a.issuer || ''} (${a.year || ''})`)); t.push(''); }
-    t.push('---', '', `Liên hệ: [${C.email || ''}](mailto:${C.email || ''})`);
-    return mdLines(t.join('\n'));
+    if (awards.length) { t.push('## Giải thưởng', ''); awards.forEach(a => t.push(`- **${a.title}**${a.issuer ? `, ${a.issuer}` : ''}${a.year ? ` (${a.year})` : ''}`)); t.push(''); }
+    t.push('---', '');
+    if (avail) t.push(`${avail}.`, '');
+    if (C.email) t.push(`Liên hệ: [${C.email}](mailto:${C.email})`);
+    return mdLines(t.join('\n').trimEnd());
   },
   preview() {
-    const av = P.avatar
-      ? `<div class="avatar"><img src="${esc(P.avatar)}" alt="Ảnh đại diện của ${esc(P.name)}"></div>`
-      : `<div class="avatar" aria-hidden="true"><pre>${esc(short.slice(0, 1).toUpperCase())}</pre></div>`;
-    const badges = stats.length ? `<div class="badges" role="list">${stats.map((s, i) => `<span class="badge" role="listitem" style="--c:${tones[i % 4]}"><span class="bl">${esc(s.label)}</span><span class="bv">${esc(s.value)}</span></span>`).join('')}</div>` : '';
+    const pv = photo
+      ? `<figure class="pv"><div class="pv-bar"><span class="pv-tab">${fileIcon('img')}<span>${esc(baseName(photo))}</span></span><em>Xem trước</em></div>
+          <div class="duo pv-img"${P.photoPosition ? ` style="--pos:${esc(P.photoPosition)}"` : ''}><img src="${esc(photo)}" alt="${esc(P.photoAlt || `Ảnh của ${P.name || short}`)}" width="1280" height="1600" decoding="async" fetchpriority="high"></div>
+          ${P.photoCaption ? `<figcaption><span class="cm">// </span>${esc(P.photoCaption)}</figcaption>` : ''}</figure>`
+      : `<figure class="pv pv-empty" aria-hidden="true"><div class="pv-bar"><span class="pv-tab">${fileIcon('img')}<span>${esc(user)}.jpg</span></span><em>Chưa có ảnh</em></div><div class="pv-ini">${esc(short.slice(0, 1).toUpperCase())}</div></figure>`;
     const first = projs[0];
-    const frows = projs.map(pr => `<button class="frow" data-open="${esc(projPath(pr))}">${fileIcon('md')}<span class="fp">${esc(projPath(pr))}</span>${pr.result ? `<span class="fr">${esc(pr.result.value)}</span>` : '<span></span>'}<span class="fs">${esc(pr.summary)}</span></button>`).join('');
+    const thumb = pr => pr.cover ? `<span class="fthumb duo"><img src="${esc(pr.cover)}" alt="" width="1600" height="1000" loading="lazy" decoding="async"></span>` : `<span class="fthumb">${fileIcon('md')}</span>`;
+    const frows = projs.map(pr => `<button class="frow" data-open="${esc(projPath(pr))}">${thumb(pr)}<span class="fp">${esc(projPath(pr))}</span>${pr.result && pr.result.value ? `<span class="fr">${esc(pr.result.value)}</span>` : '<span></span>'}${pr.summary ? `<span class="fs">${esc(pr.summary)}</span>` : ''}</button>`).join('');
     return `<article class="md readme">
-      <div class="hero">${av}<div><h1>${esc(P.name)}</h1><p class="role">${esc(P.role)}${P.location ? `<span class="t-p">,</span> ${esc(P.location)}` : ''}</p></div></div>
-      ${P.tagline ? `<p class="tagline">${esc(P.tagline)}</p>` : ''}
-      ${badges}
-      <div class="cta">
-        ${first ? `<button class="btn" data-open="${esc(projPath(first))}">${ICON.files}Xem dự án</button>` : ''}
-        <button class="btn ghost" data-open="contact.sh">${ICON.mail}Liên hệ</button>
-        ${P.cv ? `<a class="btn ghost" href="${esc(safeUrl(P.cv))}" download>${ICON.dl}Tải CV</a>` : ''}
-        <span class="hint"><kbd>${isMac ? '⌘' : 'Ctrl'} K</kbd> để tìm nhanh</span>
-      </div>
-      ${P.availability ? `<p style="margin-top:22px"><span class="avail">${esc(P.availability)}</span></p>` : ''}
+      <section class="lid" aria-label="Giới thiệu">
+        <div class="lid-txt">
+          <p class="file">${fileIcon('md')}README.md</p>
+          <h1>${esc(P.name || short)}</h1>
+          ${P.role || P.location ? `<p class="role">${esc(P.role || '')}${P.role && P.location ? '<span class="sep">/</span>' : ''}${esc(P.location || '')}</p>` : ''}
+          ${P.tagline ? `<p class="tagline">${esc(P.tagline)}</p>` : ''}
+          ${factsText ? `<p class="facts"><span class="cm">// </span>${facts.map(s => `<b>${esc(s.value)}</b> ${esc(s.label || '')}`).join(', ')}.</p>` : ''}
+          <div class="cta">
+            ${first ? `<button class="btn" data-open="${esc(projPath(first))}">${ICON.files}Xem dự án</button>` : ''}
+            <button class="btn ghost" data-open="contact.sh">${ICON.mail}Liên hệ</button>
+            ${P.cv ? `<a class="btn ghost" href="${esc(safeUrl(P.cv))}" download>${ICON.dl}Tải CV</a>` : ''}
+            <span class="hint"><kbd>${isMac ? '⌘' : 'Ctrl'} K</kbd> để tìm nhanh</span>
+          </div>
+        </div>
+        ${pv}
+      </section>
       ${projs.length ? `<h2>Dự án</h2><div class="frows">${frows}</div>` : ''}
       ${arr(P.bio).length ? `<h2>Về mình</h2>${arr(P.bio).map(b => `<p>${esc(b)}</p>`).join('')}` : ''}
       ${awards.length ? `<h2>Giải thưởng</h2><ul>${awards.map(a => `<li><strong>${a.link && a.link !== '#' ? `<a href="${esc(safeUrl(a.link))}">${esc(a.title)}</a>` : esc(a.title)}</strong>${a.issuer ? `, ${esc(a.issuer)}` : ''}${a.year ? ` (${esc(a.year)})` : ''}</li>`).join('')}</ul>` : ''}
+      ${avail || C.email ? `<h2>Liên hệ</h2>${avail ? `<p class="readme-note">${esc(avail)}.</p>` : ''}${C.email ? `<p>Email: <a href="mailto:${esc(C.email)}">${esc(C.email)}</a>, hoặc mở <a href="#/contact.sh" data-open="contact.sh">contact.sh</a>.</p>` : ''}` : ''}
     </article>`;
   }
 });
@@ -681,7 +745,7 @@ projs.forEach(pr => addFile({
     const meta = [pr.category, pr.year, pr.role].filter(Boolean);
     if (meta.length) t.push(meta.map(m => `\`${m}\``).join(' '), '');
     if (pr.summary) t.push(pr.summary, '');
-    if (pr.cover) t.push(`![${pr.title}](${pr.cover})`, '');
+    if (pr.cover) t.push(`![${pr.coverAlt || pr.title}](${pr.cover})`, '');
     if (pr.result) t.push(`> **Kết quả:** ${pr.result.value} ${pr.result.label || ''}`, '');
     if (pr.problem) t.push('## Bài toán', '', pr.problem, '');
     if (pr.idea) t.push('## Cách giải', '', pr.idea, '');
@@ -694,17 +758,17 @@ projs.forEach(pr => addFile({
   },
   preview() {
     const meta = [pr.category, pr.year, pr.role].filter(Boolean);
-    const fig = (src, cap) => `<figure class="shot"><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy"><figcaption>${esc(src.split('/').pop())}</figcaption></figure>`;
+    const fig = (src, alt, cap) => `<figure class="shot"><div class="shot-bar"><span class="pv-tab">${fileIcon('img')}<span>${esc(baseName(src))}</span></span><em>${esc(pr.title)}</em></div><div class="duo shot-img"><img src="${esc(src)}" alt="${esc(alt)}" width="1600" height="1000" loading="lazy" decoding="async"></div>${cap ? `<figcaption><span class="cm">// </span>${esc(cap)}</figcaption>` : ''}</figure>`;
     return `<article class="md">
       <h1>${esc(pr.title)}</h1>
       ${meta.length ? `<div class="chips">${meta.map(m => `<code>${esc(m)}</code>`).join('')}</div>` : ''}
       ${pr.summary ? `<p class="lead">${esc(pr.summary)}</p>` : ''}
-      ${pr.cover ? fig(pr.cover, `Ảnh minh họa dự án ${pr.title}`) : ''}
-      ${pr.result ? `<div class="callout"><b>${esc(pr.result.value)}</b><span>${esc(pr.result.label)}</span></div>` : ''}
+      ${pr.cover ? fig(pr.cover, pr.coverAlt || `Ảnh minh họa dự án ${pr.title}`, pr.coverCaption) : ''}
+      ${pr.result && pr.result.value ? `<div class="callout"><b>${esc(pr.result.value)}</b><span>${esc(pr.result.label || '')}</span></div>` : ''}
       ${pr.problem ? `<h2>Bài toán</h2><p>${esc(pr.problem)}</p>` : ''}
       ${pr.idea ? `<h2>Cách giải</h2><p>${esc(pr.idea)}</p>` : ''}
       ${arr(pr.steps).length ? `<h2>Các bước</h2><ol>${arr(pr.steps).map(s => `<li><span>${esc(s)}</span></li>`).join('')}</ol>` : ''}
-      ${arr(pr.images).map((im, i) => fig(im, `${pr.title}, ảnh ${i + 1}`)).join('')}
+      ${arr(pr.images).map((im, i) => fig(im, `${pr.title}, ảnh ${i + 1}`, '')).join('')}
       ${arr(pr.tags).length ? `<h2>Công nghệ</h2><div class="chips">${arr(pr.tags).map(x => `<code>${esc(x)}</code>`).join('')}</div>` : ''}
       ${pr.link || pr.repo ? `<div class="links">${pr.link ? `<a class="btn" href="${esc(safeUrl(pr.link))}" target="_blank" rel="noopener">${ICON.ext}Xem demo</a>` : ''}${pr.repo ? `<a class="btn ghost" href="${esc(safeUrl(pr.repo))}" target="_blank" rel="noopener">${ICON.code}Mã nguồn</a>` : ''}</div>` : ''}
     </article>`;
@@ -752,7 +816,7 @@ addFile({
     if (C.phone) v('PHONE', C.phone, 'tel:' + C.phone.replace(/\s+/g, ''));
     links.forEach(lk => { o.push(L(0, `${T('var', slug(lk.label).toUpperCase().replace(/-/g, '_'))}${p('=')}${strA(lk.url, lk.url, true)}${lk.handle ? '  ' + T('c', '# ' + lk.handle) : ''}`)); });
     o.push(L(0, ''));
-    o.push(L(0, `${T('fn', 'echo')} ${str(`Xin chào, mình là ${P.name || short}.`)}`));
+    o.push(L(0, `${T('fn', 'echo')} ${str(`Bạn đang nói chuyện với ${P.name || short}${P.role ? `, ${P.role}` : ''}.`)}`));
     if (P.availability) o.push(L(0, `${T('fn', 'echo')} ${str(P.availability)}`));
     if (C.email) {
       o.push(L(0, ''));
@@ -895,7 +959,6 @@ function renderChrome() {
   $('#status').innerHTML = `
     <span class="si brand hide-m" aria-hidden="true">${ICON.code.replace('class="ico"', 'class="ico" style="stroke-width:2.4"')}</span>
     <span class="si" title="Nhánh hiện tại">${ICON.branch}main</span>
-    ${P.availability ? `<button class="si live" data-open="contact.sh" title="${esc(P.availability)}">Đang nhận việc</button>` : ''}
     <span class="si hide-m">${ICON.check}0 lỗi</span>
     <span class="sp"></span>
     <span class="si hide-m mono" id="stLn"></span>
@@ -955,7 +1018,7 @@ const COMMANDS = {
     '  <span class="c1">ls</span>              danh sách file',
     '  <span class="c1">clear</span>           xóa màn hình'
   ].filter(Boolean).join('\n')),
-  whoami: () => out(`<span class="c1">${esc(P.name)}</span>, ${esc(P.role)}${P.location ? ` ở ${esc(P.location)}` : ''}`),
+  whoami: () => out(`<span class="c1">${esc(P.name || short)}</span>${P.role ? `, ${esc(P.role)}` : ''}${P.location ? ` ở ${esc(P.location)}` : ''}`),
   projects: () => projs.length ? out(projs.map((pr, i) => `<span class="c4">${i + 1}</span>  <button class="tl" data-cmd="open ${esc(slug(pr.slug || pr.title))}">${esc(slug(pr.slug || pr.title))}</button>  <span class="c2">${esc(pr.category || '')}</span>  ${esc(pr.summary || '')}`).join('\n') + '\n<span class="dim">Gõ open &lt;tên&gt; hoặc open &lt;số&gt; để xem chi tiết.</span>') : out('Chưa có dự án nào.', 'dim'),
   open: arg => {
     if (!arg) return out('Cần tên dự án. Ví dụ: open 1', 'err');
@@ -999,7 +1062,7 @@ function startGreeting() {
   const script = [
     ['whoami', () => COMMANDS.whoami()],
     allSkills.length ? ['cat stack.txt', () => COMMANDS.cat('stack.txt')] : null,
-    P.availability ? ['echo $STATUS', () => out(esc(P.availability), 'ok')] : null
+    projs.length ? ['ls projects/', () => out(projs.map(pr => `<button class="tl" data-cmd="open ${esc(slug(pr.slug || pr.title))}">${esc(projPath(pr).replace('projects/', ''))}</button>`).join('  '))] : null
   ].filter(Boolean);
   const finish = () => { greetState = 'done'; out(`<span class="dim">Gõ</span> <button class="tl" data-cmd="help">help</button> <span class="dim">để xem các lệnh${projs.length ? ', hoặc thử</span> <button class="tl" data-cmd="projects">projects</button>' : '.</span>'}`); };
   if (reduceMotion) { script.forEach(([c, f]) => { echoCmd(c); f(); }); finish(); return; }
@@ -1083,7 +1146,7 @@ palList.addEventListener('mousemove', e => { const b = e.target.closest('.pal-it
    7. ACTIONS + EVENTS
    ========================================================= */
 function toggleSide() { setDrawer(mqMobile.matches ? !document.body.classList.contains('drawer-open') : ide.classList.contains('side-closed')); }
-function runContact() { setTerm(true); if (greetFlush) greetFlush(); echoCmd('./contact.sh'); out(`Xin chào, mình là <span class="c1">${esc(P.name || short)}</span>.`); if (P.availability) out(esc(P.availability), 'ok'); COMMANDS.contact(); }
+function runContact() { setTerm(true); if (greetFlush) greetFlush(); echoCmd('./contact.sh'); out(`Bạn đang nói chuyện với <span class="c1">${esc(P.name || short)}</span>${P.role ? `, ${esc(P.role)}` : ''}.`); if (P.availability) out(esc(P.availability), 'ok'); COMMANDS.contact(); }
 function copy(text) {
   const done = () => toastTerm(`Đã sao chép ${esc(text)}`);
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done)); else fallbackCopy(text, done);

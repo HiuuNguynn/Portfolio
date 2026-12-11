@@ -1,6 +1,16 @@
 /* =========================================================
    NỘI DUNG PORTFOLIO "SỔ TIẾT KIỆM" — chỉ cần sửa file này.
    Toàn bộ là dữ liệu giả lập (nhân vật, ngân hàng, số liệu đều hư cấu).
+   Ảnh trong img/photo/ là ảnh demo từ Unsplash (ghi nguồn ở img/photo/CREDITS.md);
+   ảnh thật của khách thay vào đúng các đường dẫn này.
+
+   Ảnh (đều tuỳ chọn):
+   - profile.photo        chân dung thật, dán vào sổ như ảnh thẻ 3×4 (ảnh dọc, mặt ở giữa).
+                          Thiếu: dùng profile.avatar, rồi tới chữ cái đầu của tên. Ảnh lỗi cũng tự chuyển sang chữ cái đầu.
+   - profile.photoAlt     mô tả ảnh chân dung cho trình đọc màn hình.
+   - projects[].cover     ảnh thật của hồ sơ (vườn, xưởng, cánh đồng của khách), khung 16:10.
+   - projects[].coverAlt  mô tả ảnh. projects[].coverCaption: chú thích nhỏ dưới ảnh (nơi chốn, năm).
+   - stats                tối đa 2 dòng; label nên là một câu có bối cảnh, không chỉ một nhãn.
 
    Trường riêng của mẫu này (đều tuỳ chọn, thiếu thì mẫu tự bỏ qua):
    - passbook.bank        tên ngân hàng in trên bìa sổ (mặc định "Sổ tiết kiệm")
@@ -9,7 +19,7 @@
    - passbook.opened      ngày mở sổ (vd. năm bắt đầu đi làm)
    - passbook.asOf        ngày chốt số dư (mặc định: ngày hôm nay)
    - passbook.unit        đơn vị cột "Số dư" trong sao kê (vd. "khách hàng")
-   - passbook.chips       3–5 nhãn ngắn dưới phần giới thiệu, có thể kèm emoji
+   - passbook.chips       3–4 nhãn ngắn dưới phần giới thiệu (chữ thường, không emoji)
    - passbook.rules       2–3 "điều khoản sử dụng sổ": nguyên tắc làm việc, mỗi dòng ngắn
    - passbook.facts       2 thẻ nhỏ [{ label, value }] cạnh lời ngỏ
    - experience[].credit  số khách hàng (hoặc đơn vị ở passbook.unit) có thêm ở vị trí đó,
@@ -29,7 +39,7 @@ window.PORTFOLIO = {
     serial: "PS0001987",
     opened: "09/2016",
     unit: "khách hàng",
-    chips: ["🏦 Tín dụng SME", "📑 Thẩm định dòng tiền", "🌾 Chuỗi nông sản", "🤝 Tư vấn tận nơi"],
+    chips: ["Tín dụng SME", "Thẩm định dòng tiền", "Chuỗi nông sản", "Tư vấn tận nơi"],
     rules: [
       "Mọi hồ sơ được phản hồi trong 24 giờ làm việc.",
       "Nói rõ rủi ro trước khi nói đến lãi suất.",
@@ -52,15 +62,14 @@ window.PORTFOLIO = {
     ],
     location: "TP. Hồ Chí Minh",
     availability: "Nhận tư vấn hồ sơ vay từ 01/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/portrait.jpg",
+    photoAlt: "Ảnh thẻ của Chu Đức Thịnh: áo vest đen, sơ mi trắng, cà vạt đen, nền tường gạch ấm",
     cv: "#"
   },
 
   stats: [
-    { value: "420+", label: "khách hàng đồng hành" },
-    { value: "1.280 tỷ", label: "dư nợ tốt quản lý" },
-    { value: "0,38%", label: "tỉ lệ nợ xấu" },
-    { value: "9", label: "năm trong nghề" }
+    { value: "1.280 tỷ", label: "dư nợ của 180 doanh nghiệp nhỏ mình đang quản lý ở chi nhánh Nam Sài Gòn" },
+    { value: "0,38%", label: "nợ xấu năm 2025, ba năm liền giữ dưới 0,4%" }
   ],
 
   skills: [
@@ -113,21 +122,25 @@ window.PORTFOLIO = {
       idea: "Hạn mức giải ngân theo sản lượng",
       result: { value: "+42%", label: "doanh thu hợp tác xã" },
       tags: ["Vốn lưu động", "Chuỗi giá trị"],
-      cover: "img/htx-ca-phe.svg",
+      cover: "img/photo/coffee-farm.jpg",
+      coverAlt: "Chùm quả cà phê chín đỏ xen quả xanh trên cành",
+      coverCaption: "Vườn của xã viên, mùa thu hoạch 2025",
       link: "#"
     },
     {
-      title: "Quy trình thẩm định SME 48 giờ",
+      title: "Thẩm định 48 giờ cho hộ trồng lúa",
       slug: "tham-dinh-48h",
       category: "Quy trình nội bộ",
       year: "2024",
       role: "Đề xuất & triển khai",
-      summary: "Chuẩn hoá bộ hồ sơ và bảng chấm điểm để chi nhánh trả lời khách nhanh hơn.",
-      problem: "Khách chờ 5–7 ngày mới có kết quả",
+      summary: "Chuẩn hoá bộ hồ sơ và bảng chấm điểm để hộ trồng lúa ở Cần Giuộc biết kết quả trước khi xuống giống.",
+      problem: "Chờ 5–7 ngày, hộ lỡ mất thời vụ",
       idea: "Một checklist, một bảng chấm điểm",
       result: { value: "48 giờ", label: "thời gian phản hồi" },
       tags: ["Quy trình", "Chấm điểm"],
-      cover: "img/tham-dinh-48h.svg",
+      cover: "img/photo/rice-farmer.jpg",
+      coverAlt: "Một nữ nông dân đội nón lá, áo cam, đang cấy mạ trên ruộng",
+      coverCaption: "Khách hàng ở Cần Giuộc, vụ Đông Xuân 2024",
       link: "#"
     },
     {
@@ -141,7 +154,9 @@ window.PORTFOLIO = {
       idea: "Lịch trả nợ theo mùa đơn hàng",
       result: { value: "100%", label: "gốc đã thu hồi" },
       tags: ["Tái cơ cấu", "Dòng tiền"],
-      cover: "img/xuong-go.svg",
+      cover: "img/photo/wood-workshop.jpg",
+      coverAlt: "Thợ mộc cưa tay một thanh gỗ, mùn cưa bay trong vệt nắng",
+      coverCaption: "Xưởng gỗ Phúc Lộc, Bình Dương · 2023",
       link: "#"
     }
   ],

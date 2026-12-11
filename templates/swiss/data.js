@@ -1,4 +1,19 @@
-/* Nội dung demo, nhân vật hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách. */
+/* Nội dung demo, nhân vật hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
+
+   ẢNH: các ảnh trong img/photo/ là ảnh mẫu từ Unsplash (xem img/photo/CREDITS.md).
+   Khi giao cho khách, thay bằng ảnh của chính khách, giữ nguyên tên trường. Trang tự
+   chuyển mọi ảnh sang đen trắng tương phản cao, nên ảnh màu bất kỳ cũng ăn khớp.
+   Mặt bằng, mặt cắt, sơ đồ luồng trong project.images là bản vẽ và giữ nguyên màu.
+
+   Trường riêng của mẫu "swiss" (đều tùy chọn, thiếu thì tự ẩn hoặc dùng giá trị thay thế):
+   profile.photo        Ảnh chân dung, đặt trong một ô lưới ở đầu trang.
+                        Thiếu thì dùng profile.avatar, rồi tới chữ cái đầu tên.
+   profile.photoAlt     Mô tả ảnh chân dung.
+   profile.heroPhotos   Tối đa 2 ảnh công trình / mô hình cho đầu trang: [{ src, alt, caption }].
+                        Ảnh 1 là ô dọc hẹp cạnh chân dung, ảnh 2 là ô ngang dưới phần giới thiệu.
+   project.coverAlt     Mô tả ảnh bìa dự án.
+   project.coverCaption Chú thích nhỏ dưới ảnh bìa trong hồ sơ dự án.
+   stats                Trang chỉ hiện tối đa 2 con số, mỗi số đi kèm một câu có ngữ cảnh. */
 window.PORTFOLIO = {
   meta: {
     lang: "vi",
@@ -17,14 +32,19 @@ window.PORTFOLIO = {
       "Hiện tôi làm việc độc lập, nhận những dự án nằm giữa không gian thật và giao diện số: hệ thống định hướng, kiosk, ứng dụng cho bảo tàng và toà nhà."
     ],
     location: "Hà Nội",
+    photo: "img/photo/portrait.jpg",
+    photoAlt: "Chân dung Đỗ Khánh Linh ngồi trên một khối bê tông trong hành lang có hàng cột",
+    heroPhotos: [
+      { src: "img/photo/concrete-blocks.jpg", alt: "Các khối bê tông trần chồng lên nhau dưới nắng gắt", caption: "Bê tông trần, khảo sát vật liệu 2019" },
+      { src: "img/photo/model-house.jpg", alt: "Mô hình nhà hai tầng bằng gỗ và bìa với hệ lam nghiêng", caption: "Mô hình nghiên cứu tỉ lệ 1:50" }
+    ],
     availability: "Nhận dự án mới từ tháng 02/2027",
     cv: "#"
   },
 
   stats: [
-    { value: "8", label: "năm thiết kế không gian và sản phẩm" },
-    { value: "14", label: "công trình đã hoàn thiện" },
-    { value: "1,2tr", label: "người dùng ứng dụng tôi thiết kế" }
+    { value: "14", label: "công trình tôi theo từ bản phác đến ngày bàn giao, từ 2016 đến 2021" },
+    { value: "1,2tr", label: "người dùng đã đi qua luồng mở tài khoản tôi thiết kế cho Ví Sen" }
   ],
 
   skills: [
@@ -98,7 +118,9 @@ window.PORTFOLIO = {
         "Hoàn thiện bộ 26 pictogram và quy chuẩn chữ cho 4 cỡ biển",
         "Giám sát lắp đặt và đo lại sau 3 tháng vận hành"
       ],
-      cover: "img/wayfinding-cover.svg",
+      cover: "img/photo/colonnade.jpg",
+      coverAlt: "Hành lang hàng cột bê tông dẫn thẳng về phía cuối, ánh sáng hắt từ bên phải",
+      coverCaption: "Hành lang dẫn vào khu trưng bày, trước khi lắp biển",
       images: ["img/wayfinding-map.svg"],
       link: "#"
     },
@@ -119,7 +141,9 @@ window.PORTFOLIO = {
         "Xây 64 thành phần có đủ trạng thái, kèm hướng dẫn dùng đúng và sai",
         "Chạy thử với đội Chuyển tiền trước khi mở rộng ra toàn công ty"
       ],
-      cover: "img/ds-cover.svg",
+      cover: "img/photo/tokens-desk.jpg",
+      coverAlt: "Bàn làm việc với màn hình hiển thị bảng màu token và máy tính bảng có phác thảo phối màu",
+      coverCaption: "Bảng token màu trong buổi chốt với đội kỹ thuật",
       images: ["img/ds-tokens.svg"],
       link: "#"
     },
@@ -140,7 +164,9 @@ window.PORTFOLIO = {
         "Prototype ba phương án, kiểm thử với 30 người",
         "Ra mắt A/B cho 20% người dùng mới trong 4 tuần, sau đó mở cho tất cả"
       ],
-      cover: "img/fintech-cover.svg",
+      cover: "img/photo/wireframes.jpg",
+      coverAlt: "Bản phác khung giao diện bằng bút chì trên giấy chấm lưới",
+      coverCaption: "Phác khung luồng 5 bước trước khi dựng prototype",
       images: ["img/fintech-flow.svg"],
       link: "#"
     },
@@ -161,7 +187,9 @@ window.PORTFOLIO = {
         "Thiết kế bàn module lắp được bằng một người",
         "Thi công trong 11 tuần, vừa làm vừa đón thành viên"
       ],
-      cover: "img/cowork-cover.svg",
+      cover: "img/photo/cowork-hall.jpg",
+      coverAlt: "Không gian làm việc chung với dãy bàn dài, ghế và ánh sáng tự nhiên từ cửa kính",
+      coverCaption: "Khu bàn dài sau cải tạo, nhìn về phía cửa kính",
       images: ["img/cowork-plan.svg"]
     },
     {
@@ -181,7 +209,9 @@ window.PORTFOLIO = {
         "Bố trí phòng ngủ của bà nội cạnh giếng trời ở tầng trệt",
         "Đo nhiệt độ trong nhà suốt một mùa hè sau khi gia đình dọn vào"
       ],
-      cover: "img/residential-cover.svg",
+      cover: "img/photo/breeze-facade.jpg",
+      coverAlt: "Mặt tiền bằng các khối gạch thông gió đúc xiên, đổ bóng sâu",
+      coverCaption: "Mặt tiền gạch thông gió lọc nắng chiều hướng tây",
       images: ["img/residential-section.svg"]
     }
   ],

@@ -1,4 +1,4 @@
-# Portfolio Studio: kho mẫu portfolio
+# TrungHieuDev: kho mẫu portfolio
 
 Trang catalog cho khách xem và chọn mẫu. Khách chọn xong thì mình code mẫu đó với nội dung của khách.
 
@@ -53,5 +53,4 @@ python3 -m http.server 8000   # rồi mở http://localhost:8000
 5. Deploy: kéo thả thư mục lên Netlify Drop, Vercel hoặc GitHub Pages. Đây là site tĩnh, không cần server.
 
 ## Trước khi đưa catalog lên mạng
-- Đổi `CONTACT_EMAIL` và các link Zalo/Facebook trong `index.html` (catalog) thành của bạn.
-- Đổi tên thương hiệu "Portfolio Studio" nếu muốn.
+- Thông tin liên hệ (thương hiệu TrungHieuDev, Zalo 0862 120 023) nằm trong object `CONTACT` ở đầu phần script của `index.html`; đổi ở đó nếu cần.

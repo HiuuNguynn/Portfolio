@@ -1,22 +1,30 @@
 /* Nội dung demo, nhân vật hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
+   Ảnh trong img/photo/ là ảnh demo từ Unsplash (ghi nguồn ở img/photo/CREDITS.md); ảnh thật của khách sẽ thay vào đúng các đường dẫn này.
 
    Mẫu "ledger" dùng SCHEMA.md chung, cộng thêm các trường TUỲ CHỌN sau (thiếu thì mẫu tự bỏ qua):
 
-   profile.reportYear   "2026"                năm in trên bìa báo cáo. Thiếu: lấy năm hiện tại.
-   profile.chips        ["📊 FP&A", …]        3–5 nhãn có emoji dưới câu giới thiệu. Thiếu: lấy 4 kỹ năng đầu.
-   profile.badges       ["ACCA ✓", …]         2–3 bong bóng nổi quanh chân dung. Thiếu: ẩn.
-   profile.facts        [{ icon, label, value }]  2 thẻ nhỏ cạnh thư ngỏ. Thiếu: dùng availability, location.
+   profile.photo        "img/photo/portrait.jpg"  chân dung thật trên bìa báo cáo (ảnh dọc, mặt ở 1/4 trên).
+                        Thiếu: dùng profile.avatar, rồi tới chữ cái đầu của tên. Ảnh lỗi cũng tự chuyển sang chữ cái đầu.
+   profile.photoAlt     mô tả ảnh chân dung cho trình đọc màn hình.
+   profile.photoCaption chú thích nhỏ ở góc ảnh bìa. Thiếu: ẩn.
+   profile.reportYear   "2026"                năm in to trên bìa. Thiếu: lấy năm hiện tại.
+   profile.credentials  "ACCA · CFA Level II" in cạnh chức danh trên bìa và trên con dấu ở phần liên hệ.
+   profile.chips        ["Ngân sách & dự báo", …]  3–5 mảng chuyên môn, in thành một dòng trên bìa. Thiếu: lấy 4 nhóm kỹ năng đầu.
+   profile.facts        [{ label, value }]    2 dòng nhỏ dưới vòng phân bổ năng lực. Thiếu: dùng availability, location.
    profile.signature    "img/signature.svg"   chữ ký. Thiếu: in tên bằng chữ viết tay.
-   profile.credentials  "ACCA · CFA Level II" in trên con dấu ở phần liên hệ. Thiếu: dùng role.
+   profile.statsNote    một câu dẫn cạnh bảng số liệu chính. Thiếu: dùng câu mặc định.
+   profile.cityPhoto    { src, alt, caption } ảnh thành phố trải ngang đầu phần kinh nghiệm. Thiếu: ẩn.
 
-   stats[].delta        "+7,9%"               biến động nhỏ dưới con số. stats[].good: true = xanh, false = đỏ.
-   ticker               [{ label, value, delta?, good? }]  dải chỉ số chạy chậm dưới phần đầu. Thiếu: ẩn.
+   stats[].delta        "+7,9%"               biến động cạnh con số. stats[].good: true = xanh ▲, false = đỏ ▼.
+                        Bìa in 2 số liệu (ưu tiên good: true); bảng "Số liệu chính" in đủ, tối đa 4 dòng, tự đếm lên.
+   ticker               [{ label, value, delta?, good? }]  dải chỉ số chạy chậm dưới bìa. Thiếu: ẩn.
 
    skills[].weight      30                    tỷ trọng (%) trên vòng "phân bổ năng lực". Thiếu: tính theo số kỹ năng.
    experience[].figure  { value, label }      một con số nổi bật của mỗi chương.
+   experience[].photo   "img/photo/…jpg"      ảnh bối cảnh của chương (văn phòng, cuộc họp). experience[].photoAlt: mô tả ảnh.
                         period nên theo dạng "MM/YYYY – MM/YYYY" hoặc "MM/YYYY – nay" để vẽ thanh thời gian.
 
-   projects[].emoji     "📉"                  đặt cạnh tên dự án.
+   projects[].cover     "img/photo/…jpg"      ảnh minh hoạ dự án, bấm để phóng to. projects[].coverAlt: mô tả ảnh.
    projects[].result    { value, label, good? }  con số lớn, tự đếm lên. good:false = đỏ.
    projects[].deltas    [{ value, label, good? }]  1–2 biến động phụ.
    projects[].chart     biểu đồ SVG vẽ từ số liệu (thiếu thì hiện ảnh cover):
@@ -41,20 +49,22 @@ window.PORTFOLIO = {
     credentials: "ACCA · CFA Level II",
     reportYear: "2026",
     tagline: "Chuyên viên FP&A, thành viên ACCA. Mình biến bảng tính thành những quyết định mà Ban điều hành dùng được ngay.",
-    chips: ["📊 Ngân sách & dự báo", "🧾 IFRS", "📈 Power BI", "🏦 SAP FI/CO"],
-    badges: ["ACCA ✓", "CFA Level II 📘", "−34 tỷ chi phí 📉"],
+    chips: ["Ngân sách & dự báo", "IFRS", "Power BI", "SAP FI/CO"],
     bio: [
       "Năm năm ở một hãng kiểm toán Big4 dạy mình đọc báo cáo tài chính từ dòng cuối lên và luôn hỏi “vì sao số này lệch?”.",
       "Ba năm nay mình làm FP&A ở một công ty hàng tiêu dùng, dùng số liệu để quyết định điều sắp xảy ra thay vì chỉ kiểm tra điều đã qua.",
       "Mình muốn ngồi cùng bàn với người làm kinh doanh."
     ],
     facts: [
-      { icon: "🎯", label: "Mục tiêu", value: "FP&A Manager từ 01/2027" },
-      { icon: "📍", label: "Nơi làm việc", value: "Hà Nội, sẵn sàng đi công tác" }
+      { label: "Mục tiêu", value: "FP&A Manager từ 01/2027" },
+      { label: "Nơi làm việc", value: "Hà Nội, sẵn sàng đi công tác" }
     ],
     location: "Hà Nội",
     availability: "Nhận vị trí mới từ 01/2027",
-    avatar: "img/avatar.svg",
+    photo: "img/photo/portrait.jpg",
+    photoAlt: "Lê Quang Huy đeo kính, mặc sơ mi xanh nhạt, cầm bìa hồ sơ đỏ và bút, đứng trước phông vàng",
+    photoCaption: "Chân dung chụp cho báo cáo, 09/2026",
+    cityPhoto: { src: "img/photo/hanoi-skyline.jpg", alt: "Các toà nhà văn phòng ở Hà Nội dưới bầu trời sắp mưa", caption: "Hà Nội, một chiều sắp mưa" },
     signature: "img/signature.svg",
     cv: "#"
   },
@@ -92,6 +102,8 @@ window.PORTFOLIO = {
       location: "Hà Nội",
       summary: "Phụ trách ngân sách, dự báo và phân tích hiệu quả cho 3 nhà máy và 40.000 điểm bán.",
       figure: { value: "2.610 tỷ", label: "ngân sách phụ trách" },
+      photo: "img/photo/chapter-meeting.jpg",
+      photoAlt: "Bốn người trao đổi quanh bàn họp sáng, có máy tính bảng và cốc cà phê",
       tags: ["Ngân sách", "Power BI", "SAP FI/CO"]
     },
     {
@@ -101,6 +113,8 @@ window.PORTFOLIO = {
       location: "TP. Hồ Chí Minh",
       summary: "Thẩm định tài chính cho quỹ đầu tư trong các thương vụ M&A ngành tiêu dùng.",
       figure: { value: "7", label: "thương vụ, 238 tr USD" },
+      photo: "img/photo/chapter-advisory.jpg",
+      photoAlt: "Hai chuyên viên mặc vest trao đổi bên laptop đang mở biểu đồ",
       tags: ["Due diligence", "QoE"]
     },
     {
@@ -110,6 +124,8 @@ window.PORTFOLIO = {
       location: "Hà Nội",
       summary: "Kiểm toán báo cáo tài chính theo VAS và IFRS cho doanh nghiệp FDI và công ty niêm yết.",
       figure: { value: "26", label: "hồ sơ kiểm toán" },
+      photo: "img/photo/chapter-audit.jpg",
+      photoAlt: "Máy tính bỏ túi, kính đọc sách và tờ giấy có đồ thị trên bàn làm việc",
       tags: ["VAS", "IFRS", "ISA"]
     }
   ],
@@ -121,7 +137,6 @@ window.PORTFOLIO = {
   projects: [
     {
       title: "Tối ưu chi phí vận hành",
-      emoji: "📉",
       slug: "toi-uu-chi-phi",
       category: "Tối ưu chi phí",
       year: "2024",
@@ -152,11 +167,11 @@ window.PORTFOLIO = {
         ]
       },
       tags: ["Power BI", "Đàm phán"],
-      cover: "img/cost-dashboard.svg"
+      cover: "img/photo/project-cost.jpg",
+      coverAlt: "Máy tính bỏ túi đặt trên tờ báo cáo in biểu đồ, phía sau là laptop và sổ tay"
     },
     {
       title: "Đưa SAP S/4HANA vào khối tài chính",
-      emoji: "⚙️",
       slug: "sap-s4hana",
       category: "Chuyển đổi hệ thống",
       year: "2024",
@@ -181,11 +196,11 @@ window.PORTFOLIO = {
         target: { value: 5, label: "Mục tiêu 5 ngày" }
       },
       tags: ["SAP FI/CO", "UAT"],
-      cover: "img/erp-plan.svg"
+      cover: "img/photo/project-erp.jpg",
+      coverAlt: "Laptop mở bảng điều khiển số liệu trên mặt bàn kính"
     },
     {
       title: "Mô hình dự báo doanh thu",
-      emoji: "🔮",
       slug: "du-bao-doanh-thu",
       category: "Dự báo",
       year: "2025",
@@ -212,11 +227,11 @@ window.PORTFOLIO = {
         ]
       },
       tags: ["Excel", "SQL", "Python"],
-      cover: "img/forecast-model.svg"
+      cover: "img/photo/project-forecast.jpg",
+      coverAlt: "Tay cầm bút chỉ vào tờ báo cáo in biểu đồ cột và biểu đồ tròn"
     },
     {
       title: "Thẩm định thương vụ bánh kẹo",
-      emoji: "🔍",
       slug: "tham-dinh-ma",
       category: "M&A",
       year: "2022",
@@ -233,7 +248,8 @@ window.PORTFOLIO = {
           { name: "Điều chỉnh", values: [55.0, 63.1, 74.8] }
         ]
       },
-      cover: "img/dd-report.svg"
+      cover: "img/photo/project-dd.jpg",
+      coverAlt: "Hai tay cầm tờ biểu mẫu tài chính, bên cạnh máy tính bỏ túi và laptop"
     }
   ],
 

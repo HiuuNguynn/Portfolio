@@ -1,0 +1,37 @@
+{
+  "name": "deck-gala",
+  "title": "Thiệp cưới mở gấp",
+  "persona": "Wedding planner, sự kiện",
+  "tags": [
+    "business",
+    "creative"
+  ],
+  "collection": "deck",
+  "scroll": "slides",
+  "description": "Bộ slide ngà, đất nung, xanh xô thơm: chuyển trang như thiệp cưới mở gấp, hoa ép, ruy băng, lịch trình ngày cưới và sơ đồ bàn tiệc bấm được.",
+  "palette": [
+    "#FAF6EF",
+    "#C97C5D",
+    "#9AAE8C",
+    "#3A2E2A"
+  ],
+  "fonts": [
+    "Yeseva One",
+    "Sarabun",
+    "Alex Brush"
+  ],
+  "features": [
+    "Thiệp mở gấp chuyển slide",
+    "Lịch trình ngày cưới từng giờ",
+    "Sơ đồ bàn tiệc bấm xem",
+    "Bốn dáng người tách nền"
+  ],
+  "persona_long": "Wedding planner, điều phối tiệc cưới, người tổ chức sự kiện doanh nghiệp hay chủ studio cưới trọn gói muốn hồ sơ trông như một bộ thiệp mời tinh tế, chỉn chu đến từng phút",
+  "features_long": [
+    "Mười slide 16:9: Bìa, Xin chào, Học vấn, Kỹ năng, Kinh nghiệm, Dự án, Lịch trình, Tâm đắc, Liên hệ, Cảm ơn; có bộ đếm 07 / 10, thanh tiến độ, chấm điều hướng, phím mũi tên, Space, Home/End, cuộn chuột, vuốt và đường dẫn #schedule",
+    "Chuyển slide như thiệp cưới mở gấp: hai cánh giấy ngà gập lại có bóng mềm, con dấu sáp in chữ lồng nảy lên giữa dải ruy băng rồi hai cánh mở ra trang mới; chữ khổng lồ mở ra từng ký tự",
+    "Bìa chữ PORTFOLIO serif đậm khổng lồ, người tách nền cầm bìa kẹp hồ sơ, đeo tai nghe bộ đàm, đứng lọt giữa chữ trước tấm thiệp gấp ba màu xô thơm buộc nơ",
+    "Kỹ năng là thực đơn tiệc cưới, kinh nghiệm buộc dọc một dải ruy băng có nơ, lịch trình ngày cưới từ 06:00 đến 21:30, slide Tâm đắc có sơ đồ 12 bàn tròn bấm từng bàn để xem nhóm khách",
+    "Bốn dáng người viền sticker: cầm bìa kẹp, ôm bó hoa, cầm bộ đàm, giơ phong thư dấu sáp; liên hệ là thiệp R.S.V.P; điện thoại xếp slide dọc, giảm chuyển động thì cuộn thường"
+  ]
+}

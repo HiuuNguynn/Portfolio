@@ -1,11 +1,19 @@
 /* Nội dung demo, nhân vật hư cấu. Thay toàn bộ file này bằng dữ liệu thật của khách.
 
    Template "vinyl" dùng schema chung (docs/SCHEMA.md). Template hiện tối đa:
-   4 số liệu, 4 bản phát hành, 6 dự án sản xuất, 8 chip kỹ năng, 8 đêm diễn, 3 lời nhận xét.
+   2 số liệu (viết thành một câu "ghi chú bìa đĩa"), 4 bản phát hành, 6 dự án sản xuất,
+   8 chip kỹ năng, 8 đêm diễn, 3 lời nhận xét.
+
+   Ảnh: img/photo/ là ảnh demo từ Unsplash (xem img/photo/CREDITS.md). Ảnh thật của khách thay vào
+   đó, giữ tên file hoặc đổi đường dẫn bên dưới. Ảnh được chỉnh ấm bằng CSS nên ảnh mới vẫn hợp tông.
 
    Trường TUỲ CHỌN riêng của template (thiếu thì phần tương ứng tự ẩn hoặc dùng dự phòng):
 
    profile.headlineAccent  Từ trong tên in màu hồng ở hero              (thiếu: không nhấn)
+   profile.photo           Chân dung thật: thành bìa đĩa ở hero và ảnh ở mục Giới thiệu
+                           (thiếu: dùng profile.avatar, rồi tới bìa chữ cái đầu của tên)
+   profile.photoAlt        Mô tả ảnh chân dung cho trình đọc màn hình
+   profile.photoCaption    Chú thích dưới ảnh ở mục Giới thiệu          (thiếu: dùng tên)
 
    releases   Bản phát hành của chính nghệ sĩ, hiện thành tracklist. Bản đầu tiên nằm
               trên mâm đĩa ở hero. Mỗi bản:
@@ -16,13 +24,15 @@
 
    shows      Lịch lưu diễn. Mỗi đêm:
               { date: "2027-01-16" (ISO) hoặc chuỗi tự do, city, venue, note?,
-                status?: "Còn vé" | "Sắp hết vé" | "Hết vé" | "Đã diễn", link? }
+                status?: "Còn vé" | "Sắp hết vé" | "Hết vé" | "Đã diễn", link?,
+                photo?: ảnh đêm diễn 3:2, photoAlt? }   (thiếu photo: ô vân đĩa than)
               Đêm có status "Đã diễn" hiện mờ ở cuối danh sách.
               (thiếu shows: dùng experience — period→date, location→city, company→venue,
                role→note)
 
    projects   Khi đã có releases, projects hiện ở mục "Sản xuất cho nghệ sĩ khác".
-              Dùng thêm: role (vai trò, vd "Sản xuất · Hoà âm"), result { value, label }.
+              Dùng thêm: role (vai trò, vd "Sản xuất · Hoà âm"), result { value, label },
+              coverAlt (mô tả ảnh bìa).
 
    contact.booking         Email riêng cho đặt show                     (thiếu: dùng contact.email)
 */
@@ -42,18 +52,18 @@ window.PORTFOLIO = {
     bio: [
       "Mình lớn lên giữa những chồng đĩa than cũ của bố ở phố Hàng Bạc, nên bài nào cũng bắt đầu từ một tiếng rè nhỏ.",
       "Tám năm qua, mình viết lời, hát và hoà âm trong một căn gác mái, rồi mang chúng đi qua những phòng trà khắp ba miền.",
-      "Ngoài bài của mình, mình sản xuất cho ban nhạc trẻ và nhạc phim ngắn."
+      "Ngoài bài của mình, mình sản xuất cho ban nhạc trẻ, nhạc phim ngắn."
     ],
     location: "Hà Nội",
     availability: "Nhận show và dự án sản xuất từ 02/2027",
-    avatar: "img/avatar.svg"
+    photo: "img/photo/linh-dan.jpg",
+    photoAlt: "Linh Đan mặc váy kem, cầm micro hát trên sân khấu tối",
+    photoCaption: "Đêm thu thử album, phòng trà Mây Lửng 2026"
   },
 
   stats: [
-    { value: "2,4M", label: "lượt nghe trực tuyến" },
-    { value: "3", label: "bản phát hành" },
-    { value: "48", label: "đêm diễn từ 2022" },
-    { value: "15", label: "bài sản xuất cho nghệ sĩ khác" }
+    { value: "48 đêm diễn", label: "ở phòng trà ba miền từ 2022" },
+    { value: "15 bài", label: "sản xuất cho ban nhạc trẻ, nhạc phim ngắn" }
   ],
 
   skills: [
@@ -67,7 +77,7 @@ window.PORTFOLIO = {
       type: "Album",
       year: "2026",
       label: "Nhà đĩa Gác Xép",
-      cover: "img/cover-album.svg",
+      cover: "img/photo/linh-dan.jpg",
       note: "Mười bài hát thu trong ba mùa đông, phần lớn hát một lần là giữ.",
       link: "#",
       tracks: [
@@ -88,7 +98,7 @@ window.PORTFOLIO = {
       type: "EP",
       year: "2024",
       label: "Nhà đĩa Gác Xép",
-      cover: "img/cover-ep.svg",
+      cover: "img/photo/ep-pho-den-hong.jpg",
       note: "Năm bài viết trên những chuyến xe đêm từ phòng trà về nhà.",
       link: "#",
       tracks: [
@@ -104,7 +114,7 @@ window.PORTFOLIO = {
       type: "Single",
       year: "2023",
       label: "Tự phát hành",
-      cover: "img/cover-single.svg",
+      cover: "img/photo/single-gac-mai.jpg",
       note: "Bài đầu tiên mình tự sản xuất từ đầu đến cuối.",
       link: "#",
       tracks: [
@@ -115,12 +125,12 @@ window.PORTFOLIO = {
   ],
 
   shows: [
-    { date: "2027-01-16", city: "Hà Nội", venue: "Phòng trà Mây Lửng", note: "Đêm ra mắt album", status: "Sắp hết vé", link: "#" },
-    { date: "2027-01-23", city: "Đà Lạt", venue: "Sân khấu Nhà Gỗ", note: "Hát mộc cùng guitar", status: "Còn vé", link: "#" },
-    { date: "2027-02-06", city: "Huế", venue: "Nhà hát Bến Thuyền", status: "Còn vé", link: "#" },
-    { date: "2027-02-20", city: "TP. Hồ Chí Minh", venue: "Hầm Vang Bến Nghé", note: "Có ban nhạc đầy đủ", status: "Hết vé" },
-    { date: "2027-03-13", city: "Quy Nhơn", venue: "Lễ hội Gió Biển", status: "Còn vé", link: "#" },
-    { date: "2026-11-28", city: "Hải Phòng", venue: "Câu lạc bộ Cửa Cấm", status: "Đã diễn" }
+    { date: "2027-01-16", city: "Hà Nội", venue: "Phòng trà Mây Lửng", note: "Đêm ra mắt album", status: "Sắp hết vé", link: "#", photo: "img/photo/show-ha-noi.jpg", photoAlt: "Ca sĩ đứng giữa luồng đèn trắng, khán giả nhìn từ bóng tối" },
+    { date: "2027-01-23", city: "Đà Lạt", venue: "Sân khấu Nhà Gỗ", note: "Hát mộc cùng guitar", status: "Còn vé", link: "#", photo: "img/photo/show-da-lat.jpg", photoAlt: "Căn phòng gỗ ấm với loa thùng và kệ đĩa" },
+    { date: "2027-02-06", city: "Huế", venue: "Nhà hát Bến Thuyền", status: "Còn vé", link: "#", photo: "img/photo/show-hue.jpg", photoAlt: "Khán phòng kín người dưới chùm đèn hồng" },
+    { date: "2027-02-20", city: "TP. Hồ Chí Minh", venue: "Hầm Vang Bến Nghé", note: "Có ban nhạc đầy đủ", status: "Hết vé", photo: "img/photo/show-tp-hcm.jpg", photoAlt: "Tay trống chơi trong phòng tập dưới đèn ống hồng cam" },
+    { date: "2027-03-13", city: "Quy Nhơn", venue: "Lễ hội Gió Biển", status: "Còn vé", link: "#", photo: "img/photo/show-quy-nhon.jpg", photoAlt: "Sân khấu ngoài trời giữa biển người buổi tối" },
+    { date: "2026-11-28", city: "Hải Phòng", venue: "Câu lạc bộ Cửa Cấm", status: "Đã diễn", photo: "img/photo/show-hai-phong.jpg", photoAlt: "Sân khấu rực đèn cam trước đám đông" }
   ],
 
   projects: [
@@ -132,7 +142,8 @@ window.PORTFOLIO = {
       role: "Sản xuất · Hoà âm",
       summary: "EP đầu tay của một ban nhạc sinh viên, thu gần như live trong hai ngày.",
       result: { value: "#3", label: "bảng xếp hạng indie" },
-      cover: "img/prod-mua.svg",
+      cover: "img/photo/prod-mua.jpg",
+      coverAlt: "Bàn trộn âm lớn trong phòng thu gỗ, đèn vàng",
       link: "#"
     },
     {
@@ -143,7 +154,8 @@ window.PORTFOLIO = {
       role: "Đồng sáng tác · Sản xuất",
       summary: "Một bản ballad điện tử về những chuyến tàu Bắc Nam.",
       result: { value: "860K", label: "lượt nghe" },
-      cover: "img/prod-tau.svg",
+      cover: "img/photo/prod-tau.jpg",
+      coverAlt: "Micro condenser và màng lọc pop, ảnh đen trắng",
       link: "#"
     },
     {
@@ -154,7 +166,8 @@ window.PORTFOLIO = {
       role: "Nhạc phim · Piano",
       summary: "Nhạc nền cho phim ngắn về một bến đò cuối cùng trên sông Đuống.",
       result: { value: "2", label: "giải liên hoan phim" },
-      cover: "img/prod-ben.svg",
+      cover: "img/photo/prod-ben.jpg",
+      coverAlt: "Đàn phím, tai nghe và micro trong góc phòng thu",
       link: "#"
     }
   ],
